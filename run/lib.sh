@@ -20,6 +20,17 @@ tree() { "$AX" tree "$1" ${3:-} > "$STEP/$2.txt" 2>&1; say "tree $2: $(wc -l < "
 hotel() { echo "$BASE/hotel/$1?$STAY"; }
 settings() { "$AX" menu Safari Safari "Settings"; sleep 2; [ -n "${1:-}" ] && { "$AX" press Safari AXButton "=$1"; sleep 1.5; }; return 0; }
 
+# how often the stand-in page after installing was asked for, how often the day's sign of life came, and how often the first card's line was shown: count LABEL
+count() {
+  "$AX" tree Safari > "$STEP/$1.txt" 2>&1
+  echo "$(date -u +%H:%M:%S) $1: welcome asked for $(grep -c '"path":"/welcome"' "$STUB_LOG") times, welcome tabs $(grep -c 'AXTabButton title="Welcome"' "$STEP/$1.txt"), all tabs $(grep -c AXTabButton "$STEP/$1.txt"), pings $(grep -c '"ev":"ping"' "$STUB_LOG"), first-card lines $(grep -c '"ev":"onb_shown"' "$STUB_LOG")"
+}
+# where Safari keeps the extension's memory, if on the disk at all
+memory() {
+  find ~/Library/Containers/com.apple.Safari ~/Library/Safari ~/Library/WebKit -type f -ipath '*extension*' 2>/dev/null | sed "s#$HOME#~#" | cut -c1-220 | head -${1:-12}
+  for p in $(pgrep -x Safari); do lsof -p "$p" 2>/dev/null | grep -i -E 'webextension|localstorage\.db|extension.*\.db' | awk '{print $NF}' | sort -u | head -6; done
+}
+
 # this run's results go to a branch of their own: push_out MESSAGE
 push_out() {
   ( cd "$ROOT" || exit 1
