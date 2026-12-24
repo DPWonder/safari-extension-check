@@ -18,7 +18,7 @@ shot() { local i; for i in 1 2 3; do screencapture -x "$STEP/$1.png" 2>>"$STEP/s
 shotwin() { local id; id=$("$AX" winid "$2" "${3:-}") || { say "no window of $2 ${3:-}"; return 1; }; screencapture -x -o -l"$id" "$STEP/$1.png" || say "no picture $1"; }
 tree() { "$AX" tree "$1" ${3:-} > "$STEP/$2.txt" 2>&1; say "tree $2: $(wc -l < "$STEP/$2.txt" | tr -d ' ') lines"; }
 hotel() { echo "$BASE/hotel/$1?$STAY"; }
-settings() { "$AX" front Safari; "$AX" key comma cmd; sleep 2; [ -n "${1:-}" ] && { "$AX" press Safari AXButton "=$1"; sleep 1.5; }; return 0; }
+settings() { "$AX" menu Safari Safari "Settings"; sleep 2; [ -n "${1:-}" ] && { "$AX" press Safari AXButton "=$1"; sleep 1.5; }; return 0; }
 
 # this run's results go to a branch of their own: push_out MESSAGE
 push_out() {

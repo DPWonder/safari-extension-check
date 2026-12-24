@@ -4,41 +4,11 @@
   "town": "Port Ellery",
   "street": "12 Quay Street",
   "night": 329,
-  "a": {
-   "ok": true,
-   "own": {
-    "source": "Hotel Marigold Quay",
-    "nightly": 279,
-    "allIn": 342,
-    "beforeTax": 279,
-    "freeCancellation": false
-   },
-   "consensus": 329,
-   "consensusAllIn": 363,
-   "cheapest": {
-    "source": "Super.com",
-    "featured": false,
-    "nightly": 267,
-    "allIn": 290,
-    "beforeTax": 267,
-    "freeCancellation": null,
-    "rooms": [],
-    "link": "https://www.google.com/travel/lodging/clk?pc=STAND-IN-lower-1"
-   },
-   "cheapestRoom": null,
-   "roomMatch": {
-    "cheapRoom": null,
-    "goingRoom": null,
-    "matched": false,
-    "cheapSource": null,
-    "goingSource": null,
-    "relation": null,
-    "proof": null
-   },
-   "verdict": "UNVERIFIED_LOWER",
-   "headline": "Lower rate listed on Super.com: $267/nt vs ~$329. Room not confirmed, verify before booking.",
-   "sources": [
-    {
+  "by": {
+   "135": {
+    "consensus": 329,
+    "consensusAllIn": 363,
+    "cheapest": {
      "source": "Super.com",
      "featured": false,
      "nightly": 267,
@@ -46,281 +16,554 @@
      "beforeTax": 267,
      "freeCancellation": null,
      "rooms": [],
-     "link": "https://www.google.com/travel/lodging/clk?pc=STAND-IN-lower-1"
+     "link": "http://127.0.0.1:47391/go?u=https%3A%2F%2Fwww.google.com%2Ftravel%2Flodging%2Fclk%3Fpc%3DSTAND-IN-lower-1&s=Super.com"
     },
-    {
+    "cheapestRoom": null,
+    "roomMatch": {
+     "cheapRoom": null,
+     "goingRoom": null,
+     "matched": false,
+     "cheapSource": null,
+     "goingSource": null,
+     "relation": null,
+     "proof": null
+    },
+    "verdict": "UNVERIFIED_LOWER",
+    "headline": "Lower rate listed on Super.com: $267/nt vs ~$329. Room not confirmed, verify before booking.",
+    "sources": [
+     {
+      "source": "Super.com",
+      "featured": false,
+      "nightly": 267,
+      "allIn": 290,
+      "beforeTax": 267,
+      "freeCancellation": null,
+      "rooms": [],
+      "link": "http://127.0.0.1:47391/go?u=https%3A%2F%2Fwww.google.com%2Ftravel%2Flodging%2Fclk%3Fpc%3DSTAND-IN-lower-1&s=Super.com"
+     },
+     {
+      "source": "Hotel Marigold Quay",
+      "featured": true,
+      "nightly": 279,
+      "allIn": 342,
+      "beforeTax": 279,
+      "freeCancellation": false,
+      "rooms": [],
+      "link": "http://127.0.0.1:47391/go?u=https%3A%2F%2Fwww.google.com%2Ftravel%2Flodging%2Fclk%3Fpc%3DSTAND-IN-lower-2&s=Hotel%20Marigold%20Quay"
+     },
+     {
+      "source": "Hotel Marigold Quay",
+      "featured": false,
+      "nightly": 279,
+      "allIn": 342,
+      "beforeTax": 279,
+      "freeCancellation": false,
+      "rooms": [],
+      "link": "http://127.0.0.1:47391/go?u=https%3A%2F%2Fwww.google.com%2Ftravel%2Flodging%2Fclk%3Fpc%3DSTAND-IN-lower-3&s=Hotel%20Marigold%20Quay"
+     },
+     {
+      "source": "goseek.com",
+      "featured": false,
+      "nightly": 281,
+      "allIn": 318,
+      "beforeTax": 281,
+      "freeCancellation": false,
+      "rooms": [],
+      "link": "http://127.0.0.1:47391/go?u=https%3A%2F%2Fwww.google.com%2Ftravel%2Flodging%2Fclk%3Fpc%3DSTAND-IN-lower-4&s=goseek.com"
+     },
+     {
+      "source": "Etrip.net",
+      "featured": false,
+      "nightly": 281,
+      "allIn": 318,
+      "beforeTax": 281,
+      "freeCancellation": false,
+      "rooms": [],
+      "link": "http://127.0.0.1:47391/go?u=https%3A%2F%2Fwww.google.com%2Ftravel%2Flodging%2Fclk%3Fpc%3DSTAND-IN-lower-5&s=Etrip.net"
+     },
+     {
+      "source": "Expedia.com",
+      "featured": true,
+      "nightly": 284,
+      "allIn": 321,
+      "beforeTax": 284,
+      "freeCancellation": true,
+      "rooms": [],
+      "link": "http://127.0.0.1:47391/go?u=https%3A%2F%2Fwww.google.com%2Ftravel%2Flodging%2Fclk%3Fpc%3DSTAND-IN-lower-6&s=Expedia.com"
+     },
+     {
+      "source": "Expedia.com",
+      "featured": false,
+      "nightly": 284,
+      "allIn": 321,
+      "beforeTax": 284,
+      "freeCancellation": true,
+      "rooms": [],
+      "link": "http://127.0.0.1:47391/go?u=https%3A%2F%2Fwww.google.com%2Ftravel%2Flodging%2Fclk%3Fpc%3DSTAND-IN-lower-7&s=Expedia.com"
+     },
+     {
+      "source": "eDreams",
+      "featured": false,
+      "nightly": 291,
+      "allIn": 321,
+      "beforeTax": 291,
+      "freeCancellation": true,
+      "rooms": [],
+      "link": "http://127.0.0.1:47391/go?u=https%3A%2F%2Fwww.google.com%2Ftravel%2Flodging%2Fclk%3Fpc%3DSTAND-IN-lower-8&s=eDreams"
+     },
+     {
+      "source": "Hotels.com",
+      "featured": true,
+      "nightly": 316,
+      "allIn": 357,
+      "beforeTax": 316,
+      "freeCancellation": true,
+      "rooms": [],
+      "link": "http://127.0.0.1:47391/go?u=https%3A%2F%2Fwww.google.com%2Ftravel%2Flodging%2Fclk%3Fpc%3DSTAND-IN-lower-9&s=Hotels.com"
+     },
+     {
+      "source": "Hotels.com",
+      "featured": false,
+      "nightly": 316,
+      "allIn": 357,
+      "beforeTax": 316,
+      "freeCancellation": true,
+      "rooms": [],
+      "link": "http://127.0.0.1:47391/go?u=https%3A%2F%2Fwww.google.com%2Ftravel%2Flodging%2Fclk%3Fpc%3DSTAND-IN-lower-10&s=Hotels.com"
+     },
+     {
+      "source": "Vio.com",
+      "featured": false,
+      "nightly": 318,
+      "allIn": 318,
+      "beforeTax": null,
+      "freeCancellation": false,
+      "rooms": [],
+      "link": "http://127.0.0.1:47391/go?u=https%3A%2F%2Fwww.google.com%2Ftravel%2Flodging%2Fclk%3Fpc%3DSTAND-IN-lower-11&s=Vio.com"
+     },
+     {
+      "source": "Hotels In America",
+      "featured": false,
+      "nightly": 321,
+      "allIn": 321,
+      "beforeTax": null,
+      "freeCancellation": null,
+      "rooms": [],
+      "link": "http://127.0.0.1:47391/go?u=https%3A%2F%2Fwww.google.com%2Ftravel%2Flodging%2Fclk%3Fpc%3DSTAND-IN-lower-12&s=Hotels%20In%20America"
+     }
+    ],
+    "sourceCount": 16,
+    "more": [
+     {
+      "source": "Traveluro",
+      "featured": false,
+      "nightly": 323,
+      "allIn": 361,
+      "beforeTax": 323,
+      "freeCancellation": null,
+      "rooms": [],
+      "link": "http://127.0.0.1:47391/go?u=https%3A%2F%2Fwww.google.com%2Ftravel%2Flodging%2Fclk%3Fpc%3DSTAND-IN-lower-13&s=Traveluro"
+     },
+     {
+      "source": "trivago DEALS",
+      "featured": false,
+      "nightly": 326,
+      "allIn": 364,
+      "beforeTax": 326,
+      "freeCancellation": null,
+      "rooms": [],
+      "link": "http://127.0.0.1:47391/go?u=https%3A%2F%2Fwww.google.com%2Ftravel%2Flodging%2Fclk%3Fpc%3DSTAND-IN-lower-14&s=trivago%20DEALS"
+     },
+     {
+      "source": "Priceline",
+      "featured": true,
+      "nightly": 329,
+      "allIn": 363,
+      "beforeTax": 329,
+      "freeCancellation": true,
+      "rooms": [],
+      "link": "http://127.0.0.1:47391/go?u=https%3A%2F%2Fwww.google.com%2Ftravel%2Flodging%2Fclk%3Fpc%3DSTAND-IN-lower-15&s=Priceline"
+     },
+     {
+      "source": "KAYAK.com",
+      "featured": true,
+      "nightly": 329,
+      "allIn": 363,
+      "beforeTax": 329,
+      "freeCancellation": null,
+      "rooms": [],
+      "link": "http://127.0.0.1:47391/go?u=https%3A%2F%2Fwww.google.com%2Ftravel%2Flodging%2Fclk%3Fpc%3DSTAND-IN-lower-16&s=KAYAK.com"
+     },
+     {
+      "source": "Booking.com",
+      "featured": true,
+      "nightly": 329,
+      "allIn": 362,
+      "beforeTax": 329,
+      "freeCancellation": true,
+      "rooms": [],
+      "link": "http://127.0.0.1:47391/go?u=https%3A%2F%2Fwww.google.com%2Ftravel%2Flodging%2Fclk%3Fpc%3DSTAND-IN-lower-17&s=Booking.com"
+     },
+     {
+      "source": "Agoda",
+      "featured": false,
+      "nightly": 329,
+      "allIn": 363,
+      "beforeTax": 329,
+      "freeCancellation": true,
+      "rooms": [],
+      "link": "http://127.0.0.1:47391/go?u=https%3A%2F%2Fwww.google.com%2Ftravel%2Flodging%2Fclk%3Fpc%3DSTAND-IN-lower-18&s=Agoda"
+     },
+     {
+      "source": "Kiwi.com",
+      "featured": false,
+      "nightly": 388,
+      "allIn": 436,
+      "beforeTax": 388,
+      "freeCancellation": true,
+      "rooms": [],
+      "link": "http://127.0.0.1:47391/go?u=https%3A%2F%2Fwww.google.com%2Ftravel%2Flodging%2Fclk%3Fpc%3DSTAND-IN-lower-19&s=Kiwi.com"
+     }
+    ],
+    "fcData": 1,
+    "checkedAt": "2026-12-24T03:52:16.394Z",
+    "currency": "USD",
+    "ageMin": 0,
+    "siteNotes": {
+     "Super.com": {
+      "legit": "is-super-com-legit",
+      "name": "Super.com"
+     },
+     "goseek.com": {
+      "legit": "is-goseek-legit",
+      "name": "goSeek",
+      "signIn": true
+     },
+     "Etrip.net": {
+      "legit": "is-etrip-net-legit",
+      "name": "Etrip.net",
+      "signIn": true
+     },
+     "eDreams": {
+      "legit": "is-edreams-legit",
+      "name": "eDreams"
+     },
+     "Vio.com": {
+      "legit": "is-vio-com-legit",
+      "name": "Vio.com",
+      "signIn": true
+     },
+     "Hotels In America": {
+      "legit": "is-hotels-in-america-legit",
+      "name": "Hotels in America"
+     },
+     "Traveluro": {
+      "legit": "is-traveluro-legit",
+      "name": "Traveluro"
+     },
+     "Kiwi.com": {
+      "legit": "is-kiwi-com-legit",
+      "name": "Kiwi.com",
+      "signIn": true
+     }
+    }
+   },
+   "143": {
+    "own": {
      "source": "Hotel Marigold Quay",
-     "featured": true,
      "nightly": 279,
      "allIn": 342,
      "beforeTax": 279,
-     "freeCancellation": false,
-     "rooms": [],
-     "link": "https://www.google.com/travel/lodging/clk?pc=STAND-IN-lower-2"
+     "freeCancellation": false
     },
-    {
-     "source": "Hotel Marigold Quay",
+    "consensus": 329,
+    "consensusAllIn": 363,
+    "cheapest": {
+     "source": "Super.com",
      "featured": false,
-     "nightly": 279,
-     "allIn": 342,
-     "beforeTax": 279,
-     "freeCancellation": false,
-     "rooms": [],
-     "link": "https://www.google.com/travel/lodging/clk?pc=STAND-IN-lower-3"
-    },
-    {
-     "source": "goseek.com",
-     "featured": false,
-     "nightly": 281,
-     "allIn": 318,
-     "beforeTax": 281,
-     "freeCancellation": false,
-     "rooms": [],
-     "link": "https://www.google.com/travel/lodging/clk?pc=STAND-IN-lower-4"
-    },
-    {
-     "source": "Etrip.net",
-     "featured": false,
-     "nightly": 281,
-     "allIn": 318,
-     "beforeTax": 281,
-     "freeCancellation": false,
-     "rooms": [],
-     "link": "https://www.google.com/travel/lodging/clk?pc=STAND-IN-lower-5"
-    },
-    {
-     "source": "Expedia.com",
-     "featured": true,
-     "nightly": 284,
-     "allIn": 321,
-     "beforeTax": 284,
-     "freeCancellation": true,
-     "rooms": [],
-     "link": "https://www.google.com/travel/lodging/clk?pc=STAND-IN-lower-6"
-    },
-    {
-     "source": "Expedia.com",
-     "featured": false,
-     "nightly": 284,
-     "allIn": 321,
-     "beforeTax": 284,
-     "freeCancellation": true,
-     "rooms": [],
-     "link": "https://www.google.com/travel/lodging/clk?pc=STAND-IN-lower-7"
-    },
-    {
-     "source": "eDreams",
-     "featured": false,
-     "nightly": 291,
-     "allIn": 321,
-     "beforeTax": 291,
-     "freeCancellation": true,
-     "rooms": [],
-     "link": "https://www.google.com/travel/lodging/clk?pc=STAND-IN-lower-8"
-    },
-    {
-     "source": "Hotels.com",
-     "featured": true,
-     "nightly": 316,
-     "allIn": 357,
-     "beforeTax": 316,
-     "freeCancellation": true,
-     "rooms": [],
-     "link": "https://www.google.com/travel/lodging/clk?pc=STAND-IN-lower-9"
-    },
-    {
-     "source": "Hotels.com",
-     "featured": false,
-     "nightly": 316,
-     "allIn": 357,
-     "beforeTax": 316,
-     "freeCancellation": true,
-     "rooms": [],
-     "link": "https://www.google.com/travel/lodging/clk?pc=STAND-IN-lower-10"
-    },
-    {
-     "source": "Vio.com",
-     "featured": false,
-     "nightly": 318,
-     "allIn": 318,
-     "beforeTax": null,
-     "freeCancellation": false,
-     "rooms": [],
-     "link": "https://www.google.com/travel/lodging/clk?pc=STAND-IN-lower-11"
-    },
-    {
-     "source": "Hotels In America",
-     "featured": false,
-     "nightly": 321,
-     "allIn": 321,
-     "beforeTax": null,
+     "nightly": 267,
+     "allIn": 290,
+     "beforeTax": 267,
      "freeCancellation": null,
      "rooms": [],
-     "link": "https://www.google.com/travel/lodging/clk?pc=STAND-IN-lower-12"
-    }
-   ],
-   "sourceCount": 16,
-   "more": [
-    {
-     "source": "Traveluro",
-     "featured": false,
-     "nightly": 323,
-     "allIn": 361,
-     "beforeTax": 323,
-     "freeCancellation": null,
-     "rooms": [],
-     "link": "https://www.google.com/travel/lodging/clk?pc=STAND-IN-lower-13"
+     "link": "http://127.0.0.1:47391/go?u=https%3A%2F%2Fwww.google.com%2Ftravel%2Flodging%2Fclk%3Fpc%3DSTAND-IN-lower-1&s=Super.com"
     },
-    {
-     "source": "trivago DEALS",
-     "featured": false,
-     "nightly": 326,
-     "allIn": 364,
-     "beforeTax": 326,
-     "freeCancellation": null,
-     "rooms": [],
-     "link": "https://www.google.com/travel/lodging/clk?pc=STAND-IN-lower-14"
+    "cheapestRoom": null,
+    "roomMatch": {
+     "cheapRoom": null,
+     "goingRoom": null,
+     "matched": false,
+     "cheapSource": null,
+     "goingSource": null,
+     "relation": null,
+     "proof": null
     },
-    {
-     "source": "Priceline",
-     "featured": true,
-     "nightly": 329,
-     "allIn": 363,
-     "beforeTax": 329,
-     "freeCancellation": true,
-     "rooms": [],
-     "link": "https://www.google.com/travel/lodging/clk?pc=STAND-IN-lower-15"
+    "verdict": "UNVERIFIED_LOWER",
+    "headline": "Lower rate listed on Super.com: $267/nt vs ~$329. Room not confirmed, verify before booking.",
+    "sources": [
+     {
+      "source": "Super.com",
+      "featured": false,
+      "nightly": 267,
+      "allIn": 290,
+      "beforeTax": 267,
+      "freeCancellation": null,
+      "rooms": [],
+      "link": "http://127.0.0.1:47391/go?u=https%3A%2F%2Fwww.google.com%2Ftravel%2Flodging%2Fclk%3Fpc%3DSTAND-IN-lower-1&s=Super.com"
+     },
+     {
+      "source": "Hotel Marigold Quay",
+      "featured": true,
+      "nightly": 279,
+      "allIn": 342,
+      "beforeTax": 279,
+      "freeCancellation": false,
+      "rooms": [],
+      "link": "http://127.0.0.1:47391/go?u=https%3A%2F%2Fwww.google.com%2Ftravel%2Flodging%2Fclk%3Fpc%3DSTAND-IN-lower-2&s=Hotel%20Marigold%20Quay"
+     },
+     {
+      "source": "Hotel Marigold Quay",
+      "featured": false,
+      "nightly": 279,
+      "allIn": 342,
+      "beforeTax": 279,
+      "freeCancellation": false,
+      "rooms": [],
+      "link": "http://127.0.0.1:47391/go?u=https%3A%2F%2Fwww.google.com%2Ftravel%2Flodging%2Fclk%3Fpc%3DSTAND-IN-lower-3&s=Hotel%20Marigold%20Quay"
+     },
+     {
+      "source": "goseek.com",
+      "featured": false,
+      "nightly": 281,
+      "allIn": 318,
+      "beforeTax": 281,
+      "freeCancellation": false,
+      "rooms": [],
+      "link": "http://127.0.0.1:47391/go?u=https%3A%2F%2Fwww.google.com%2Ftravel%2Flodging%2Fclk%3Fpc%3DSTAND-IN-lower-4&s=goseek.com"
+     },
+     {
+      "source": "Etrip.net",
+      "featured": false,
+      "nightly": 281,
+      "allIn": 318,
+      "beforeTax": 281,
+      "freeCancellation": false,
+      "rooms": [],
+      "link": "http://127.0.0.1:47391/go?u=https%3A%2F%2Fwww.google.com%2Ftravel%2Flodging%2Fclk%3Fpc%3DSTAND-IN-lower-5&s=Etrip.net"
+     },
+     {
+      "source": "Expedia.com",
+      "featured": true,
+      "nightly": 284,
+      "allIn": 321,
+      "beforeTax": 284,
+      "freeCancellation": true,
+      "rooms": [],
+      "link": "http://127.0.0.1:47391/go?u=https%3A%2F%2Fwww.google.com%2Ftravel%2Flodging%2Fclk%3Fpc%3DSTAND-IN-lower-6&s=Expedia.com"
+     },
+     {
+      "source": "Expedia.com",
+      "featured": false,
+      "nightly": 284,
+      "allIn": 321,
+      "beforeTax": 284,
+      "freeCancellation": true,
+      "rooms": [],
+      "link": "http://127.0.0.1:47391/go?u=https%3A%2F%2Fwww.google.com%2Ftravel%2Flodging%2Fclk%3Fpc%3DSTAND-IN-lower-7&s=Expedia.com"
+     },
+     {
+      "source": "eDreams",
+      "featured": false,
+      "nightly": 291,
+      "allIn": 321,
+      "beforeTax": 291,
+      "freeCancellation": true,
+      "rooms": [],
+      "link": "http://127.0.0.1:47391/go?u=https%3A%2F%2Fwww.google.com%2Ftravel%2Flodging%2Fclk%3Fpc%3DSTAND-IN-lower-8&s=eDreams"
+     },
+     {
+      "source": "Hotels.com",
+      "featured": true,
+      "nightly": 316,
+      "allIn": 357,
+      "beforeTax": 316,
+      "freeCancellation": true,
+      "rooms": [],
+      "link": "http://127.0.0.1:47391/go?u=https%3A%2F%2Fwww.google.com%2Ftravel%2Flodging%2Fclk%3Fpc%3DSTAND-IN-lower-9&s=Hotels.com"
+     },
+     {
+      "source": "Hotels.com",
+      "featured": false,
+      "nightly": 316,
+      "allIn": 357,
+      "beforeTax": 316,
+      "freeCancellation": true,
+      "rooms": [],
+      "link": "http://127.0.0.1:47391/go?u=https%3A%2F%2Fwww.google.com%2Ftravel%2Flodging%2Fclk%3Fpc%3DSTAND-IN-lower-10&s=Hotels.com"
+     },
+     {
+      "source": "Vio.com",
+      "featured": false,
+      "nightly": 318,
+      "allIn": 318,
+      "beforeTax": null,
+      "freeCancellation": false,
+      "rooms": [],
+      "link": "http://127.0.0.1:47391/go?u=https%3A%2F%2Fwww.google.com%2Ftravel%2Flodging%2Fclk%3Fpc%3DSTAND-IN-lower-11&s=Vio.com"
+     },
+     {
+      "source": "Hotels In America",
+      "featured": false,
+      "nightly": 321,
+      "allIn": 321,
+      "beforeTax": null,
+      "freeCancellation": null,
+      "rooms": [],
+      "link": "http://127.0.0.1:47391/go?u=https%3A%2F%2Fwww.google.com%2Ftravel%2Flodging%2Fclk%3Fpc%3DSTAND-IN-lower-12&s=Hotels%20In%20America"
+     }
+    ],
+    "sourceCount": 16,
+    "more": [
+     {
+      "source": "Traveluro",
+      "featured": false,
+      "nightly": 323,
+      "allIn": 361,
+      "beforeTax": 323,
+      "freeCancellation": null,
+      "rooms": [],
+      "link": "http://127.0.0.1:47391/go?u=https%3A%2F%2Fwww.google.com%2Ftravel%2Flodging%2Fclk%3Fpc%3DSTAND-IN-lower-13&s=Traveluro"
+     },
+     {
+      "source": "trivago DEALS",
+      "featured": false,
+      "nightly": 326,
+      "allIn": 364,
+      "beforeTax": 326,
+      "freeCancellation": null,
+      "rooms": [],
+      "link": "http://127.0.0.1:47391/go?u=https%3A%2F%2Fwww.google.com%2Ftravel%2Flodging%2Fclk%3Fpc%3DSTAND-IN-lower-14&s=trivago%20DEALS"
+     },
+     {
+      "source": "Priceline",
+      "featured": true,
+      "nightly": 329,
+      "allIn": 363,
+      "beforeTax": 329,
+      "freeCancellation": true,
+      "rooms": [],
+      "link": "http://127.0.0.1:47391/go?u=https%3A%2F%2Fwww.google.com%2Ftravel%2Flodging%2Fclk%3Fpc%3DSTAND-IN-lower-15&s=Priceline"
+     },
+     {
+      "source": "KAYAK.com",
+      "featured": true,
+      "nightly": 329,
+      "allIn": 363,
+      "beforeTax": 329,
+      "freeCancellation": null,
+      "rooms": [],
+      "link": "http://127.0.0.1:47391/go?u=https%3A%2F%2Fwww.google.com%2Ftravel%2Flodging%2Fclk%3Fpc%3DSTAND-IN-lower-16&s=KAYAK.com"
+     },
+     {
+      "source": "Booking.com",
+      "featured": true,
+      "nightly": 329,
+      "allIn": 362,
+      "beforeTax": 329,
+      "freeCancellation": true,
+      "rooms": [],
+      "link": "http://127.0.0.1:47391/go?u=https%3A%2F%2Fwww.google.com%2Ftravel%2Flodging%2Fclk%3Fpc%3DSTAND-IN-lower-17&s=Booking.com"
+     },
+     {
+      "source": "Agoda",
+      "featured": false,
+      "nightly": 329,
+      "allIn": 363,
+      "beforeTax": 329,
+      "freeCancellation": true,
+      "rooms": [],
+      "link": "http://127.0.0.1:47391/go?u=https%3A%2F%2Fwww.google.com%2Ftravel%2Flodging%2Fclk%3Fpc%3DSTAND-IN-lower-18&s=Agoda"
+     },
+     {
+      "source": "Kiwi.com",
+      "featured": false,
+      "nightly": 388,
+      "allIn": 436,
+      "beforeTax": 388,
+      "freeCancellation": true,
+      "rooms": [],
+      "link": "http://127.0.0.1:47391/go?u=https%3A%2F%2Fwww.google.com%2Ftravel%2Flodging%2Fclk%3Fpc%3DSTAND-IN-lower-19&s=Kiwi.com"
+     }
+    ],
+    "fcData": 1,
+    "checkedAt": "2026-12-24T03:52:16.454Z",
+    "stays": {
+     "Hotel Marigold Quay|342": 683,
+     "Super.com|290": 579,
+     "goseek.com|318": 635,
+     "Etrip.net|318": 635,
+     "Expedia.com|321": 641,
+     "eDreams|321": 641,
+     "Hotels.com|357": 713,
+     "Vio.com|318": 635,
+     "Hotels In America|321": 641,
+     "Traveluro|361": 721,
+     "trivago DEALS|364": 727,
+     "Priceline|363": 725,
+     "KAYAK.com|363": 725,
+     "Booking.com|362": 723,
+     "Agoda|363": 725,
+     "Kiwi.com|436": 871
     },
-    {
-     "source": "KAYAK.com",
-     "featured": true,
-     "nightly": 329,
-     "allIn": 363,
-     "beforeTax": 329,
-     "freeCancellation": null,
-     "rooms": [],
-     "link": "https://www.google.com/travel/lodging/clk?pc=STAND-IN-lower-16"
+    "currency": "USD",
+    "ageMin": 0,
+    "siteNotes": {
+     "Super.com": {
+      "legit": "is-super-com-legit",
+      "name": "Super.com"
+     },
+     "goseek.com": {
+      "legit": "is-goseek-legit",
+      "name": "goSeek",
+      "signIn": true
+     },
+     "Etrip.net": {
+      "legit": "is-etrip-net-legit",
+      "name": "Etrip.net",
+      "signIn": true
+     },
+     "eDreams": {
+      "legit": "is-edreams-legit",
+      "name": "eDreams"
+     },
+     "Vio.com": {
+      "legit": "is-vio-com-legit",
+      "name": "Vio.com",
+      "signIn": true
+     },
+     "Hotels In America": {
+      "legit": "is-hotels-in-america-legit",
+      "name": "Hotels in America"
+     },
+     "Traveluro": {
+      "legit": "is-traveluro-legit",
+      "name": "Traveluro"
+     },
+     "Kiwi.com": {
+      "legit": "is-kiwi-com-legit",
+      "name": "Kiwi.com",
+      "signIn": true
+     }
     },
-    {
-     "source": "Booking.com",
-     "featured": true,
-     "nightly": 329,
-     "allIn": 362,
-     "beforeTax": 329,
-     "freeCancellation": true,
-     "rooms": [],
-     "link": "https://www.google.com/travel/lodging/clk?pc=STAND-IN-lower-17"
-    },
-    {
-     "source": "Agoda",
-     "featured": false,
-     "nightly": 329,
-     "allIn": 363,
-     "beforeTax": 329,
-     "freeCancellation": true,
-     "rooms": [],
-     "link": "https://www.google.com/travel/lodging/clk?pc=STAND-IN-lower-18"
-    },
-    {
-     "source": "Kiwi.com",
-     "featured": false,
-     "nightly": 388,
-     "allIn": 436,
-     "beforeTax": 388,
-     "freeCancellation": true,
-     "rooms": [],
-     "link": "https://www.google.com/travel/lodging/clk?pc=STAND-IN-lower-19"
-    },
-    {
-     "source": "Priceline",
-     "featured": false,
-     "nightly": 329,
-     "allIn": 363,
-     "beforeTax": 329,
-     "freeCancellation": true,
-     "rooms": [],
-     "link": "https://www.google.com/travel/lodging/clk?pc=STAND-IN-lower-20",
-     "twin": true
-    },
-    {
-     "source": "KAYAK.com",
-     "featured": false,
-     "nightly": 329,
-     "allIn": 363,
-     "beforeTax": 329,
-     "freeCancellation": null,
-     "rooms": [],
-     "link": "https://www.google.com/travel/lodging/clk?pc=STAND-IN-lower-21",
-     "twin": true
-    }
-   ],
-   "fcData": 1,
-   "stays": {
-    "Hotel Marigold Quay|342": 685,
-    "Super.com|290": 579,
-    "goseek.com|318": 636,
-    "Etrip.net|318": 636,
-    "Expedia.com|321": 643,
-    "eDreams|321": 643,
-    "Hotels.com|357": 714,
-    "Vio.com|318": 636,
-    "Hotels In America|321": 641,
-    "Traveluro|361": 721,
-    "trivago DEALS|364": 728,
-    "Priceline|363": 726,
-    "KAYAK.com|363": 726,
-    "Booking.com|362": 725,
-    "Agoda|363": 726,
-    "Kiwi.com|436": 872
-   },
-   "currency": "USD",
-   "ageMin": 0,
-   "siteNotes": {
-    "Super.com": {
-     "legit": "is-super-com-legit",
-     "name": "Super.com"
-    },
-    "goseek.com": {
-     "legit": "is-goseek-legit",
-     "name": "goSeek",
-     "signIn": true
-    },
-    "Etrip.net": {
-     "legit": "is-etrip-net-legit",
-     "name": "Etrip.net",
-     "signIn": true
-    },
-    "eDreams": {
-     "legit": "is-edreams-legit",
-     "name": "eDreams"
-    },
-    "Vio.com": {
-     "legit": "is-vio-com-legit",
-     "name": "Vio.com",
-     "signIn": true
-    },
-    "Hotels In America": {
-     "legit": "is-hotels-in-america-legit",
-     "name": "Hotels in America"
-    },
-    "Traveluro": {
-     "legit": "is-traveluro-legit",
-     "name": "Traveluro"
-    },
-    "Kiwi.com": {
-     "legit": "is-kiwi-com-legit",
-     "name": "Kiwi.com",
-     "signIn": true
-    }
-   },
-   "known": [
-    "Expedia.com",
-    "Hotels.com",
-    "Priceline",
-    "KAYAK.com",
-    "Booking.com",
-    "Agoda"
-   ]
+    "known": [
+     "Expedia.com",
+     "Hotels.com",
+     "Priceline",
+     "KAYAK.com",
+     "Booking.com",
+     "Agoda"
+    ]
+   }
   }
  },
  "match": {
@@ -328,45 +571,11 @@
   "town": "Port Ellery",
   "street": "48 Lighthouse Road",
   "night": 189,
-  "a": {
-   "ok": true,
-   "own": {
-    "source": "Juniper Tide Hotel",
-    "nightly": 189,
-    "allIn": 219,
-    "beforeTax": 189,
-    "freeCancellation": false
-   },
-   "consensus": 189,
-   "consensusAllIn": 219,
-   "cheapest": {
-    "source": "Super.com",
-    "featured": false,
-    "nightly": 159,
-    "allIn": 184,
-    "beforeTax": 159,
-    "freeCancellation": null,
-    "rooms": [],
-    "link": "https://www.google.com/travel/lodging/clk?pc=STAND-IN-match-1"
-   },
-   "cheapestRoom": {
-    "source": "Priceline",
-    "nightly": 185,
-    "allIn": 214
-   },
-   "roomMatch": {
-    "cheapRoom": "Deluxe Room - 1 queen bed",
-    "goingRoom": "Deluxe Room, 1 Queen Bed",
-    "matched": true,
-    "cheapSource": "Priceline",
-    "goingSource": "Expedia.com",
-    "relation": "same",
-    "proof": null
-   },
-   "verdict": "UNVERIFIED_LOWER",
-   "headline": "Lower rate listed on Super.com: $159/nt vs ~$189. Room not confirmed, verify before booking.",
-   "sources": [
-    {
+  "by": {
+   "135": {
+    "consensus": 189,
+    "consensusAllIn": 219,
+    "cheapest": {
      "source": "Super.com",
      "featured": false,
      "nightly": 159,
@@ -374,531 +583,1011 @@
      "beforeTax": 159,
      "freeCancellation": null,
      "rooms": [],
-     "link": "https://www.google.com/travel/lodging/clk?pc=STAND-IN-match-1"
+     "link": "http://127.0.0.1:47391/go?u=https%3A%2F%2Fwww.google.com%2Ftravel%2Flodging%2Fclk%3Fpc%3DSTAND-IN-match-1&s=Super.com"
     },
-    {
-     "source": "Vio.com",
-     "featured": false,
-     "nightly": 166,
-     "allIn": 191,
-     "beforeTax": 166,
-     "freeCancellation": false,
-     "rooms": [],
-     "link": "https://www.google.com/travel/lodging/clk?pc=STAND-IN-match-2"
-    },
-    {
-     "source": "Etrip.net",
-     "featured": false,
-     "nightly": 166,
-     "allIn": 191,
-     "beforeTax": 166,
-     "freeCancellation": false,
-     "rooms": [],
-     "link": "https://www.google.com/travel/lodging/clk?pc=STAND-IN-match-3"
-    },
-    {
-     "source": "goseek.com",
-     "featured": false,
-     "nightly": 168,
-     "allIn": 193,
-     "beforeTax": 168,
-     "freeCancellation": false,
-     "rooms": [],
-     "link": "https://www.google.com/travel/lodging/clk?pc=STAND-IN-match-4"
-    },
-    {
-     "source": "Hotels In America",
-     "featured": false,
-     "nightly": 168,
-     "allIn": 194,
-     "beforeTax": 168,
-     "freeCancellation": null,
-     "rooms": [],
-     "link": "https://www.google.com/travel/lodging/clk?pc=STAND-IN-match-5"
-    },
-    {
-     "source": "dealbase.com",
-     "featured": false,
-     "nightly": 170,
-     "allIn": 198,
-     "beforeTax": 170,
-     "freeCancellation": null,
-     "rooms": [],
-     "link": "https://www.google.com/travel/lodging/clk?pc=STAND-IN-match-6"
-    },
-    {
-     "source": "Traveluro",
-     "featured": false,
-     "nightly": 171,
-     "allIn": 199,
-     "beforeTax": 171,
-     "freeCancellation": null,
-     "rooms": [],
-     "link": "https://www.google.com/travel/lodging/clk?pc=STAND-IN-match-7"
-    },
-    {
-     "source": "trivago DEALS",
-     "featured": false,
-     "nightly": 173,
-     "allIn": 201,
-     "beforeTax": 173,
-     "freeCancellation": null,
-     "rooms": [],
-     "link": "https://www.google.com/travel/lodging/clk?pc=STAND-IN-match-8"
-    },
-    {
-     "source": "Reserving",
-     "featured": false,
-     "nightly": 180,
-     "allIn": 204,
-     "beforeTax": 180,
-     "freeCancellation": null,
-     "rooms": [],
-     "link": "https://www.google.com/travel/lodging/clk?pc=STAND-IN-match-9"
-    },
-    {
+    "cheapestRoom": {
      "source": "Priceline",
-     "featured": true,
-     "nightly": 185,
-     "allIn": 214,
-     "beforeTax": 185,
-     "freeCancellation": false,
-     "rooms": [
-      "Deluxe Room - 1 queen bed",
-      "Deluxe Room 1 King Bed",
-      "ADA Deluxe Room - 2 Queen Beds",
-      "Deluxe Room - 2 Queen Beds"
-     ],
-     "link": "https://www.google.com/travel/lodging/clk?pc=STAND-IN-match-10"
+     "nightly": 162,
+     "allIn": 188
     },
-    {
-     "source": "Priceline",
-     "featured": false,
-     "nightly": 185,
-     "allIn": 214,
-     "beforeTax": 185,
-     "freeCancellation": false,
-     "rooms": [],
-     "link": "https://www.google.com/travel/lodging/clk?pc=STAND-IN-match-11"
+    "roomMatch": {
+     "cheapRoom": "Deluxe Room, 1 Queen Bed",
+     "goingRoom": "Deluxe Room, 1 Queen Bed",
+     "matched": true,
+     "cheapSource": "Priceline",
+     "goingSource": "Expedia.com",
+     "relation": "same",
+     "proof": {
+      "source": "Priceline",
+      "nightly": 162,
+      "allIn": 188,
+      "link": "http://127.0.0.1:47391/go?u=https%3A%2F%2Fwww.google.com%2Ftravel%2Flodging%2Fclk%3Fpc%3DSTAND-IN-match-10&s=Priceline",
+      "freeCancellation": false,
+      "room": "Deluxe Room, 1 Queen Bed",
+      "goingRoom": "Deluxe Room, 1 Queen Bed",
+      "goingSource": "Expedia.com",
+      "sameOn": [
+       {
+        "source": "Priceline",
+        "room": "Deluxe Room, 1 Queen Bed"
+       },
+       {
+        "source": "Expedia.com",
+        "room": "Deluxe Room, 1 Queen Bed"
+       },
+       {
+        "source": "Hotels.com",
+        "room": "Deluxe Room, 1 Queen Bed"
+       },
+       {
+        "source": "Travelocity.com",
+        "room": "Deluxe Room, 1 Queen Bed"
+       },
+       {
+        "source": "Booking.com",
+        "room": "Deluxe Room - 1 queen bed"
+       }
+      ]
+     }
     },
-    {
-     "source": "Best Hotel Deals",
-     "featured": false,
-     "nightly": 185,
-     "allIn": 208,
-     "beforeTax": 185,
-     "freeCancellation": null,
-     "rooms": [],
-     "link": "https://www.google.com/travel/lodging/clk?pc=STAND-IN-match-12"
+    "verdict": "REAL_LOWER_MATCHED",
+    "headline": "Lowest: $159/nt on Super.com, room not named. Same room name as Expedia.com (Deluxe Room, 1 Queen Bed): $162/nt on Priceline vs ~$189.",
+    "sources": [
+     {
+      "source": "Super.com",
+      "featured": false,
+      "nightly": 159,
+      "allIn": 184,
+      "beforeTax": 159,
+      "freeCancellation": null,
+      "rooms": [],
+      "link": "http://127.0.0.1:47391/go?u=https%3A%2F%2Fwww.google.com%2Ftravel%2Flodging%2Fclk%3Fpc%3DSTAND-IN-match-1&s=Super.com"
+     },
+     {
+      "source": "Priceline",
+      "featured": true,
+      "nightly": 162,
+      "allIn": 188,
+      "beforeTax": 162,
+      "freeCancellation": false,
+      "rooms": [
+       "Deluxe Room, 1 Queen Bed",
+       "Deluxe Room, 2 Queen Beds"
+      ],
+      "link": "http://127.0.0.1:47391/go?u=https%3A%2F%2Fwww.google.com%2Ftravel%2Flodging%2Fclk%3Fpc%3DSTAND-IN-match-10&s=Priceline"
+     },
+     {
+      "source": "Priceline",
+      "featured": false,
+      "nightly": 162,
+      "allIn": 188,
+      "beforeTax": 162,
+      "freeCancellation": false,
+      "rooms": [],
+      "link": "http://127.0.0.1:47391/go?u=https%3A%2F%2Fwww.google.com%2Ftravel%2Flodging%2Fclk%3Fpc%3DSTAND-IN-match-11&s=Priceline"
+     },
+     {
+      "source": "Vio.com",
+      "featured": false,
+      "nightly": 166,
+      "allIn": 191,
+      "beforeTax": 166,
+      "freeCancellation": false,
+      "rooms": [],
+      "link": "http://127.0.0.1:47391/go?u=https%3A%2F%2Fwww.google.com%2Ftravel%2Flodging%2Fclk%3Fpc%3DSTAND-IN-match-2&s=Vio.com"
+     },
+     {
+      "source": "Etrip.net",
+      "featured": false,
+      "nightly": 166,
+      "allIn": 191,
+      "beforeTax": 166,
+      "freeCancellation": false,
+      "rooms": [],
+      "link": "http://127.0.0.1:47391/go?u=https%3A%2F%2Fwww.google.com%2Ftravel%2Flodging%2Fclk%3Fpc%3DSTAND-IN-match-3&s=Etrip.net"
+     },
+     {
+      "source": "goseek.com",
+      "featured": false,
+      "nightly": 168,
+      "allIn": 193,
+      "beforeTax": 168,
+      "freeCancellation": false,
+      "rooms": [],
+      "link": "http://127.0.0.1:47391/go?u=https%3A%2F%2Fwww.google.com%2Ftravel%2Flodging%2Fclk%3Fpc%3DSTAND-IN-match-4&s=goseek.com"
+     },
+     {
+      "source": "Hotels In America",
+      "featured": false,
+      "nightly": 168,
+      "allIn": 194,
+      "beforeTax": 168,
+      "freeCancellation": null,
+      "rooms": [],
+      "link": "http://127.0.0.1:47391/go?u=https%3A%2F%2Fwww.google.com%2Ftravel%2Flodging%2Fclk%3Fpc%3DSTAND-IN-match-5&s=Hotels%20In%20America"
+     },
+     {
+      "source": "dealbase.com",
+      "featured": false,
+      "nightly": 170,
+      "allIn": 198,
+      "beforeTax": 170,
+      "freeCancellation": null,
+      "rooms": [],
+      "link": "http://127.0.0.1:47391/go?u=https%3A%2F%2Fwww.google.com%2Ftravel%2Flodging%2Fclk%3Fpc%3DSTAND-IN-match-6&s=dealbase.com"
+     },
+     {
+      "source": "Traveluro",
+      "featured": false,
+      "nightly": 171,
+      "allIn": 199,
+      "beforeTax": 171,
+      "freeCancellation": null,
+      "rooms": [],
+      "link": "http://127.0.0.1:47391/go?u=https%3A%2F%2Fwww.google.com%2Ftravel%2Flodging%2Fclk%3Fpc%3DSTAND-IN-match-7&s=Traveluro"
+     },
+     {
+      "source": "trivago DEALS",
+      "featured": false,
+      "nightly": 173,
+      "allIn": 201,
+      "beforeTax": 173,
+      "freeCancellation": null,
+      "rooms": [],
+      "link": "http://127.0.0.1:47391/go?u=https%3A%2F%2Fwww.google.com%2Ftravel%2Flodging%2Fclk%3Fpc%3DSTAND-IN-match-8&s=trivago%20DEALS"
+     },
+     {
+      "source": "Reserving",
+      "featured": false,
+      "nightly": 180,
+      "allIn": 204,
+      "beforeTax": 180,
+      "freeCancellation": null,
+      "rooms": [],
+      "link": "http://127.0.0.1:47391/go?u=https%3A%2F%2Fwww.google.com%2Ftravel%2Flodging%2Fclk%3Fpc%3DSTAND-IN-match-9&s=Reserving"
+     },
+     {
+      "source": "Best Hotel Deals",
+      "featured": false,
+      "nightly": 185,
+      "allIn": 208,
+      "beforeTax": 185,
+      "freeCancellation": null,
+      "rooms": [],
+      "link": "http://127.0.0.1:47391/go?u=https%3A%2F%2Fwww.google.com%2Ftravel%2Flodging%2Fclk%3Fpc%3DSTAND-IN-match-12&s=Best%20Hotel%20Deals"
+     }
+    ],
+    "sourceCount": 27,
+    "more": [
+     {
+      "source": "Hotelsnest.com",
+      "featured": false,
+      "nightly": 188,
+      "allIn": 188,
+      "beforeTax": null,
+      "freeCancellation": false,
+      "rooms": [],
+      "link": "http://127.0.0.1:47391/go?u=https%3A%2F%2Fwww.google.com%2Ftravel%2Flodging%2Fclk%3Fpc%3DSTAND-IN-match-13&s=Hotelsnest.com"
+     },
+     {
+      "source": "Expedia.com",
+      "featured": true,
+      "nightly": 189,
+      "allIn": 219,
+      "beforeTax": 189,
+      "freeCancellation": false,
+      "rooms": [
+       "Deluxe Room, 1 King Bed",
+       "Deluxe Room, 1 Queen Bed",
+       "Deluxe Room, 2 Queen Beds",
+       "Deluxe Room, 1 King Bed, Balcony",
+       "Deluxe Room, 2 Queen Beds, Balcony",
+       "Premier Room, 1 King Bed",
+       "Premier Room, 2 Queen Beds",
+       "Premier Room, 1 King Bed, Balcony",
+       "Premier Room, Multiple Beds, Balcony",
+       "Classic Suite, Multiple Beds, Balcony",
+       "Suite, 1 Bedroom",
+       "Suite, 1 Bedroom, Balcony",
+       "Presidential Suite, 1 King Bed, Balcony"
+      ],
+      "link": "http://127.0.0.1:47391/go?u=https%3A%2F%2Fwww.google.com%2Ftravel%2Flodging%2Fclk%3Fpc%3DSTAND-IN-match-14&s=Expedia.com"
+     },
+     {
+      "source": "Hotels.com",
+      "featured": true,
+      "nightly": 189,
+      "allIn": 219,
+      "beforeTax": 189,
+      "freeCancellation": false,
+      "rooms": [
+       "Deluxe Room, 1 King Bed",
+       "Deluxe Room, 1 Queen Bed",
+       "Deluxe Room, 2 Queen Beds",
+       "Deluxe Room, 1 King Bed, Balcony",
+       "Deluxe Room, 2 Queen Beds, Balcony",
+       "Premier Room, 1 King Bed",
+       "Premier Room, 2 Queen Beds",
+       "Premier Room, 1 King Bed, Balcony",
+       "Premier Room, Multiple Beds, Balcony",
+       "Classic Suite, Multiple Beds, Balcony",
+       "Suite, 1 Bedroom",
+       "Suite, 1 Bedroom, Balcony",
+       "Presidential Suite, 1 King Bed, Balcony"
+      ],
+      "link": "http://127.0.0.1:47391/go?u=https%3A%2F%2Fwww.google.com%2Ftravel%2Flodging%2Fclk%3Fpc%3DSTAND-IN-match-15&s=Hotels.com"
+     },
+     {
+      "source": "Travelocity.com",
+      "featured": true,
+      "nightly": 189,
+      "allIn": 219,
+      "beforeTax": 189,
+      "freeCancellation": false,
+      "rooms": [
+       "Deluxe Room, 1 King Bed",
+       "Deluxe Room, 1 Queen Bed",
+       "Deluxe Room, 2 Queen Beds",
+       "Deluxe Room, 1 King Bed, Balcony",
+       "Deluxe Room, 2 Queen Beds, Balcony",
+       "Premier Room, 1 King Bed",
+       "Premier Room, 2 Queen Beds",
+       "Premier Room, 1 King Bed, Balcony",
+       "Premier Room, Multiple Beds, Balcony",
+       "Classic Suite, Multiple Beds, Balcony",
+       "Suite, 1 Bedroom",
+       "Suite, 1 Bedroom, Balcony",
+       "Presidential Suite, 1 King Bed, Balcony"
+      ],
+      "link": "http://127.0.0.1:47391/go?u=https%3A%2F%2Fwww.google.com%2Ftravel%2Flodging%2Fclk%3Fpc%3DSTAND-IN-match-16&s=Travelocity.com"
+     },
+     {
+      "source": "Booking.com",
+      "featured": true,
+      "nightly": 189,
+      "allIn": 219,
+      "beforeTax": 189,
+      "freeCancellation": false,
+      "rooms": [
+       "Deluxe Room - 1 queen bed",
+       "Deluxe Room 1 King Bed",
+       "Deluxe Room - 2 Queen Beds",
+       "Premier Room - 2 Queen Beds",
+       "Classic Suite 2 Queen Beds Balcony"
+      ],
+      "link": "http://127.0.0.1:47391/go?u=https%3A%2F%2Fwww.google.com%2Ftravel%2Flodging%2Fclk%3Fpc%3DSTAND-IN-match-17&s=Booking.com"
+     },
+     {
+      "source": "Juniper Tide Hotel",
+      "featured": false,
+      "nightly": 189,
+      "allIn": 219,
+      "beforeTax": 189,
+      "freeCancellation": false,
+      "rooms": [],
+      "link": "http://127.0.0.1:47391/go?u=https%3A%2F%2Fwww.google.com%2Ftravel%2Flodging%2Fclk%3Fpc%3DSTAND-IN-match-18&s=Juniper%20Tide%20Hotel"
+     },
+     {
+      "source": "Orbitz.com",
+      "featured": false,
+      "nightly": 189,
+      "allIn": 219,
+      "beforeTax": 189,
+      "freeCancellation": false,
+      "rooms": [],
+      "link": "http://127.0.0.1:47391/go?u=https%3A%2F%2Fwww.google.com%2Ftravel%2Flodging%2Fclk%3Fpc%3DSTAND-IN-match-19&s=Orbitz.com"
+     },
+     {
+      "source": "CheapTickets.com",
+      "featured": false,
+      "nightly": 189,
+      "allIn": 219,
+      "beforeTax": 189,
+      "freeCancellation": false,
+      "rooms": [],
+      "link": "http://127.0.0.1:47391/go?u=https%3A%2F%2Fwww.google.com%2Ftravel%2Flodging%2Fclk%3Fpc%3DSTAND-IN-match-20&s=CheapTickets.com"
+     },
+     {
+      "source": "HomeToGo",
+      "featured": true,
+      "nightly": 190,
+      "allIn": 214,
+      "beforeTax": 190,
+      "freeCancellation": false,
+      "rooms": [],
+      "link": "http://127.0.0.1:47391/go?u=https%3A%2F%2Fwww.google.com%2Ftravel%2Flodging%2Fclk%3Fpc%3DSTAND-IN-match-21&s=HomeToGo"
+     },
+     {
+      "source": "müv AI",
+      "featured": false,
+      "nightly": 190,
+      "allIn": 214,
+      "beforeTax": 190,
+      "freeCancellation": null,
+      "rooms": [],
+      "link": "http://127.0.0.1:47391/go?u=https%3A%2F%2Fwww.google.com%2Ftravel%2Flodging%2Fclk%3Fpc%3DSTAND-IN-match-22&s=m%C3%BCv%20AI"
+     },
+     {
+      "source": "ReservationDesk.com",
+      "featured": false,
+      "nightly": 193,
+      "allIn": 219,
+      "beforeTax": 193,
+      "freeCancellation": null,
+      "rooms": [],
+      "link": "http://127.0.0.1:47391/go?u=https%3A%2F%2Fwww.google.com%2Ftravel%2Flodging%2Fclk%3Fpc%3DSTAND-IN-match-23&s=ReservationDesk.com"
+     },
+     {
+      "source": "TravelUp",
+      "featured": false,
+      "nightly": 193,
+      "allIn": 219,
+      "beforeTax": 193,
+      "freeCancellation": null,
+      "rooms": [],
+      "link": "http://127.0.0.1:47391/go?u=https%3A%2F%2Fwww.google.com%2Ftravel%2Flodging%2Fclk%3Fpc%3DSTAND-IN-match-24&s=TravelUp"
+     },
+     {
+      "source": "Pilot",
+      "featured": false,
+      "nightly": 193,
+      "allIn": 219,
+      "beforeTax": 193,
+      "freeCancellation": null,
+      "rooms": [],
+      "link": "http://127.0.0.1:47391/go?u=https%3A%2F%2Fwww.google.com%2Ftravel%2Flodging%2Fclk%3Fpc%3DSTAND-IN-match-25&s=Pilot"
+     },
+     {
+      "source": "Tripening Hotels",
+      "featured": false,
+      "nightly": 219,
+      "allIn": 219,
+      "beforeTax": null,
+      "freeCancellation": false,
+      "rooms": [],
+      "link": "http://127.0.0.1:47391/go?u=https%3A%2F%2Fwww.google.com%2Ftravel%2Flodging%2Fclk%3Fpc%3DSTAND-IN-match-26&s=Tripening%20Hotels"
+     },
+     {
+      "source": "Clicktrip.com",
+      "featured": false,
+      "nightly": 231,
+      "allIn": 231,
+      "beforeTax": null,
+      "freeCancellation": null,
+      "rooms": [],
+      "link": "http://127.0.0.1:47391/go?u=https%3A%2F%2Fwww.google.com%2Ftravel%2Flodging%2Fclk%3Fpc%3DSTAND-IN-match-27&s=Clicktrip.com"
+     },
+     {
+      "source": "Hotel prive",
+      "featured": false,
+      "nightly": 936,
+      "allIn": 936,
+      "beforeTax": null,
+      "freeCancellation": null,
+      "rooms": [],
+      "link": "http://127.0.0.1:47391/go?u=https%3A%2F%2Fwww.google.com%2Ftravel%2Flodging%2Fclk%3Fpc%3DSTAND-IN-match-28&s=Hotel%20prive"
+     }
+    ],
+    "fcData": 1,
+    "pageProofs": {
+     "booking.com": {
+      "source": "Priceline",
+      "nightly": 162,
+      "allIn": 188,
+      "link": "http://127.0.0.1:47391/go?u=https%3A%2F%2Fwww.google.com%2Ftravel%2Flodging%2Fclk%3Fpc%3DSTAND-IN-match-10&s=Priceline",
+      "freeCancellation": false,
+      "room": "Deluxe Room, 1 Queen Bed",
+      "pageSource": "Booking.com",
+      "pageRoom": "Deluxe Room - 1 queen bed",
+      "pageNightly": 189,
+      "pageAllIn": 219,
+      "pageBeforeTax": 189,
+      "pageFreeCancellation": false
+     }
+    },
+    "checkedAt": "2026-12-24T03:52:16.458Z",
+    "currency": "USD",
+    "ageMin": 0,
+    "siteNotes": {
+     "Super.com": {
+      "legit": "is-super-com-legit",
+      "name": "Super.com"
+     },
+     "Vio.com": {
+      "legit": "is-vio-com-legit",
+      "name": "Vio.com",
+      "signIn": true
+     },
+     "Etrip.net": {
+      "legit": "is-etrip-net-legit",
+      "name": "Etrip.net",
+      "signIn": true
+     },
+     "goseek.com": {
+      "legit": "is-goseek-legit",
+      "name": "goSeek",
+      "signIn": true
+     },
+     "Hotels In America": {
+      "legit": "is-hotels-in-america-legit",
+      "name": "Hotels in America"
+     },
+     "dealbase.com": {
+      "legit": "is-dealbase-legit",
+      "name": "Dealbase"
+     },
+     "Traveluro": {
+      "legit": "is-traveluro-legit",
+      "name": "Traveluro"
+     },
+     "Reserving": {
+      "legit": "is-reserving-legit",
+      "name": "Reserving"
+     },
+     "CheapTickets.com": {
+      "legit": "is-cheaptickets-legit",
+      "name": "CheapTickets"
+     },
+     "HomeToGo": {
+      "legit": "is-hometogo-legit",
+      "name": "HomeToGo"
+     },
+     "müv AI": {
+      "legit": "is-muv-travel-legit",
+      "name": "müvTravel"
+     },
+     "ReservationDesk.com": {
+      "legit": "is-reservation-desk-legit",
+      "name": "Reservation Desk"
+     },
+     "TravelUp": {
+      "legit": "is-travelup-legit",
+      "name": "TravelUp"
+     },
+     "Pilot": {
+      "legit": "is-pilot-legit",
+      "name": "Pilot"
+     },
+     "Tripening Hotels": {
+      "legit": "is-tripening-legit",
+      "name": "Tripening"
+     },
+     "Clicktrip.com": {
+      "legit": "is-clicktrip-legit",
+      "name": "Clicktrip"
+     }
     }
-   ],
-   "sourceCount": 27,
-   "more": [
-    {
-     "source": "Hotelsnest.com",
-     "featured": false,
-     "nightly": 188,
-     "allIn": 188,
-     "beforeTax": null,
-     "freeCancellation": false,
-     "rooms": [],
-     "link": "https://www.google.com/travel/lodging/clk?pc=STAND-IN-match-13"
-    },
-    {
-     "source": "Expedia.com",
-     "featured": true,
-     "nightly": 189,
-     "allIn": 219,
-     "beforeTax": 189,
-     "freeCancellation": false,
-     "rooms": [
-      "Deluxe Room, 1 King Bed",
-      "Deluxe Room, 1 Queen Bed",
-      "Deluxe Room, 2 Queen Beds",
-      "Deluxe Room, 1 King Bed, Balcony",
-      "Deluxe Room, 2 Queen Beds, Balcony",
-      "Premier Room, 1 King Bed",
-      "Premier Room, 2 Queen Beds",
-      "Premier Room, 1 King Bed, Balcony",
-      "Premier Room, Multiple Beds, Balcony",
-      "Classic Suite, Multiple Beds, Balcony",
-      "Suite, 1 Bedroom",
-      "Suite, 1 Bedroom, Balcony",
-      "Presidential Suite, 1 King Bed, Balcony"
-     ],
-     "link": "https://www.google.com/travel/lodging/clk?pc=STAND-IN-match-14"
-    },
-    {
-     "source": "Hotels.com",
-     "featured": true,
-     "nightly": 189,
-     "allIn": 219,
-     "beforeTax": 189,
-     "freeCancellation": false,
-     "rooms": [
-      "Deluxe Room, 1 King Bed",
-      "Deluxe Room, 1 Queen Bed",
-      "Deluxe Room, 2 Queen Beds",
-      "Deluxe Room, 1 King Bed, Balcony",
-      "Deluxe Room, 2 Queen Beds, Balcony",
-      "Premier Room, 1 King Bed",
-      "Premier Room, 2 Queen Beds",
-      "Premier Room, 1 King Bed, Balcony",
-      "Premier Room, Multiple Beds, Balcony",
-      "Classic Suite, Multiple Beds, Balcony",
-      "Suite, 1 Bedroom",
-      "Suite, 1 Bedroom, Balcony",
-      "Presidential Suite, 1 King Bed, Balcony"
-     ],
-     "link": "https://www.google.com/travel/lodging/clk?pc=STAND-IN-match-15"
-    },
-    {
-     "source": "Travelocity.com",
-     "featured": true,
-     "nightly": 189,
-     "allIn": 219,
-     "beforeTax": 189,
-     "freeCancellation": false,
-     "rooms": [
-      "Deluxe Room, 1 King Bed",
-      "Deluxe Room, 1 Queen Bed",
-      "Deluxe Room, 2 Queen Beds",
-      "Deluxe Room, 1 King Bed, Balcony",
-      "Deluxe Room, 2 Queen Beds, Balcony",
-      "Premier Room, 1 King Bed",
-      "Premier Room, 2 Queen Beds",
-      "Premier Room, 1 King Bed, Balcony",
-      "Premier Room, Multiple Beds, Balcony",
-      "Classic Suite, Multiple Beds, Balcony",
-      "Suite, 1 Bedroom",
-      "Suite, 1 Bedroom, Balcony",
-      "Presidential Suite, 1 King Bed, Balcony"
-     ],
-     "link": "https://www.google.com/travel/lodging/clk?pc=STAND-IN-match-16"
-    },
-    {
-     "source": "Booking.com",
-     "featured": true,
-     "nightly": 189,
-     "allIn": 219,
-     "beforeTax": 189,
-     "freeCancellation": false,
-     "rooms": [
-      "Deluxe Room - 1 queen bed",
-      "Deluxe Room 1 King Bed",
-      "Deluxe Room - 2 Queen Beds",
-      "Premier Room - 2 Queen Beds",
-      "Classic Suite 2 Queen Beds Balcony"
-     ],
-     "link": "https://www.google.com/travel/lodging/clk?pc=STAND-IN-match-17"
-    },
-    {
+   },
+   "143": {
+    "own": {
      "source": "Juniper Tide Hotel",
-     "featured": false,
      "nightly": 189,
      "allIn": 219,
      "beforeTax": 189,
-     "freeCancellation": false,
-     "rooms": [],
-     "link": "https://www.google.com/travel/lodging/clk?pc=STAND-IN-match-18"
+     "freeCancellation": false
     },
-    {
-     "source": "Orbitz.com",
+    "consensus": 189,
+    "consensusAllIn": 219,
+    "cheapest": {
+     "source": "Super.com",
      "featured": false,
-     "nightly": 189,
-     "allIn": 219,
-     "beforeTax": 189,
-     "freeCancellation": false,
-     "rooms": [],
-     "link": "https://www.google.com/travel/lodging/clk?pc=STAND-IN-match-19"
-    },
-    {
-     "source": "CheapTickets.com",
-     "featured": false,
-     "nightly": 189,
-     "allIn": 219,
-     "beforeTax": 189,
-     "freeCancellation": false,
-     "rooms": [],
-     "link": "https://www.google.com/travel/lodging/clk?pc=STAND-IN-match-20"
-    },
-    {
-     "source": "HomeToGo",
-     "featured": true,
-     "nightly": 190,
-     "allIn": 214,
-     "beforeTax": 190,
-     "freeCancellation": false,
-     "rooms": [],
-     "link": "https://www.google.com/travel/lodging/clk?pc=STAND-IN-match-21"
-    },
-    {
-     "source": "müv AI",
-     "featured": false,
-     "nightly": 190,
-     "allIn": 214,
-     "beforeTax": 190,
+     "nightly": 159,
+     "allIn": 184,
+     "beforeTax": 159,
      "freeCancellation": null,
      "rooms": [],
-     "link": "https://www.google.com/travel/lodging/clk?pc=STAND-IN-match-22"
+     "link": "http://127.0.0.1:47391/go?u=https%3A%2F%2Fwww.google.com%2Ftravel%2Flodging%2Fclk%3Fpc%3DSTAND-IN-match-1&s=Super.com"
     },
-    {
-     "source": "ReservationDesk.com",
-     "featured": false,
-     "nightly": 193,
-     "allIn": 219,
-     "beforeTax": 193,
-     "freeCancellation": null,
-     "rooms": [],
-     "link": "https://www.google.com/travel/lodging/clk?pc=STAND-IN-match-23"
+    "cheapestRoom": {
+     "source": "Priceline",
+     "nightly": 162,
+     "allIn": 188
     },
-    {
-     "source": "TravelUp",
-     "featured": false,
-     "nightly": 193,
-     "allIn": 219,
-     "beforeTax": 193,
-     "freeCancellation": null,
-     "rooms": [],
-     "link": "https://www.google.com/travel/lodging/clk?pc=STAND-IN-match-24"
+    "roomMatch": {
+     "cheapRoom": "Deluxe Room, 1 Queen Bed",
+     "goingRoom": "Deluxe Room, 1 Queen Bed",
+     "matched": true,
+     "cheapSource": "Priceline",
+     "goingSource": "Expedia.com",
+     "relation": "same",
+     "proof": {
+      "source": "Priceline",
+      "nightly": 162,
+      "allIn": 188,
+      "link": "http://127.0.0.1:47391/go?u=https%3A%2F%2Fwww.google.com%2Ftravel%2Flodging%2Fclk%3Fpc%3DSTAND-IN-match-10&s=Priceline",
+      "freeCancellation": false,
+      "room": "Deluxe Room, 1 Queen Bed",
+      "goingRoom": "Deluxe Room, 1 Queen Bed",
+      "goingSource": "Expedia.com",
+      "sameOn": [
+       {
+        "source": "Priceline",
+        "room": "Deluxe Room, 1 Queen Bed"
+       },
+       {
+        "source": "Expedia.com",
+        "room": "Deluxe Room, 1 Queen Bed"
+       },
+       {
+        "source": "Hotels.com",
+        "room": "Deluxe Room, 1 Queen Bed"
+       },
+       {
+        "source": "Travelocity.com",
+        "room": "Deluxe Room, 1 Queen Bed"
+       },
+       {
+        "source": "Booking.com",
+        "room": "Deluxe Room - 1 queen bed"
+       }
+      ]
+     }
     },
-    {
-     "source": "Pilot",
-     "featured": false,
-     "nightly": 193,
-     "allIn": 219,
-     "beforeTax": 193,
-     "freeCancellation": null,
-     "rooms": [],
-     "link": "https://www.google.com/travel/lodging/clk?pc=STAND-IN-match-25"
+    "verdict": "REAL_LOWER_MATCHED",
+    "headline": "Lowest: $159/nt on Super.com, room not named. Same room name as Expedia.com (Deluxe Room, 1 Queen Bed): $162/nt on Priceline vs ~$189.",
+    "sources": [
+     {
+      "source": "Super.com",
+      "featured": false,
+      "nightly": 159,
+      "allIn": 184,
+      "beforeTax": 159,
+      "freeCancellation": null,
+      "rooms": [],
+      "link": "http://127.0.0.1:47391/go?u=https%3A%2F%2Fwww.google.com%2Ftravel%2Flodging%2Fclk%3Fpc%3DSTAND-IN-match-1&s=Super.com"
+     },
+     {
+      "source": "Priceline",
+      "featured": true,
+      "nightly": 162,
+      "allIn": 188,
+      "beforeTax": 162,
+      "freeCancellation": false,
+      "rooms": [
+       "Deluxe Room, 1 Queen Bed",
+       "Deluxe Room, 2 Queen Beds"
+      ],
+      "link": "http://127.0.0.1:47391/go?u=https%3A%2F%2Fwww.google.com%2Ftravel%2Flodging%2Fclk%3Fpc%3DSTAND-IN-match-10&s=Priceline"
+     },
+     {
+      "source": "Priceline",
+      "featured": false,
+      "nightly": 162,
+      "allIn": 188,
+      "beforeTax": 162,
+      "freeCancellation": false,
+      "rooms": [],
+      "link": "http://127.0.0.1:47391/go?u=https%3A%2F%2Fwww.google.com%2Ftravel%2Flodging%2Fclk%3Fpc%3DSTAND-IN-match-11&s=Priceline"
+     },
+     {
+      "source": "Vio.com",
+      "featured": false,
+      "nightly": 166,
+      "allIn": 191,
+      "beforeTax": 166,
+      "freeCancellation": false,
+      "rooms": [],
+      "link": "http://127.0.0.1:47391/go?u=https%3A%2F%2Fwww.google.com%2Ftravel%2Flodging%2Fclk%3Fpc%3DSTAND-IN-match-2&s=Vio.com"
+     },
+     {
+      "source": "Etrip.net",
+      "featured": false,
+      "nightly": 166,
+      "allIn": 191,
+      "beforeTax": 166,
+      "freeCancellation": false,
+      "rooms": [],
+      "link": "http://127.0.0.1:47391/go?u=https%3A%2F%2Fwww.google.com%2Ftravel%2Flodging%2Fclk%3Fpc%3DSTAND-IN-match-3&s=Etrip.net"
+     },
+     {
+      "source": "goseek.com",
+      "featured": false,
+      "nightly": 168,
+      "allIn": 193,
+      "beforeTax": 168,
+      "freeCancellation": false,
+      "rooms": [],
+      "link": "http://127.0.0.1:47391/go?u=https%3A%2F%2Fwww.google.com%2Ftravel%2Flodging%2Fclk%3Fpc%3DSTAND-IN-match-4&s=goseek.com"
+     },
+     {
+      "source": "Hotels In America",
+      "featured": false,
+      "nightly": 168,
+      "allIn": 194,
+      "beforeTax": 168,
+      "freeCancellation": null,
+      "rooms": [],
+      "link": "http://127.0.0.1:47391/go?u=https%3A%2F%2Fwww.google.com%2Ftravel%2Flodging%2Fclk%3Fpc%3DSTAND-IN-match-5&s=Hotels%20In%20America"
+     },
+     {
+      "source": "dealbase.com",
+      "featured": false,
+      "nightly": 170,
+      "allIn": 198,
+      "beforeTax": 170,
+      "freeCancellation": null,
+      "rooms": [],
+      "link": "http://127.0.0.1:47391/go?u=https%3A%2F%2Fwww.google.com%2Ftravel%2Flodging%2Fclk%3Fpc%3DSTAND-IN-match-6&s=dealbase.com"
+     },
+     {
+      "source": "Traveluro",
+      "featured": false,
+      "nightly": 171,
+      "allIn": 199,
+      "beforeTax": 171,
+      "freeCancellation": null,
+      "rooms": [],
+      "link": "http://127.0.0.1:47391/go?u=https%3A%2F%2Fwww.google.com%2Ftravel%2Flodging%2Fclk%3Fpc%3DSTAND-IN-match-7&s=Traveluro"
+     },
+     {
+      "source": "trivago DEALS",
+      "featured": false,
+      "nightly": 173,
+      "allIn": 201,
+      "beforeTax": 173,
+      "freeCancellation": null,
+      "rooms": [],
+      "link": "http://127.0.0.1:47391/go?u=https%3A%2F%2Fwww.google.com%2Ftravel%2Flodging%2Fclk%3Fpc%3DSTAND-IN-match-8&s=trivago%20DEALS"
+     },
+     {
+      "source": "Reserving",
+      "featured": false,
+      "nightly": 180,
+      "allIn": 204,
+      "beforeTax": 180,
+      "freeCancellation": null,
+      "rooms": [],
+      "link": "http://127.0.0.1:47391/go?u=https%3A%2F%2Fwww.google.com%2Ftravel%2Flodging%2Fclk%3Fpc%3DSTAND-IN-match-9&s=Reserving"
+     },
+     {
+      "source": "Best Hotel Deals",
+      "featured": false,
+      "nightly": 185,
+      "allIn": 208,
+      "beforeTax": 185,
+      "freeCancellation": null,
+      "rooms": [],
+      "link": "http://127.0.0.1:47391/go?u=https%3A%2F%2Fwww.google.com%2Ftravel%2Flodging%2Fclk%3Fpc%3DSTAND-IN-match-12&s=Best%20Hotel%20Deals"
+     }
+    ],
+    "sourceCount": 27,
+    "more": [
+     {
+      "source": "Hotelsnest.com",
+      "featured": false,
+      "nightly": 188,
+      "allIn": 188,
+      "beforeTax": null,
+      "freeCancellation": false,
+      "rooms": [],
+      "link": "http://127.0.0.1:47391/go?u=https%3A%2F%2Fwww.google.com%2Ftravel%2Flodging%2Fclk%3Fpc%3DSTAND-IN-match-13&s=Hotelsnest.com"
+     },
+     {
+      "source": "Expedia.com",
+      "featured": true,
+      "nightly": 189,
+      "allIn": 219,
+      "beforeTax": 189,
+      "freeCancellation": false,
+      "rooms": [
+       "Deluxe Room, 1 King Bed",
+       "Deluxe Room, 1 Queen Bed",
+       "Deluxe Room, 2 Queen Beds",
+       "Deluxe Room, 1 King Bed, Balcony",
+       "Deluxe Room, 2 Queen Beds, Balcony",
+       "Premier Room, 1 King Bed",
+       "Premier Room, 2 Queen Beds",
+       "Premier Room, 1 King Bed, Balcony",
+       "Premier Room, Multiple Beds, Balcony",
+       "Classic Suite, Multiple Beds, Balcony",
+       "Suite, 1 Bedroom",
+       "Suite, 1 Bedroom, Balcony",
+       "Presidential Suite, 1 King Bed, Balcony"
+      ],
+      "link": "http://127.0.0.1:47391/go?u=https%3A%2F%2Fwww.google.com%2Ftravel%2Flodging%2Fclk%3Fpc%3DSTAND-IN-match-14&s=Expedia.com"
+     },
+     {
+      "source": "Hotels.com",
+      "featured": true,
+      "nightly": 189,
+      "allIn": 219,
+      "beforeTax": 189,
+      "freeCancellation": false,
+      "rooms": [
+       "Deluxe Room, 1 King Bed",
+       "Deluxe Room, 1 Queen Bed",
+       "Deluxe Room, 2 Queen Beds",
+       "Deluxe Room, 1 King Bed, Balcony",
+       "Deluxe Room, 2 Queen Beds, Balcony",
+       "Premier Room, 1 King Bed",
+       "Premier Room, 2 Queen Beds",
+       "Premier Room, 1 King Bed, Balcony",
+       "Premier Room, Multiple Beds, Balcony",
+       "Classic Suite, Multiple Beds, Balcony",
+       "Suite, 1 Bedroom",
+       "Suite, 1 Bedroom, Balcony",
+       "Presidential Suite, 1 King Bed, Balcony"
+      ],
+      "link": "http://127.0.0.1:47391/go?u=https%3A%2F%2Fwww.google.com%2Ftravel%2Flodging%2Fclk%3Fpc%3DSTAND-IN-match-15&s=Hotels.com"
+     },
+     {
+      "source": "Travelocity.com",
+      "featured": true,
+      "nightly": 189,
+      "allIn": 219,
+      "beforeTax": 189,
+      "freeCancellation": false,
+      "rooms": [
+       "Deluxe Room, 1 King Bed",
+       "Deluxe Room, 1 Queen Bed",
+       "Deluxe Room, 2 Queen Beds",
+       "Deluxe Room, 1 King Bed, Balcony",
+       "Deluxe Room, 2 Queen Beds, Balcony",
+       "Premier Room, 1 King Bed",
+       "Premier Room, 2 Queen Beds",
+       "Premier Room, 1 King Bed, Balcony",
+       "Premier Room, Multiple Beds, Balcony",
+       "Classic Suite, Multiple Beds, Balcony",
+       "Suite, 1 Bedroom",
+       "Suite, 1 Bedroom, Balcony",
+       "Presidential Suite, 1 King Bed, Balcony"
+      ],
+      "link": "http://127.0.0.1:47391/go?u=https%3A%2F%2Fwww.google.com%2Ftravel%2Flodging%2Fclk%3Fpc%3DSTAND-IN-match-16&s=Travelocity.com"
+     },
+     {
+      "source": "Booking.com",
+      "featured": true,
+      "nightly": 189,
+      "allIn": 219,
+      "beforeTax": 189,
+      "freeCancellation": false,
+      "rooms": [
+       "Deluxe Room - 1 queen bed",
+       "Deluxe Room 1 King Bed",
+       "Deluxe Room - 2 Queen Beds",
+       "Premier Room - 2 Queen Beds",
+       "Classic Suite 2 Queen Beds Balcony"
+      ],
+      "link": "http://127.0.0.1:47391/go?u=https%3A%2F%2Fwww.google.com%2Ftravel%2Flodging%2Fclk%3Fpc%3DSTAND-IN-match-17&s=Booking.com"
+     },
+     {
+      "source": "Juniper Tide Hotel",
+      "featured": false,
+      "nightly": 189,
+      "allIn": 219,
+      "beforeTax": 189,
+      "freeCancellation": false,
+      "rooms": [],
+      "link": "http://127.0.0.1:47391/go?u=https%3A%2F%2Fwww.google.com%2Ftravel%2Flodging%2Fclk%3Fpc%3DSTAND-IN-match-18&s=Juniper%20Tide%20Hotel"
+     },
+     {
+      "source": "Orbitz.com",
+      "featured": false,
+      "nightly": 189,
+      "allIn": 219,
+      "beforeTax": 189,
+      "freeCancellation": false,
+      "rooms": [],
+      "link": "http://127.0.0.1:47391/go?u=https%3A%2F%2Fwww.google.com%2Ftravel%2Flodging%2Fclk%3Fpc%3DSTAND-IN-match-19&s=Orbitz.com"
+     },
+     {
+      "source": "CheapTickets.com",
+      "featured": false,
+      "nightly": 189,
+      "allIn": 219,
+      "beforeTax": 189,
+      "freeCancellation": false,
+      "rooms": [],
+      "link": "http://127.0.0.1:47391/go?u=https%3A%2F%2Fwww.google.com%2Ftravel%2Flodging%2Fclk%3Fpc%3DSTAND-IN-match-20&s=CheapTickets.com"
+     },
+     {
+      "source": "HomeToGo",
+      "featured": true,
+      "nightly": 190,
+      "allIn": 214,
+      "beforeTax": 190,
+      "freeCancellation": false,
+      "rooms": [],
+      "link": "http://127.0.0.1:47391/go?u=https%3A%2F%2Fwww.google.com%2Ftravel%2Flodging%2Fclk%3Fpc%3DSTAND-IN-match-21&s=HomeToGo"
+     },
+     {
+      "source": "müv AI",
+      "featured": false,
+      "nightly": 190,
+      "allIn": 214,
+      "beforeTax": 190,
+      "freeCancellation": null,
+      "rooms": [],
+      "link": "http://127.0.0.1:47391/go?u=https%3A%2F%2Fwww.google.com%2Ftravel%2Flodging%2Fclk%3Fpc%3DSTAND-IN-match-22&s=m%C3%BCv%20AI"
+     },
+     {
+      "source": "ReservationDesk.com",
+      "featured": false,
+      "nightly": 193,
+      "allIn": 219,
+      "beforeTax": 193,
+      "freeCancellation": null,
+      "rooms": [],
+      "link": "http://127.0.0.1:47391/go?u=https%3A%2F%2Fwww.google.com%2Ftravel%2Flodging%2Fclk%3Fpc%3DSTAND-IN-match-23&s=ReservationDesk.com"
+     },
+     {
+      "source": "TravelUp",
+      "featured": false,
+      "nightly": 193,
+      "allIn": 219,
+      "beforeTax": 193,
+      "freeCancellation": null,
+      "rooms": [],
+      "link": "http://127.0.0.1:47391/go?u=https%3A%2F%2Fwww.google.com%2Ftravel%2Flodging%2Fclk%3Fpc%3DSTAND-IN-match-24&s=TravelUp"
+     },
+     {
+      "source": "Pilot",
+      "featured": false,
+      "nightly": 193,
+      "allIn": 219,
+      "beforeTax": 193,
+      "freeCancellation": null,
+      "rooms": [],
+      "link": "http://127.0.0.1:47391/go?u=https%3A%2F%2Fwww.google.com%2Ftravel%2Flodging%2Fclk%3Fpc%3DSTAND-IN-match-25&s=Pilot"
+     },
+     {
+      "source": "Tripening Hotels",
+      "featured": false,
+      "nightly": 219,
+      "allIn": 219,
+      "beforeTax": null,
+      "freeCancellation": false,
+      "rooms": [],
+      "link": "http://127.0.0.1:47391/go?u=https%3A%2F%2Fwww.google.com%2Ftravel%2Flodging%2Fclk%3Fpc%3DSTAND-IN-match-26&s=Tripening%20Hotels"
+     },
+     {
+      "source": "Clicktrip.com",
+      "featured": false,
+      "nightly": 231,
+      "allIn": 231,
+      "beforeTax": null,
+      "freeCancellation": null,
+      "rooms": [],
+      "link": "http://127.0.0.1:47391/go?u=https%3A%2F%2Fwww.google.com%2Ftravel%2Flodging%2Fclk%3Fpc%3DSTAND-IN-match-27&s=Clicktrip.com"
+     },
+     {
+      "source": "Hotel prive",
+      "featured": false,
+      "nightly": 936,
+      "allIn": 936,
+      "beforeTax": null,
+      "freeCancellation": null,
+      "rooms": [],
+      "link": "http://127.0.0.1:47391/go?u=https%3A%2F%2Fwww.google.com%2Ftravel%2Flodging%2Fclk%3Fpc%3DSTAND-IN-match-28&s=Hotel%20prive"
+     }
+    ],
+    "fcData": 1,
+    "pageProofs": {
+     "booking.com": {
+      "source": "Priceline",
+      "nightly": 162,
+      "allIn": 188,
+      "link": "http://127.0.0.1:47391/go?u=https%3A%2F%2Fwww.google.com%2Ftravel%2Flodging%2Fclk%3Fpc%3DSTAND-IN-match-10&s=Priceline",
+      "freeCancellation": false,
+      "room": "Deluxe Room, 1 Queen Bed",
+      "pageSource": "Booking.com",
+      "pageRoom": "Deluxe Room - 1 queen bed",
+      "pageNightly": 189,
+      "pageAllIn": 219,
+      "pageBeforeTax": 189,
+      "pageFreeCancellation": false
+     }
     },
-    {
-     "source": "Tripening Hotels",
-     "featured": false,
-     "nightly": 219,
-     "allIn": 219,
-     "beforeTax": null,
-     "freeCancellation": false,
-     "rooms": [],
-     "link": "https://www.google.com/travel/lodging/clk?pc=STAND-IN-match-26"
+    "checkedAt": "2026-12-24T03:52:16.476Z",
+    "stays": {
+     "Juniper Tide Hotel|219": 437,
+     "Super.com|184": 367,
+     "Priceline|188": 375,
+     "Vio.com|191": 381,
+     "Etrip.net|191": 381,
+     "goseek.com|193": 385,
+     "Hotels In America|194": 387,
+     "dealbase.com|198": 395,
+     "Traveluro|199": 397,
+     "trivago DEALS|201": 401,
+     "Reserving|204": 407,
+     "Best Hotel Deals|208": 415,
+     "Hotelsnest.com|188": 375,
+     "Expedia.com|219": 437,
+     "Hotels.com|219": 437,
+     "Travelocity.com|219": 437,
+     "Booking.com|219": 437,
+     "Orbitz.com|219": 437,
+     "CheapTickets.com|219": 437,
+     "HomeToGo|214": 427,
+     "müv AI|214": 427,
+     "ReservationDesk.com|219": 437,
+     "TravelUp|219": 437,
+     "Pilot|219": 437,
+     "Tripening Hotels|219": 437,
+     "Clicktrip.com|231": 461,
+     "Hotel prive|936": 1871
     },
-    {
-     "source": "Clicktrip.com",
-     "featured": false,
-     "nightly": 231,
-     "allIn": 231,
-     "beforeTax": null,
-     "freeCancellation": null,
-     "rooms": [],
-     "link": "https://www.google.com/travel/lodging/clk?pc=STAND-IN-match-27"
+    "currency": "USD",
+    "ageMin": 0,
+    "siteNotes": {
+     "Super.com": {
+      "legit": "is-super-com-legit",
+      "name": "Super.com"
+     },
+     "Vio.com": {
+      "legit": "is-vio-com-legit",
+      "name": "Vio.com",
+      "signIn": true
+     },
+     "Etrip.net": {
+      "legit": "is-etrip-net-legit",
+      "name": "Etrip.net",
+      "signIn": true
+     },
+     "goseek.com": {
+      "legit": "is-goseek-legit",
+      "name": "goSeek",
+      "signIn": true
+     },
+     "Hotels In America": {
+      "legit": "is-hotels-in-america-legit",
+      "name": "Hotels in America"
+     },
+     "dealbase.com": {
+      "legit": "is-dealbase-legit",
+      "name": "Dealbase"
+     },
+     "Traveluro": {
+      "legit": "is-traveluro-legit",
+      "name": "Traveluro"
+     },
+     "Reserving": {
+      "legit": "is-reserving-legit",
+      "name": "Reserving"
+     },
+     "CheapTickets.com": {
+      "legit": "is-cheaptickets-legit",
+      "name": "CheapTickets"
+     },
+     "HomeToGo": {
+      "legit": "is-hometogo-legit",
+      "name": "HomeToGo"
+     },
+     "müv AI": {
+      "legit": "is-muv-travel-legit",
+      "name": "müvTravel"
+     },
+     "ReservationDesk.com": {
+      "legit": "is-reservation-desk-legit",
+      "name": "Reservation Desk"
+     },
+     "TravelUp": {
+      "legit": "is-travelup-legit",
+      "name": "TravelUp"
+     },
+     "Pilot": {
+      "legit": "is-pilot-legit",
+      "name": "Pilot"
+     },
+     "Tripening Hotels": {
+      "legit": "is-tripening-legit",
+      "name": "Tripening"
+     },
+     "Clicktrip.com": {
+      "legit": "is-clicktrip-legit",
+      "name": "Clicktrip"
+     }
     },
-    {
-     "source": "Hotel prive",
-     "featured": false,
-     "nightly": 936,
-     "allIn": 936,
-     "beforeTax": null,
-     "freeCancellation": null,
-     "rooms": [],
-     "link": "https://www.google.com/travel/lodging/clk?pc=STAND-IN-match-28"
-    },
-    {
-     "source": "Expedia.com",
-     "featured": false,
-     "nightly": 189,
-     "allIn": 219,
-     "beforeTax": 189,
-     "freeCancellation": false,
-     "rooms": [],
-     "link": "https://www.google.com/travel/lodging/clk?pc=STAND-IN-match-29",
-     "twin": true
-    },
-    {
-     "source": "Hotels.com",
-     "featured": false,
-     "nightly": 189,
-     "allIn": 219,
-     "beforeTax": 189,
-     "freeCancellation": false,
-     "rooms": [],
-     "link": "https://www.google.com/travel/lodging/clk?pc=STAND-IN-match-30",
-     "twin": true
-    },
-    {
-     "source": "Travelocity.com",
-     "featured": false,
-     "nightly": 189,
-     "allIn": 219,
-     "beforeTax": 189,
-     "freeCancellation": false,
-     "rooms": [],
-     "link": "https://www.google.com/travel/lodging/clk?pc=STAND-IN-match-31",
-     "twin": true
-    },
-    {
-     "source": "Booking.com",
-     "featured": false,
-     "nightly": 189,
-     "allIn": 219,
-     "beforeTax": 189,
-     "freeCancellation": false,
-     "rooms": [],
-     "link": "https://www.google.com/travel/lodging/clk?pc=STAND-IN-match-32",
-     "twin": true
-    },
-    {
-     "source": "HomeToGo",
-     "featured": false,
-     "nightly": 190,
-     "allIn": 214,
-     "beforeTax": 190,
-     "freeCancellation": false,
-     "rooms": [],
-     "link": "https://www.google.com/travel/lodging/clk?pc=STAND-IN-match-33",
-     "twin": true
-    }
-   ],
-   "fcData": 1,
-   "pageProofs": {
-    "booking.com": {
-     "source": "Expedia.com",
-     "nightly": 189,
-     "allIn": 219,
-     "link": "https://www.google.com/travel/lodging/clk?pc=STAND-IN-match-14",
-     "freeCancellation": false,
-     "room": "Deluxe Room, 1 King Bed",
-     "pageSource": "Booking.com",
-     "pageRoom": "Deluxe Room 1 King Bed",
-     "pageNightly": 219,
-     "pageAllIn": 253,
-     "pageBeforeTax": 219,
-     "pageFreeCancellation": false
-    },
-    "priceline": {
-     "source": "Expedia.com",
-     "nightly": 189,
-     "allIn": 219,
-     "link": "https://www.google.com/travel/lodging/clk?pc=STAND-IN-match-14",
-     "freeCancellation": false,
-     "room": "Deluxe Room, 1 King Bed",
-     "pageSource": "Priceline",
-     "pageRoom": "Deluxe Room 1 King Bed",
-     "pageNightly": 199,
-     "pageAllIn": 231,
-     "pageBeforeTax": 199,
-     "pageFreeCancellation": true
-    }
-   },
-   "stays": {
-    "Juniper Tide Hotel|219": 437,
-    "Super.com|184": 368,
-    "Priceline|214": 429,
-    "Vio.com|191": 382,
-    "Etrip.net|191": 382,
-    "goseek.com|193": 385,
-    "Hotels In America|194": 389,
-    "dealbase.com|198": 395,
-    "Traveluro|199": 397,
-    "trivago DEALS|201": 401,
-    "Reserving|204": 408,
-    "Best Hotel Deals|208": 417,
-    "Hotelsnest.com|188": 375,
-    "Expedia.com|219": 437,
-    "Hotels.com|219": 437,
-    "Travelocity.com|219": 437,
-    "Booking.com|219": 437,
-    "Orbitz.com|219": 437,
-    "CheapTickets.com|219": 437,
-    "HomeToGo|214": 429,
-    "müv AI|214": 429,
-    "ReservationDesk.com|219": 437,
-    "TravelUp|219": 437,
-    "Pilot|219": 437,
-    "Tripening Hotels|219": 437,
-    "Clicktrip.com|231": 462,
-    "Hotel prive|936": 1871,
-    "Booking.com|253": 507,
-    "Priceline|231": 462
-   },
-   "currency": "USD",
-   "ageMin": 0,
-   "siteNotes": {
-    "Super.com": {
-     "legit": "is-super-com-legit",
-     "name": "Super.com"
-    },
-    "Vio.com": {
-     "legit": "is-vio-com-legit",
-     "name": "Vio.com",
-     "signIn": true
-    },
-    "Etrip.net": {
-     "legit": "is-etrip-net-legit",
-     "name": "Etrip.net",
-     "signIn": true
-    },
-    "goseek.com": {
-     "legit": "is-goseek-legit",
-     "name": "goSeek",
-     "signIn": true
-    },
-    "Hotels In America": {
-     "legit": "is-hotels-in-america-legit",
-     "name": "Hotels in America"
-    },
-    "dealbase.com": {
-     "legit": "is-dealbase-legit",
-     "name": "Dealbase"
-    },
-    "Traveluro": {
-     "legit": "is-traveluro-legit",
-     "name": "Traveluro"
-    },
-    "Reserving": {
-     "legit": "is-reserving-legit",
-     "name": "Reserving"
-    },
-    "CheapTickets.com": {
-     "legit": "is-cheaptickets-legit",
-     "name": "CheapTickets"
-    },
-    "HomeToGo": {
-     "legit": "is-hometogo-legit",
-     "name": "HomeToGo"
-    },
-    "müv AI": {
-     "legit": "is-muv-travel-legit",
-     "name": "müvTravel"
-    },
-    "ReservationDesk.com": {
-     "legit": "is-reservation-desk-legit",
-     "name": "Reservation Desk"
-    },
-    "TravelUp": {
-     "legit": "is-travelup-legit",
-     "name": "TravelUp"
-    },
-    "Pilot": {
-     "legit": "is-pilot-legit",
-     "name": "Pilot"
-    },
-    "Tripening Hotels": {
-     "legit": "is-tripening-legit",
-     "name": "Tripening"
-    },
-    "Clicktrip.com": {
-     "legit": "is-clicktrip-legit",
-     "name": "Clicktrip"
-    }
-   },
-   "known": [
-    "Priceline",
-    "Expedia.com",
-    "Hotels.com",
-    "Travelocity.com",
-    "Booking.com",
-    "Orbitz.com"
-   ]
+    "known": [
+     "Priceline",
+     "Expedia.com",
+     "Hotels.com",
+     "Travelocity.com",
+     "Booking.com",
+     "Orbitz.com"
+    ]
+   }
   }
  },
  "none": {
@@ -906,45 +1595,11 @@
   "town": "Port Ellery",
   "street": "3 Ferry Lane",
   "night": 120,
-  "a": {
-   "ok": true,
-   "own": {
-    "source": "Saltmarsh Compass Inn",
-    "nightly": 120,
-    "allIn": 133,
-    "beforeTax": 120,
-    "freeCancellation": false
-   },
-   "consensus": 120,
-   "consensusAllIn": 133,
-   "cheapest": {
-    "source": "Skyscanner",
-    "featured": false,
-    "nightly": 116,
-    "allIn": 129,
-    "beforeTax": 116,
-    "freeCancellation": false,
-    "rooms": [],
-    "link": "https://www.google.com/travel/lodging/clk?pc=STAND-IN-none-1"
-   },
-   "cheapestRoom": {
-    "source": "Hotels.com",
-    "nightly": 120,
-    "allIn": 132
-   },
-   "roomMatch": {
-    "cheapRoom": "Room, 1 King Bed, Accessible, Microwave (Roll-In Shower)",
-    "goingRoom": "Room, 1 King Bed, Accessible, Microwave (Roll-In Shower)",
-    "matched": true,
-    "cheapSource": "Hotels.com",
-    "goingSource": "Expedia.com",
-    "relation": "same",
-    "proof": null
-   },
-   "verdict": "PARITY",
-   "headline": "No site that names a room lists below $120/nt.",
-   "sources": [
-    {
+  "by": {
+   "135": {
+    "consensus": 120,
+    "consensusAllIn": 133,
+    "cheapest": {
      "source": "Skyscanner",
      "featured": false,
      "nightly": 116,
@@ -952,385 +1607,785 @@
      "beforeTax": 116,
      "freeCancellation": false,
      "rooms": [],
-     "link": "https://www.google.com/travel/lodging/clk?pc=STAND-IN-none-1"
+     "link": "http://127.0.0.1:47391/go?u=https%3A%2F%2Fwww.google.com%2Ftravel%2Flodging%2Fclk%3Fpc%3DSTAND-IN-none-1&s=Skyscanner"
     },
-    {
-     "source": "Super.com",
-     "featured": false,
-     "nightly": 118,
-     "allIn": 130,
-     "beforeTax": 118,
-     "freeCancellation": null,
-     "rooms": [],
-     "link": "https://www.google.com/travel/lodging/clk?pc=STAND-IN-none-2"
-    },
-    {
-     "source": "Expedia.com",
-     "featured": true,
-     "nightly": 120,
-     "allIn": 133,
-     "beforeTax": 120,
-     "freeCancellation": false,
-     "rooms": [
-      "Room, 1 King Bed, Accessible, Microwave (Roll-In Shower)",
-      "Room, 1 King Bed, Hearing Accessible, Microwave (Hearing)",
-      "Room, 1 King Bed, Microwave",
-      "Room, 1 King Bed, Mobility Accessible, Microwave",
-      "Room, 2 Queen Beds, Hearing Accessible, Microwave (Hearing)",
-      "Room, 2 Queen Beds, Microwave",
-      "Room, 2 Queen Beds, Mobility Accessible, Microwave",
-      "Studio, 1 King Bed with Sofa bed, Microwave"
-     ],
-     "link": "https://www.google.com/travel/lodging/clk?pc=STAND-IN-none-3"
-    },
-    {
-     "source": "Saltmarsh Compass Inn",
-     "featured": true,
-     "nightly": 120,
-     "allIn": 133,
-     "beforeTax": 120,
-     "freeCancellation": false,
-     "rooms": [
-      "1 KING HEARING ACCESSIBLE",
-      "1 KING MOBILITY ACCESS WITH TUB",
-      "1 KING MOBILITY/HEARING ACC RI SHOWER",
-      "KING ROOM NON SMOKING",
-      "2 QUEEN ROOM NON SMOKING",
-      "2 QUEENS HEARING ACCESSIBLE",
-      "2QN MOBILITY ACCESS WITH TUB",
-      "1 KING MICROWV/FRIDGE/STUDIO"
-     ],
-     "link": "https://www.google.com/travel/lodging/clk?pc=STAND-IN-none-4"
-    },
-    {
-     "source": "Booking.com",
-     "featured": true,
-     "nightly": 120,
-     "allIn": 133,
-     "beforeTax": 120,
-     "freeCancellation": false,
-     "rooms": [
-      "King Room - Hearing Access",
-      "Queen Room with Two Queen Beds - Hearing Access",
-      "Queen Room with Two Queen Beds - Non-Smoking",
-      "Queen Room with Two Queen Beds and Bath Tub - Mobility Access"
-     ],
-     "link": "https://www.google.com/travel/lodging/clk?pc=STAND-IN-none-5"
-    },
-    {
+    "cheapestRoom": {
      "source": "Hotels.com",
-     "featured": true,
      "nightly": 120,
-     "allIn": 132,
-     "beforeTax": 120,
-     "freeCancellation": false,
-     "rooms": [
-      "Room, 1 King Bed, Accessible, Microwave (Roll-In Shower)",
-      "Room, 1 King Bed, Hearing Accessible, Microwave (Hearing)",
-      "Room, 1 King Bed, Microwave",
-      "Room, 1 King Bed, Mobility Accessible, Microwave",
-      "Room, 2 Queen Beds, Hearing Accessible, Microwave (Hearing)",
-      "Room, 2 Queen Beds, Microwave",
-      "Room, 2 Queen Beds, Mobility Accessible, Microwave",
-      "Studio, 1 King Bed with Sofa bed, Microwave"
-     ],
-     "link": "https://www.google.com/travel/lodging/clk?pc=STAND-IN-none-6"
+     "allIn": 132
     },
-    {
-     "source": "Travelocity.com",
-     "featured": true,
-     "nightly": 120,
-     "allIn": 133,
-     "beforeTax": 120,
-     "freeCancellation": false,
-     "rooms": [
-      "Room, 1 King Bed, Accessible, Microwave (Roll-In Shower)",
-      "Room, 1 King Bed, Hearing Accessible, Microwave (Hearing)",
-      "Room, 1 King Bed, Microwave",
-      "Room, 1 King Bed, Mobility Accessible, Microwave",
-      "Room, 2 Queen Beds, Hearing Accessible, Microwave (Hearing)",
-      "Room, 2 Queen Beds, Microwave",
-      "Room, 2 Queen Beds, Mobility Accessible, Microwave",
-      "Studio, 1 King Bed with Sofa bed, Microwave"
-     ],
-     "link": "https://www.google.com/travel/lodging/clk?pc=STAND-IN-none-7"
+    "roomMatch": {
+     "cheapRoom": "Room, 1 King Bed, Accessible, Microwave (Roll-In Shower)",
+     "goingRoom": "Room, 1 King Bed, Accessible, Microwave (Roll-In Shower)",
+     "matched": true,
+     "cheapSource": "Hotels.com",
+     "goingSource": "Expedia.com",
+     "relation": "same",
+     "proof": null
     },
-    {
-     "source": "Saltmarsh Compass Inn",
-     "featured": false,
-     "nightly": 120,
-     "allIn": 133,
-     "beforeTax": 120,
-     "freeCancellation": false,
-     "rooms": [],
-     "link": "https://www.google.com/travel/lodging/clk?pc=STAND-IN-none-8"
-    },
-    {
-     "source": "Expedia.com",
-     "featured": false,
-     "nightly": 120,
-     "allIn": 133,
-     "beforeTax": 120,
-     "freeCancellation": false,
-     "rooms": [],
-     "link": "https://www.google.com/travel/lodging/clk?pc=STAND-IN-none-9"
-    },
-    {
-     "source": "Hotels.com",
-     "featured": false,
-     "nightly": 120,
-     "allIn": 132,
-     "beforeTax": 120,
-     "freeCancellation": false,
-     "rooms": [],
-     "link": "https://www.google.com/travel/lodging/clk?pc=STAND-IN-none-10"
-    },
-    {
-     "source": "Priceline",
-     "featured": false,
-     "nightly": 120,
-     "allIn": 133,
-     "beforeTax": 120,
-     "freeCancellation": false,
-     "rooms": [],
-     "link": "https://www.google.com/travel/lodging/clk?pc=STAND-IN-none-11"
-    },
-    {
-     "source": "Booking.com",
-     "featured": false,
-     "nightly": 120,
-     "allIn": 133,
-     "beforeTax": 120,
-     "freeCancellation": false,
-     "rooms": [],
-     "link": "https://www.google.com/travel/lodging/clk?pc=STAND-IN-none-12"
-    }
-   ],
-   "sourceCount": 24,
-   "more": [
-    {
-     "source": "Agoda",
-     "featured": false,
-     "nightly": 120,
-     "allIn": 133,
-     "beforeTax": 120,
-     "freeCancellation": false,
-     "rooms": [],
-     "link": "https://www.google.com/travel/lodging/clk?pc=STAND-IN-none-13"
-    },
-    {
-     "source": "Best Hotel Deals",
-     "featured": false,
-     "nightly": 120,
-     "allIn": 132,
-     "beforeTax": 120,
-     "freeCancellation": null,
-     "rooms": [],
-     "link": "https://www.google.com/travel/lodging/clk?pc=STAND-IN-none-14"
-    },
-    {
-     "source": "Vio.com",
-     "featured": false,
-     "nightly": 120,
-     "allIn": 133,
-     "beforeTax": 120,
-     "freeCancellation": false,
-     "rooms": [],
-     "link": "https://www.google.com/travel/lodging/clk?pc=STAND-IN-none-15"
-    },
-    {
-     "source": "Orbitz.com",
-     "featured": false,
-     "nightly": 120,
-     "allIn": 133,
-     "beforeTax": 120,
-     "freeCancellation": false,
-     "rooms": [],
-     "link": "https://www.google.com/travel/lodging/clk?pc=STAND-IN-none-16"
-    },
-    {
-     "source": "goseek.com",
-     "featured": false,
-     "nightly": 120,
-     "allIn": 133,
-     "beforeTax": 120,
-     "freeCancellation": false,
-     "rooms": [],
-     "link": "https://www.google.com/travel/lodging/clk?pc=STAND-IN-none-17"
-    },
-    {
-     "source": "HomeToGo",
-     "featured": false,
-     "nightly": 120,
-     "allIn": 133,
-     "beforeTax": 120,
-     "freeCancellation": false,
-     "rooms": [],
-     "link": "https://www.google.com/travel/lodging/clk?pc=STAND-IN-none-18"
-    },
-    {
-     "source": "Etrip.net",
-     "featured": false,
-     "nightly": 120,
-     "allIn": 133,
-     "beforeTax": 120,
-     "freeCancellation": false,
-     "rooms": [],
-     "link": "https://www.google.com/travel/lodging/clk?pc=STAND-IN-none-19"
-    },
-    {
-     "source": "CheapTickets.com",
-     "featured": false,
-     "nightly": 120,
-     "allIn": 133,
-     "beforeTax": 120,
-     "freeCancellation": false,
-     "rooms": [],
-     "link": "https://www.google.com/travel/lodging/clk?pc=STAND-IN-none-20"
-    },
-    {
-     "source": "Tripening Hotels",
-     "featured": false,
-     "nightly": 120,
-     "allIn": 133,
-     "beforeTax": 120,
-     "freeCancellation": false,
-     "rooms": [],
-     "link": "https://www.google.com/travel/lodging/clk?pc=STAND-IN-none-21"
-    },
-    {
-     "source": "eDreams",
-     "featured": false,
-     "nightly": 121,
-     "allIn": 132,
-     "beforeTax": 121,
-     "freeCancellation": false,
-     "rooms": [],
-     "link": "https://www.google.com/travel/lodging/clk?pc=STAND-IN-none-22"
-    },
-    {
-     "source": "Reservation Day",
-     "featured": false,
-     "nightly": 122,
-     "allIn": 135,
-     "beforeTax": 122,
-     "freeCancellation": null,
-     "rooms": [],
-     "link": "https://www.google.com/travel/lodging/clk?pc=STAND-IN-none-23"
-    },
-    {
-     "source": "Hotels In America",
-     "featured": false,
-     "nightly": 125,
-     "allIn": 138,
-     "beforeTax": 125,
-     "freeCancellation": null,
-     "rooms": [],
-     "link": "https://www.google.com/travel/lodging/clk?pc=STAND-IN-none-24"
-    },
-    {
-     "source": "ReservationDesk.com",
-     "featured": false,
-     "nightly": 130,
-     "allIn": 144,
-     "beforeTax": 130,
-     "freeCancellation": true,
-     "rooms": [],
-     "link": "https://www.google.com/travel/lodging/clk?pc=STAND-IN-none-25"
-    },
-    {
-     "source": "Travelocity.com",
-     "featured": false,
-     "nightly": 120,
-     "allIn": 133,
-     "beforeTax": 120,
-     "freeCancellation": false,
-     "rooms": [],
-     "link": "https://www.google.com/travel/lodging/clk?pc=STAND-IN-none-26",
-     "twin": true
-    }
-   ],
-   "fcData": 1,
-   "stays": {
-    "Saltmarsh Compass Inn|133": 266,
-    "Skyscanner|129": 257,
-    "Hotels.com|132": 265,
-    "Super.com|130": 260,
-    "Expedia.com|133": 266,
-    "Booking.com|133": 266,
-    "Travelocity.com|133": 266,
-    "Priceline|133": 266,
-    "Agoda|133": 266,
-    "Best Hotel Deals|132": 265,
-    "Vio.com|133": 266,
-    "Orbitz.com|133": 266,
-    "goseek.com|133": 266,
-    "HomeToGo|133": 266,
-    "Etrip.net|133": 266,
-    "CheapTickets.com|133": 266,
-    "Tripening Hotels|133": 265,
-    "eDreams|132": 265,
-    "Reservation Day|135": 269,
-    "Hotels In America|138": 276,
-    "ReservationDesk.com|144": 287
-   },
-   "currency": "USD",
-   "ageMin": 0,
-   "siteNotes": {
-    "Super.com": {
-     "legit": "is-super-com-legit",
-     "name": "Super.com"
-    },
-    "Vio.com": {
-     "legit": "is-vio-com-legit",
-     "name": "Vio.com",
-     "signIn": true
-    },
-    "goseek.com": {
-     "legit": "is-goseek-legit",
-     "name": "goSeek",
-     "signIn": true
-    },
-    "HomeToGo": {
-     "legit": "is-hometogo-legit",
-     "name": "HomeToGo"
-    },
-    "Etrip.net": {
-     "legit": "is-etrip-net-legit",
-     "name": "Etrip.net",
-     "signIn": true
-    },
-    "CheapTickets.com": {
-     "legit": "is-cheaptickets-legit",
-     "name": "CheapTickets"
-    },
-    "Tripening Hotels": {
-     "legit": "is-tripening-legit",
-     "name": "Tripening"
-    },
-    "eDreams": {
-     "legit": "is-edreams-legit",
-     "name": "eDreams"
-    },
-    "Hotels In America": {
-     "legit": "is-hotels-in-america-legit",
-     "name": "Hotels in America"
-    },
-    "ReservationDesk.com": {
-     "legit": "is-reservation-desk-legit",
-     "name": "Reservation Desk"
+    "verdict": "PARITY",
+    "headline": "No site that names a room lists below $120/nt.",
+    "sources": [
+     {
+      "source": "Skyscanner",
+      "featured": false,
+      "nightly": 116,
+      "allIn": 129,
+      "beforeTax": 116,
+      "freeCancellation": false,
+      "rooms": [],
+      "link": "http://127.0.0.1:47391/go?u=https%3A%2F%2Fwww.google.com%2Ftravel%2Flodging%2Fclk%3Fpc%3DSTAND-IN-none-1&s=Skyscanner"
+     },
+     {
+      "source": "Super.com",
+      "featured": false,
+      "nightly": 118,
+      "allIn": 130,
+      "beforeTax": 118,
+      "freeCancellation": null,
+      "rooms": [],
+      "link": "http://127.0.0.1:47391/go?u=https%3A%2F%2Fwww.google.com%2Ftravel%2Flodging%2Fclk%3Fpc%3DSTAND-IN-none-2&s=Super.com"
+     },
+     {
+      "source": "Expedia.com",
+      "featured": true,
+      "nightly": 120,
+      "allIn": 133,
+      "beforeTax": 120,
+      "freeCancellation": false,
+      "rooms": [
+       "Room, 1 King Bed, Accessible, Microwave (Roll-In Shower)",
+       "Room, 1 King Bed, Hearing Accessible, Microwave (Hearing)",
+       "Room, 1 King Bed, Microwave",
+       "Room, 1 King Bed, Mobility Accessible, Microwave",
+       "Room, 2 Queen Beds, Hearing Accessible, Microwave (Hearing)",
+       "Room, 2 Queen Beds, Microwave",
+       "Room, 2 Queen Beds, Mobility Accessible, Microwave",
+       "Studio, 1 King Bed with Sofa bed, Microwave"
+      ],
+      "link": "http://127.0.0.1:47391/go?u=https%3A%2F%2Fwww.google.com%2Ftravel%2Flodging%2Fclk%3Fpc%3DSTAND-IN-none-3&s=Expedia.com"
+     },
+     {
+      "source": "Saltmarsh Compass Inn",
+      "featured": true,
+      "nightly": 120,
+      "allIn": 133,
+      "beforeTax": 120,
+      "freeCancellation": false,
+      "rooms": [
+       "1 KING HEARING ACCESSIBLE",
+       "1 KING MOBILITY ACCESS WITH TUB",
+       "1 KING MOBILITY/HEARING ACC RI SHOWER",
+       "KING ROOM NON SMOKING",
+       "2 QUEEN ROOM NON SMOKING",
+       "2 QUEENS HEARING ACCESSIBLE",
+       "2QN MOBILITY ACCESS WITH TUB",
+       "1 KING MICROWV/FRIDGE/STUDIO"
+      ],
+      "link": "http://127.0.0.1:47391/go?u=https%3A%2F%2Fwww.google.com%2Ftravel%2Flodging%2Fclk%3Fpc%3DSTAND-IN-none-4&s=Saltmarsh%20Compass%20Inn"
+     },
+     {
+      "source": "Booking.com",
+      "featured": true,
+      "nightly": 120,
+      "allIn": 133,
+      "beforeTax": 120,
+      "freeCancellation": false,
+      "rooms": [
+       "King Room - Hearing Access",
+       "Queen Room with Two Queen Beds - Hearing Access",
+       "Queen Room with Two Queen Beds - Non-Smoking",
+       "Queen Room with Two Queen Beds and Bath Tub - Mobility Access"
+      ],
+      "link": "http://127.0.0.1:47391/go?u=https%3A%2F%2Fwww.google.com%2Ftravel%2Flodging%2Fclk%3Fpc%3DSTAND-IN-none-5&s=Booking.com"
+     },
+     {
+      "source": "Hotels.com",
+      "featured": true,
+      "nightly": 120,
+      "allIn": 132,
+      "beforeTax": 120,
+      "freeCancellation": false,
+      "rooms": [
+       "Room, 1 King Bed, Accessible, Microwave (Roll-In Shower)",
+       "Room, 1 King Bed, Hearing Accessible, Microwave (Hearing)",
+       "Room, 1 King Bed, Microwave",
+       "Room, 1 King Bed, Mobility Accessible, Microwave",
+       "Room, 2 Queen Beds, Hearing Accessible, Microwave (Hearing)",
+       "Room, 2 Queen Beds, Microwave",
+       "Room, 2 Queen Beds, Mobility Accessible, Microwave",
+       "Studio, 1 King Bed with Sofa bed, Microwave"
+      ],
+      "link": "http://127.0.0.1:47391/go?u=https%3A%2F%2Fwww.google.com%2Ftravel%2Flodging%2Fclk%3Fpc%3DSTAND-IN-none-6&s=Hotels.com"
+     },
+     {
+      "source": "Travelocity.com",
+      "featured": true,
+      "nightly": 120,
+      "allIn": 133,
+      "beforeTax": 120,
+      "freeCancellation": false,
+      "rooms": [
+       "Room, 1 King Bed, Accessible, Microwave (Roll-In Shower)",
+       "Room, 1 King Bed, Hearing Accessible, Microwave (Hearing)",
+       "Room, 1 King Bed, Microwave",
+       "Room, 1 King Bed, Mobility Accessible, Microwave",
+       "Room, 2 Queen Beds, Hearing Accessible, Microwave (Hearing)",
+       "Room, 2 Queen Beds, Microwave",
+       "Room, 2 Queen Beds, Mobility Accessible, Microwave",
+       "Studio, 1 King Bed with Sofa bed, Microwave"
+      ],
+      "link": "http://127.0.0.1:47391/go?u=https%3A%2F%2Fwww.google.com%2Ftravel%2Flodging%2Fclk%3Fpc%3DSTAND-IN-none-7&s=Travelocity.com"
+     },
+     {
+      "source": "Saltmarsh Compass Inn",
+      "featured": false,
+      "nightly": 120,
+      "allIn": 133,
+      "beforeTax": 120,
+      "freeCancellation": false,
+      "rooms": [],
+      "link": "http://127.0.0.1:47391/go?u=https%3A%2F%2Fwww.google.com%2Ftravel%2Flodging%2Fclk%3Fpc%3DSTAND-IN-none-8&s=Saltmarsh%20Compass%20Inn"
+     },
+     {
+      "source": "Expedia.com",
+      "featured": false,
+      "nightly": 120,
+      "allIn": 133,
+      "beforeTax": 120,
+      "freeCancellation": false,
+      "rooms": [],
+      "link": "http://127.0.0.1:47391/go?u=https%3A%2F%2Fwww.google.com%2Ftravel%2Flodging%2Fclk%3Fpc%3DSTAND-IN-none-9&s=Expedia.com"
+     },
+     {
+      "source": "Hotels.com",
+      "featured": false,
+      "nightly": 120,
+      "allIn": 132,
+      "beforeTax": 120,
+      "freeCancellation": false,
+      "rooms": [],
+      "link": "http://127.0.0.1:47391/go?u=https%3A%2F%2Fwww.google.com%2Ftravel%2Flodging%2Fclk%3Fpc%3DSTAND-IN-none-10&s=Hotels.com"
+     },
+     {
+      "source": "Priceline",
+      "featured": false,
+      "nightly": 120,
+      "allIn": 133,
+      "beforeTax": 120,
+      "freeCancellation": false,
+      "rooms": [],
+      "link": "http://127.0.0.1:47391/go?u=https%3A%2F%2Fwww.google.com%2Ftravel%2Flodging%2Fclk%3Fpc%3DSTAND-IN-none-11&s=Priceline"
+     },
+     {
+      "source": "Booking.com",
+      "featured": false,
+      "nightly": 120,
+      "allIn": 133,
+      "beforeTax": 120,
+      "freeCancellation": false,
+      "rooms": [],
+      "link": "http://127.0.0.1:47391/go?u=https%3A%2F%2Fwww.google.com%2Ftravel%2Flodging%2Fclk%3Fpc%3DSTAND-IN-none-12&s=Booking.com"
+     }
+    ],
+    "sourceCount": 21,
+    "more": [
+     {
+      "source": "Agoda",
+      "featured": false,
+      "nightly": 120,
+      "allIn": 133,
+      "beforeTax": 120,
+      "freeCancellation": false,
+      "rooms": [],
+      "link": "http://127.0.0.1:47391/go?u=https%3A%2F%2Fwww.google.com%2Ftravel%2Flodging%2Fclk%3Fpc%3DSTAND-IN-none-13&s=Agoda"
+     },
+     {
+      "source": "Best Hotel Deals",
+      "featured": false,
+      "nightly": 120,
+      "allIn": 132,
+      "beforeTax": 120,
+      "freeCancellation": null,
+      "rooms": [],
+      "link": "http://127.0.0.1:47391/go?u=https%3A%2F%2Fwww.google.com%2Ftravel%2Flodging%2Fclk%3Fpc%3DSTAND-IN-none-14&s=Best%20Hotel%20Deals"
+     },
+     {
+      "source": "Vio.com",
+      "featured": false,
+      "nightly": 120,
+      "allIn": 133,
+      "beforeTax": 120,
+      "freeCancellation": false,
+      "rooms": [],
+      "link": "http://127.0.0.1:47391/go?u=https%3A%2F%2Fwww.google.com%2Ftravel%2Flodging%2Fclk%3Fpc%3DSTAND-IN-none-15&s=Vio.com"
+     },
+     {
+      "source": "Orbitz.com",
+      "featured": false,
+      "nightly": 120,
+      "allIn": 133,
+      "beforeTax": 120,
+      "freeCancellation": false,
+      "rooms": [],
+      "link": "http://127.0.0.1:47391/go?u=https%3A%2F%2Fwww.google.com%2Ftravel%2Flodging%2Fclk%3Fpc%3DSTAND-IN-none-16&s=Orbitz.com"
+     },
+     {
+      "source": "goseek.com",
+      "featured": false,
+      "nightly": 120,
+      "allIn": 133,
+      "beforeTax": 120,
+      "freeCancellation": false,
+      "rooms": [],
+      "link": "http://127.0.0.1:47391/go?u=https%3A%2F%2Fwww.google.com%2Ftravel%2Flodging%2Fclk%3Fpc%3DSTAND-IN-none-17&s=goseek.com"
+     },
+     {
+      "source": "HomeToGo",
+      "featured": false,
+      "nightly": 120,
+      "allIn": 133,
+      "beforeTax": 120,
+      "freeCancellation": false,
+      "rooms": [],
+      "link": "http://127.0.0.1:47391/go?u=https%3A%2F%2Fwww.google.com%2Ftravel%2Flodging%2Fclk%3Fpc%3DSTAND-IN-none-18&s=HomeToGo"
+     },
+     {
+      "source": "Etrip.net",
+      "featured": false,
+      "nightly": 120,
+      "allIn": 133,
+      "beforeTax": 120,
+      "freeCancellation": false,
+      "rooms": [],
+      "link": "http://127.0.0.1:47391/go?u=https%3A%2F%2Fwww.google.com%2Ftravel%2Flodging%2Fclk%3Fpc%3DSTAND-IN-none-19&s=Etrip.net"
+     },
+     {
+      "source": "CheapTickets.com",
+      "featured": false,
+      "nightly": 120,
+      "allIn": 133,
+      "beforeTax": 120,
+      "freeCancellation": false,
+      "rooms": [],
+      "link": "http://127.0.0.1:47391/go?u=https%3A%2F%2Fwww.google.com%2Ftravel%2Flodging%2Fclk%3Fpc%3DSTAND-IN-none-20&s=CheapTickets.com"
+     },
+     {
+      "source": "Tripening Hotels",
+      "featured": false,
+      "nightly": 120,
+      "allIn": 133,
+      "beforeTax": 120,
+      "freeCancellation": false,
+      "rooms": [],
+      "link": "http://127.0.0.1:47391/go?u=https%3A%2F%2Fwww.google.com%2Ftravel%2Flodging%2Fclk%3Fpc%3DSTAND-IN-none-21&s=Tripening%20Hotels"
+     },
+     {
+      "source": "eDreams",
+      "featured": false,
+      "nightly": 121,
+      "allIn": 132,
+      "beforeTax": 121,
+      "freeCancellation": false,
+      "rooms": [],
+      "link": "http://127.0.0.1:47391/go?u=https%3A%2F%2Fwww.google.com%2Ftravel%2Flodging%2Fclk%3Fpc%3DSTAND-IN-none-22&s=eDreams"
+     },
+     {
+      "source": "Reservation Day",
+      "featured": false,
+      "nightly": 122,
+      "allIn": 135,
+      "beforeTax": 122,
+      "freeCancellation": null,
+      "rooms": [],
+      "link": "http://127.0.0.1:47391/go?u=https%3A%2F%2Fwww.google.com%2Ftravel%2Flodging%2Fclk%3Fpc%3DSTAND-IN-none-23&s=Reservation%20Day"
+     },
+     {
+      "source": "Hotels In America",
+      "featured": false,
+      "nightly": 125,
+      "allIn": 138,
+      "beforeTax": 125,
+      "freeCancellation": null,
+      "rooms": [],
+      "link": "http://127.0.0.1:47391/go?u=https%3A%2F%2Fwww.google.com%2Ftravel%2Flodging%2Fclk%3Fpc%3DSTAND-IN-none-24&s=Hotels%20In%20America"
+     },
+     {
+      "source": "ReservationDesk.com",
+      "featured": false,
+      "nightly": 130,
+      "allIn": 144,
+      "beforeTax": 130,
+      "freeCancellation": true,
+      "rooms": [],
+      "link": "http://127.0.0.1:47391/go?u=https%3A%2F%2Fwww.google.com%2Ftravel%2Flodging%2Fclk%3Fpc%3DSTAND-IN-none-25&s=ReservationDesk.com"
+     }
+    ],
+    "fcData": 1,
+    "checkedAt": "2026-12-24T03:52:16.485Z",
+    "currency": "USD",
+    "ageMin": 0,
+    "siteNotes": {
+     "Super.com": {
+      "legit": "is-super-com-legit",
+      "name": "Super.com"
+     },
+     "Vio.com": {
+      "legit": "is-vio-com-legit",
+      "name": "Vio.com",
+      "signIn": true
+     },
+     "goseek.com": {
+      "legit": "is-goseek-legit",
+      "name": "goSeek",
+      "signIn": true
+     },
+     "HomeToGo": {
+      "legit": "is-hometogo-legit",
+      "name": "HomeToGo"
+     },
+     "Etrip.net": {
+      "legit": "is-etrip-net-legit",
+      "name": "Etrip.net",
+      "signIn": true
+     },
+     "CheapTickets.com": {
+      "legit": "is-cheaptickets-legit",
+      "name": "CheapTickets"
+     },
+     "Tripening Hotels": {
+      "legit": "is-tripening-legit",
+      "name": "Tripening"
+     },
+     "eDreams": {
+      "legit": "is-edreams-legit",
+      "name": "eDreams"
+     },
+     "Hotels In America": {
+      "legit": "is-hotels-in-america-legit",
+      "name": "Hotels in America"
+     },
+     "ReservationDesk.com": {
+      "legit": "is-reservation-desk-legit",
+      "name": "Reservation Desk"
+     }
     }
    },
-   "known": [
-    "Skyscanner",
-    "Expedia.com",
-    "Booking.com",
-    "Hotels.com",
-    "Travelocity.com",
-    "Priceline",
-    "Agoda",
-    "Orbitz.com"
-   ]
+   "143": {
+    "own": {
+     "source": "Saltmarsh Compass Inn",
+     "nightly": 120,
+     "allIn": 133,
+     "beforeTax": 120,
+     "freeCancellation": false
+    },
+    "consensus": 120,
+    "consensusAllIn": 133,
+    "cheapest": {
+     "source": "Skyscanner",
+     "featured": false,
+     "nightly": 116,
+     "allIn": 129,
+     "beforeTax": 116,
+     "freeCancellation": false,
+     "rooms": [],
+     "link": "http://127.0.0.1:47391/go?u=https%3A%2F%2Fwww.google.com%2Ftravel%2Flodging%2Fclk%3Fpc%3DSTAND-IN-none-1&s=Skyscanner"
+    },
+    "cheapestRoom": {
+     "source": "Hotels.com",
+     "nightly": 120,
+     "allIn": 132
+    },
+    "roomMatch": {
+     "cheapRoom": "Room, 1 King Bed, Accessible, Microwave (Roll-In Shower)",
+     "goingRoom": "Room, 1 King Bed, Accessible, Microwave (Roll-In Shower)",
+     "matched": true,
+     "cheapSource": "Hotels.com",
+     "goingSource": "Expedia.com",
+     "relation": "same",
+     "proof": null
+    },
+    "verdict": "PARITY",
+    "headline": "No site that names a room lists below $120/nt.",
+    "sources": [
+     {
+      "source": "Skyscanner",
+      "featured": false,
+      "nightly": 116,
+      "allIn": 129,
+      "beforeTax": 116,
+      "freeCancellation": false,
+      "rooms": [],
+      "link": "http://127.0.0.1:47391/go?u=https%3A%2F%2Fwww.google.com%2Ftravel%2Flodging%2Fclk%3Fpc%3DSTAND-IN-none-1&s=Skyscanner"
+     },
+     {
+      "source": "Super.com",
+      "featured": false,
+      "nightly": 118,
+      "allIn": 130,
+      "beforeTax": 118,
+      "freeCancellation": null,
+      "rooms": [],
+      "link": "http://127.0.0.1:47391/go?u=https%3A%2F%2Fwww.google.com%2Ftravel%2Flodging%2Fclk%3Fpc%3DSTAND-IN-none-2&s=Super.com"
+     },
+     {
+      "source": "Expedia.com",
+      "featured": true,
+      "nightly": 120,
+      "allIn": 133,
+      "beforeTax": 120,
+      "freeCancellation": false,
+      "rooms": [
+       "Room, 1 King Bed, Accessible, Microwave (Roll-In Shower)",
+       "Room, 1 King Bed, Hearing Accessible, Microwave (Hearing)",
+       "Room, 1 King Bed, Microwave",
+       "Room, 1 King Bed, Mobility Accessible, Microwave",
+       "Room, 2 Queen Beds, Hearing Accessible, Microwave (Hearing)",
+       "Room, 2 Queen Beds, Microwave",
+       "Room, 2 Queen Beds, Mobility Accessible, Microwave",
+       "Studio, 1 King Bed with Sofa bed, Microwave"
+      ],
+      "link": "http://127.0.0.1:47391/go?u=https%3A%2F%2Fwww.google.com%2Ftravel%2Flodging%2Fclk%3Fpc%3DSTAND-IN-none-3&s=Expedia.com"
+     },
+     {
+      "source": "Saltmarsh Compass Inn",
+      "featured": true,
+      "nightly": 120,
+      "allIn": 133,
+      "beforeTax": 120,
+      "freeCancellation": false,
+      "rooms": [
+       "1 KING HEARING ACCESSIBLE",
+       "1 KING MOBILITY ACCESS WITH TUB",
+       "1 KING MOBILITY/HEARING ACC RI SHOWER",
+       "KING ROOM NON SMOKING",
+       "2 QUEEN ROOM NON SMOKING",
+       "2 QUEENS HEARING ACCESSIBLE",
+       "2QN MOBILITY ACCESS WITH TUB",
+       "1 KING MICROWV/FRIDGE/STUDIO"
+      ],
+      "link": "http://127.0.0.1:47391/go?u=https%3A%2F%2Fwww.google.com%2Ftravel%2Flodging%2Fclk%3Fpc%3DSTAND-IN-none-4&s=Saltmarsh%20Compass%20Inn"
+     },
+     {
+      "source": "Booking.com",
+      "featured": true,
+      "nightly": 120,
+      "allIn": 133,
+      "beforeTax": 120,
+      "freeCancellation": false,
+      "rooms": [
+       "King Room - Hearing Access",
+       "Queen Room with Two Queen Beds - Hearing Access",
+       "Queen Room with Two Queen Beds - Non-Smoking",
+       "Queen Room with Two Queen Beds and Bath Tub - Mobility Access"
+      ],
+      "link": "http://127.0.0.1:47391/go?u=https%3A%2F%2Fwww.google.com%2Ftravel%2Flodging%2Fclk%3Fpc%3DSTAND-IN-none-5&s=Booking.com"
+     },
+     {
+      "source": "Hotels.com",
+      "featured": true,
+      "nightly": 120,
+      "allIn": 132,
+      "beforeTax": 120,
+      "freeCancellation": false,
+      "rooms": [
+       "Room, 1 King Bed, Accessible, Microwave (Roll-In Shower)",
+       "Room, 1 King Bed, Hearing Accessible, Microwave (Hearing)",
+       "Room, 1 King Bed, Microwave",
+       "Room, 1 King Bed, Mobility Accessible, Microwave",
+       "Room, 2 Queen Beds, Hearing Accessible, Microwave (Hearing)",
+       "Room, 2 Queen Beds, Microwave",
+       "Room, 2 Queen Beds, Mobility Accessible, Microwave",
+       "Studio, 1 King Bed with Sofa bed, Microwave"
+      ],
+      "link": "http://127.0.0.1:47391/go?u=https%3A%2F%2Fwww.google.com%2Ftravel%2Flodging%2Fclk%3Fpc%3DSTAND-IN-none-6&s=Hotels.com"
+     },
+     {
+      "source": "Travelocity.com",
+      "featured": true,
+      "nightly": 120,
+      "allIn": 133,
+      "beforeTax": 120,
+      "freeCancellation": false,
+      "rooms": [
+       "Room, 1 King Bed, Accessible, Microwave (Roll-In Shower)",
+       "Room, 1 King Bed, Hearing Accessible, Microwave (Hearing)",
+       "Room, 1 King Bed, Microwave",
+       "Room, 1 King Bed, Mobility Accessible, Microwave",
+       "Room, 2 Queen Beds, Hearing Accessible, Microwave (Hearing)",
+       "Room, 2 Queen Beds, Microwave",
+       "Room, 2 Queen Beds, Mobility Accessible, Microwave",
+       "Studio, 1 King Bed with Sofa bed, Microwave"
+      ],
+      "link": "http://127.0.0.1:47391/go?u=https%3A%2F%2Fwww.google.com%2Ftravel%2Flodging%2Fclk%3Fpc%3DSTAND-IN-none-7&s=Travelocity.com"
+     },
+     {
+      "source": "Saltmarsh Compass Inn",
+      "featured": false,
+      "nightly": 120,
+      "allIn": 133,
+      "beforeTax": 120,
+      "freeCancellation": false,
+      "rooms": [],
+      "link": "http://127.0.0.1:47391/go?u=https%3A%2F%2Fwww.google.com%2Ftravel%2Flodging%2Fclk%3Fpc%3DSTAND-IN-none-8&s=Saltmarsh%20Compass%20Inn"
+     },
+     {
+      "source": "Expedia.com",
+      "featured": false,
+      "nightly": 120,
+      "allIn": 133,
+      "beforeTax": 120,
+      "freeCancellation": false,
+      "rooms": [],
+      "link": "http://127.0.0.1:47391/go?u=https%3A%2F%2Fwww.google.com%2Ftravel%2Flodging%2Fclk%3Fpc%3DSTAND-IN-none-9&s=Expedia.com"
+     },
+     {
+      "source": "Hotels.com",
+      "featured": false,
+      "nightly": 120,
+      "allIn": 132,
+      "beforeTax": 120,
+      "freeCancellation": false,
+      "rooms": [],
+      "link": "http://127.0.0.1:47391/go?u=https%3A%2F%2Fwww.google.com%2Ftravel%2Flodging%2Fclk%3Fpc%3DSTAND-IN-none-10&s=Hotels.com"
+     },
+     {
+      "source": "Priceline",
+      "featured": false,
+      "nightly": 120,
+      "allIn": 133,
+      "beforeTax": 120,
+      "freeCancellation": false,
+      "rooms": [],
+      "link": "http://127.0.0.1:47391/go?u=https%3A%2F%2Fwww.google.com%2Ftravel%2Flodging%2Fclk%3Fpc%3DSTAND-IN-none-11&s=Priceline"
+     },
+     {
+      "source": "Booking.com",
+      "featured": false,
+      "nightly": 120,
+      "allIn": 133,
+      "beforeTax": 120,
+      "freeCancellation": false,
+      "rooms": [],
+      "link": "http://127.0.0.1:47391/go?u=https%3A%2F%2Fwww.google.com%2Ftravel%2Flodging%2Fclk%3Fpc%3DSTAND-IN-none-12&s=Booking.com"
+     }
+    ],
+    "sourceCount": 21,
+    "more": [
+     {
+      "source": "Agoda",
+      "featured": false,
+      "nightly": 120,
+      "allIn": 133,
+      "beforeTax": 120,
+      "freeCancellation": false,
+      "rooms": [],
+      "link": "http://127.0.0.1:47391/go?u=https%3A%2F%2Fwww.google.com%2Ftravel%2Flodging%2Fclk%3Fpc%3DSTAND-IN-none-13&s=Agoda"
+     },
+     {
+      "source": "Best Hotel Deals",
+      "featured": false,
+      "nightly": 120,
+      "allIn": 132,
+      "beforeTax": 120,
+      "freeCancellation": null,
+      "rooms": [],
+      "link": "http://127.0.0.1:47391/go?u=https%3A%2F%2Fwww.google.com%2Ftravel%2Flodging%2Fclk%3Fpc%3DSTAND-IN-none-14&s=Best%20Hotel%20Deals"
+     },
+     {
+      "source": "Vio.com",
+      "featured": false,
+      "nightly": 120,
+      "allIn": 133,
+      "beforeTax": 120,
+      "freeCancellation": false,
+      "rooms": [],
+      "link": "http://127.0.0.1:47391/go?u=https%3A%2F%2Fwww.google.com%2Ftravel%2Flodging%2Fclk%3Fpc%3DSTAND-IN-none-15&s=Vio.com"
+     },
+     {
+      "source": "Orbitz.com",
+      "featured": false,
+      "nightly": 120,
+      "allIn": 133,
+      "beforeTax": 120,
+      "freeCancellation": false,
+      "rooms": [],
+      "link": "http://127.0.0.1:47391/go?u=https%3A%2F%2Fwww.google.com%2Ftravel%2Flodging%2Fclk%3Fpc%3DSTAND-IN-none-16&s=Orbitz.com"
+     },
+     {
+      "source": "goseek.com",
+      "featured": false,
+      "nightly": 120,
+      "allIn": 133,
+      "beforeTax": 120,
+      "freeCancellation": false,
+      "rooms": [],
+      "link": "http://127.0.0.1:47391/go?u=https%3A%2F%2Fwww.google.com%2Ftravel%2Flodging%2Fclk%3Fpc%3DSTAND-IN-none-17&s=goseek.com"
+     },
+     {
+      "source": "HomeToGo",
+      "featured": false,
+      "nightly": 120,
+      "allIn": 133,
+      "beforeTax": 120,
+      "freeCancellation": false,
+      "rooms": [],
+      "link": "http://127.0.0.1:47391/go?u=https%3A%2F%2Fwww.google.com%2Ftravel%2Flodging%2Fclk%3Fpc%3DSTAND-IN-none-18&s=HomeToGo"
+     },
+     {
+      "source": "Etrip.net",
+      "featured": false,
+      "nightly": 120,
+      "allIn": 133,
+      "beforeTax": 120,
+      "freeCancellation": false,
+      "rooms": [],
+      "link": "http://127.0.0.1:47391/go?u=https%3A%2F%2Fwww.google.com%2Ftravel%2Flodging%2Fclk%3Fpc%3DSTAND-IN-none-19&s=Etrip.net"
+     },
+     {
+      "source": "CheapTickets.com",
+      "featured": false,
+      "nightly": 120,
+      "allIn": 133,
+      "beforeTax": 120,
+      "freeCancellation": false,
+      "rooms": [],
+      "link": "http://127.0.0.1:47391/go?u=https%3A%2F%2Fwww.google.com%2Ftravel%2Flodging%2Fclk%3Fpc%3DSTAND-IN-none-20&s=CheapTickets.com"
+     },
+     {
+      "source": "Tripening Hotels",
+      "featured": false,
+      "nightly": 120,
+      "allIn": 133,
+      "beforeTax": 120,
+      "freeCancellation": false,
+      "rooms": [],
+      "link": "http://127.0.0.1:47391/go?u=https%3A%2F%2Fwww.google.com%2Ftravel%2Flodging%2Fclk%3Fpc%3DSTAND-IN-none-21&s=Tripening%20Hotels"
+     },
+     {
+      "source": "eDreams",
+      "featured": false,
+      "nightly": 121,
+      "allIn": 132,
+      "beforeTax": 121,
+      "freeCancellation": false,
+      "rooms": [],
+      "link": "http://127.0.0.1:47391/go?u=https%3A%2F%2Fwww.google.com%2Ftravel%2Flodging%2Fclk%3Fpc%3DSTAND-IN-none-22&s=eDreams"
+     },
+     {
+      "source": "Reservation Day",
+      "featured": false,
+      "nightly": 122,
+      "allIn": 135,
+      "beforeTax": 122,
+      "freeCancellation": null,
+      "rooms": [],
+      "link": "http://127.0.0.1:47391/go?u=https%3A%2F%2Fwww.google.com%2Ftravel%2Flodging%2Fclk%3Fpc%3DSTAND-IN-none-23&s=Reservation%20Day"
+     },
+     {
+      "source": "Hotels In America",
+      "featured": false,
+      "nightly": 125,
+      "allIn": 138,
+      "beforeTax": 125,
+      "freeCancellation": null,
+      "rooms": [],
+      "link": "http://127.0.0.1:47391/go?u=https%3A%2F%2Fwww.google.com%2Ftravel%2Flodging%2Fclk%3Fpc%3DSTAND-IN-none-24&s=Hotels%20In%20America"
+     },
+     {
+      "source": "ReservationDesk.com",
+      "featured": false,
+      "nightly": 130,
+      "allIn": 144,
+      "beforeTax": 130,
+      "freeCancellation": true,
+      "rooms": [],
+      "link": "http://127.0.0.1:47391/go?u=https%3A%2F%2Fwww.google.com%2Ftravel%2Flodging%2Fclk%3Fpc%3DSTAND-IN-none-25&s=ReservationDesk.com"
+     }
+    ],
+    "fcData": 1,
+    "checkedAt": "2026-12-24T03:52:16.493Z",
+    "stays": {
+     "Saltmarsh Compass Inn|133": 265,
+     "Skyscanner|129": 257,
+     "Hotels.com|132": 263,
+     "Super.com|130": 259,
+     "Expedia.com|133": 265,
+     "Booking.com|133": 265,
+     "Travelocity.com|133": 265,
+     "Priceline|133": 265,
+     "Agoda|133": 265,
+     "Best Hotel Deals|132": 263,
+     "Vio.com|133": 265,
+     "Orbitz.com|133": 265,
+     "goseek.com|133": 265,
+     "HomeToGo|133": 265,
+     "Etrip.net|133": 265,
+     "CheapTickets.com|133": 265,
+     "Tripening Hotels|133": 265,
+     "eDreams|132": 263,
+     "Reservation Day|135": 269,
+     "Hotels In America|138": 275,
+     "ReservationDesk.com|144": 287
+    },
+    "currency": "USD",
+    "ageMin": 0,
+    "siteNotes": {
+     "Super.com": {
+      "legit": "is-super-com-legit",
+      "name": "Super.com"
+     },
+     "Vio.com": {
+      "legit": "is-vio-com-legit",
+      "name": "Vio.com",
+      "signIn": true
+     },
+     "goseek.com": {
+      "legit": "is-goseek-legit",
+      "name": "goSeek",
+      "signIn": true
+     },
+     "HomeToGo": {
+      "legit": "is-hometogo-legit",
+      "name": "HomeToGo"
+     },
+     "Etrip.net": {
+      "legit": "is-etrip-net-legit",
+      "name": "Etrip.net",
+      "signIn": true
+     },
+     "CheapTickets.com": {
+      "legit": "is-cheaptickets-legit",
+      "name": "CheapTickets"
+     },
+     "Tripening Hotels": {
+      "legit": "is-tripening-legit",
+      "name": "Tripening"
+     },
+     "eDreams": {
+      "legit": "is-edreams-legit",
+      "name": "eDreams"
+     },
+     "Hotels In America": {
+      "legit": "is-hotels-in-america-legit",
+      "name": "Hotels in America"
+     },
+     "ReservationDesk.com": {
+      "legit": "is-reservation-desk-legit",
+      "name": "Reservation Desk"
+     }
+    },
+    "known": [
+     "Skyscanner",
+     "Expedia.com",
+     "Booking.com",
+     "Hotels.com",
+     "Travelocity.com",
+     "Priceline",
+     "Agoda",
+     "Orbitz.com"
+    ]
+   }
   }
  }
 }

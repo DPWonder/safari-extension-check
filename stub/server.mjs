@@ -37,9 +37,12 @@ createServer((req, res) => {
     if (m) return send(res, 200, page(m[1]), 'text/html; charset=utf-8');
     if (u.pathname === '/ready') return send(res, 200, { ok: true });
     if (u.pathname === '/compare') {
-      const asked = String(u.searchParams.get('hotel') || '');
+      // each version of the extension gets the answer the real server gives that version (its number is xv)
+      const asked = String(u.searchParams.get('hotel') || ''), xv = u.searchParams.get('xv');
       const k = Object.keys(ANSWERS).find((x) => asked.startsWith(ANSWERS[x].name));
-      return setTimeout(() => (k ? send(res, 200, { ...ANSWERS[k].a, checkedAt: new Date().toISOString() }) : send(res, 200, { ok: false, error: 'no prices', reason: 'not_found' })), 900);
+      const a = k && ANSWERS[k].by[xv];
+      appendFileSync(LOG, JSON.stringify({ t: new Date().toISOString().slice(11, 23), answered: a ? `${k} for version ${xv}` : 'no prices' }) + '\n');
+      return setTimeout(() => (a ? send(res, 200, { ...a, checkedAt: new Date().toISOString() }) : send(res, 200, { none: true, reason: 'not_found' })), 900);
     }
     if (u.pathname === '/event') return send(res, 204, '');
     if (u.pathname === '/watch') return send(res, 200, { id: 'stand-in', watching: 300 });

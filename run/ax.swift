@@ -69,7 +69,10 @@ func find(_ n: String, _ role: String, _ text: String, _ nth: Int, _ wait: Doubl
     fail("nothing in \(n) with role \(role) and text \(text)")
 }
 func mouse(_ t: CGEventType, _ p: CGPoint, _ b: CGMouseButton = .left) {
-    CGEvent(mouseEventSource: nil, mouseType: t, mouseCursorPosition: p, mouseButton: b)?.post(tap: .cghidEventTap)
+    let e = CGEvent(mouseEventSource: nil, mouseType: t, mouseCursorPosition: p, mouseButton: b)
+    e?.flags = []
+    if t == .leftMouseDown || t == .leftMouseUp { e?.setIntegerValueField(.mouseEventClickState, value: 1) }
+    e?.post(tap: .cghidEventTap)
     usleep(70_000)
 }
 func click(_ p: CGPoint) { mouse(.mouseMoved, p); mouse(.leftMouseDown, p); mouse(.leftMouseUp, p) }
@@ -83,6 +86,7 @@ func key(_ name: String, _ mods: [String]) {
     for down in [true, false] {
         let e = CGEvent(keyboardEventSource: nil, virtualKey: c, keyDown: down); e?.flags = f; e?.post(tap: .cghidEventTap); usleep(40_000)
     }
+    if !f.isEmpty { let up = CGEvent(source: nil); up?.type = .flagsChanged; up?.flags = []; up?.post(tap: .cghidEventTap); usleep(40_000) } // no key stays held
 }
 func type(_ text: String) {
     let u = Array(text.utf16)
@@ -116,6 +120,7 @@ case "press":
 case "clickon":
     let e = find(arg(1), arg(2), arg(3), nth(4)); let r = frame(e); click(CGPoint(x: r.midX, y: r.midY)); print("click", line(e))
 case "click": click(CGPoint(x: Double(arg(1))!, y: Double(arg(2))!))
+case "held": print(CGEventSource.flagsState(.combinedSessionState).rawValue)
 case "move": mouse(.mouseMoved, CGPoint(x: Double(arg(1))!, y: Double(arg(2))!))
 case "scroll":
     mouse(.mouseMoved, CGPoint(x: Double(arg(1))!, y: Double(arg(2))!))

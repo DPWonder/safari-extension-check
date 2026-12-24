@@ -1,0 +1,62 @@
+* {
+    -webkit-user-select: none;
+    -webkit-user-drag: none;
+    cursor: default;
+}
+:root {
+    color-scheme: light dark;
+    --spacing: 20px;
+    --muted: #57534e;
+}
+@media (prefers-color-scheme: dark) {
+    :root { --muted: #a8a29e; }
+}
+html {
+    min-height: 100%;
+}
+body {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 12px;
+    box-sizing: border-box;
+    min-height: 100vh;
+    margin: 0 auto;
+    max-width: 560px;
+    padding: calc(var(--spacing) + env(safe-area-inset-top)) calc(var(--spacing) * 1.5) calc(var(--spacing) + env(safe-area-inset-bottom));
+    font: -apple-system-body;
+    text-align: center;
+}
+img { border-radius: 22px; }
+h1 { font: -apple-system-title1; font-weight: 700; margin: 0; }
+h2 { font: -apple-system-headline; margin: 0 0 8px; }
+p { margin: 0; }
+.lead { color: var(--muted); }
+.steps { text-align: left; width: 100%; margin-top: 8px; }
+.steps ol { margin: 0; padding-left: 1.4em; }
+.steps li { margin: 0 0 8px; }
+.steps .alt { color: var(--muted); font: -apple-system-footnote; }
+.fine { color: var(--muted); font: -apple-system-footnote; margin-top: 8px; }
+.fine a { color: inherit; cursor: pointer; }
+body:not(.platform-mac, .platform-ios) :is(.platform-mac, .platform-ios) {
+    display: none;
+}
+body.platform-ios .platform-mac {
+    display: none;
+}
+body.platform-mac .platform-ios {
+    display: none;
+}
+body:not(.state-on, .state-off) :is(.state-on, .state-off) {
+    display: none;
+}
+body.state-on :is(.state-off, .state-unknown) {
+    display: none;
+}
+body.state-off :is(.state-on, .state-unknown) {
+    display: none;
+}
+button {
+    font-size: 1em;
+}

@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>Underbook</title>
+<link rel="stylesheet" href="options.css">
+</head>
+<body>
+<main class="wrap">
+  <header class="top">
+    <span class="logo" aria-hidden="true">U</span>
+    <h1 data-m="optTitle"></h1>
+  </header>
+  <section class="card" aria-labelledby="pause-h">
+    <h2 id="pause-h" data-m="optPauseHead"></h2>
+    <p id="pause-state" class="state" role="status" aria-live="polite"></p>
+    <p class="note" data-m="optPauseWhat"></p>
+    <div class="row" id="pause-off">
+      <button type="button" id="pause-24" class="btn" data-m="optPause24"></button>
+      <button type="button" id="pause-on" class="btn btn-2" data-m="optPauseOn"></button>
+    </div>
+    <div class="row" id="pause-onrow" hidden>
+      <button type="button" id="resume" class="btn" data-m="gateResume"></button>
+    </div>
+  </section>
+  <section class="card" aria-labelledby="sites-h">
+    <h2 id="sites-h" tabindex="-1" data-m="optSitesHead"></h2>
+    <p class="note" data-m="optSitesWhat"></p>
+    <ul id="sites" class="list"></ul>
+    <p id="sites-none" class="empty" data-m="optSitesNone" hidden></p>
+  </section>
+  <section class="card" aria-labelledby="watches-h">
+    <h2 id="watches-h" data-m="optWatchesHead"></h2>
+    <p class="note" data-m="optWatchesWhat"></p>
+    <ul id="watches" class="list"></ul>
+    <p id="watches-none" class="empty" data-m="optWatchesNone" hidden></p>
+    <p class="note note-last" data-m="optWatchesOlder"></p>
+  </section>
+  <section class="card" id="lang-box" aria-labelledby="lang-h">
+    <h2 id="lang-h" data-m="optLangHead"></h2>
+    <label class="label" for="lang" data-m="optLangLabel"></label>
+    <select id="lang" class="select"></select>
+    <p class="note" data-m="emailsEnglish"></p>
+    <p id="lang-err" class="err" role="alert"></p>
+  </section>
+  <footer class="foot">
+    <p class="rate" id="rate-row" hidden><a id="rate-link" data-m="reviewAskLink" target="_blank" rel="noopener"></a></p>
+    <p class="fine" data-m="optPrivacy"></p>
+  </footer>
+</main>
+<script src="options.js"></script>
+</body>
+</html>
