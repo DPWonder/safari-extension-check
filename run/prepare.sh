@@ -20,6 +20,13 @@ for n in sys.argv[1:]:
 PY
 if grep -v -E "\['127\.0\.0\.1'(, '::1')?\]$|\['::1'\]$" "$OUT/blocked.txt"; then echo "a name still leads outside, stopping"; exit 1; fi
 
+# Safari does not stop at that list: a name's own DNS record can carry its addresses, and Safari uses them. So the real addresses are shut off as well,
+# asked for past the list above, and tried without sending anything
+IPS=$(for n in $NAMES; do dig +short "$n" A @1.1.1.1; dig +short "$n" AAAA @1.1.1.1; dig +short "$n" A @8.8.8.8; dig +short "$n" AAAA @8.8.8.8; done | grep -E '^[0-9a-f.:]+$' | sort -u)
+[ "$(echo "$IPS" | wc -l)" -ge 2 ] || { echo "no addresses to shut off, stopping"; exit 1; }
+printf 'block return out quick proto { tcp udp } from any to { %s }\n' "$(echo $IPS | tr ' ' ',')" | sudo pfctl -e -f - 2>&1 | grep -E "enabled|rror"
+for ip in $(echo "$IPS" | grep -v :); do if nc -z -G 4 "$ip" 443 2>/dev/null; then echo "$ip can still be reached, stopping"; exit 1; fi; done; echo "shut off: $(echo "$IPS" | wc -l | tr -d ' ') addresses" | tee -a "$OUT/blocked.txt"
+
 nohup node "$ROOT/stub/server.mjs" </dev/null > "$OUT/stub.txt" 2>&1 &
 sleep 1; curl -s -m 5 "$BASE/ready"; echo
 
@@ -33,7 +40,7 @@ MAJOR=$(xcodebuild -version | awk 'NR==1{print int($2)}')
 if [ "$MAJOR" -lt 26 ]; then X=$(ls -d /Applications/Xcode_26*.app 2>/dev/null | sort -V | tail -1); [ -n "$X" ] && export DEVELOPER_DIR="$X/Contents/Developer"; fi
 xcodebuild -version | head -1 | sed 's/^/app is built with /' | tee -a "$OUT/machine.txt"
 ( cd "$V/ios-safari/Underbook" && xcodebuild -project Underbook.xcodeproj -scheme "Underbook (macOS)" -configuration Release -destination "platform=macOS" \
-    -derivedDataPath "$TOOLS/dd" MARKETING_VERSION="$VER" CODE_SIGN_IDENTITY=- CODE_SIGN_STYLE=Manual DEVELOPMENT_TEAM= PROVISIONING_PROFILE_SPECIFIER= build > "$OUT/build.txt" 2>&1
+    -derivedDataPath "$TOOLS/dd" MARKETING_VERSION="$VER" CODE_SIGN_IDENTITY=- CODE_SIGN_STYLE=Manual DEVELOPMENT_TEAM= PROVISIONING_PROFILE_SPECIFIER= ONLY_ACTIVE_ARCH=YES ARCHS="$(uname -m)" build > "$OUT/build.txt" 2>&1
   echo $? > "$TOOLS/build.exit" ) </dev/null >/dev/null 2>&1 &
 
 xcrun swiftc -O "$ROOT/run/ax.swift" -o "$AX" 2>"$OUT/ax-build.txt"; ls -la "$AX"
