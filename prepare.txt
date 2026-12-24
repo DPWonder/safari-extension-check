@@ -1,0 +1,20 @@
+ProductName:		macOS
+ProductVersion:		26.7.3
+BuildVersion:		25G342
+Safari 27.2
+Xcode 26.6
+Build version 17F113
+arm64
+3
+7516192768
+underbook-backend.underbook.workers.dev ['127.0.0.1', '::1']
+firestore.googleapis.com ['127.0.0.1', '::1']
+underbook.co ['127.0.0.1', '::1']
+www.underbook.co ['127.0.0.1', '::1']
+{"ok":true}
+http://127.0.0.1:47391/welcome?src=dev&mark=1&utm_source=fleet-check
+app is built with Xcode 26.6
+-rwxr-xr-x  1 runner  staff  148224 Dec 24 03:38 /Users/runner/work/_temp/tools/ax
+03:38:41  helper may press buttons: true
+now 1024x768 pixels 1024x768
+1024x576@1 1024x768@1 1280x720@1 1280x960@1 1344x1008@1 1344x756@1 1600x1200@1 1600x900@1 1920x1080@1 640x480@1 800x600@1 960x540@1

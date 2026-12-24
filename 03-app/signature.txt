@@ -1,0 +1,14 @@
+Identifier=co.underbook.safari
+Signature=adhoc
+TeamIdentifier=not set
+Executable=/Applications/Underbook.app/Contents/PlugIns/Underbook Extension.appex/Contents/MacOS/Underbook Extension
+[Dict]
+	[Key] com.apple.security.app-sandbox
+	[Value]
+		[Bool] true
+	[Key] com.apple.security.files.user-selected.read-only
+	[Value]
+		[Bool] true
+	[Key] com.apple.security.get-task-allow
+	[Value]
+		[Bool] true
