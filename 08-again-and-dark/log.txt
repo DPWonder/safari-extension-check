@@ -1,0 +1,10 @@
+            AXStaticText value="Underbook" [895,517 116x26]
+            AXStaticText value="Looking at a hotel in Safari? Underbook checks the other booking sites for the same stay and shows you, right on the page, whether one of them lists it for less." [781,555 344x50]
+            AXStaticText value="You can turn on Underbook’s extension in Safari Extensions preferences." [808,618 290x33]
+          AXButton title="Quit and Open Safari Extensions Preferences…" [797,659 313x32]
+            AXStaticText value="To check prices, Underbook sends the hotel’s name and town, your dates, your party size and the booking site’s currency. It sends nothing about the other pages you visit. No account. " [782,705 342x38]
+              AXStaticText value="Privacy" [1006,731 36x12]
+            AXStaticText value=" · " [1041,731 10x12]
+              AXStaticText value="underbook.co" [1050,731 67x12]
+  AXStaticText value="Underbook" [922,366 76x16]
+front: Safari

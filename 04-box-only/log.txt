@@ -1,0 +1,16 @@
+51	Safari	"Extensions"	layer 0	660,330 836x592
+58	Safari	"Underbook is installed"	layer 0	298,25 1324x970
+48	Safari	"Untitled"	layer 0	60,40 1320x940
+    AXButton desc="Underbook: check this hotel for a cheaper rate" help="The extension “Underbook: Hotel Price Checker” would like access to additional websites." id="WebExtension-co.underbook.safari.Extension (UNSIGNED)" [652,25 37x52]
+      AXButton desc="Underbook: check this hotel for a cheaper rate" id="WebExtension-co.underbook.safari.Extension (UNSIGNED)" [655,36 31x30]
+click AXButton desc="Underbook: check this hotel for a cheaper rate" help="The extension “Underbook: Hotel Price Checker” would like access to additional websites." id="WebExtension-co.underbook.safari.Extension (UNSIGNED)" [652,25 37x52]
+    AXPopover [512,65 316x340]
+      AXButton title="Allow for One Day" id="_NS:123" [539,276 262x30]
+      AXButton title="Always Allow on This Website" id="_NS:130" [539,312 262x30]
+      AXButton title="Always Allow on Every Website…" id="_NS:136" [539,348 262x30]
+                    AXCheckBox title="Allow in Private Browsing" value="0" [925,580 161x16]
+                    AXStaticText value="Allow in Private Browsing" [944,581 142x15]
+                AXButton title="Always Allow on Every Website…" [1038,704 217x32]
+{"t":"03:57:53.055","method":"GET","path":"/hotel/lower","query":{"checkin":"2027-01-29","checkout":"2027-01-31","group_adults":"2","no_rooms":"1"}}
+{"t":"03:59:16.908","method":"GET","path":"/hotel/lower","query":{"checkin":"2027-01-29","checkout":"2027-01-31","group_adults":"2","no_rooms":"1"}}
+{"t":"04:00:25.927","method":"GET","path":"/hotel/lower","query":{"checkin":"2027-01-29","checkout":"2027-01-31","group_adults":"2","no_rooms":"1"}}

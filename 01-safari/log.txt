@@ -1,0 +1,21 @@
+0
+Identifier=co.underbook.safari
+Signature=adhoc
+TeamIdentifier=not set
+0.5.85
+10
+/Applications/Underbook.app
+driver says 500 {"value":{"error":"session not created","message":"Could not create a session: The session timed out while connecting to a Safari instance. The following asynchronous operation timed out: Finding or launching a compatible local Safari and waiting for its RWIApplication to appear and become ready.","stacktrace":""}}
+Traceback (most recent call last):
+  File "/Users/runner/work/safari-extension-check/safari-extension-check/run/wd.py", line 42, in <module>
+    print(call('POST', f'/session/{sid()}/window/rect', {'x': 60, 'y': 40, 'width': int(a[1]), 'height': int(a[2])}))
+                                   ~~~^^
+  File "/Users/runner/work/safari-extension-check/safari-extension-check/run/wd.py", line 21, in sid
+    return open(MEMO).read().strip()
+           ~~~~^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/Users/runner/work/_temp/wd-session'
+menu ok AXMenuItem title="Settings…" id="Preferences" [0,0 0x0]
+ax: nothing in Safari with role AXButton and text Stop Session
+37	Safari	"Hotel Marigold Quay, Port Ellery"	layer 0	298,40 1324x940
+31	Safari	"General"	layer 0	660,330 836x466
+0

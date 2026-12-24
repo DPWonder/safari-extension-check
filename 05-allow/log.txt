@@ -1,0 +1,28 @@
+menu ok AXMenuItem title="Settings…" id="Preferences" [0,1080 0x0]
+press ok AXButton title="Extensions" [1274,358 69x52]
+press ok AXButton title="Always Allow on Every Website…" [1038,704 217x32]
+press ok AXButton title="Always Allow on Every Website" id="action-button-1" [963,717 230x30]
+ax: nothing in Safari with role AXButton/AXCloseButton and text 
+51	Safari	"Extensions"	layer 0	660,330 836x592
+58	Safari	"Hotel Marigold Quay, Port Ellery"	layer 0	298,25 1324x970
+48	Safari	"Untitled"	layer 0	60,40 1320x940
+                AXStaticText value="~$73 USD/night lower on Super.com, room not confirmed" [1244,311 279x42]
+              AXStaticText value="Super.com" [1244,400 71x17]
+                AXStaticText value="Super.com before taxes: about $267/night, $534 for 2 nights. Sites split taxes & fees differently, so compare the total at checkout." [1244,446 275x48]
+              AXStaticText value="Super.com doesn't name the room. Check it before you book." [1256,516 217x35]
+                AXLink title="Is Super.com legit?" [1244,559 120x43]
+                  AXStaticText value="Is Super.com legit?" [1244,572 121x17]
+              AXLink title="Open on Super.com to check the room →" [1244,601 326x45]
+                AXStaticText value="Open on Super.com to check the room →" [1269,615 276x17]
+    AXButton desc="Underbook: ~$73 USD/night lower on Super.com, room not confirmed. Click to see the card." help="Underbook: ~$73 USD/night lower on Super.com, room not confirmed. Click to see the card." id="WebExtension-co.underbook.safari.Extensio
+    AXRadioButton/AXTabButton title="Underbook is installed" value="0" id="TabBarTab?isActive=false&isNarrow=false&isPinned=false" [959,77 664x28]
+    AXRadioButton/AXTabButton title="Hotel Marigold Quay, Port Ellery" value="1" id="TabBarTab?isActive=true&isNarrow=false&isPinned=false" [297,77 663x28]
+{"t":"04:01:05.102","method":"POST","path":"/event","query":{},"body":{"ev":"ping","dsi":0,"dc":0}}
+{"t":"04:01:05.106","method":"GET","path":"/compare","query":{"hotel":"Hotel Marigold Quay","checkIn":"2027-01-29","checkOut":"2027-01-31","adults":"2","gl":"us","currency":"USD","xv":"135","rm":"2","nr":"1","rs":"1","lb":"1","sn":"1","pp":"1","loc":"Port Ellery"}}
+{"t":"04:01:05.125","answered":"lower for version 135"}
+{"t":"04:01:05.128","method":"POST","path":"/event","query":{},"body":{"ev":"onb_shown","dsi":0}}
+{"t":"04:01:06.083","method":"POST","path":"/event","query":{},"body":{"ev":"banner_shown","dsi":0,"verdict":"UNVERIFIED_LOWER"}}
+{"t":"04:01:06.211","method":"POST","path":"/event","query":{},"body":{"ev":"card_shown:unconf","dsi":0}}
+{"t":"04:01:06.228","method":"POST","path":"/event","query":{},"body":{"ev":"card_site:other","dsi":0}}
+{"t":"04:01:06.230","method":"POST","path":"/event","query":{},"body":{"ev":"cmp_day","dsi":0}}
+{"t":"04:01:06.232","method":"POST","path":"/event","query":{},"body":{"ev":"cmp_wk","dsi":0}}

@@ -1,0 +1,19 @@
+1-before: tabs named 'Underbook is installed': 2
+     co.underbook.safari.Extension(0.5.85)	A4B14F0A-CB5E-49F0-BE0B-98836A4CBC06	2026-12-24 04:03:27 +0000	/Applications/Underbook.app/Contents/PlugIns/Underbook Extension.appex
+ (1 plug-in)
+menu ok AXMenuItem title="Settings…" id="Preferences" [0,1080 0x0]
+press ok AXButton title="Extensions" [1274,358 69x52]
+                AXCheckBox value="1" id="co.underbook.safari.Extension (UNSIGNED)-checkbox" [691,523 16x16]
+3-after-opening-the-app: tabs named 'Underbook is installed': 2
+4-after-quitting-the-app: tabs named 'Underbook is installed': 2
+6
+{"t":"04:01:05.102","method":"POST","path":"/event","query":{},"body":{"ev":"ping","dsi":0,"dc":0}}
+{"t":"04:01:05.128","method":"POST","path":"/event","query":{},"body":{"ev":"onb_shown","dsi":0}}
+{"t":"04:03:32.383","method":"POST","path":"/event","query":{},"body":{"ev":"ping","dsi":0,"dc":0}}
+{"t":"04:03:32.385","method":"POST","path":"/event","query":{},"body":{"ev":"ping","dsi":0,"dc":0}}
+{"t":"04:03:32.389","method":"POST","path":"/event","query":{},"body":{"ev":"ping","dsi":0,"dc":0}}
+{"t":"04:03:32.393","method":"POST","path":"/event","query":{},"body":{"ev":"ping","dsi":0,"dc":0}}
+{"t":"04:03:32.395","method":"POST","path":"/event","query":{},"body":{"ev":"ping","dsi":0,"dc":0}}
+{"t":"04:03:32.397","method":"POST","path":"/event","query":{},"body":{"ev":"onb_shown","dsi":0}}
+{"t":"04:03:32.407","method":"POST","path":"/event","query":{},"body":{"ev":"onb_shown","dsi":0}}
+{"t":"04:03:32.414","method":"POST","path":"/event","query":{},"body":{"ev":"onb_shown","dsi":0}}

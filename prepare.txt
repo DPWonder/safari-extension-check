@@ -1,0 +1,35 @@
+ProductName:		macOS
+ProductVersion:		15.8.3
+BuildVersion:		24H241
+Safari 27.2
+Xcode 16.4
+Build version 16F6
+x86_64
+4
+15032385536
+underbook-backend.underbook.workers.dev ['127.0.0.1', '::1']
+firestore.googleapis.com ['127.0.0.1', '::1']
+{"ok":true}
+https://underbook.co/welcome?src=dev&utm_source=fleet-check
+app is built with Xcode 26.3
+*** Terminating app due to uncaught exception 'NSFileHandleOperationException', reason: '*** -[_NSStdIOFileHandle writeData:]: Broken pipe'
+*** First throw call stack:
+(
+	0   CoreFoundation                      0x00007ff80795d90a __exceptionPreprocess + 242
+	1   libobjc.A.dylib                     0x00007ff80742724b objc_exception_throw + 62
+	2   Foundation                          0x00007ff80928f8da -[NSConcreteFileHandle readDataUpToLength:error:] + 0
+	3   Foundation                          0x00007ff808a2548a -[NSConcreteFileHandle writeData:] + 265
+	4   xcodebuild                          0x000000010c0a4d3b -[XcodebuildPreIDEHandler handleVersionWithArguments:] + 800
+	5   xcodebuild                          0x000000010c0a46c7 -[XcodebuildPreIDEHandler runWithArguments:] + 450
+	6   xcodebuild                          0x000000010c0a4113 main + 627
+	7   dyld                                0x00007ff80745f530 start + 3056
+)
+libc++abi: terminating due to uncaught exception of type NSException
+run/prepare.sh: line 34:  1294 Abort trap: 6           xcodebuild -version
+      1295 Done                    | head -1
+      1296 Done                    | sed 's/^/app is built with /'
+      1297 Done                    | tee -a "$OUT/machine.txt"
+-rwxr-xr-x  1 runner  staff  127288 Dec 24 03:55 /Users/runner/work/_temp/tools/ax
+03:55:57  helper may press buttons: true
+now 1920x1080 pixels 1920x1080
+1920x1080@1
