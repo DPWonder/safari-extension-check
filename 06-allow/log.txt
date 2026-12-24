@@ -1,0 +1,7 @@
+menu ok  [0,0 0x0]
+ax: no running app Safari
+ax: no running app Safari
+ax: no running app Safari
+ax: no running app Safari
+allowed at 04:30:16
+ax: no running app Safari

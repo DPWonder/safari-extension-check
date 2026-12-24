@@ -1,0 +1,7 @@
+2026-12-24 04:28:38.736 defaults[14100:43034] 
+The domain/default pair of (/Users/runner/work/_temp/tools/dd/Build/Products/Release/Underbook.app/Contents/Info, CFBundleShortVersionString) does not exist
+2026-12-24 04:28:38.750 defaults[14102:43038] 
+The domain/default pair of (/Users/runner/work/_temp/tools/dd/Build/Products/Release/Underbook.app/Contents/Info, CFBundleVersion) does not exist
+version  (), 26.7.3
+remove: no plugin at /Users/runner/work/_temp/tools/dd/Build/Products/Release/Underbook.app/Contents/PlugIns/Underbook Extension.appex
+/Applications/Underbook.app

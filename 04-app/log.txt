@@ -1,0 +1,4 @@
+04:29:04  no window of Underbook 
+ax: nothing in Underbook with role AXButton and text Quit and Open Safari
+app still open
+AXWindow/AXStandardWindow title="Hotel Marigold Quay, Port Ellery" id="SafariWindow?IsSecure=false&UUID=8EC437CB-CE4D-44E9-B308-AA42E2361666" [298,41 1324x940]

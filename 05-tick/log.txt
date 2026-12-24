@@ -1,0 +1,8 @@
+ax: nothing in Safari with role AXCheckBox and text co.underbook.safari.Extension
+AXWindow/AXStandardWindow title="Hotel Marigold Quay, Port Ellery" id="SafariWindow?IsSecure=false&UUID=8EC437CB-CE4D-44E9-B308-AA42E2361666" [298,41 1324x940]
+front: Safari
+front window before closing: "Hotel Marigold Quay, Port Ellery"
+after closing the settings window:
+83	Safari	"Hotel Marigold Quay, Port Ellery"	layer 0	298,41 1324x940
+                AXHeading title="Hotel Marigold Quay" value="1" [445,251 1013x34]
+                AXHeading title="Rooms for your dates" value="2" [445,678 1013x33]

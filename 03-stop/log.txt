@@ -1,0 +1,13 @@
+83	Safari	"Hotel Marigold Quay, Port Ellery"	layer 0	298,41 1324x940
+1 windows
+AXWindow/AXStandardWindow title="Hotel Marigold Quay, Port Ellery" id="SafariWindow?IsSecure=false&UUID=8EC437CB-CE4D-44E9-B308-AA42E2361666" [298,41 1324x940]
+  AXSplitGroup [298,41 1324x940]
+    AXTabGroup [298,41 1324x940]
+      AXGroup id="BrowserView?IsPageLoaded=true&WebViewProcessID=14134" [298,93 1324x888]
+  AXImage id="WindowControlShadowView._shadowImageView" [296,39 102x56]
+  AXToolbar [298,41 1324x52]
+    AXGroup [390,41 75x52]
+      AXButton desc="show sidebar" help="Show sidebar" id="SidebarButton" [393,48 42x38]
+      AXMenuButton desc="Tab Group picker" help="Tab Group picker" id="TabGroupPickerButton?TabGroup=" [433,48 20x38]
+    AXGroup [465,41 81x52]
+      AXGroup id="BackForwardSegmentedControl" [468,48 75x38]
