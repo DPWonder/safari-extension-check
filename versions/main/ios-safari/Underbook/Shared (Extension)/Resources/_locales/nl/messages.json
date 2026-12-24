@@ -1,0 +1,974 @@
+{
+"termsFree": {
+"message": "Gratis annuleren"
+},
+"termsNoFree": {
+"message": "Gratis annuleren niet vermeld"
+},
+"termsCancelUnknown": {
+"message": "Annuleringsvoorwaarden niet vermeld"
+},
+"termsRoom": {
+"message": "Kamer: \ue0001\ue001"
+},
+"termsNoRoom": {
+"message": "Kamertype niet vermeld"
+},
+"termsAdults": {
+"message": "\ue0001\ue001 volwassenen"
+},
+"termsAdult": {
+"message": "1 volwassene"
+},
+"cardLocale": {
+"message": "nl"
+},
+"perNight": {
+"message": "\ue0001\ue001/nacht"
+},
+"approx": {
+"message": "~\ue0001\ue001"
+},
+"basisAllIn": {
+"message": "incl. belastingen en toeslagen"
+},
+"listAllIn": {
+"message": "incl. belastingen en toeslagen"
+},
+"basisListed": {
+"message": "zoals vermeld"
+},
+"basisEst": {
+"message": "met geschatte belastingen"
+},
+"basisPre": {
+"message": "excl. belastingen"
+},
+"rowPrice": {
+"message": "\ue0001\ue001 \ue0002\ue001"
+},
+"na": {
+"message": "n.v.t."
+},
+"quoteRoom": {
+"message": "\u2018\ue0001\ue001\u2019"
+},
+"dateRange": {
+"message": "\ue0001\ue001 tot \ue0002\ue001"
+},
+"sentence": {
+"message": "\ue0001\ue001."
+},
+"nNights_one": {
+"message": "\ue0001\ue001 nacht"
+},
+"nNights_other": {
+"message": "\ue0001\ue001 nachten"
+},
+"nAdults_one": {
+"message": "\ue0001\ue001 volwassene"
+},
+"nAdults_other": {
+"message": "\ue0001\ue001 volwassenen"
+},
+"receipt_one": {
+"message": "\ue0001\ue001 boekingssite gecontroleerd."
+},
+"receipt_other": {
+"message": "\ue0001\ue001 boekingssites gecontroleerd."
+},
+"shareChecked_one": {
+"message": "Underbook heeft \ue0001\ue001 boekingssite gecontroleerd."
+},
+"shareChecked_other": {
+"message": "Underbook heeft \ue0001\ue001 boekingssites gecontroleerd."
+},
+"introFirstRun": {
+"message": "Underbook staat aan. Open je een hotelpagina met je datums, dan controleert het vanzelf de andere boekingssites."
+},
+"btnSmall": {
+"message": "Kaart verkleinen"
+},
+"btnWhole": {
+"message": "Hele kaart tonen"
+},
+"btnClose": {
+"message": "Sluiten"
+},
+"checking": {
+"message": "Andere sites worden gecontroleerd\u2026"
+},
+"stillChecking": {
+"message": "Andere sites worden nog gecontroleerd\u2026"
+},
+"stillCheckingNote": {
+"message": "Bij sommige verblijven duurt de controle langer. Deze kaart wordt bijgewerkt zodra het antwoord binnen is."
+},
+"noAnswer": {
+"message": "We konden nu geen prijzen ophalen."
+},
+"tryAgain": {
+"message": "Opnieuw proberen"
+},
+"emptyNotFound": {
+"message": "We konden deze accommodatie niet vinden op Google Hotels, waar onze prijzen vandaan komen."
+},
+"emptyParty": {
+"message": "Geen enkele boekingssite die we vergelijken vermeldt een prijs voor deze datums, voor \ue0001\ue001 of per kamer voor 2."
+},
+"emptyZero": {
+"message": "Google Hotels, waar onze prijzen vandaan komen, toont op dit moment geen prijzen voor dit hotel op deze datums."
+},
+"emptyFar": {
+"message": "Google Hotels, waar onze prijzen vandaan komen, toont prijzen tot ongeveer 330 dagen vooruit. Voor dit verblijf verschijnen ze naar verwachting rond \ue0001\ue001."
+},
+"emptyGeneric": {
+"message": "We hebben de boekingssites die we vergelijken gecontroleerd, maar konden nu geen prijzen voor dit hotel bevestigen."
+},
+"npWatchLead": {
+"message": "We controleren de boekingssites die we vergelijken \u00e9\u00e9n keer per dag en mailen je zodra een ervan een prijs voor dit verblijf toont."
+},
+"streakNotFound": {
+"message": "We konden deze accommodatie niet vinden op Google Hotels, waar onze prijzen vandaan komen."
+},
+"streakParty": {
+"message": "Hier nog steeds geen vermelde prijs voor \ue0001\ue001 of per kamer voor 2."
+},
+"streakGeneric": {
+"message": "Hier nog steeds geen vermelde prijs. We blijven elke hotelpagina controleren."
+},
+"watchRateAppears": {
+"message": "Mail me zodra een site een prijs toont"
+},
+"npSearchLead": {
+"message": "Zoek het op een andere site (\ue0001\ue001, \ue0002\ue001):"
+},
+"noneLinkLabel": {
+"message": "Zoek op \ue0001\ue001 naar \ue0002\ue001 (opent in een nieuw tabblad)"
+},
+"noneStay": {
+"message": "\ue0001\ue001, \ue0002\ue001, \ue0003\ue001"
+},
+"npSearchNote": {
+"message": "We hebben geen prijs van deze sites en verdienen niets aan deze links."
+},
+"stayLine": {
+"message": "\ue0001\ue001 \u00b7 \ue0002\ue001 (\ue0003\ue001) \u00b7 \ue0004\ue001"
+},
+"stayLineNoNights": {
+"message": "\ue0001\ue001 \u00b7 \ue0002\ue001 \u00b7 \ue0003\ue001"
+},
+"stayLineNoAdults": {
+"message": "\ue0001\ue001 \u00b7 \ue0002\ue001 (\ue0003\ue001)"
+},
+"watchIfPriceDrops": {
+"message": "Mail me als de prijs daalt"
+},
+"watchIfDrops": {
+"message": "Mail me als de prijs daalt"
+},
+"watchSet": {
+"message": "Alert bij prijsdaling instellen"
+},
+"emailLabel": {
+"message": "Je e-mailadres voor de alert bij prijsdaling"
+},
+"watchPrivacy": {
+"message": "Alleen e-mails over dit verblijf, en hooguit \u00e9\u00e9n alert bij prijsdaling. Geen account. Afmelden met \u00e9\u00e9n klik."
+},
+"npWatchPrivacy": {
+"message": "Alleen e-mails over dit verblijf. Geen account. Afmelden met \u00e9\u00e9n klik."
+},
+"emailsEnglish": {
+"message": "De e-mails zijn in het Engels."
+},
+"watchAlready": {
+"message": "We houden dit verblijf al in de gaten. Je eerdere bevestiging blijft geldig."
+},
+"watchSpamNew": {
+"message": "Er is een bevestiging (in het Engels) van alerts@underbook.co onderweg. Staat die over een paar minuten niet in je inbox? Kijk dan in je map met spam of ongewenste e-mail en markeer de mail als geen spam, zodat ook de prijsalert bij je aankomt."
+},
+"watchSpamAlready": {
+"message": "Je eerdere bevestiging kwam van alerts@underbook.co. Kun je die niet vinden? Kijk dan in je map met spam of ongewenste e-mail en markeer de mail als geen spam, zodat ook de prijsalert bij je aankomt."
+},
+"settingUp": {
+"message": "Je prijsbewaking wordt ingesteld\u2026"
+},
+"watchFailed": {
+"message": "De prijsbewaking kon niet worden ingesteld. Probeer het opnieuw."
+},
+"errEmail": {
+"message": "Vul een geldig e-mailadres in."
+},
+"priceWatchOn": {
+"message": "Prijsbewaking aan"
+},
+"watchOn": {
+"message": "Bewaking aan"
+},
+"onetapWatching": {
+"message": "Prijsbewaking aan. We mailen je als de gangbare prijs bij twee dagelijkse controles 5% of meer lager is."
+},
+"onetapPending": {
+"message": "Bewaking aan. We mailen je zodra er een prijs verschijnt, en daarna als die bij twee dagelijkse controles 5% of meer lager is."
+},
+"changeEmail": {
+"message": "niet jij? e-mail wijzigen"
+},
+"watchingAt": {
+"message": "Bewaking gestart bij \ue0001\ue001 (de gangbare prijs voor deze datums, \ue0002\ue001). We mailen \ue0003\ue001 als die bij twee dagelijkse controles op rij minstens 5% lager is."
+},
+"watchingPending": {
+"message": "We houden dit verblijf in de gaten. We controleren \u00e9\u00e9n keer per dag en mailen \ue0001\ue001 zodra er een prijs voor deze datums verschijnt, en daarna als de gangbare prijs bij twee dagelijkse controles op rij minstens 5% lager is."
+},
+"bookedCheck": {
+"message": "Ik heb dit verblijf al geboekt"
+},
+"bookedHelp": {
+"message": "We controleren \u00e9\u00e9n keer per dag tot de termijn voor gratis annuleren afloopt. Als een vermelde prijs bij twee dagelijkse controles op rij minstens 5% lager is, mailen we je zodat je opnieuw kunt boeken. Controleer de kamer voordat je opnieuw boekt."
+},
+"bookedPaidLabel": {
+"message": "Betaalde prijs per nacht, incl. belastingen en toeslagen (\ue0001\ue001)"
+},
+"bookedCancelLabel": {
+"message": "Gratis annuleren tot"
+},
+"optional": {
+"message": "(optioneel)"
+},
+"watchMyBooking": {
+"message": "Bewaak mijn boeking"
+},
+"bookingWatchOn": {
+"message": "Boekingsbewaking aan"
+},
+"errPaid": {
+"message": "Vul de prijs in die je per nacht betaalde."
+},
+"errDate": {
+"message": "Vul een volledige datum in, of laat het veld leeg."
+},
+"bookedEnded": {
+"message": "De termijn voor gratis annuleren is al verlopen, dus er valt niets opnieuw te boeken."
+},
+"bookedAfterCi": {
+"message": "De datum voor gratis annuleren moet op of v\u00f3\u00f3r de incheckdatum liggen."
+},
+"bookedDone": {
+"message": "We houden je boeking in de gaten. We mailen je als er v\u00f3\u00f3r \ue0001\ue001 een lagere prijs verschijnt."
+},
+"bookedDoneCheckin": {
+"message": "We houden je boeking in de gaten. We mailen je als er v\u00f3\u00f3r het inchecken een lagere prijs verschijnt."
+},
+"werrDates": {
+"message": "Vul de datums van je verblijf in."
+},
+"werrPaid": {
+"message": "Vul de prijs in die je per nacht betaalde, inclusief belastingen en toeslagen."
+},
+"werrCurrency": {
+"message": "We kunnen nog geen prijzen in die valuta controleren."
+},
+"werrCancelDate": {
+"message": "Vul de datum voor gratis annuleren in als datum."
+},
+"werrStarted": {
+"message": "Je verblijf is al begonnen, dus er valt niets opnieuw te boeken."
+},
+"werrPast": {
+"message": "De incheckdatum is voorbij. Kies een verblijf vanaf vandaag."
+},
+"headLower": {
+"message": "\ue0001\ue001 lager op \ue0002\ue001, \ue0003\ue001"
+},
+"headLowerStay": {
+"message": "\ue0001\ue001 lager op \ue0002\ue001"
+},
+"headLowerNoAmt": {
+"message": "Lagere prijs vermeld op \ue0001\ue001, \ue0002\ue001"
+},
+"headLowerStayNoAmt": {
+"message": "Lagere prijs vermeld op \ue0001\ue001"
+},
+"stRoomNotConfirmed": {
+"message": "kamer niet bevestigd"
+},
+"listStateMay": {
+"message": "mogelijk voor een andere kamer"
+},
+"stDifferentRoom": {
+"message": "andere kamer"
+},
+"stSameRoomName": {
+"message": "dezelfde kamernaam"
+},
+"stSameRoomNameAs": {
+"message": "dezelfde kamernaam als op \ue0001\ue001"
+},
+"goingRate": {
+"message": "Gangbare prijs"
+},
+"openGrab": {
+"message": "Open op \ue0001\ue001 voor deze prijs"
+},
+"openCheckRoom": {
+"message": "Controleer de kamer op \ue0001\ue001"
+},
+"openOn": {
+"message": "Open op \ue0001\ue001"
+},
+"preEst": {
+"message": "\ue0001\ue001 vermeldt \ue0002\ue001 en geeft geen belastingen op; met de belastingen die de andere sites opgeven, komt het op \ue0003\ue001. Vergelijk het totaal bij het afrekenen."
+},
+"prePos": {
+"message": "\ue0001\ue001 vermeldt \ue0002\ue001 exclusief belastingen."
+},
+"preStay": {
+"message": "\ue0001\ue001 excl. belastingen: ongeveer \ue0002\ue001, \ue0003\ue001 voor \ue0004\ue001. Sites splitsen belastingen en toeslagen verschillend uit, dus vergelijk het totaal bij het afrekenen."
+},
+"preNight": {
+"message": "\ue0001\ue001 excl. belastingen: ongeveer \ue0002\ue001. Sites splitsen belastingen en toeslagen verschillend uit, dus vergelijk het totaal bij het afrekenen."
+},
+"preOwn": {
+"message": "Het bedrag bij \ue0001\ue001 is de laagste prijs die de site voor deze datums vermeldt, ongeveer \ue0002\ue001 voor \ue0003\ue001 excl. belastingen. Deze pagina toont mogelijk eerst een hogere prijs (bijvoorbeeld met ontbijt)."
+},
+"allInUnavailable": {
+"message": "Totaalprijzen incl. belastingen en toeslagen zijn voor dit verblijf niet beschikbaar."
+},
+"allInUnavailableLine": {
+"message": "Totaalprijzen incl. belastingen en toeslagen zijn voor dit verblijf niet beschikbaar. Vergelijk de totalen bij het afrekenen voordat je boekt."
+},
+"roomNameMatches": {
+"message": "Kamernaam komt overeen: \ue0001\ue001"
+},
+"namedRoomMatched": {
+"message": "Genoemde kamer komt overeen"
+},
+"roomLinePrice": {
+"message": "De prijs van \ue0001\ue001 geldt voor: \ue0002\ue001."
+},
+"roomLineGoing": {
+"message": "De gangbare prijs geldt voor: \ue0001\ue001."
+},
+"diffRoomPossible": {
+"message": "Mogelijk ander kamertype, controleer dit voor het boeken"
+},
+"listAnyRoom": {
+"message": "Mogelijk voor een andere kamer"
+},
+"listAnyRoomNonref": {
+"message": "Mogelijk voor een andere kamer of niet-restitueerbaar"
+},
+"listRoomOther": {
+"message": "kan afwijken van de kamer op deze pagina"
+},
+"listNonref": {
+"message": "Mogelijk niet-restitueerbaar"
+},
+"listLowest": {
+"message": "Laagste prijs"
+},
+"listBaseLow": {
+"message": "De laagste prijs van deze site voor deze datums"
+},
+"evSame": {
+"message": "Dezelfde kamernaam: \ue0001\ue001 \ue0002\ue001 en \ue0003\ue001 \ue0004\ue001."
+},
+"onSite": {
+"message": "op \ue0001\ue001"
+},
+"here": {
+"message": "hier"
+},
+"evNotMatchedPage": {
+"message": "Niet gekoppeld aan een kamer op \ue0001\ue001, dus controleer de kamer voordat je boekt."
+},
+"evNotCompared": {
+"message": "Niet vergeleken met de kamer op \ue0001\ue001."
+},
+"evSiteRoomNotCompared": {
+"message": "De kamer van \ue0001\ue001 is niet vergeleken, dus controleer die voordat je boekt."
+},
+"evPageRoomNotCompared": {
+"message": "De kamer op deze pagina is niet vergeleken, dus controleer die voordat je boekt."
+},
+"evNoRoom": {
+"message": "\ue0001\ue001 noemt de kamer niet. Controleer die voordat je boekt."
+},
+"evNoGoing": {
+"message": "\ue0001\ue001 vermeldt \ue0002\ue001; geen enkele site met de gangbare prijs noemt de kamer."
+},
+"evGoing": {
+"message": "\ue0001\ue001 vermeldt \ue0002\ue001; de gangbare prijs geldt voor \ue0003\ue001."
+},
+"relDifferent": {
+"message": "Andere kamer."
+},
+"relSimilar": {
+"message": "Vergelijkbaar, maar geen bewijs."
+},
+"relUnclear": {
+"message": "Niet duidelijk of het dezelfde kamer is."
+},
+"lowestLine": {
+"message": "Laagste: \ue0001\ue001 \ue0002\ue001 op \ue0003\ue001 (\ue0004\ue001)."
+},
+"roomNotConfirmedQ": {
+"message": "kamer niet bevestigd: \ue0001\ue001"
+},
+"noRoomNamed": {
+"message": "geen kamer genoemd"
+},
+"flexNote": {
+"message": "Gratis annuleren vermeld op \ue0001\ue001: je kunt boeken, de kamer op je bevestiging controleren en v\u00f3\u00f3r de deadline annuleren als het niet de kamer is die je wilt."
+},
+"flexSay": {
+"message": "Gratis annuleren vermeld op \ue0001\ue001."
+},
+"memberOwn": {
+"message": "\ue0001\ue001 toont \ue0002\ue001 \ue0003\ue001 voor leden die inloggen. De \ue0004\ue001 hierboven is de prijs zonder in te loggen."
+},
+"memberOther": {
+"message": "Ledenprijzen tellen niet mee: \ue0001\ue001 toont \ue0002\ue001 \ue0003\ue001 voor leden die inloggen, \ue0004\ue001 zonder in te loggen."
+},
+"ownRow": {
+"message": "Eigen site van het hotel"
+},
+"ownIs": {
+"message": "\ue0001\ue001 is de eigen website van het hotel."
+},
+"ownNone": {
+"message": "Google toont voor deze datums geen prijs van de eigen website van het hotel. Het hotel kan er toch een hebben."
+},
+"trustSignIn": {
+"message": "Deze site vraagt je mogelijk in te loggen om deze prijs te zien."
+},
+"trustLegit": {
+"message": "Is \ue0001\ue001 betrouwbaar? (in het Engels)"
+},
+"notePricedFor": {
+"message": "Prijzen zijn per kamer voor \ue0001\ue001. Geen enkele site vermeldde een prijs voor \ue0002\ue001 in \u00e9\u00e9n kamer, dus boek per kamer."
+},
+"noteClamped": {
+"message": "Prijzen zijn voor 6 volwassenen per kamer, het maximum waarvoor een zoekopdracht prijzen kan ophalen. Je gezelschap bestaat uit \ue0001\ue001 personen, dus boek per kamer."
+},
+"notePos": {
+"message": "Dit zijn de prijzen die de sites vermelden voor een bezoeker in een ander land (\ue0001\ue001), weergegeven in \ue0002\ue001. Een site kan jou een andere prijs tonen."
+},
+"noteCur": {
+"message": "Deze pagina rekent in \ue0001\ue001, een valuta die Underbook nog niet kan controleren, dus deze prijzen staan in \ue0002\ue001."
+},
+"feesListed": {
+"message": "Vermelde prijs. Resort- of accommodatietoeslagen zijn mogelijk niet inbegrepen; controleer dit bij het afrekenen."
+},
+"allInDef": {
+"message": "\u2018Incl. belastingen en toeslagen\u2019 = belastingen en toeslagen zoals elke site ze opgeeft; een resort- of bestemmingstoeslag kan er nog bij komen."
+},
+"listAllInDef": {
+"message": "\u2018Incl. belastingen en toeslagen\u2019 = belastingen en toeslagen zoals elke site ze opgeeft; een resort- of bestemmingstoeslag kan er nog bij komen."
+},
+"feeResort": {
+"message": "resorttoeslag"
+},
+"feeDestination": {
+"message": "bestemmingstoeslag"
+},
+"feeProperty": {
+"message": "accommodatietoeslag"
+},
+"feeIn": {
+"message": "De prijs van \ue0001\ue001 is inclusief de \ue0003\ue001 van \ue0002\ue001 die deze pagina vermeldt."
+},
+"feeInStay": {
+"message": "De prijs van \ue0001\ue001 is inclusief de \ue0003\ue001 van \ue0002\ue001 voor het verblijf, zoals deze pagina vermeldt."
+},
+"feeOther": {
+"message": "De prijs van \ue0001\ue001 is mogelijk exclusief deze toeslag; in dat geval brengt het hotel die ter plaatse in rekening."
+},
+"feeOtherFlip": {
+"message": "De prijs van \ue0001\ue001 is mogelijk exclusief deze toeslag; in dat geval brengt het hotel die ter plaatse in rekening en is de prijs van \ue0001\ue001 misschien niet lager."
+},
+"feeFine": {
+"message": "De kleine lettertjes op deze pagina noemen een toeslag die de kamerprijzen niet tonen: \ue0001\ue001. De prijzen hierboven zijn mogelijk exclusief deze toeslag."
+},
+"allFiguresIn": {
+"message": "Alle bedragen in \ue0001\ue001."
+},
+"affil": {
+"message": "Dit zijn de eigen links van elke site; Underbook verdient er niets aan en verandert nooit welke prijzen Underbook toont."
+},
+"youBook": {
+"message": "Je boekt op de site die je kiest."
+},
+"checkRoomCancel": {
+"message": "Controleer de kamer en de annuleringsvoorwaarden voordat je boekt."
+},
+"shareRow": {
+"message": "\ue0001\ue001: \ue0002\ue001."
+},
+"hostLowest": {
+"message": "\ue0001\ue001 vermeldt al de laagste prijs die we vonden: \ue0002\ue001 \ue0003\ue001."
+},
+"hostLowestSay": {
+"message": "\ue0001\ue001 vermeldt de laagste prijs die Underbook vond: \ue0002\ue001 \ue0003\ue001."
+},
+"parityRoomed": {
+"message": "Geen site die een kamer noemt, vermeldt een prijs onder \ue0001\ue001."
+},
+"parityNoRooms": {
+"message": "Geen site vermeldt een prijs onder \ue0001\ue001, al toonde geen enkele site kamerdetails."
+},
+"parityCheckedSite": {
+"message": "Geen site die we controleerden, vermeldt nu een prijs die 5% of meer lager is dan die van \ue0001\ue001."
+},
+"parityForYouSite": {
+"message": "Geen site met prijzen voor jou vermeldt nu een prijs die 5% of meer lager is dan die van \ue0001\ue001."
+},
+"parityCheckedGoing": {
+"message": "Geen site die we controleerden, vermeldt nu een prijs die 5% of meer lager is dan de gangbare prijs."
+},
+"parityForYouGoing": {
+"message": "Geen site met prijzen voor jou vermeldt nu een prijs die 5% of meer lager is dan de gangbare prijs."
+},
+"openAt": {
+"message": "\ue0001\ue001 openen: \ue0002\ue001 \ue0003\ue001"
+},
+"parityLow": {
+"message": "Laagste prijs die we vonden: \ue0001\ue001, \ue0002\ue001, tegenover \ue0004\ue001 op \ue0003\ue001."
+},
+"floorEst": {
+"message": "\ue0001\ue001 is de vermelde prijs, zonder opgegeven belastingen. Ongeveer \ue0002\ue001 met geschatte belastingen."
+},
+"floorPre": {
+"message": "\ue0001\ue001 is exclusief belastingen."
+},
+"floorListed": {
+"message": "Vermeld met belastingen: ongeveer \ue0001\ue001."
+},
+"floorAllIn": {
+"message": "Ongeveer \ue0001\ue001, incl. belastingen en toeslagen."
+},
+"aboutPrice": {
+"message": "Ongeveer \ue0001\ue001 \ue0002\ue001."
+},
+"hostAboveNote": {
+"message": "\ue0001\ue001 vermeldt voor je datums een prijs die \ue0002\ue001% lager is dan de laagste vermelde prijs van \ue0003\ue001."
+},
+"hostAboveSay": {
+"message": "\ue0001\ue001 vermeldt voor deze datums een prijs die \ue0002\ue001% lager is dan de laagste vermelde prijs van \ue0003\ue001."
+},
+"theirRoom": {
+"message": "Hun prijs geldt voor: \ue0001\ue001."
+},
+"theirNoRoom": {
+"message": "Ze vermelden niet voor welke kamer deze prijs geldt, dus controleer de kamer voordat je boekt."
+},
+"fcListed": {
+"message": "Gratis annuleren is vermeld."
+},
+"watchLead": {
+"message": "Ontvang een e-mail als de prijs van dit verblijf daalt"
+},
+"watchBack": {
+"message": "Terug voor dit verblijf? We kunnen het elke dag voor je controleren."
+},
+"watchRule": {
+"message": "We controleren de gangbare prijs \u00e9\u00e9n keer per dag en mailen je als die bij twee dagelijkse controles op rij minstens 5% lager is."
+},
+"bookingTip": {
+"message": "Boek je nu? Kies een prijs met gratis annuleren, zodat je opnieuw kunt boeken als de prijs daalt."
+},
+"notReady": {
+"message": "Nog niet klaar om te boeken?"
+},
+"seenNote": {
+"message": "Laatst gecontroleerd op \ue0001\ue001: gangbare prijs \ue0002\ue001 \ue0003\ue001. Nu \ue0004\ue001, \ue0005\ue001."
+},
+"moveSame": {
+"message": "ongeveer gelijk"
+},
+"moveDown": {
+"message": "\ue0001\ue001 lager"
+},
+"moveUp": {
+"message": "\ue0001\ue001 hoger"
+},
+"shareBtn": {
+"message": "Deze controle delen"
+},
+"shareLinkLabel": {
+"message": "Link naar deze controle"
+},
+"shareCopied": {
+"message": "Link naar deze controle gekopieerd, met wat er is gevonden."
+},
+"shareCopyHand": {
+"message": "Kopieer deze link om de controle te delen."
+},
+"shareIntro": {
+"message": "Hotelprijscontrole op \ue0001\ue001: \ue0002\ue001, \ue0003\ue001 (\ue0004\ue001)."
+},
+"sharePerRoom": {
+"message": "Prijzen zijn per kamer voor \ue0001\ue001."
+},
+"shareClamped": {
+"message": "Prijzen zijn voor 6 volwassenen per kamer."
+},
+"shareFees": {
+"message": "Resort- of accommodatietoeslagen zijn mogelijk niet inbegrepen."
+},
+"shareAgain": {
+"message": "De link voert de controle opnieuw uit met de prijzen van vandaag."
+},
+"tbResult": {
+"message": "Underbook: \ue0001\ue001 Klik om de kaart te zien."
+},
+"tbSite": {
+"message": "Underbook werkt op \ue0001\ue001. Open een hotel met je datums en het controleert vanzelf de andere boekingssites. Klik om deze pagina te controleren."
+},
+"tbChecking": {
+"message": "Underbook controleert de andere boekingssites voor dit verblijf."
+},
+"dropLabel": {
+"message": "Markeer de werkbalk als de prijs van dit verblijf daalt"
+},
+"dropOn": {
+"message": "Aan. Underbook controleert dit verblijf maximaal 14 dagen lang \u00e9\u00e9n keer per dag, verstuurt daarbij dezelfde gegevens als deze controle, en markeert zijn pictogram als de gangbare prijs 5% of meer daalt."
+},
+"dropOff": {
+"message": "Uit. Underbook controleert je verblijven niet meer vanzelf opnieuw."
+},
+"dropPin": {
+"message": "Zet Underbook vast via het puzzelstukmenu (Extensies) om de markering te zien."
+},
+"dropOpened": {
+"message": "Underbook heeft zijn pictogram voor dit verblijf gemarkeerd, omdat de gangbare prijs 5% of meer is gedaald sinds je het controleerde."
+},
+"dropStop": {
+"message": "Markeringen stoppen"
+},
+"dropDone": {
+"message": "Klaar. Underbook bekijkt de verblijven die je controleerde niet meer vanzelf en markeert zijn pictogram niet meer."
+},
+"reviewAskText": {
+"message": "Een beoordeling in \ue0001\ue001, goed of slecht, helpt andere reizigers Underbook te vinden."
+},
+"rateAskWin": {
+"message": "Je hebt een lagere prijs geopend die Underbook heeft gevonden. Een beoordeling in \ue0001\ue001, goed of slecht, helpt andere reizigers Underbook te vinden."
+},
+"reviewAskLink": {
+"message": "Underbook beoordelen"
+},
+"storeCws": {
+"message": "de Chrome Web Store"
+},
+"storeEdge": {
+"message": "Edge Add-ons"
+},
+"storeAmo": {
+"message": "Firefox Add-ons"
+},
+"storeOpera": {
+"message": "Opera add-ons"
+},
+"notNow": {
+"message": "Niet nu"
+},
+"tipList": {
+"message": "Underbook staat aan. Het controleert \u00e9\u00e9n hotel tegelijk, op de eigen pagina van het hotel. Open een hotel uit deze lijst en je ziet of een andere boekingssite een lagere prijs heeft voor je datums."
+},
+"tipSite": {
+"message": "Underbook werkt op \ue0001\ue001. Open een hotel met je datums en je ziet of een andere boekingssite een lagere prijs heeft voor dat verblijf."
+},
+"tipCap": {
+"message": "Underbook toont zo'n tip hooguit \u00e9\u00e9n keer per \ue0001\ue001 dagen op \ue0002\ue001."
+},
+"tipPin": {
+"message": "Zet Underbook vast via het puzzelstukmenu (Extensies), dan toont het pictogram ON op sites waar het werkt."
+},
+"tipOk": {
+"message": "Begrepen"
+},
+"tipOff": {
+"message": "Geen tips meer tonen"
+},
+"cfRegion": {
+"message": "Underbook: deze boeking bewaken"
+},
+"cfHead": {
+"message": "Deze boeking in de gaten houden voor een lagere prijs?"
+},
+"cfRule": {
+"message": "Underbook kan dit verblijf \u00e9\u00e9n keer per dag controleren tot de termijn voor gratis annuleren afloopt. Als een vermelde prijs bij twee dagelijkse controles op rij minstens 5% lager is, mailen we je \u00e9\u00e9n keer, zodat je opnieuw kunt boeken."
+},
+"cfRemind7": {
+"message": "Je krijgt ook een herinnering een week voor en de dag voor het einde van de termijn voor gratis annuleren."
+},
+"cfRemind1": {
+"message": "Je krijgt ook een herinnering de dag voor het einde van de termijn voor gratis annuleren."
+},
+"cfHelpTotal": {
+"message": "Op basis van het totaal van \ue0001\ue001 op deze pagina, voor \ue0002\ue001. Pas het aan als belastingen of toeslagen niet in dat totaal zitten."
+},
+"cfHelpNightly": {
+"message": "Overgenomen van deze pagina. Pas het aan als belastingen of toeslagen er niet in zitten."
+},
+"cfHelpNone": {
+"message": "Vul in wat je per nacht betaalde, inclusief belastingen en toeslagen."
+},
+"cfCancelHelp": {
+"message": "Overgenomen van deze pagina. Controleer het exacte tijdstip op je bevestiging."
+},
+"adultsLabel": {
+"message": "Volwassenen"
+},
+"cfEmailLabel": {
+"message": "Je e-mailadres voor de alerts over deze boeking"
+},
+"cfGo": {
+"message": "Bewaak deze boeking"
+},
+"noThanks": {
+"message": "Nee, bedankt"
+},
+"cfFine": {
+"message": "Er wordt niets van deze pagina verstuurd totdat je op de knop drukt. Underbook leest je boekingsnummer, naam en betaalgegevens niet. Alleen e-mails over deze boeking. Afmelden met \u00e9\u00e9n klik."
+},
+"errAdults": {
+"message": "Vul het aantal volwassenen in."
+},
+"cfAlready": {
+"message": "We houden deze boeking al in de gaten. Je eerdere bevestiging blijft geldig."
+},
+"cfDone7": {
+"message": "We houden je boeking in de gaten. We mailen je als er v\u00f3\u00f3r \ue0001\ue001 een lagere prijs verschijnt, en sturen je een herinnering een week voor en de dag voor het einde van de termijn voor gratis annuleren."
+},
+"cfDone1": {
+"message": "We houden je boeking in de gaten. We mailen je als er v\u00f3\u00f3r \ue0001\ue001 een lagere prijs verschijnt, en sturen je een herinnering de dag voor het einde van de termijn voor gratis annuleren."
+},
+"confirmNone": {
+"message": "Underbook kon het hotel, de datums en de datum voor gratis annuleren van deze boeking niet op deze pagina lezen, dus er valt hier niets te bewaken."
+},
+"noDates": {
+"message": "Kies je in- en uitcheckdatum op de hotelpagina. Underbook controleert daarna automatisch de andere boekingssites."
+},
+"ndWhy": {
+"message": "De datums van het laatste verblijf dat je met Underbook controleerde."
+},
+"ndLead": {
+"message": "Of controleer dit hotel hier voor je datums:"
+},
+"ndIn": {
+"message": "Inchecken"
+},
+"ndOut": {
+"message": "Uitchecken"
+},
+"ndGo": {
+"message": "Prijzen controleren"
+},
+"ndErrName": {
+"message": "Underbook kon de naam van dit hotel hier niet lezen. Kies je datums op de hotelpagina."
+},
+"ndErrDates": {
+"message": "Kies een in- en een uitcheckdatum."
+},
+"ndErrPast": {
+"message": "Kies een incheckdatum vanaf vandaag."
+},
+"ndErrOrder": {
+"message": "Kies een uitcheckdatum na de incheckdatum."
+},
+"ndErrLong": {
+"message": "Underbook controleert verblijven van maximaal \ue0001\ue001 nachten."
+},
+"ndAuto": {
+"message": "Datums van je laatste controle van dit hotel: \ue0001\ue001, \ue0002\ue001."
+},
+"ndAutoLast": {
+"message": "Datums van je laatste controle: \ue0001\ue001, \ue0002\ue001."
+},
+"ndChange": {
+"message": "Datums wijzigen"
+},
+"noHotelSite": {
+"message": "We konden op deze pagina geen hotel vinden. Underbook werkt op hotelpagina's van \ue0001\ue001: open een hotel met je datums en het controleert vanzelf de andere boekingssites."
+},
+"noHotelClick": {
+"message": "We konden op deze pagina geen hotel vinden. Open de boekingspagina van een hotel en klik opnieuw op Underbook."
+},
+"noHotelChoose": {
+"message": "We konden op deze pagina geen hotel vinden. Open de boekingspagina van een hotel en kies opnieuw Underbook."
+},
+"noHotelAndroid": {
+"message": "We konden op deze pagina geen hotel vinden. Open de boekingspagina van een hotel en kies Underbook opnieuw in het menu Extensies van Firefox."
+},
+"noStayClick": {
+"message": "Underbook heeft een hotel en je in- en uitcheckdatum nodig, en vond geen datums op deze pagina. Kies op de boekingspagina van een hotel je datums en klik dan opnieuw op Underbook."
+},
+"noStayChoose": {
+"message": "Underbook heeft een hotel en je in- en uitcheckdatum nodig, en vond geen datums op deze pagina. Kies op de boekingspagina van een hotel je datums en kies dan opnieuw Underbook."
+},
+"noStayAndroid": {
+"message": "Underbook heeft een hotel en je in- en uitcheckdatum nodig, en vond geen datums op deze pagina. Kies op de boekingspagina van een hotel je datums en kies dan Underbook opnieuw in het menu Extensies van Firefox."
+},
+"tbxHead": {
+"message": "Waar is je volgende verblijf?"
+},
+"tbxWhat": {
+"message": "Zoek hier, open daarna een hotel uit de resultaten en Underbook controleert de prijs."
+},
+"tbxPlace": {
+"message": "Stad of hotel"
+},
+"tbxPlaceHint": {
+"message": "bijv. Lissabon of een hotelnaam"
+},
+"tbxBooking": {
+"message": "Zoeken op Booking.com"
+},
+"tbxExpedia": {
+"message": "Of op Expedia"
+},
+"tbxNote": {
+"message": "Opent in een nieuw tabblad, voor twee volwassenen (daar te wijzigen). Er wordt niets geboekt."
+},
+"tbxErrPlace": {
+"message": "Typ een stad of een hotel."
+},
+"usageNote": {
+"message": "Underbook verstuurt anonieme gebruiksstatistieken (nooit hotels, datums of pagina's) zodat we kunnen verhelpen wat niet werkt."
+},
+"usageOn": {
+"message": "Anonieme gebruiksstatistieken staan aan."
+},
+"usageOff": {
+"message": "Anonieme gebruiksstatistieken staan uit."
+},
+"usageTurnOff": {
+"message": "Uitzetten"
+},
+"usageTurnOn": {
+"message": "Aanzetten"
+},
+"menuMore": {
+"message": "Underbook-menu"
+},
+"menuSiteOff": {
+"message": "Niet tonen op \ue0001\ue001"
+},
+"menuSettings": {
+"message": "Instellingen"
+},
+"undo": {
+"message": "Ongedaan maken"
+},
+"gatePaused": {
+"message": "Underbook is gepauzeerd. Het controleert geen hotels en toont geen kaart tot je het weer aanzet."
+},
+"gatePausedUntil": {
+"message": "Underbook is gepauzeerd tot \ue0001\ue001. Tot dan controleert het geen hotels en toont het geen kaart."
+},
+"gateSiteOff": {
+"message": "Underbook staat uit op \ue0001\ue001. Daar controleert het geen hotels en toont het geen kaart."
+},
+"gateResume": {
+"message": "Underbook weer aanzetten"
+},
+"gateSiteOn": {
+"message": "Aanzetten op \ue0001\ue001"
+},
+"tbPaused": {
+"message": "Underbook is gepauzeerd. Klik om het weer aan te zetten."
+},
+"tbPausedUntil": {
+"message": "Underbook is gepauzeerd tot \ue0001\ue001. Klik om het weer aan te zetten."
+},
+"tbSiteOff": {
+"message": "Underbook staat uit op \ue0001\ue001. Klik om het daar weer aan te zetten."
+},
+"optTitle": {
+"message": "Instellingen van Underbook"
+},
+"optPauseHead": {
+"message": "Underbook pauzeren"
+},
+"optStateOn": {
+"message": "Underbook staat aan."
+},
+"optStatePaused": {
+"message": "Underbook is gepauzeerd tot je het weer aanzet."
+},
+"optStatePausedUntil": {
+"message": "Underbook is gepauzeerd tot \ue0001\ue001."
+},
+"optPauseWhat": {
+"message": "Zolang het gepauzeerd is, controleert Underbook geen hotels, toont het geen kaart en verstuurt het niets. Je prijsbewakingen lopen door: elke e-mail ervan bevat een link die de bewaking met \u00e9\u00e9n klik stopt."
+},
+"optPause24": {
+"message": "24 uur pauzeren"
+},
+"optPauseOn": {
+"message": "Pauzeren tot ik het weer aanzet"
+},
+"optSitesHead": {
+"message": "Sites waar Underbook uit staat"
+},
+"optSitesWhat": {
+"message": "Op deze sites controleert Underbook geen hotels en toont het geen kaart. Wil je er een toevoegen, open dan op die site het \u22ef-menu op de kaart van Underbook."
+},
+"optSitesNone": {
+"message": "Nog geen. Underbook werkt op alle sites."
+},
+"optSiteOn": {
+"message": "Aanzetten"
+},
+"optWatchesHead": {
+"message": "Je prijsbewakingen"
+},
+"optWatchesWhat": {
+"message": "Prijsbewakingen die vanuit deze browser zijn ingesteld. Er hier een stoppen werkt net als de link met \u00e9\u00e9n klik onderaan de e-mails ervan."
+},
+"optWatchesNone": {
+"message": "Vanuit deze browser is nog geen prijsbewaking ingesteld."
+},
+"optWatchesOlder": {
+"message": "Niet in deze lijst: bewakingen die zijn ingesteld met een oudere versie van Underbook, in een andere browser of op underbook.co. Stop zo'n bewaking met de link met \u00e9\u00e9n klik onderaan een e-mail erover."
+},
+"optWatchSince": {
+"message": "Ingesteld op \ue0001\ue001"
+},
+"optWatchStop": {
+"message": "Deze bewaking stoppen"
+},
+"optWatchStopLabel": {
+"message": "Prijsbewaking voor \ue0001\ue001 stoppen"
+},
+"optWatchStopping": {
+"message": "Bezig met stoppen\u2026"
+},
+"optWatchStopped": {
+"message": "Gestopt. Geen e-mails meer over dit verblijf."
+},
+"optWatchStopFail": {
+"message": "Stoppen lukte nu niet. Probeer het over een minuut opnieuw of gebruik de link in de e-mails ervan."
+},
+"optWatchNoStop": {
+"message": "Stop deze met de link met \u00e9\u00e9n klik onderaan de e-mails ervan."
+},
+"optLangHead": {
+"message": "Taal"
+},
+"optLangLabel": {
+"message": "Taal van de kaart en van deze pagina"
+},
+"optLangAuto": {
+"message": "De taal van je browser (\ue0001\ue001)"
+},
+"optLangFail": {
+"message": "De taal kon niet worden gewijzigd. Probeer het opnieuw."
+},
+"optPrivacy": {
+"message": "Deze instellingen blijven in deze browser en worden niet naar Underbook gestuurd. Slechts \u00e9\u00e9n knop verstuurt iets: 'Deze bewaking stoppen' verstuurt de code van die bewaking, dezelfde als in de link in de e-mails ervan."
+}
+}

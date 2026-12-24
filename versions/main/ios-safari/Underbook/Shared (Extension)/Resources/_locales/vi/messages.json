@@ -1,0 +1,974 @@
+{
+"termsFree": {
+"message": "H\u1ee7y mi\u1ec5n ph\u00ed"
+},
+"termsNoFree": {
+"message": "Kh\u00f4ng c\u00f3 th\u00f4ng tin v\u1ec1 h\u1ee7y mi\u1ec5n ph\u00ed"
+},
+"termsCancelUnknown": {
+"message": "Kh\u00f4ng c\u00f3 th\u00f4ng tin v\u1ec1 \u0111i\u1ec1u ki\u1ec7n h\u1ee7y"
+},
+"termsRoom": {
+"message": "Ph\u00f2ng: \ue0001\ue001"
+},
+"termsNoRoom": {
+"message": "Kh\u00f4ng n\u00eau t\u00ean ph\u00f2ng"
+},
+"termsAdults": {
+"message": "\ue0001\ue001 ng\u01b0\u1eddi l\u1edbn"
+},
+"termsAdult": {
+"message": "1 ng\u01b0\u1eddi l\u1edbn"
+},
+"cardLocale": {
+"message": "vi"
+},
+"perNight": {
+"message": "\ue0001\ue001/\u0111\u00eam"
+},
+"approx": {
+"message": "~\ue0001\ue001"
+},
+"basisAllIn": {
+"message": "\u0111\u00e3 g\u1ed3m thu\u1ebf v\u00e0 ph\u00ed"
+},
+"listAllIn": {
+"message": "\u0111\u00e3 g\u1ed3m thu\u1ebf v\u00e0 ph\u00ed"
+},
+"basisListed": {
+"message": "theo gi\u00e1 ni\u00eam y\u1ebft"
+},
+"basisEst": {
+"message": "k\u00e8m thu\u1ebf \u01b0\u1edbc t\u00ednh"
+},
+"basisPre": {
+"message": "tr\u01b0\u1edbc thu\u1ebf"
+},
+"rowPrice": {
+"message": "\ue0001\ue001 \ue0002\ue001"
+},
+"na": {
+"message": "kh\u00f4ng c\u00f3"
+},
+"quoteRoom": {
+"message": "\u201c\ue0001\ue001\u201d"
+},
+"dateRange": {
+"message": "\ue0001\ue001 \u0111\u1ebfn \ue0002\ue001"
+},
+"sentence": {
+"message": "\ue0001\ue001."
+},
+"nNights_one": {
+"message": "\ue0001\ue001 \u0111\u00eam"
+},
+"nNights_other": {
+"message": "\ue0001\ue001 \u0111\u00eam"
+},
+"nAdults_one": {
+"message": "\ue0001\ue001 ng\u01b0\u1eddi l\u1edbn"
+},
+"nAdults_other": {
+"message": "\ue0001\ue001 ng\u01b0\u1eddi l\u1edbn"
+},
+"receipt_one": {
+"message": "\u0110\u00e3 ki\u1ec3m tra \ue0001\ue001 trang \u0111\u1eb7t ph\u00f2ng."
+},
+"receipt_other": {
+"message": "\u0110\u00e3 ki\u1ec3m tra \ue0001\ue001 trang \u0111\u1eb7t ph\u00f2ng."
+},
+"shareChecked_one": {
+"message": "Underbook \u0111\u00e3 ki\u1ec3m tra \ue0001\ue001 trang \u0111\u1eb7t ph\u00f2ng."
+},
+"shareChecked_other": {
+"message": "Underbook \u0111\u00e3 ki\u1ec3m tra \ue0001\ue001 trang \u0111\u1eb7t ph\u00f2ng."
+},
+"introFirstRun": {
+"message": "Underbook \u0111\u00e3 b\u1eadt. Khi b\u1ea1n m\u1edf trang kh\u00e1ch s\u1ea1n v\u1edbi ng\u00e0y l\u01b0u tr\u00fa \u0111\u00e3 ch\u1ecdn, Underbook s\u1ebd t\u1ef1 ki\u1ec3m tra c\u00e1c trang \u0111\u1eb7t ph\u00f2ng kh\u00e1c."
+},
+"btnSmall": {
+"message": "Thu nh\u1ecf th\u1ebb"
+},
+"btnWhole": {
+"message": "Hi\u1ec7n to\u00e0n b\u1ed9 th\u1ebb"
+},
+"btnClose": {
+"message": "\u0110\u00f3ng"
+},
+"checking": {
+"message": "\u0110ang ki\u1ec3m tra c\u00e1c trang kh\u00e1c\u2026"
+},
+"stillChecking": {
+"message": "V\u1eabn \u0111ang ki\u1ec3m tra c\u00e1c trang kh\u00e1c\u2026"
+},
+"stillCheckingNote": {
+"message": "M\u1ed9t s\u1ed1 k\u1ef3 l\u01b0u tr\u00fa c\u1ea7n ki\u1ec3m tra l\u00e2u h\u01a1n. Th\u1ebb n\u00e0y s\u1ebd c\u1eadp nh\u1eadt khi c\u00f3 k\u1ebft qu\u1ea3."
+},
+"noAnswer": {
+"message": "Hi\u1ec7n kh\u00f4ng l\u1ea5y \u0111\u01b0\u1ee3c gi\u00e1."
+},
+"tryAgain": {
+"message": "Th\u1eed l\u1ea1i"
+},
+"emptyNotFound": {
+"message": "Ch\u00fang t\u00f4i kh\u00f4ng t\u00ecm th\u1ea5y ch\u1ed7 ngh\u1ec9 n\u00e0y tr\u00ean Google Hotels, ngu\u1ed3n gi\u00e1 c\u1ee7a ch\u00fang t\u00f4i."
+},
+"emptyParty": {
+"message": "Kh\u00f4ng trang \u0111\u1eb7t ph\u00f2ng n\u00e0o m\u00e0 ch\u00fang t\u00f4i so s\u00e1nh \u0111ang \u0111\u0103ng gi\u00e1 cho nh\u1eefng ng\u00e0y n\u00e0y, cho \ue0001\ue001 hay theo m\u1ed7i ph\u00f2ng 2 ng\u01b0\u1eddi."
+},
+"emptyZero": {
+"message": "Google Hotels, ngu\u1ed3n gi\u00e1 c\u1ee7a ch\u00fang t\u00f4i, hi\u1ec7n kh\u00f4ng hi\u1ec3n th\u1ecb gi\u00e1 n\u00e0o cho kh\u00e1ch s\u1ea1n n\u00e0y v\u00e0o nh\u1eefng ng\u00e0y n\u00e0y."
+},
+"emptyFar": {
+"message": "Google Hotels, ngu\u1ed3n gi\u00e1 c\u1ee7a ch\u00fang t\u00f4i, hi\u1ec3n th\u1ecb gi\u00e1 tr\u01b0\u1edbc kho\u1ea3ng 330 ng\u00e0y. Gi\u00e1 cho k\u1ef3 l\u01b0u tr\u00fa n\u00e0y d\u1ef1 ki\u1ebfn xu\u1ea5t hi\u1ec7n v\u00e0o kho\u1ea3ng ng\u00e0y \ue0001\ue001."
+},
+"emptyGeneric": {
+"message": "Ch\u00fang t\u00f4i \u0111\u00e3 ki\u1ec3m tra c\u00e1c trang \u0111\u1eb7t ph\u00f2ng m\u00e0 ch\u00fang t\u00f4i so s\u00e1nh nh\u01b0ng hi\u1ec7n ch\u01b0a x\u00e1c nh\u1eadn \u0111\u01b0\u1ee3c gi\u00e1 cho kh\u00e1ch s\u1ea1n n\u00e0y."
+},
+"npWatchLead": {
+"message": "Ch\u00fang t\u00f4i s\u1ebd ki\u1ec3m tra c\u00e1c trang \u0111\u1eb7t ph\u00f2ng m\u00e0 ch\u00fang t\u00f4i so s\u00e1nh m\u1ed7i ng\u00e0y m\u1ed9t l\u1ea7n v\u00e0 g\u1eedi email cho b\u1ea1n khi c\u00f3 trang hi\u1ec3n th\u1ecb gi\u00e1 cho k\u1ef3 l\u01b0u tr\u00fa n\u00e0y."
+},
+"streakNotFound": {
+"message": "Ch\u00fang t\u00f4i kh\u00f4ng t\u00ecm th\u1ea5y ch\u1ed7 ngh\u1ec9 n\u00e0y tr\u00ean Google Hotels, ngu\u1ed3n gi\u00e1 c\u1ee7a ch\u00fang t\u00f4i."
+},
+"streakParty": {
+"message": "V\u1eabn ch\u01b0a c\u00f3 gi\u00e1 n\u00e0o \u0111\u01b0\u1ee3c \u0111\u0103ng \u1edf \u0111\u00e2y cho \ue0001\ue001 hay theo m\u1ed7i ph\u00f2ng 2 ng\u01b0\u1eddi."
+},
+"streakGeneric": {
+"message": "V\u1eabn ch\u01b0a c\u00f3 gi\u00e1 n\u00e0o \u0111\u01b0\u1ee3c \u0111\u0103ng \u1edf \u0111\u00e2y. Ch\u00fang t\u00f4i v\u1eabn ti\u1ebfp t\u1ee5c ki\u1ec3m tra tr\u00ean t\u1eebng trang kh\u00e1ch s\u1ea1n."
+},
+"watchRateAppears": {
+"message": "G\u1eedi email cho t\u00f4i khi c\u00f3 trang hi\u1ec3n th\u1ecb gi\u00e1"
+},
+"npSearchLead": {
+"message": "T\u00ecm tr\u00ean trang kh\u00e1c (\ue0001\ue001, \ue0002\ue001):"
+},
+"noneLinkLabel": {
+"message": "T\u00ecm \ue0002\ue001 tr\u00ean \ue0001\ue001 (m\u1edf trong tab m\u1edbi)"
+},
+"noneStay": {
+"message": "\ue0001\ue001, \ue0002\ue001, \ue0003\ue001"
+},
+"npSearchNote": {
+"message": "Ch\u00fang t\u00f4i kh\u00f4ng c\u00f3 gi\u00e1 t\u1eeb c\u00e1c trang n\u00e0y v\u00e0 kh\u00f4ng ki\u1ebfm \u0111\u01b0\u1ee3c g\u00ec t\u1eeb c\u00e1c li\u00ean k\u1ebft n\u00e0y."
+},
+"stayLine": {
+"message": "\ue0001\ue001 \u00b7 \ue0002\ue001 (\ue0003\ue001) \u00b7 \ue0004\ue001"
+},
+"stayLineNoNights": {
+"message": "\ue0001\ue001 \u00b7 \ue0002\ue001 \u00b7 \ue0003\ue001"
+},
+"stayLineNoAdults": {
+"message": "\ue0001\ue001 \u00b7 \ue0002\ue001 (\ue0003\ue001)"
+},
+"watchIfPriceDrops": {
+"message": "G\u1eedi email cho t\u00f4i n\u1ebfu gi\u00e1 gi\u1ea3m"
+},
+"watchIfDrops": {
+"message": "G\u1eedi email n\u1ebfu gi\u00e1 gi\u1ea3m"
+},
+"watchSet": {
+"message": "B\u1eadt c\u1ea3nh b\u00e1o gi\u00e1 gi\u1ea3m"
+},
+"emailLabel": {
+"message": "Email c\u1ee7a b\u1ea1n \u0111\u1ec3 nh\u1eadn c\u1ea3nh b\u00e1o gi\u00e1 gi\u1ea3m"
+},
+"watchPrivacy": {
+"message": "Ch\u1ec9 c\u00f3 email v\u1ec1 k\u1ef3 l\u01b0u tr\u00fa n\u00e0y v\u00e0 t\u1ed1i \u0111a m\u1ed9t c\u1ea3nh b\u00e1o gi\u00e1 gi\u1ea3m. Kh\u00f4ng c\u1ea7n t\u00e0i kho\u1ea3n. H\u1ee7y \u0111\u0103ng k\u00fd ch\u1ec9 v\u1edbi m\u1ed9t c\u00fa nh\u1ea5p."
+},
+"npWatchPrivacy": {
+"message": "Ch\u1ec9 c\u00f3 email v\u1ec1 k\u1ef3 l\u01b0u tr\u00fa n\u00e0y. Kh\u00f4ng c\u1ea7n t\u00e0i kho\u1ea3n. H\u1ee7y \u0111\u0103ng k\u00fd ch\u1ec9 v\u1edbi m\u1ed9t c\u00fa nh\u1ea5p."
+},
+"emailsEnglish": {
+"message": "Email \u0111\u01b0\u1ee3c vi\u1ebft b\u1eb1ng ti\u1ebfng Anh."
+},
+"watchAlready": {
+"message": "B\u1ea1n \u0111\u00e3 theo d\u00f5i k\u1ef3 l\u01b0u tr\u00fa n\u00e0y r\u1ed3i. X\u00e1c nh\u1eadn tr\u01b0\u1edbc \u0111\u00f3 c\u1ee7a b\u1ea1n v\u1eabn c\u00f2n hi\u1ec7u l\u1ef1c."
+},
+"watchSpamNew": {
+"message": "M\u1ed9t email x\u00e1c nh\u1eadn (b\u1eb1ng ti\u1ebfng Anh) t\u1eeb alerts@underbook.co \u0111ang \u0111\u01b0\u1ee3c g\u1eedi \u0111\u1ebfn b\u1ea1n. N\u1ebfu sau v\u00e0i ph\u00fat b\u1ea1n ch\u01b0a th\u1ea5y trong h\u1ed9p th\u01b0 \u0111\u1ebfn, h\u00e3y xem th\u01b0 m\u1ee5c spam ho\u1eb7c th\u01b0 r\u00e1c v\u00e0 \u0111\u00e1nh d\u1ea5u l\u00e0 kh\u00f4ng ph\u1ea3i spam, \u0111\u1ec3 b\u1ea1n c\u0169ng nh\u1eadn \u0111\u01b0\u1ee3c c\u1ea3nh b\u00e1o gi\u00e1."
+},
+"watchSpamAlready": {
+"message": "Email x\u00e1c nh\u1eadn tr\u01b0\u1edbc \u0111\u00f3 c\u1ee7a b\u1ea1n \u0111\u01b0\u1ee3c g\u1eedi t\u1eeb alerts@underbook.co. N\u1ebfu b\u1ea1n kh\u00f4ng t\u00ecm th\u1ea5y, h\u00e3y xem th\u01b0 m\u1ee5c spam ho\u1eb7c th\u01b0 r\u00e1c v\u00e0 \u0111\u00e1nh d\u1ea5u l\u00e0 kh\u00f4ng ph\u1ea3i spam, \u0111\u1ec3 b\u1ea1n c\u0169ng nh\u1eadn \u0111\u01b0\u1ee3c c\u1ea3nh b\u00e1o gi\u00e1."
+},
+"settingUp": {
+"message": "\u0110ang thi\u1ebft l\u1eadp theo d\u00f5i gi\u00e1\u2026"
+},
+"watchFailed": {
+"message": "Kh\u00f4ng th\u1ec3 thi\u1ebft l\u1eadp theo d\u00f5i. H\u00e3y th\u1eed l\u1ea1i."
+},
+"errEmail": {
+"message": "H\u00e3y nh\u1eadp email h\u1ee3p l\u1ec7."
+},
+"priceWatchOn": {
+"message": "\u0110\u00e3 b\u1eadt theo d\u00f5i gi\u00e1"
+},
+"watchOn": {
+"message": "\u0110\u00e3 b\u1eadt theo d\u00f5i"
+},
+"onetapWatching": {
+"message": "\u0110\u00e3 b\u1eadt theo d\u00f5i gi\u00e1. Ch\u00fang t\u00f4i s\u1ebd g\u1eedi email cho b\u1ea1n n\u1ebfu gi\u00e1 th\u1ecb tr\u01b0\u1eddng th\u1ea5p h\u01a1n t\u1eeb 5% tr\u1edf l\u00ean trong hai l\u1ea7n ki\u1ec3m tra h\u1eb1ng ng\u00e0y."
+},
+"onetapPending": {
+"message": "\u0110\u00e3 b\u1eadt theo d\u00f5i. Ch\u00fang t\u00f4i s\u1ebd g\u1eedi email cho b\u1ea1n khi c\u00f3 gi\u00e1, r\u1ed3i g\u1eedi ti\u1ebfp n\u1ebfu gi\u00e1 th\u1ea5p h\u01a1n t\u1eeb 5% tr\u1edf l\u00ean trong hai l\u1ea7n ki\u1ec3m tra h\u1eb1ng ng\u00e0y."
+},
+"changeEmail": {
+"message": "kh\u00f4ng ph\u1ea3i b\u1ea1n? \u0111\u1ed5i email"
+},
+"watchingAt": {
+"message": "\u0110ang theo d\u00f5i \u1edf m\u1ee9c \ue0001\ue001 (gi\u00e1 th\u1ecb tr\u01b0\u1eddng cho nh\u1eefng ng\u00e0y n\u00e0y, \ue0002\ue001). Ch\u00fang t\u00f4i s\u1ebd g\u1eedi email \u0111\u1ebfn \ue0003\ue001 n\u1ebfu gi\u00e1 th\u1ea5p h\u01a1n \u00edt nh\u1ea5t 5% trong hai l\u1ea7n ki\u1ec3m tra h\u1eb1ng ng\u00e0y li\u00ean ti\u1ebfp."
+},
+"watchingPending": {
+"message": "\u0110ang theo d\u00f5i. Ch\u00fang t\u00f4i ki\u1ec3m tra m\u1ed7i ng\u00e0y m\u1ed9t l\u1ea7n v\u00e0 s\u1ebd g\u1eedi email \u0111\u1ebfn \ue0001\ue001 khi c\u00f3 gi\u00e1 cho nh\u1eefng ng\u00e0y n\u00e0y, r\u1ed3i g\u1eedi ti\u1ebfp n\u1ebfu gi\u00e1 th\u1ecb tr\u01b0\u1eddng th\u1ea5p h\u01a1n \u00edt nh\u1ea5t 5% trong hai l\u1ea7n ki\u1ec3m tra h\u1eb1ng ng\u00e0y li\u00ean ti\u1ebfp."
+},
+"bookedCheck": {
+"message": "T\u00f4i \u0111\u00e3 \u0111\u1eb7t ph\u00f2ng cho k\u1ef3 l\u01b0u tr\u00fa n\u00e0y"
+},
+"bookedHelp": {
+"message": "Ch\u00fang t\u00f4i ki\u1ec3m tra m\u1ed7i ng\u00e0y m\u1ed9t l\u1ea7n cho \u0111\u1ebfn khi h\u1ebft h\u1ea1n h\u1ee7y mi\u1ec5n ph\u00ed c\u1ee7a b\u1ea1n. N\u1ebfu m\u1ed9t m\u1ee9c gi\u00e1 ni\u00eam y\u1ebft th\u1ea5p h\u01a1n \u00edt nh\u1ea5t 5% trong hai l\u1ea7n ki\u1ec3m tra h\u1eb1ng ng\u00e0y li\u00ean ti\u1ebfp, ch\u00fang t\u00f4i s\u1ebd g\u1eedi email \u0111\u1ec3 b\u1ea1n c\u00f3 th\u1ec3 \u0111\u1eb7t l\u1ea1i. H\u00e3y ki\u1ec3m tra ph\u00f2ng tr\u01b0\u1edbc khi \u0111\u1eb7t l\u1ea1i."
+},
+"bookedPaidLabel": {
+"message": "Gi\u00e1 b\u1ea1n \u0111\u00e3 tr\u1ea3 m\u1ed7i \u0111\u00eam, \u0111\u00e3 g\u1ed3m thu\u1ebf v\u00e0 ph\u00ed (\ue0001\ue001)"
+},
+"bookedCancelLabel": {
+"message": "H\u1ee7y mi\u1ec5n ph\u00ed \u0111\u1ebfn ng\u00e0y"
+},
+"optional": {
+"message": "(kh\u00f4ng b\u1eaft bu\u1ed9c)"
+},
+"watchMyBooking": {
+"message": "Theo d\u00f5i \u0111\u1eb7t ph\u00f2ng c\u1ee7a t\u00f4i"
+},
+"bookingWatchOn": {
+"message": "\u0110\u00e3 b\u1eadt theo d\u00f5i \u0111\u1eb7t ph\u00f2ng"
+},
+"errPaid": {
+"message": "H\u00e3y nh\u1eadp gi\u00e1 b\u1ea1n \u0111\u00e3 tr\u1ea3 m\u1ed7i \u0111\u00eam."
+},
+"errDate": {
+"message": "H\u00e3y nh\u1eadp \u0111\u1ea7y \u0111\u1ee7 ng\u00e0y, ho\u1eb7c \u0111\u1ec3 tr\u1ed1ng."
+},
+"bookedEnded": {
+"message": "Th\u1eddi h\u1ea1n h\u1ee7y mi\u1ec5n ph\u00ed \u0111\u00e3 k\u1ebft th\u00fac n\u00ean kh\u00f4ng c\u00f2n g\u00ec \u0111\u1ec3 \u0111\u1eb7t l\u1ea1i."
+},
+"bookedAfterCi": {
+"message": "Ng\u00e0y h\u1ee7y mi\u1ec5n ph\u00ed ph\u1ea3i l\u00e0 ng\u00e0y nh\u1eadn ph\u00f2ng ho\u1eb7c tr\u01b0\u1edbc \u0111\u00f3."
+},
+"bookedDone": {
+"message": "\u0110ang theo d\u00f5i \u0111\u1eb7t ph\u00f2ng c\u1ee7a b\u1ea1n. Ch\u00fang t\u00f4i s\u1ebd g\u1eedi email cho b\u1ea1n n\u1ebfu xu\u1ea5t hi\u1ec7n gi\u00e1 th\u1ea5p h\u01a1n tr\u01b0\u1edbc ng\u00e0y \ue0001\ue001."
+},
+"bookedDoneCheckin": {
+"message": "\u0110ang theo d\u00f5i \u0111\u1eb7t ph\u00f2ng c\u1ee7a b\u1ea1n. Ch\u00fang t\u00f4i s\u1ebd g\u1eedi email cho b\u1ea1n n\u1ebfu xu\u1ea5t hi\u1ec7n gi\u00e1 th\u1ea5p h\u01a1n tr\u01b0\u1edbc ng\u00e0y nh\u1eadn ph\u00f2ng."
+},
+"werrDates": {
+"message": "H\u00e3y nh\u1eadp ng\u00e0y l\u01b0u tr\u00fa c\u1ee7a b\u1ea1n."
+},
+"werrPaid": {
+"message": "H\u00e3y nh\u1eadp gi\u00e1 b\u1ea1n \u0111\u00e3 tr\u1ea3 m\u1ed7i \u0111\u00eam, g\u1ed3m thu\u1ebf v\u00e0 ph\u00ed."
+},
+"werrCurrency": {
+"message": "Ch\u00fang t\u00f4i ch\u01b0a th\u1ec3 ki\u1ec3m tra gi\u00e1 b\u1eb1ng lo\u1ea1i ti\u1ec1n t\u1ec7 \u0111\u00f3."
+},
+"werrCancelDate": {
+"message": "H\u00e3y nh\u1eadp ng\u00e0y h\u1ee7y mi\u1ec5n ph\u00ed theo \u0111\u1ecbnh d\u1ea1ng ng\u00e0y."
+},
+"werrStarted": {
+"message": "K\u1ef3 l\u01b0u tr\u00fa c\u1ee7a b\u1ea1n \u0111\u00e3 b\u1eaft \u0111\u1ea7u n\u00ean kh\u00f4ng c\u00f2n g\u00ec \u0111\u1ec3 \u0111\u1eb7t l\u1ea1i."
+},
+"werrPast": {
+"message": "Ng\u00e0y nh\u1eadn ph\u00f2ng \u0111\u00e3 qua. H\u00e3y ch\u1ecdn k\u1ef3 l\u01b0u tr\u00fa t\u1eeb h\u00f4m nay tr\u1edf \u0111i."
+},
+"headLower": {
+"message": "Gi\u00e1 tr\u00ean \ue0002\ue001 th\u1ea5p h\u01a1n (ch\u00eanh l\u1ec7ch \ue0001\ue001), \ue0003\ue001"
+},
+"headLowerStay": {
+"message": "Gi\u00e1 tr\u00ean \ue0002\ue001 th\u1ea5p h\u01a1n (ch\u00eanh l\u1ec7ch \ue0001\ue001)"
+},
+"headLowerNoAmt": {
+"message": "C\u00f3 gi\u00e1 th\u1ea5p h\u01a1n tr\u00ean \ue0001\ue001, \ue0002\ue001"
+},
+"headLowerStayNoAmt": {
+"message": "C\u00f3 gi\u00e1 th\u1ea5p h\u01a1n tr\u00ean \ue0001\ue001"
+},
+"stRoomNotConfirmed": {
+"message": "ch\u01b0a x\u00e1c nh\u1eadn lo\u1ea1i ph\u00f2ng"
+},
+"listStateMay": {
+"message": "c\u00f3 th\u1ec3 l\u00e0 ph\u00f2ng kh\u00e1c"
+},
+"stDifferentRoom": {
+"message": "lo\u1ea1i ph\u00f2ng kh\u00e1c"
+},
+"stSameRoomName": {
+"message": "c\u00f9ng t\u00ean ph\u00f2ng"
+},
+"stSameRoomNameAs": {
+"message": "c\u00f9ng t\u00ean ph\u00f2ng v\u1edbi \ue0001\ue001"
+},
+"goingRate": {
+"message": "Gi\u00e1 th\u1ecb tr\u01b0\u1eddng"
+},
+"openGrab": {
+"message": "M\u1edf tr\u00ean \ue0001\ue001 \u0111\u1ec3 \u0111\u1eb7t"
+},
+"openCheckRoom": {
+"message": "Ki\u1ec3m tra ph\u00f2ng tr\u00ean \ue0001\ue001"
+},
+"openOn": {
+"message": "M\u1edf tr\u00ean \ue0001\ue001"
+},
+"preEst": {
+"message": "\ue0001\ue001 ni\u00eam y\u1ebft \ue0002\ue001 v\u00e0 kh\u00f4ng b\u00e1o thu\u1ebf; \ue0003\ue001 l\u00e0 gi\u00e1 \u0111\u00e3 c\u1ed9ng th\u00eam thu\u1ebf m\u00e0 c\u00e1c trang kh\u00e1c b\u00e1o. H\u00e3y so s\u00e1nh t\u1ed5ng ti\u1ec1n khi thanh to\u00e1n."
+},
+"prePos": {
+"message": "Tr\u01b0\u1edbc thu\u1ebf, \ue0001\ue001 ni\u00eam y\u1ebft \ue0002\ue001."
+},
+"preStay": {
+"message": "\ue0001\ue001 tr\u01b0\u1edbc thu\u1ebf: kho\u1ea3ng \ue0002\ue001, \ue0003\ue001 cho \ue0004\ue001. M\u1ed7i trang t\u00ednh thu\u1ebf v\u00e0 ph\u00ed theo c\u00e1ch kh\u00e1c nhau, v\u00ec v\u1eady h\u00e3y so s\u00e1nh t\u1ed5ng ti\u1ec1n khi thanh to\u00e1n."
+},
+"preNight": {
+"message": "\ue0001\ue001 tr\u01b0\u1edbc thu\u1ebf: kho\u1ea3ng \ue0002\ue001. M\u1ed7i trang t\u00ednh thu\u1ebf v\u00e0 ph\u00ed theo c\u00e1ch kh\u00e1c nhau, v\u00ec v\u1eady h\u00e3y so s\u00e1nh t\u1ed5ng ti\u1ec1n khi thanh to\u00e1n."
+},
+"preOwn": {
+"message": "Con s\u1ed1 c\u1ee7a \ue0001\ue001 l\u00e0 gi\u00e1 th\u1ea5p nh\u1ea5t m\u00e0 trang \u0111\u00f3 ni\u00eam y\u1ebft cho nh\u1eefng ng\u00e0y n\u00e0y, kho\u1ea3ng \ue0002\ue001 cho \ue0003\ue001 tr\u01b0\u1edbc thu\u1ebf. Trang n\u00e0y c\u00f3 th\u1ec3 hi\u1ec3n th\u1ecb tr\u01b0\u1edbc ti\u00ean m\u1ed9t m\u1ee9c gi\u00e1 cao h\u01a1n (v\u00ed d\u1ee5: k\u00e8m b\u1eefa s\u00e1ng)."
+},
+"allInUnavailable": {
+"message": "Kh\u00f4ng c\u00f3 t\u1ed5ng gi\u00e1 \u0111\u00e3 g\u1ed3m thu\u1ebf v\u00e0 ph\u00ed cho k\u1ef3 l\u01b0u tr\u00fa n\u00e0y."
+},
+"allInUnavailableLine": {
+"message": "Kh\u00f4ng c\u00f3 t\u1ed5ng gi\u00e1 \u0111\u00e3 g\u1ed3m thu\u1ebf v\u00e0 ph\u00ed cho k\u1ef3 l\u01b0u tr\u00fa n\u00e0y. H\u00e3y so s\u00e1nh t\u1ed5ng ti\u1ec1n khi thanh to\u00e1n tr\u01b0\u1edbc khi \u0111\u1eb7t."
+},
+"roomNameMatches": {
+"message": "T\u00ean ph\u00f2ng tr\u00f9ng kh\u1edbp: \ue0001\ue001"
+},
+"namedRoomMatched": {
+"message": "\u0110\u00e3 kh\u1edbp t\u00ean ph\u00f2ng"
+},
+"roomLinePrice": {
+"message": "Gi\u00e1 c\u1ee7a \ue0001\ue001 d\u00e0nh cho: \ue0002\ue001."
+},
+"roomLineGoing": {
+"message": "Gi\u00e1 th\u1ecb tr\u01b0\u1eddng d\u00e0nh cho: \ue0001\ue001."
+},
+"diffRoomPossible": {
+"message": "C\u00f3 th\u1ec3 kh\u00e1c lo\u1ea1i ph\u00f2ng, h\u00e3y ki\u1ec3m tra tr\u01b0\u1edbc khi \u0111\u1eb7t"
+},
+"listAnyRoom": {
+"message": "C\u00f3 th\u1ec3 l\u00e0 gi\u00e1 c\u1ee7a ph\u00f2ng kh\u00e1c"
+},
+"listAnyRoomNonref": {
+"message": "C\u00f3 th\u1ec3 l\u00e0 gi\u00e1 c\u1ee7a ph\u00f2ng kh\u00e1c ho\u1eb7c kh\u00f4ng ho\u00e0n ti\u1ec1n"
+},
+"listRoomOther": {
+"message": "c\u00f3 th\u1ec3 kh\u00e1c v\u1edbi ph\u00f2ng tr\u00ean trang n\u00e0y"
+},
+"listNonref": {
+"message": "C\u00f3 th\u1ec3 kh\u00f4ng ho\u00e0n ti\u1ec1n"
+},
+"listLowest": {
+"message": "Gi\u00e1 th\u1ea5p nh\u1ea5t"
+},
+"listBaseLow": {
+"message": "Gi\u00e1 th\u1ea5p nh\u1ea5t c\u1ee7a trang \u0111\u00f3 cho nh\u1eefng ng\u00e0y n\u00e0y"
+},
+"evSame": {
+"message": "C\u00f9ng t\u00ean ph\u00f2ng: \ue0001\ue001 \ue0002\ue001 v\u00e0 \ue0003\ue001 \ue0004\ue001."
+},
+"onSite": {
+"message": "tr\u00ean \ue0001\ue001"
+},
+"here": {
+"message": "tr\u00ean trang n\u00e0y"
+},
+"evNotMatchedPage": {
+"message": "Ch\u01b0a kh\u1edbp v\u1edbi ph\u00f2ng n\u00e0o tr\u00ean \ue0001\ue001, v\u00ec v\u1eady h\u00e3y ki\u1ec3m tra ph\u00f2ng tr\u01b0\u1edbc khi \u0111\u1eb7t."
+},
+"evNotCompared": {
+"message": "Ch\u01b0a so s\u00e1nh v\u1edbi ph\u00f2ng tr\u00ean \ue0001\ue001."
+},
+"evSiteRoomNotCompared": {
+"message": "Ph\u00f2ng c\u1ee7a \ue0001\ue001 ch\u01b0a \u0111\u01b0\u1ee3c so s\u00e1nh, v\u00ec v\u1eady h\u00e3y ki\u1ec3m tra tr\u01b0\u1edbc khi \u0111\u1eb7t."
+},
+"evPageRoomNotCompared": {
+"message": "Ph\u00f2ng tr\u00ean trang n\u00e0y ch\u01b0a \u0111\u01b0\u1ee3c so s\u00e1nh, v\u00ec v\u1eady h\u00e3y ki\u1ec3m tra tr\u01b0\u1edbc khi \u0111\u1eb7t."
+},
+"evNoRoom": {
+"message": "\ue0001\ue001 kh\u00f4ng n\u00eau t\u00ean ph\u00f2ng. H\u00e3y ki\u1ec3m tra tr\u01b0\u1edbc khi \u0111\u1eb7t."
+},
+"evNoGoing": {
+"message": "\ue0001\ue001 ghi ph\u00f2ng \ue0002\ue001; kh\u00f4ng trang n\u00e0o \u1edf m\u1ee9c gi\u00e1 th\u1ecb tr\u01b0\u1eddng n\u00eau t\u00ean ph\u00f2ng."
+},
+"evGoing": {
+"message": "\ue0001\ue001 ghi ph\u00f2ng \ue0002\ue001; gi\u00e1 th\u1ecb tr\u01b0\u1eddng d\u00e0nh cho \ue0003\ue001."
+},
+"relDifferent": {
+"message": "Lo\u1ea1i ph\u00f2ng kh\u00e1c."
+},
+"relSimilar": {
+"message": "T\u01b0\u01a1ng t\u1ef1, nh\u01b0ng ch\u01b0a \u0111\u1ee7 \u0111\u1ec3 kh\u1eb3ng \u0111\u1ecbnh."
+},
+"relUnclear": {
+"message": "Ch\u01b0a r\u00f5 c\u00f3 ph\u1ea3i c\u00f9ng m\u1ed9t ph\u00f2ng kh\u00f4ng."
+},
+"lowestLine": {
+"message": "Th\u1ea5p nh\u1ea5t: \ue0001\ue001 \ue0002\ue001 tr\u00ean \ue0003\ue001 (\ue0004\ue001)."
+},
+"roomNotConfirmedQ": {
+"message": "ch\u01b0a x\u00e1c nh\u1eadn lo\u1ea1i ph\u00f2ng: \ue0001\ue001"
+},
+"noRoomNamed": {
+"message": "kh\u00f4ng n\u00eau t\u00ean ph\u00f2ng"
+},
+"flexNote": {
+"message": "\ue0001\ue001 c\u00f3 ghi h\u1ee7y mi\u1ec5n ph\u00ed: b\u1ea1n c\u00f3 th\u1ec3 \u0111\u1eb7t ph\u00f2ng, ki\u1ec3m tra ph\u00f2ng trong x\u00e1c nh\u1eadn \u0111\u1eb7t ph\u00f2ng, r\u1ed3i h\u1ee7y tr\u01b0\u1edbc h\u1ea1n n\u1ebfu \u0111\u00f3 kh\u00f4ng ph\u1ea3i ph\u00f2ng b\u1ea1n mu\u1ed1n."
+},
+"flexSay": {
+"message": "\ue0001\ue001 c\u00f3 ghi h\u1ee7y mi\u1ec5n ph\u00ed."
+},
+"memberOwn": {
+"message": "\ue0001\ue001 c\u00f3 gi\u00e1 \ue0002\ue001 \ue0003\ue001 cho th\u00e0nh vi\u00ean \u0111\u00e3 \u0111\u0103ng nh\u1eadp. M\u1ee9c \ue0004\ue001 \u1edf tr\u00ean l\u00e0 gi\u00e1 c\u1ee7a trang \u0111\u00f3 khi kh\u00f4ng \u0111\u0103ng nh\u1eadp."
+},
+"memberOther": {
+"message": "Gi\u00e1 ch\u1ec9 d\u00e0nh cho th\u00e0nh vi\u00ean kh\u00f4ng \u0111\u01b0\u1ee3c t\u00ednh: \ue0001\ue001 c\u00f3 gi\u00e1 \ue0002\ue001 \ue0003\ue001 cho th\u00e0nh vi\u00ean \u0111\u00e3 \u0111\u0103ng nh\u1eadp, \ue0004\ue001 khi kh\u00f4ng \u0111\u0103ng nh\u1eadp."
+},
+"ownRow": {
+"message": "Trang web ri\u00eang c\u1ee7a kh\u00e1ch s\u1ea1n"
+},
+"ownIs": {
+"message": "\ue0001\ue001 l\u00e0 trang web ri\u00eang c\u1ee7a kh\u00e1ch s\u1ea1n."
+},
+"ownNone": {
+"message": "Google kh\u00f4ng hi\u1ec3n th\u1ecb gi\u00e1 n\u00e0o t\u1eeb trang web ri\u00eang c\u1ee7a kh\u00e1ch s\u1ea1n v\u00e0o nh\u1eefng ng\u00e0y n\u00e0y. Kh\u00e1ch s\u1ea1n v\u1eabn c\u00f3 th\u1ec3 c\u00f3 gi\u00e1."
+},
+"trustSignIn": {
+"message": "Trang n\u00e0y c\u00f3 th\u1ec3 y\u00eau c\u1ea7u b\u1ea1n \u0111\u0103ng nh\u1eadp \u0111\u1ec3 xem gi\u00e1 n\u00e0y."
+},
+"trustLegit": {
+"message": "\ue0001\ue001 c\u00f3 \u0111\u00e1ng tin kh\u00f4ng? (b\u1eb1ng ti\u1ebfng Anh)"
+},
+"notePricedFor": {
+"message": "Gi\u00e1 t\u00ednh theo m\u1ed7i ph\u00f2ng cho \ue0001\ue001. Kh\u00f4ng trang n\u00e0o \u0111\u0103ng gi\u00e1 cho \ue0002\ue001 trong m\u1ed9t ph\u00f2ng, v\u00ec v\u1eady h\u00e3y \u0111\u1eb7t theo t\u1eebng ph\u00f2ng."
+},
+"noteClamped": {
+"message": "Gi\u00e1 t\u00ednh cho 6 ng\u01b0\u1eddi l\u1edbn m\u1ed7i ph\u00f2ng, m\u1ee9c t\u1ed1i \u0111a m\u00e0 m\u1ed9t l\u01b0\u1ee3t t\u00ecm c\u00f3 th\u1ec3 b\u00e1o gi\u00e1. \u0110o\u00e0n c\u1ee7a b\u1ea1n c\u00f3 \ue0001\ue001 ng\u01b0\u1eddi, v\u00ec v\u1eady h\u00e3y \u0111\u1eb7t theo t\u1eebng ph\u00f2ng."
+},
+"notePos": {
+"message": "\u0110\u00e2y l\u00e0 gi\u00e1 c\u00e1c trang ni\u00eam y\u1ebft cho kh\u00e1ch truy c\u1eadp \u1edf \ue0001\ue001, hi\u1ec3n th\u1ecb b\u1eb1ng \ue0002\ue001. M\u1ed9t trang c\u00f3 th\u1ec3 hi\u1ec3n th\u1ecb cho b\u1ea1n m\u1ee9c gi\u00e1 kh\u00e1c."
+},
+"noteCur": {
+"message": "Trang n\u00e0y t\u00ednh gi\u00e1 b\u1eb1ng \ue0001\ue001, lo\u1ea1i ti\u1ec1n Underbook ch\u01b0a ki\u1ec3m tra \u0111\u01b0\u1ee3c, n\u00ean c\u00e1c gi\u00e1 n\u00e0y \u0111\u01b0\u1ee3c hi\u1ec3n th\u1ecb b\u1eb1ng \ue0002\ue001."
+},
+"feesListed": {
+"message": "Gi\u00e1 ni\u00eam y\u1ebft. Ph\u00ed khu ngh\u1ec9 d\u01b0\u1ee1ng/ph\u00ed ch\u1ed7 ngh\u1ec9 c\u00f3 th\u1ec3 ch\u01b0a \u0111\u01b0\u1ee3c t\u00ednh, h\u00e3y ki\u1ec3m tra khi thanh to\u00e1n."
+},
+"allInDef": {
+"message": "\u201c\u0110\u00e3 g\u1ed3m thu\u1ebf v\u00e0 ph\u00ed\u201d = thu\u1ebf v\u00e0 ph\u00ed do t\u1eebng trang c\u00f4ng b\u1ed1; c\u00f3 th\u1ec3 ph\u1ea3i tr\u1ea3 th\u00eam ph\u00ed khu ngh\u1ec9 d\u01b0\u1ee1ng ho\u1eb7c ph\u00ed \u0111i\u1ec3m \u0111\u1ebfn."
+},
+"listAllInDef": {
+"message": "\u201c\u0110\u00e3 g\u1ed3m thu\u1ebf v\u00e0 ph\u00ed\u201d = thu\u1ebf v\u00e0 ph\u00ed do t\u1eebng trang c\u00f4ng b\u1ed1; c\u00f3 th\u1ec3 ph\u1ea3i tr\u1ea3 th\u00eam ph\u00ed khu ngh\u1ec9 d\u01b0\u1ee1ng ho\u1eb7c ph\u00ed \u0111i\u1ec3m \u0111\u1ebfn."
+},
+"feeResort": {
+"message": "ph\u00ed khu ngh\u1ec9 d\u01b0\u1ee1ng"
+},
+"feeDestination": {
+"message": "ph\u00ed \u0111i\u1ec3m \u0111\u1ebfn"
+},
+"feeProperty": {
+"message": "ph\u00ed ch\u1ed7 ngh\u1ec9"
+},
+"feeIn": {
+"message": "Gi\u00e1 c\u1ee7a \ue0001\ue001 \u0111\u00e3 g\u1ed3m \ue0003\ue001 \ue0002\ue001 m\u00e0 trang n\u00e0y hi\u1ec3n th\u1ecb."
+},
+"feeInStay": {
+"message": "Gi\u00e1 c\u1ee7a \ue0001\ue001 \u0111\u00e3 g\u1ed3m \ue0003\ue001 \ue0002\ue001 cho c\u1ea3 k\u1ef3 l\u01b0u tr\u00fa, nh\u01b0 trang n\u00e0y hi\u1ec3n th\u1ecb."
+},
+"feeOther": {
+"message": "Gi\u00e1 c\u1ee7a \ue0001\ue001 c\u00f3 th\u1ec3 ch\u01b0a g\u1ed3m kho\u1ea3n ph\u00ed n\u00e0y; n\u1ebfu v\u1eady, kh\u00e1ch s\u1ea1n s\u1ebd thu t\u1ea1i ch\u1ed7 ngh\u1ec9."
+},
+"feeOtherFlip": {
+"message": "Gi\u00e1 c\u1ee7a \ue0001\ue001 c\u00f3 th\u1ec3 ch\u01b0a g\u1ed3m kho\u1ea3n ph\u00ed n\u00e0y; n\u1ebfu v\u1eady, kh\u00e1ch s\u1ea1n s\u1ebd thu t\u1ea1i ch\u1ed7 ngh\u1ec9 v\u00e0 gi\u00e1 c\u1ee7a \ue0001\ue001 c\u00f3 th\u1ec3 kh\u00f4ng th\u1ea5p h\u01a1n."
+},
+"feeFine": {
+"message": "Ph\u1ea7n l\u01b0u \u00fd c\u1ee7a trang n\u00e0y n\u00eau m\u1ed9t kho\u1ea3n ph\u00ed kh\u00f4ng hi\u1ec3n th\u1ecb trong gi\u00e1 ph\u00f2ng: \ue0001\ue001. C\u00e1c gi\u00e1 \u1edf tr\u00ean c\u00f3 th\u1ec3 ch\u01b0a g\u1ed3m kho\u1ea3n ph\u00ed n\u00e0y."
+},
+"allFiguresIn": {
+"message": "T\u1ea5t c\u1ea3 s\u1ed1 ti\u1ec1n \u0111\u1ec1u t\u00ednh b\u1eb1ng \ue0001\ue001."
+},
+"affil": {
+"message": "\u0110\u00e2y l\u00e0 li\u00ean k\u1ebft ri\u00eang c\u1ee7a t\u1eebng trang; Underbook kh\u00f4ng ki\u1ebfm \u0111\u01b0\u1ee3c g\u00ec t\u1eeb c\u00e1c li\u00ean k\u1ebft n\u00e0y v\u00e0 kh\u00f4ng bao gi\u1edd thay \u0111\u1ed5i vi\u1ec7c hi\u1ec3n th\u1ecb nh\u1eefng gi\u00e1 n\u00e0o."
+},
+"youBook": {
+"message": "B\u1ea1n \u0111\u1eb7t ph\u00f2ng tr\u00ean trang b\u1ea1n ch\u1ecdn."
+},
+"checkRoomCancel": {
+"message": "H\u00e3y ki\u1ec3m tra ph\u00f2ng v\u00e0 \u0111i\u1ec1u ki\u1ec7n h\u1ee7y tr\u01b0\u1edbc khi \u0111\u1eb7t."
+},
+"shareRow": {
+"message": "\ue0001\ue001: \ue0002\ue001."
+},
+"hostLowest": {
+"message": "\ue0001\ue001 \u0111\u00e3 c\u00f3 gi\u00e1 th\u1ea5p nh\u1ea5t m\u00e0 ch\u00fang t\u00f4i t\u00ecm th\u1ea5y: \ue0002\ue001 \ue0003\ue001."
+},
+"hostLowestSay": {
+"message": "\ue0001\ue001 c\u00f3 gi\u00e1 th\u1ea5p nh\u1ea5t m\u00e0 Underbook t\u00ecm th\u1ea5y: \ue0002\ue001 \ue0003\ue001."
+},
+"parityRoomed": {
+"message": "Kh\u00f4ng trang n\u00e0o c\u00f3 n\u00eau t\u00ean ph\u00f2ng ni\u00eam y\u1ebft gi\u00e1 d\u01b0\u1edbi \ue0001\ue001."
+},
+"parityNoRooms": {
+"message": "Kh\u00f4ng trang n\u00e0o ni\u00eam y\u1ebft gi\u00e1 d\u01b0\u1edbi \ue0001\ue001, d\u00f9 kh\u00f4ng trang n\u00e0o hi\u1ec3n th\u1ecb th\u00f4ng tin ph\u00f2ng."
+},
+"parityCheckedSite": {
+"message": "Hi\u1ec7n kh\u00f4ng trang n\u00e0o ch\u00fang t\u00f4i \u0111\u00e3 ki\u1ec3m tra ni\u00eam y\u1ebft gi\u00e1 th\u1ea5p h\u01a1n \ue0001\ue001 t\u1eeb 5% tr\u1edf l\u00ean."
+},
+"parityForYouSite": {
+"message": "Hi\u1ec7n kh\u00f4ng trang n\u00e0o c\u00f3 gi\u00e1 d\u00e0nh cho b\u1ea1n ni\u00eam y\u1ebft th\u1ea5p h\u01a1n \ue0001\ue001 t\u1eeb 5% tr\u1edf l\u00ean."
+},
+"parityCheckedGoing": {
+"message": "Hi\u1ec7n kh\u00f4ng trang n\u00e0o ch\u00fang t\u00f4i \u0111\u00e3 ki\u1ec3m tra ni\u00eam y\u1ebft th\u1ea5p h\u01a1n gi\u00e1 th\u1ecb tr\u01b0\u1eddng t\u1eeb 5% tr\u1edf l\u00ean."
+},
+"parityForYouGoing": {
+"message": "Hi\u1ec7n kh\u00f4ng trang n\u00e0o c\u00f3 gi\u00e1 d\u00e0nh cho b\u1ea1n ni\u00eam y\u1ebft th\u1ea5p h\u01a1n gi\u00e1 th\u1ecb tr\u01b0\u1eddng t\u1eeb 5% tr\u1edf l\u00ean."
+},
+"openAt": {
+"message": "M\u1edf \ue0001\ue001: \ue0002\ue001 \ue0003\ue001"
+},
+"parityLow": {
+"message": "Gi\u00e1 th\u1ea5p nh\u1ea5t m\u00e0 ch\u00fang t\u00f4i t\u00ecm th\u1ea5y: \ue0001\ue001, \ue0002\ue001, so v\u1edbi \ue0004\ue001 tr\u00ean \ue0003\ue001."
+},
+"floorEst": {
+"message": "\ue0001\ue001 l\u00e0 gi\u00e1 ni\u00eam y\u1ebft, kh\u00f4ng b\u00e1o thu\u1ebf. Kho\u1ea3ng \ue0002\ue001 k\u00e8m thu\u1ebf \u01b0\u1edbc t\u00ednh."
+},
+"floorPre": {
+"message": "\ue0001\ue001 l\u00e0 gi\u00e1 tr\u01b0\u1edbc thu\u1ebf."
+},
+"floorListed": {
+"message": "Gi\u00e1 ni\u00eam y\u1ebft k\u00e8m thu\u1ebf: kho\u1ea3ng \ue0001\ue001."
+},
+"floorAllIn": {
+"message": "Kho\u1ea3ng \ue0001\ue001, \u0111\u00e3 g\u1ed3m thu\u1ebf v\u00e0 ph\u00ed."
+},
+"aboutPrice": {
+"message": "Kho\u1ea3ng \ue0001\ue001 \ue0002\ue001."
+},
+"hostAboveNote": {
+"message": "\ue0001\ue001 c\u00f3 gi\u00e1 cho ng\u00e0y c\u1ee7a b\u1ea1n th\u1ea5p h\u01a1n \ue0002\ue001% so v\u1edbi gi\u00e1 ni\u00eam y\u1ebft th\u1ea5p nh\u1ea5t c\u1ee7a \ue0003\ue001."
+},
+"hostAboveSay": {
+"message": "\ue0001\ue001 c\u00f3 gi\u00e1 cho nh\u1eefng ng\u00e0y n\u00e0y th\u1ea5p h\u01a1n \ue0002\ue001% so v\u1edbi gi\u00e1 ni\u00eam y\u1ebft th\u1ea5p nh\u1ea5t c\u1ee7a \ue0003\ue001."
+},
+"theirRoom": {
+"message": "Gi\u00e1 c\u1ee7a trang \u0111\u00f3 d\u00e0nh cho: \ue0001\ue001."
+},
+"theirNoRoom": {
+"message": "Trang \u0111\u00f3 kh\u00f4ng n\u00f3i gi\u00e1 n\u00e0y d\u00e0nh cho ph\u00f2ng n\u00e0o, v\u00ec v\u1eady h\u00e3y ki\u1ec3m tra ph\u00f2ng tr\u01b0\u1edbc khi \u0111\u1eb7t."
+},
+"fcListed": {
+"message": "C\u00f3 ghi h\u1ee7y mi\u1ec5n ph\u00ed."
+},
+"watchLead": {
+"message": "Nh\u1eadn email n\u1ebfu gi\u00e1 k\u1ef3 l\u01b0u tr\u00fa n\u00e0y gi\u1ea3m"
+},
+"watchBack": {
+"message": "B\u1ea1n quay l\u1ea1i xem k\u1ef3 l\u01b0u tr\u00fa n\u00e0y? Ch\u00fang t\u00f4i c\u00f3 th\u1ec3 ki\u1ec3m tra m\u1ed7i ng\u00e0y cho b\u1ea1n."
+},
+"watchRule": {
+"message": "Ch\u00fang t\u00f4i ki\u1ec3m tra gi\u00e1 th\u1ecb tr\u01b0\u1eddng m\u1ed7i ng\u00e0y m\u1ed9t l\u1ea7n v\u00e0 g\u1eedi email cho b\u1ea1n n\u1ebfu gi\u00e1 n\u00e0y th\u1ea5p h\u01a1n \u00edt nh\u1ea5t 5% trong hai l\u1ea7n ki\u1ec3m tra h\u1eb1ng ng\u00e0y li\u00ean ti\u1ebfp."
+},
+"bookingTip": {
+"message": "B\u1ea1n \u0111\u1ecbnh \u0111\u1eb7t ph\u00f2ng ngay? H\u00e3y ch\u1ecdn gi\u00e1 c\u00f3 h\u1ee7y mi\u1ec5n ph\u00ed \u0111\u1ec3 c\u00f3 th\u1ec3 \u0111\u1eb7t l\u1ea1i n\u1ebfu gi\u00e1 gi\u1ea3m."
+},
+"notReady": {
+"message": "Ch\u01b0a s\u1eb5n s\u00e0ng \u0111\u1eb7t ph\u00f2ng?"
+},
+"seenNote": {
+"message": "L\u1ea7n ki\u1ec3m tra tr\u01b0\u1edbc (\ue0001\ue001): gi\u00e1 th\u1ecb tr\u01b0\u1eddng \ue0002\ue001 \ue0003\ue001. Hi\u1ec7n t\u1ea1i \ue0004\ue001, \ue0005\ue001."
+},
+"moveSame": {
+"message": "g\u1ea7n nh\u01b0 kh\u00f4ng \u0111\u1ed5i"
+},
+"moveDown": {
+"message": "gi\u1ea3m \ue0001\ue001"
+},
+"moveUp": {
+"message": "t\u0103ng \ue0001\ue001"
+},
+"shareBtn": {
+"message": "Chia s\u1ebb l\u01b0\u1ee3t ki\u1ec3m tra"
+},
+"shareLinkLabel": {
+"message": "Li\u00ean k\u1ebft \u0111\u1ebfn l\u01b0\u1ee3t ki\u1ec3m tra n\u00e0y"
+},
+"shareCopied": {
+"message": "\u0110\u00e3 sao ch\u00e9p li\u00ean k\u1ebft \u0111\u1ebfn l\u01b0\u1ee3t ki\u1ec3m tra n\u00e0y, k\u00e8m k\u1ebft qu\u1ea3 t\u00ecm \u0111\u01b0\u1ee3c."
+},
+"shareCopyHand": {
+"message": "Sao ch\u00e9p li\u00ean k\u1ebft n\u00e0y \u0111\u1ec3 chia s\u1ebb l\u01b0\u1ee3t ki\u1ec3m tra."
+},
+"shareIntro": {
+"message": "Ki\u1ec3m tra gi\u00e1 kh\u00e1ch s\u1ea1n ng\u00e0y \ue0001\ue001: \ue0002\ue001, \ue0003\ue001 (\ue0004\ue001)."
+},
+"sharePerRoom": {
+"message": "Gi\u00e1 t\u00ednh theo m\u1ed7i ph\u00f2ng cho \ue0001\ue001."
+},
+"shareClamped": {
+"message": "Gi\u00e1 t\u00ednh cho 6 ng\u01b0\u1eddi l\u1edbn m\u1ed7i ph\u00f2ng."
+},
+"shareFees": {
+"message": "Ph\u00ed khu ngh\u1ec9 d\u01b0\u1ee1ng/ph\u00ed ch\u1ed7 ngh\u1ec9 c\u00f3 th\u1ec3 ch\u01b0a \u0111\u01b0\u1ee3c t\u00ednh."
+},
+"shareAgain": {
+"message": "Li\u00ean k\u1ebft s\u1ebd ch\u1ea1y l\u1ea1i l\u01b0\u1ee3t ki\u1ec3m tra v\u1edbi gi\u00e1 c\u1ee7a h\u00f4m nay."
+},
+"tbResult": {
+"message": "Underbook: \ue0001\ue001 Nh\u1ea5p \u0111\u1ec3 xem th\u1ebb."
+},
+"tbSite": {
+"message": "Underbook ho\u1ea1t \u0111\u1ed9ng tr\u00ean \ue0001\ue001. H\u00e3y m\u1edf trang kh\u00e1ch s\u1ea1n v\u1edbi ng\u00e0y l\u01b0u tr\u00fa \u0111\u00e3 ch\u1ecdn, Underbook s\u1ebd t\u1ef1 ki\u1ec3m tra c\u00e1c trang \u0111\u1eb7t ph\u00f2ng kh\u00e1c. Nh\u1ea5p \u0111\u1ec3 ki\u1ec3m tra trang n\u00e0y."
+},
+"tbChecking": {
+"message": "Underbook \u0111ang ki\u1ec3m tra c\u00e1c trang \u0111\u1eb7t ph\u00f2ng kh\u00e1c cho k\u1ef3 l\u01b0u tr\u00fa n\u00e0y."
+},
+"dropLabel": {
+"message": "\u0110\u00e1nh d\u1ea5u tr\u00ean thanh c\u00f4ng c\u1ee5 n\u1ebfu gi\u00e1 k\u1ef3 l\u01b0u tr\u00fa n\u00e0y gi\u1ea3m"
+},
+"dropOn": {
+"message": "\u0110\u00e3 b\u1eadt. Underbook s\u1ebd ki\u1ec3m tra k\u1ef3 l\u01b0u tr\u00fa n\u00e0y m\u1ed7i ng\u00e0y m\u1ed9t l\u1ea7n trong t\u1ed1i \u0111a 14 ng\u00e0y, g\u1eedi \u0111\u00fang nh\u1eefng th\u00f4ng tin m\u00e0 l\u01b0\u1ee3t ki\u1ec3m tra n\u00e0y \u0111\u00e3 g\u1eedi, v\u00e0 \u0111\u00e1nh d\u1ea5u bi\u1ec3u t\u01b0\u1ee3ng c\u1ee7a m\u00ecnh n\u1ebfu gi\u00e1 th\u1ecb tr\u01b0\u1eddng gi\u1ea3m t\u1eeb 5% tr\u1edf l\u00ean."
+},
+"dropOff": {
+"message": "\u0110\u00e3 t\u1eaft. Underbook s\u1ebd kh\u00f4ng t\u1ef1 ki\u1ec3m tra l\u1ea1i c\u00e1c k\u1ef3 l\u01b0u tr\u00fa c\u1ee7a b\u1ea1n."
+},
+"dropPin": {
+"message": "Ghim Underbook t\u1eeb menu h\u00ecnh m\u1ea3nh gh\u00e9p (Ti\u1ec7n \u00edch m\u1edf r\u1ed9ng) \u0111\u1ec3 th\u1ea5y bi\u1ec3u t\u01b0\u1ee3ng \u0111\u01b0\u1ee3c \u0111\u00e1nh d\u1ea5u."
+},
+"dropOpened": {
+"message": "Underbook \u0111\u00e3 \u0111\u00e1nh d\u1ea5u bi\u1ec3u t\u01b0\u1ee3ng c\u1ee7a m\u00ecnh cho k\u1ef3 l\u01b0u tr\u00fa n\u00e0y v\u00ec gi\u00e1 th\u1ecb tr\u01b0\u1eddng \u0111\u00e3 gi\u1ea3m t\u1eeb 5% tr\u1edf l\u00ean k\u1ec3 t\u1eeb khi b\u1ea1n ki\u1ec3m tra."
+},
+"dropStop": {
+"message": "D\u1eebng \u0111\u00e1nh d\u1ea5u"
+},
+"dropDone": {
+"message": "Xong. Underbook s\u1ebd kh\u00f4ng t\u1ef1 xem l\u1ea1i c\u00e1c k\u1ef3 l\u01b0u tr\u00fa b\u1ea1n \u0111\u00e3 ki\u1ec3m tra, c\u0169ng kh\u00f4ng \u0111\u00e1nh d\u1ea5u bi\u1ec3u t\u01b0\u1ee3ng n\u1eefa."
+},
+"reviewAskText": {
+"message": "M\u1ed9t \u0111\u00e1nh gi\u00e1 tr\u00ean \ue0001\ue001, d\u00f9 khen hay ch\u00ea, gi\u00fap nh\u1eefng du kh\u00e1ch kh\u00e1c t\u00ecm th\u1ea5y Underbook."
+},
+"rateAskWin": {
+"message": "B\u1ea1n \u0111\u00e3 m\u1edf m\u1ee9c gi\u00e1 th\u1ea5p h\u01a1n m\u00e0 Underbook t\u00ecm th\u1ea5y. M\u1ed9t \u0111\u00e1nh gi\u00e1 tr\u00ean \ue0001\ue001, d\u00f9 khen hay ch\u00ea, gi\u00fap nh\u1eefng du kh\u00e1ch kh\u00e1c t\u00ecm th\u1ea5y Underbook."
+},
+"reviewAskLink": {
+"message": "\u0110\u00e1nh gi\u00e1 Underbook"
+},
+"storeCws": {
+"message": "Chrome Web Store"
+},
+"storeEdge": {
+"message": "Edge Add-ons"
+},
+"storeAmo": {
+"message": "Firefox Add-ons"
+},
+"storeOpera": {
+"message": "Opera add-ons"
+},
+"notNow": {
+"message": "\u0110\u1ec3 sau"
+},
+"tipList": {
+"message": "Underbook \u0111\u00e3 b\u1eadt. Ti\u1ec7n \u00edch ki\u1ec3m tra t\u1eebng kh\u00e1ch s\u1ea1n m\u1ed9t, ngay tr\u00ean trang ri\u00eang c\u1ee7a kh\u00e1ch s\u1ea1n \u0111\u00f3. H\u00e3y m\u1edf m\u1ed9t kh\u00e1ch s\u1ea1n trong danh s\u00e1ch n\u00e0y, Underbook s\u1ebd cho b\u1ea1n bi\u1ebft c\u00f3 trang \u0111\u1eb7t ph\u00f2ng n\u00e0o kh\u00e1c c\u00f3 gi\u00e1 th\u1ea5p h\u01a1n cho ng\u00e0y c\u1ee7a b\u1ea1n kh\u00f4ng."
+},
+"tipSite": {
+"message": "Underbook ho\u1ea1t \u0111\u1ed9ng tr\u00ean \ue0001\ue001. H\u00e3y m\u1edf trang kh\u00e1ch s\u1ea1n v\u1edbi ng\u00e0y l\u01b0u tr\u00fa \u0111\u00e3 ch\u1ecdn, Underbook s\u1ebd cho b\u1ea1n bi\u1ebft c\u00f3 trang \u0111\u1eb7t ph\u00f2ng n\u00e0o kh\u00e1c c\u00f3 gi\u00e1 th\u1ea5p h\u01a1n cho k\u1ef3 l\u01b0u tr\u00fa \u0111\u00f3 kh\u00f4ng."
+},
+"tipCap": {
+"message": "Underbook hi\u1ec3n th\u1ecb m\u1eb9o nh\u01b0 th\u1ebf n\u00e0y t\u1ed1i \u0111a m\u1ed7i \ue0001\ue001 ng\u00e0y m\u1ed9t l\u1ea7n tr\u00ean \ue0002\ue001."
+},
+"tipPin": {
+"message": "Ghim Underbook t\u1eeb menu h\u00ecnh m\u1ea3nh gh\u00e9p (Ti\u1ec7n \u00edch m\u1edf r\u1ed9ng), bi\u1ec3u t\u01b0\u1ee3ng c\u1ee7a Underbook s\u1ebd hi\u1ec7n ON tr\u00ean c\u00e1c trang m\u00e0 ti\u1ec7n \u00edch ho\u1ea1t \u0111\u1ed9ng."
+},
+"tipOk": {
+"message": "\u0110\u00e3 hi\u1ec3u"
+},
+"tipOff": {
+"message": "Kh\u00f4ng hi\u1ec7n m\u1eb9o n\u1eefa"
+},
+"cfRegion": {
+"message": "Underbook: theo d\u00f5i \u0111\u1eb7t ph\u00f2ng n\u00e0y"
+},
+"cfHead": {
+"message": "Theo d\u00f5i \u0111\u1eb7t ph\u00f2ng n\u00e0y \u0111\u1ec3 bi\u1ebft khi c\u00f3 gi\u00e1 th\u1ea5p h\u01a1n?"
+},
+"cfRule": {
+"message": "Underbook c\u00f3 th\u1ec3 ki\u1ec3m tra k\u1ef3 l\u01b0u tr\u00fa n\u00e0y m\u1ed7i ng\u00e0y m\u1ed9t l\u1ea7n cho \u0111\u1ebfn khi h\u1ebft h\u1ea1n h\u1ee7y mi\u1ec5n ph\u00ed c\u1ee7a b\u1ea1n. N\u1ebfu m\u1ed9t m\u1ee9c gi\u00e1 ni\u00eam y\u1ebft th\u1ea5p h\u01a1n \u00edt nh\u1ea5t 5% trong hai l\u1ea7n ki\u1ec3m tra h\u1eb1ng ng\u00e0y li\u00ean ti\u1ebfp, ch\u00fang t\u00f4i s\u1ebd g\u1eedi email cho b\u1ea1n m\u1ed9t l\u1ea7n \u0111\u1ec3 b\u1ea1n c\u00f3 th\u1ec3 \u0111\u1eb7t l\u1ea1i."
+},
+"cfRemind7": {
+"message": "Ch\u00fang t\u00f4i c\u0169ng nh\u1eafc b\u1ea1n m\u1ed9t tu\u1ea7n tr\u01b0\u1edbc v\u00e0 m\u1ed9t ng\u00e0y tr\u01b0\u1edbc khi h\u1ebft h\u1ea1n h\u1ee7y mi\u1ec5n ph\u00ed."
+},
+"cfRemind1": {
+"message": "Ch\u00fang t\u00f4i c\u0169ng nh\u1eafc b\u1ea1n m\u1ed9t ng\u00e0y tr\u01b0\u1edbc khi h\u1ebft h\u1ea1n h\u1ee7y mi\u1ec5n ph\u00ed."
+},
+"cfHelpTotal": {
+"message": "T\u00ednh t\u1eeb t\u1ed5ng \ue0001\ue001 tr\u00ean trang n\u00e0y, cho \ue0002\ue001. H\u00e3y s\u1eeda n\u1ebfu t\u1ed5ng n\u00e0y ch\u01b0a g\u1ed3m thu\u1ebf ho\u1eb7c ph\u00ed."
+},
+"cfHelpNightly": {
+"message": "L\u1ea5y t\u1eeb trang n\u00e0y. H\u00e3y s\u1eeda n\u1ebfu gi\u00e1 n\u00e0y ch\u01b0a g\u1ed3m thu\u1ebf ho\u1eb7c ph\u00ed."
+},
+"cfHelpNone": {
+"message": "H\u00e3y nh\u1eadp s\u1ed1 ti\u1ec1n b\u1ea1n \u0111\u00e3 tr\u1ea3 m\u1ed7i \u0111\u00eam, g\u1ed3m thu\u1ebf v\u00e0 ph\u00ed."
+},
+"cfCancelHelp": {
+"message": "L\u1ea5y t\u1eeb trang n\u00e0y. H\u00e3y ki\u1ec3m tra gi\u1edd ch\u00ednh x\u00e1c trong x\u00e1c nh\u1eadn \u0111\u1eb7t ph\u00f2ng c\u1ee7a b\u1ea1n."
+},
+"adultsLabel": {
+"message": "Ng\u01b0\u1eddi l\u1edbn"
+},
+"cfEmailLabel": {
+"message": "Email c\u1ee7a b\u1ea1n \u0111\u1ec3 nh\u1eadn th\u00f4ng b\u00e1o v\u1ec1 \u0111\u1eb7t ph\u00f2ng n\u00e0y"
+},
+"cfGo": {
+"message": "Theo d\u00f5i \u0111\u1eb7t ph\u00f2ng n\u00e0y"
+},
+"noThanks": {
+"message": "Kh\u00f4ng, c\u1ea3m \u01a1n"
+},
+"cfFine": {
+"message": "Kh\u00f4ng c\u00f3 g\u00ec t\u1eeb trang n\u00e0y \u0111\u01b0\u1ee3c g\u1eedi \u0111i cho \u0111\u1ebfn khi b\u1ea1n nh\u1ea5n n\u00fat. Underbook kh\u00f4ng \u0111\u1ecdc m\u00e3 \u0111\u1eb7t ph\u00f2ng, t\u00ean hay th\u00f4ng tin thanh to\u00e1n c\u1ee7a b\u1ea1n. Ch\u1ec9 c\u00f3 email v\u1ec1 \u0111\u1eb7t ph\u00f2ng n\u00e0y. H\u1ee7y \u0111\u0103ng k\u00fd ch\u1ec9 v\u1edbi m\u1ed9t c\u00fa nh\u1ea5p."
+},
+"errAdults": {
+"message": "H\u00e3y nh\u1eadp s\u1ed1 ng\u01b0\u1eddi l\u1edbn."
+},
+"cfAlready": {
+"message": "B\u1ea1n \u0111\u00e3 theo d\u00f5i \u0111\u1eb7t ph\u00f2ng n\u00e0y r\u1ed3i. X\u00e1c nh\u1eadn tr\u01b0\u1edbc \u0111\u00f3 c\u1ee7a b\u1ea1n v\u1eabn c\u00f2n hi\u1ec7u l\u1ef1c."
+},
+"cfDone7": {
+"message": "\u0110ang theo d\u00f5i \u0111\u1eb7t ph\u00f2ng c\u1ee7a b\u1ea1n. Ch\u00fang t\u00f4i s\u1ebd g\u1eedi email cho b\u1ea1n n\u1ebfu xu\u1ea5t hi\u1ec7n gi\u00e1 th\u1ea5p h\u01a1n tr\u01b0\u1edbc ng\u00e0y \ue0001\ue001, v\u00e0 nh\u1eafc b\u1ea1n m\u1ed9t tu\u1ea7n tr\u01b0\u1edbc v\u00e0 m\u1ed9t ng\u00e0y tr\u01b0\u1edbc khi h\u1ebft h\u1ea1n h\u1ee7y mi\u1ec5n ph\u00ed."
+},
+"cfDone1": {
+"message": "\u0110ang theo d\u00f5i \u0111\u1eb7t ph\u00f2ng c\u1ee7a b\u1ea1n. Ch\u00fang t\u00f4i s\u1ebd g\u1eedi email cho b\u1ea1n n\u1ebfu xu\u1ea5t hi\u1ec7n gi\u00e1 th\u1ea5p h\u01a1n tr\u01b0\u1edbc ng\u00e0y \ue0001\ue001, v\u00e0 nh\u1eafc b\u1ea1n m\u1ed9t ng\u00e0y tr\u01b0\u1edbc khi h\u1ebft h\u1ea1n h\u1ee7y mi\u1ec5n ph\u00ed."
+},
+"confirmNone": {
+"message": "Underbook kh\u00f4ng \u0111\u1ecdc \u0111\u01b0\u1ee3c kh\u00e1ch s\u1ea1n, ng\u00e0y l\u01b0u tr\u00fa v\u00e0 ng\u00e0y h\u1ee7y mi\u1ec5n ph\u00ed c\u1ee7a \u0111\u1eb7t ph\u00f2ng n\u00e0y tr\u00ean trang n\u00e0y, n\u00ean kh\u00f4ng c\u00f3 g\u00ec \u0111\u1ec3 theo d\u00f5i \u1edf \u0111\u00e2y."
+},
+"noDates": {
+"message": "H\u00e3y ch\u1ecdn ng\u00e0y nh\u1eadn ph\u00f2ng v\u00e0 tr\u1ea3 ph\u00f2ng tr\u00ean trang kh\u00e1ch s\u1ea1n. Sau \u0111\u00f3 Underbook s\u1ebd t\u1ef1 \u0111\u1ed9ng ki\u1ec3m tra c\u00e1c trang \u0111\u1eb7t ph\u00f2ng kh\u00e1c."
+},
+"ndWhy": {
+"message": "Ng\u00e0y c\u1ee7a k\u1ef3 l\u01b0u tr\u00fa g\u1ea7n nh\u1ea5t b\u1ea1n \u0111\u00e3 ki\u1ec3m tra b\u1eb1ng Underbook."
+},
+"ndLead": {
+"message": "Ho\u1eb7c ki\u1ec3m tra kh\u00e1ch s\u1ea1n n\u00e0y cho ng\u00e0y c\u1ee7a b\u1ea1n t\u1ea1i \u0111\u00e2y:"
+},
+"ndIn": {
+"message": "Nh\u1eadn ph\u00f2ng"
+},
+"ndOut": {
+"message": "Tr\u1ea3 ph\u00f2ng"
+},
+"ndGo": {
+"message": "Ki\u1ec3m tra gi\u00e1"
+},
+"ndErrName": {
+"message": "Underbook kh\u00f4ng \u0111\u1ecdc \u0111\u01b0\u1ee3c t\u00ean kh\u00e1ch s\u1ea1n \u1edf \u0111\u00e2y. H\u00e3y ch\u1ecdn ng\u00e0y tr\u00ean trang kh\u00e1ch s\u1ea1n."
+},
+"ndErrDates": {
+"message": "H\u00e3y ch\u1ecdn ng\u00e0y nh\u1eadn ph\u00f2ng v\u00e0 ng\u00e0y tr\u1ea3 ph\u00f2ng."
+},
+"ndErrPast": {
+"message": "H\u00e3y ch\u1ecdn ng\u00e0y nh\u1eadn ph\u00f2ng t\u1eeb h\u00f4m nay tr\u1edf \u0111i."
+},
+"ndErrOrder": {
+"message": "H\u00e3y ch\u1ecdn ng\u00e0y tr\u1ea3 ph\u00f2ng sau ng\u00e0y nh\u1eadn ph\u00f2ng."
+},
+"ndErrLong": {
+"message": "Underbook ki\u1ec3m tra c\u00e1c k\u1ef3 l\u01b0u tr\u00fa t\u1ed1i \u0111a \ue0001\ue001 \u0111\u00eam."
+},
+"ndAuto": {
+"message": "Ng\u00e0y c\u1ee7a l\u1ea7n g\u1ea7n nh\u1ea5t b\u1ea1n ki\u1ec3m tra kh\u00e1ch s\u1ea1n n\u00e0y: \ue0001\ue001, \ue0002\ue001."
+},
+"ndAutoLast": {
+"message": "Ng\u00e0y c\u1ee7a l\u1ea7n ki\u1ec3m tra g\u1ea7n nh\u1ea5t c\u1ee7a b\u1ea1n: \ue0001\ue001, \ue0002\ue001."
+},
+"ndChange": {
+"message": "\u0110\u1ed5i ng\u00e0y"
+},
+"noHotelSite": {
+"message": "Ch\u00fang t\u00f4i kh\u00f4ng t\u00ecm th\u1ea5y kh\u00e1ch s\u1ea1n n\u00e0o tr\u00ean trang n\u00e0y. Underbook ho\u1ea1t \u0111\u1ed9ng tr\u00ean c\u00e1c trang kh\u00e1ch s\u1ea1n c\u1ee7a \ue0001\ue001: h\u00e3y m\u1edf trang kh\u00e1ch s\u1ea1n v\u1edbi ng\u00e0y l\u01b0u tr\u00fa \u0111\u00e3 ch\u1ecdn, Underbook s\u1ebd t\u1ef1 ki\u1ec3m tra c\u00e1c trang \u0111\u1eb7t ph\u00f2ng kh\u00e1c."
+},
+"noHotelClick": {
+"message": "Ch\u00fang t\u00f4i kh\u00f4ng t\u00ecm th\u1ea5y kh\u00e1ch s\u1ea1n n\u00e0o tr\u00ean trang n\u00e0y. H\u00e3y m\u1edf trang \u0111\u1eb7t ph\u00f2ng c\u1ee7a m\u1ed9t kh\u00e1ch s\u1ea1n v\u00e0 nh\u1ea5p l\u1ea1i v\u00e0o Underbook."
+},
+"noHotelChoose": {
+"message": "Ch\u00fang t\u00f4i kh\u00f4ng t\u00ecm th\u1ea5y kh\u00e1ch s\u1ea1n n\u00e0o tr\u00ean trang n\u00e0y. H\u00e3y m\u1edf trang \u0111\u1eb7t ph\u00f2ng c\u1ee7a m\u1ed9t kh\u00e1ch s\u1ea1n v\u00e0 ch\u1ecdn l\u1ea1i Underbook."
+},
+"noHotelAndroid": {
+"message": "Ch\u00fang t\u00f4i kh\u00f4ng t\u00ecm th\u1ea5y kh\u00e1ch s\u1ea1n n\u00e0o tr\u00ean trang n\u00e0y. H\u00e3y m\u1edf trang \u0111\u1eb7t ph\u00f2ng c\u1ee7a m\u1ed9t kh\u00e1ch s\u1ea1n v\u00e0 ch\u1ecdn l\u1ea1i Underbook trong menu Ti\u1ec7n \u00edch m\u1edf r\u1ed9ng (Extensions) c\u1ee7a Firefox."
+},
+"noStayClick": {
+"message": "Underbook c\u1ea7n m\u1ed9t kh\u00e1ch s\u1ea1n c\u00f9ng ng\u00e0y nh\u1eadn ph\u00f2ng v\u00e0 tr\u1ea3 ph\u00f2ng c\u1ee7a b\u1ea1n, nh\u01b0ng kh\u00f4ng t\u00ecm th\u1ea5y ng\u00e0y n\u00e0o tr\u00ean trang n\u00e0y. Tr\u00ean trang \u0111\u1eb7t ph\u00f2ng c\u1ee7a kh\u00e1ch s\u1ea1n, h\u00e3y ch\u1ecdn ng\u00e0y, r\u1ed3i nh\u1ea5p l\u1ea1i v\u00e0o Underbook."
+},
+"noStayChoose": {
+"message": "Underbook c\u1ea7n m\u1ed9t kh\u00e1ch s\u1ea1n c\u00f9ng ng\u00e0y nh\u1eadn ph\u00f2ng v\u00e0 tr\u1ea3 ph\u00f2ng c\u1ee7a b\u1ea1n, nh\u01b0ng kh\u00f4ng t\u00ecm th\u1ea5y ng\u00e0y n\u00e0o tr\u00ean trang n\u00e0y. Tr\u00ean trang \u0111\u1eb7t ph\u00f2ng c\u1ee7a kh\u00e1ch s\u1ea1n, h\u00e3y ch\u1ecdn ng\u00e0y, r\u1ed3i ch\u1ecdn l\u1ea1i Underbook."
+},
+"noStayAndroid": {
+"message": "Underbook c\u1ea7n m\u1ed9t kh\u00e1ch s\u1ea1n c\u00f9ng ng\u00e0y nh\u1eadn ph\u00f2ng v\u00e0 tr\u1ea3 ph\u00f2ng c\u1ee7a b\u1ea1n, nh\u01b0ng kh\u00f4ng t\u00ecm th\u1ea5y ng\u00e0y n\u00e0o tr\u00ean trang n\u00e0y. Tr\u00ean trang \u0111\u1eb7t ph\u00f2ng c\u1ee7a kh\u00e1ch s\u1ea1n, h\u00e3y ch\u1ecdn ng\u00e0y, r\u1ed3i ch\u1ecdn l\u1ea1i Underbook trong menu Ti\u1ec7n \u00edch m\u1edf r\u1ed9ng (Extensions) c\u1ee7a Firefox."
+},
+"tbxHead": {
+"message": "Chuy\u1ebfn t\u1edbi, b\u1ea1n s\u1ebd \u1edf \u0111\u00e2u?"
+},
+"tbxWhat": {
+"message": "H\u00e3y t\u00ecm \u1edf \u0111\u00e2y, r\u1ed3i m\u1edf m\u1ed9t kh\u00e1ch s\u1ea1n trong k\u1ebft qu\u1ea3, v\u00e0 Underbook s\u1ebd ki\u1ec3m tra gi\u00e1 c\u1ee7a kh\u00e1ch s\u1ea1n \u0111\u00f3."
+},
+"tbxPlace": {
+"message": "Th\u00e0nh ph\u1ed1 ho\u1eb7c kh\u00e1ch s\u1ea1n"
+},
+"tbxPlaceHint": {
+"message": "v\u00ed d\u1ee5: Lisbon ho\u1eb7c t\u00ean kh\u00e1ch s\u1ea1n"
+},
+"tbxBooking": {
+"message": "T\u00ecm tr\u00ean Booking.com"
+},
+"tbxExpedia": {
+"message": "Ho\u1eb7c Expedia"
+},
+"tbxNote": {
+"message": "M\u1edf trong th\u1ebb m\u1edbi, cho hai ng\u01b0\u1eddi l\u1edbn (b\u1ea1n c\u00f3 th\u1ec3 \u0111\u1ed5i \u1edf \u0111\u00f3). Kh\u00f4ng c\u00f3 g\u00ec \u0111\u01b0\u1ee3c \u0111\u1eb7t."
+},
+"tbxErrPlace": {
+"message": "H\u00e3y nh\u1eadp m\u1ed9t th\u00e0nh ph\u1ed1 ho\u1eb7c m\u1ed9t kh\u00e1ch s\u1ea1n."
+},
+"usageNote": {
+"message": "Underbook g\u1eedi th\u1ed1ng k\u00ea s\u1eed d\u1ee5ng \u1ea9n danh (kh\u00f4ng bao gi\u1edd g\u1ed3m kh\u00e1ch s\u1ea1n, ng\u00e0y hay trang web) \u0111\u1ec3 ch\u00fang t\u00f4i s\u1eeda nh\u1eefng g\u00ec ch\u01b0a ho\u1ea1t \u0111\u1ed9ng t\u1ed1t."
+},
+"usageOn": {
+"message": "Th\u1ed1ng k\u00ea s\u1eed d\u1ee5ng \u1ea9n danh \u0111ang b\u1eadt."
+},
+"usageOff": {
+"message": "Th\u1ed1ng k\u00ea s\u1eed d\u1ee5ng \u1ea9n danh \u0111ang t\u1eaft."
+},
+"usageTurnOff": {
+"message": "T\u1eaft"
+},
+"usageTurnOn": {
+"message": "B\u1eadt"
+},
+"menuMore": {
+"message": "Menu Underbook"
+},
+"menuSiteOff": {
+"message": "Kh\u00f4ng hi\u1ec7n tr\u00ean \ue0001\ue001"
+},
+"menuSettings": {
+"message": "C\u00e0i \u0111\u1eb7t"
+},
+"undo": {
+"message": "Ho\u00e0n t\u00e1c"
+},
+"gatePaused": {
+"message": "Underbook \u0111ang t\u1ea1m d\u1eebng. Underbook kh\u00f4ng ki\u1ec3m tra kh\u00e1ch s\u1ea1n n\u00e0o v\u00e0 kh\u00f4ng hi\u1ec7n th\u1ebb cho \u0111\u1ebfn khi b\u1ea1n b\u1eadt l\u1ea1i."
+},
+"gatePausedUntil": {
+"message": "Underbook \u0111ang t\u1ea1m d\u1eebng \u0111\u1ebfn \ue0001\ue001. \u0110\u1ebfn l\u00fac \u0111\u00f3, Underbook kh\u00f4ng ki\u1ec3m tra kh\u00e1ch s\u1ea1n n\u00e0o v\u00e0 kh\u00f4ng hi\u1ec7n th\u1ebb."
+},
+"gateSiteOff": {
+"message": "Underbook \u0111ang t\u1eaft tr\u00ean \ue0001\ue001. \u1ede \u0111\u00f3 Underbook kh\u00f4ng ki\u1ec3m tra kh\u00e1ch s\u1ea1n n\u00e0o v\u00e0 kh\u00f4ng hi\u1ec7n th\u1ebb."
+},
+"gateResume": {
+"message": "B\u1eadt l\u1ea1i Underbook"
+},
+"gateSiteOn": {
+"message": "B\u1eadt tr\u00ean \ue0001\ue001"
+},
+"tbPaused": {
+"message": "Underbook \u0111ang t\u1ea1m d\u1eebng. Nh\u1ea5p \u0111\u1ec3 b\u1eadt l\u1ea1i."
+},
+"tbPausedUntil": {
+"message": "Underbook \u0111ang t\u1ea1m d\u1eebng \u0111\u1ebfn \ue0001\ue001. Nh\u1ea5p \u0111\u1ec3 b\u1eadt l\u1ea1i."
+},
+"tbSiteOff": {
+"message": "Underbook \u0111ang t\u1eaft tr\u00ean \ue0001\ue001. Nh\u1ea5p \u0111\u1ec3 b\u1eadt l\u1ea1i tr\u00ean trang n\u00e0y."
+},
+"optTitle": {
+"message": "C\u00e0i \u0111\u1eb7t Underbook"
+},
+"optPauseHead": {
+"message": "T\u1ea1m d\u1eebng Underbook"
+},
+"optStateOn": {
+"message": "Underbook \u0111ang b\u1eadt."
+},
+"optStatePaused": {
+"message": "Underbook \u0111ang t\u1ea1m d\u1eebng cho \u0111\u1ebfn khi b\u1ea1n b\u1eadt l\u1ea1i."
+},
+"optStatePausedUntil": {
+"message": "Underbook \u0111ang t\u1ea1m d\u1eebng \u0111\u1ebfn \ue0001\ue001."
+},
+"optPauseWhat": {
+"message": "Trong l\u00fac t\u1ea1m d\u1eebng, Underbook kh\u00f4ng ki\u1ec3m tra kh\u00e1ch s\u1ea1n n\u00e0o, kh\u00f4ng hi\u1ec7n th\u1ebb v\u00e0 kh\u00f4ng g\u1eedi g\u00ec. C\u00e1c m\u1ee5c theo d\u00f5i gi\u00e1 c\u1ee7a b\u1ea1n v\u1eabn ti\u1ebfp t\u1ee5c: m\u1ed7i email c\u1ee7a ch\u00fang \u0111\u1ec1u c\u00f3 li\u00ean k\u1ebft \u0111\u1ec3 d\u1eebng theo d\u00f5i ch\u1ec9 v\u1edbi m\u1ed9t c\u00fa nh\u1ea5p."
+},
+"optPause24": {
+"message": "T\u1ea1m d\u1eebng 24 gi\u1edd"
+},
+"optPauseOn": {
+"message": "T\u1ea1m d\u1eebng cho \u0111\u1ebfn khi t\u00f4i b\u1eadt l\u1ea1i"
+},
+"optSitesHead": {
+"message": "C\u00e1c trang Underbook \u0111ang t\u1eaft"
+},
+"optSitesWhat": {
+"message": "Tr\u00ean c\u00e1c trang n\u00e0y, Underbook kh\u00f4ng ki\u1ec3m tra kh\u00e1ch s\u1ea1n n\u00e0o v\u00e0 kh\u00f4ng hi\u1ec7n th\u1ebb. \u0110\u1ec3 th\u00eam m\u1ed9t trang, h\u00e3y m\u1edf menu \u22ef tr\u00ean th\u1ebb Underbook \u1edf trang \u0111\u00f3."
+},
+"optSitesNone": {
+"message": "Ch\u01b0a c\u00f3. Underbook ch\u1ea1y tr\u00ean m\u1ecdi trang."
+},
+"optSiteOn": {
+"message": "B\u1eadt"
+},
+"optWatchesHead": {
+"message": "C\u00e1c m\u1ee5c theo d\u00f5i gi\u00e1 c\u1ee7a b\u1ea1n"
+},
+"optWatchesWhat": {
+"message": "C\u00e1c m\u1ee5c theo d\u00f5i gi\u00e1 \u0111\u01b0\u1ee3c \u0111\u1eb7t t\u1eeb tr\u00ecnh duy\u1ec7t n\u00e0y. D\u1eebng m\u1ed9t m\u1ee5c \u1edf \u0111\u00e2y c\u00f3 t\u00e1c d\u1ee5ng nh\u01b0 li\u00ean k\u1ebft m\u1ed9t c\u00fa nh\u1ea5p \u1edf cu\u1ed1i email c\u1ee7a m\u1ee5c \u0111\u00f3."
+},
+"optWatchesNone": {
+"message": "Ch\u01b0a c\u00f3 m\u1ee5c theo d\u00f5i gi\u00e1 n\u00e0o \u0111\u01b0\u1ee3c \u0111\u1eb7t t\u1eeb tr\u00ecnh duy\u1ec7t n\u00e0y."
+},
+"optWatchesOlder": {
+"message": "Kh\u00f4ng c\u00f3 \u1edf \u0111\u00e2y: c\u00e1c m\u1ee5c theo d\u00f5i \u0111\u01b0\u1ee3c \u0111\u1eb7t b\u1eb1ng phi\u00ean b\u1ea3n Underbook c\u0169 h\u01a1n, trong tr\u00ecnh duy\u1ec7t kh\u00e1c ho\u1eb7c tr\u00ean underbook.co. \u0110\u1ec3 d\u1eebng m\u1ed9t m\u1ee5c nh\u01b0 v\u1eady, h\u00e3y d\u00f9ng li\u00ean k\u1ebft m\u1ed9t c\u00fa nh\u1ea5p \u1edf cu\u1ed1i b\u1ea5t k\u1ef3 email n\u00e0o v\u1ec1 m\u1ee5c \u0111\u00f3."
+},
+"optWatchSince": {
+"message": "\u0110\u1eb7t ng\u00e0y \ue0001\ue001"
+},
+"optWatchStop": {
+"message": "D\u1eebng theo d\u00f5i n\u00e0y"
+},
+"optWatchStopLabel": {
+"message": "D\u1eebng theo d\u00f5i gi\u00e1 cho \ue0001\ue001"
+},
+"optWatchStopping": {
+"message": "\u0110ang d\u1eebng\u2026"
+},
+"optWatchStopped": {
+"message": "\u0110\u00e3 d\u1eebng. B\u1ea1n s\u1ebd kh\u00f4ng nh\u1eadn th\u00eam email v\u1ec1 k\u1ef3 l\u01b0u tr\u00fa n\u00e0y."
+},
+"optWatchStopFail": {
+"message": "Ch\u01b0a d\u1eebng \u0111\u01b0\u1ee3c l\u00fac n\u00e0y. H\u00e3y th\u1eed l\u1ea1i sau m\u1ed9t ph\u00fat ho\u1eb7c d\u00f9ng li\u00ean k\u1ebft trong email c\u1ee7a m\u1ee5c \u0111\u00f3."
+},
+"optWatchNoStop": {
+"message": "\u0110\u1ec3 d\u1eebng m\u1ee5c n\u00e0y, h\u00e3y d\u00f9ng li\u00ean k\u1ebft m\u1ed9t c\u00fa nh\u1ea5p \u1edf cu\u1ed1i email c\u1ee7a m\u1ee5c \u0111\u00f3."
+},
+"optLangHead": {
+"message": "Ng\u00f4n ng\u1eef"
+},
+"optLangLabel": {
+"message": "Ng\u00f4n ng\u1eef c\u1ee7a th\u1ebb v\u00e0 trang n\u00e0y"
+},
+"optLangAuto": {
+"message": "Ng\u00f4n ng\u1eef c\u1ee7a tr\u00ecnh duy\u1ec7t (\ue0001\ue001)"
+},
+"optLangFail": {
+"message": "Kh\u00f4ng \u0111\u1ed5i \u0111\u01b0\u1ee3c ng\u00f4n ng\u1eef. H\u00e3y th\u1eed l\u1ea1i."
+},
+"optPrivacy": {
+"message": "C\u00e1c c\u00e0i \u0111\u1eb7t n\u00e0y ch\u1ec9 n\u1eb1m trong tr\u00ecnh duy\u1ec7t n\u00e0y v\u00e0 kh\u00f4ng \u0111\u01b0\u1ee3c g\u1eedi \u0111\u1ebfn Underbook. Ch\u1ec9 m\u1ed9t n\u00fat g\u1eedi \u0111i m\u1ed9t th\u1ee9: \"D\u1eebng theo d\u00f5i n\u00e0y\" g\u1eedi m\u00e3 c\u1ee7a m\u1ee5c theo d\u00f5i \u0111\u00f3, gi\u1ed1ng m\u00e3 trong li\u00ean k\u1ebft \u1edf email c\u1ee7a m\u1ee5c \u0111\u00f3."
+}
+}

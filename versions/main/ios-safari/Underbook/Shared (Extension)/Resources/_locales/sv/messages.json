@@ -1,0 +1,974 @@
+{
+"termsFree": {
+"message": "Fri avbokning"
+},
+"termsNoFree": {
+"message": "Fri avbokning ej angiven"
+},
+"termsCancelUnknown": {
+"message": "Avbokningsvillkor ej angivna"
+},
+"termsRoom": {
+"message": "Rum: \ue0001\ue001"
+},
+"termsNoRoom": {
+"message": "Rumsnamn ej angivet"
+},
+"termsAdults": {
+"message": "\ue0001\ue001 vuxna"
+},
+"termsAdult": {
+"message": "1 vuxen"
+},
+"cardLocale": {
+"message": "sv"
+},
+"perNight": {
+"message": "\ue0001\ue001/natt"
+},
+"approx": {
+"message": "~\ue0001\ue001"
+},
+"basisAllIn": {
+"message": "inkl. skatter och avgifter"
+},
+"listAllIn": {
+"message": "inkl. skatter och avgifter"
+},
+"basisListed": {
+"message": "angivet pris"
+},
+"basisEst": {
+"message": "med uppskattade skatter"
+},
+"basisPre": {
+"message": "f\u00f6re skatt"
+},
+"rowPrice": {
+"message": "\ue0001\ue001 \ue0002\ue001"
+},
+"na": {
+"message": "saknas"
+},
+"quoteRoom": {
+"message": "\u201d\ue0001\ue001\u201d"
+},
+"dateRange": {
+"message": "\ue0001\ue001 till \ue0002\ue001"
+},
+"sentence": {
+"message": "\ue0001\ue001."
+},
+"nNights_one": {
+"message": "\ue0001\ue001 natt"
+},
+"nNights_other": {
+"message": "\ue0001\ue001 n\u00e4tter"
+},
+"nAdults_one": {
+"message": "\ue0001\ue001 vuxen"
+},
+"nAdults_other": {
+"message": "\ue0001\ue001 vuxna"
+},
+"receipt_one": {
+"message": "Vi kollade \ue0001\ue001 bokningssajt."
+},
+"receipt_other": {
+"message": "Vi kollade \ue0001\ue001 bokningssajter."
+},
+"shareChecked_one": {
+"message": "Underbook kollade \ue0001\ue001 bokningssajt."
+},
+"shareChecked_other": {
+"message": "Underbook kollade \ue0001\ue001 bokningssajter."
+},
+"introFirstRun": {
+"message": "Underbook \u00e4r ig\u00e5ng. N\u00e4r du \u00f6ppnar en hotellsida med dina datum kollar den de andra bokningssajterna av sig sj\u00e4lv."
+},
+"btnSmall": {
+"message": "F\u00e4ll ihop kortet"
+},
+"btnWhole": {
+"message": "Visa hela kortet"
+},
+"btnClose": {
+"message": "St\u00e4ng"
+},
+"checking": {
+"message": "Kollar andra sajter\u2026"
+},
+"stillChecking": {
+"message": "Kollar fortfarande andra sajter\u2026"
+},
+"stillCheckingNote": {
+"message": "Vissa vistelser tar l\u00e4ngre tid att kolla. Kortet uppdateras n\u00e4r svaret kommer."
+},
+"noAnswer": {
+"message": "Kunde inte h\u00e4mta priser just nu."
+},
+"tryAgain": {
+"message": "F\u00f6rs\u00f6k igen"
+},
+"emptyNotFound": {
+"message": "Vi hittade inte det h\u00e4r boendet p\u00e5 Google Hotels, d\u00e4r v\u00e5ra priser kommer ifr\u00e5n."
+},
+"emptyParty": {
+"message": "Ingen bokningssajt vi j\u00e4mf\u00f6r publicerar n\u00e5got pris f\u00f6r de h\u00e4r datumen, varken f\u00f6r \ue0001\ue001 eller per rum f\u00f6r 2."
+},
+"emptyZero": {
+"message": "Google Hotels, d\u00e4r v\u00e5ra priser kommer ifr\u00e5n, visar just nu inga priser f\u00f6r det h\u00e4r hotellet f\u00f6r de h\u00e4r datumen."
+},
+"emptyFar": {
+"message": "Google Hotels, d\u00e4r v\u00e5ra priser kommer ifr\u00e5n, visar priser ungef\u00e4r 330 dagar fram\u00e5t. F\u00f6r den h\u00e4r vistelsen b\u00f6r de dyka upp omkring \ue0001\ue001."
+},
+"emptyGeneric": {
+"message": "Vi kollade bokningssajterna vi j\u00e4mf\u00f6r men kunde inte bekr\u00e4fta n\u00e5gra priser f\u00f6r det h\u00e4r hotellet just nu."
+},
+"npWatchLead": {
+"message": "Vi kollar bokningssajterna vi j\u00e4mf\u00f6r en g\u00e5ng om dagen och mejlar dig n\u00e4r n\u00e5gon av dem visar ett pris f\u00f6r den h\u00e4r vistelsen."
+},
+"streakNotFound": {
+"message": "Vi hittade inte det h\u00e4r boendet p\u00e5 Google Hotels, d\u00e4r v\u00e5ra priser kommer ifr\u00e5n."
+},
+"streakParty": {
+"message": "Fortfarande inget publicerat pris h\u00e4r f\u00f6r \ue0001\ue001 eller per rum f\u00f6r 2."
+},
+"streakGeneric": {
+"message": "Fortfarande inget publicerat pris h\u00e4r. Vi forts\u00e4tter att kolla varje hotellsida."
+},
+"watchRateAppears": {
+"message": "Mejla mig n\u00e4r en sajt visar ett pris"
+},
+"npSearchLead": {
+"message": "S\u00f6k efter det p\u00e5 en annan sajt (\ue0001\ue001, \ue0002\ue001):"
+},
+"noneLinkLabel": {
+"message": "S\u00f6k p\u00e5 \ue0001\ue001 efter \ue0002\ue001 (\u00f6ppnas i en ny flik)"
+},
+"noneStay": {
+"message": "\ue0001\ue001, \ue0002\ue001, \ue0003\ue001"
+},
+"npSearchNote": {
+"message": "Vi har inget pris fr\u00e5n de h\u00e4r sajterna och tj\u00e4nar inget p\u00e5 de h\u00e4r l\u00e4nkarna."
+},
+"stayLine": {
+"message": "\ue0001\ue001 \u00b7 \ue0002\ue001 (\ue0003\ue001) \u00b7 \ue0004\ue001"
+},
+"stayLineNoNights": {
+"message": "\ue0001\ue001 \u00b7 \ue0002\ue001 \u00b7 \ue0003\ue001"
+},
+"stayLineNoAdults": {
+"message": "\ue0001\ue001 \u00b7 \ue0002\ue001 (\ue0003\ue001)"
+},
+"watchIfPriceDrops": {
+"message": "Mejla mig om priset sjunker"
+},
+"watchIfDrops": {
+"message": "Mejla mig vid prisfall"
+},
+"watchSet": {
+"message": "Aktivera mitt prisfallslarm"
+},
+"emailLabel": {
+"message": "Din e-postadress f\u00f6r prisfallslarmet"
+},
+"watchPrivacy": {
+"message": "Bara mejl om den h\u00e4r vistelsen, och h\u00f6gst ett prisfallslarm. Inget konto. Avregistrera dig med ett klick."
+},
+"npWatchPrivacy": {
+"message": "Bara mejl om den h\u00e4r vistelsen. Inget konto. Avregistrera dig med ett klick."
+},
+"emailsEnglish": {
+"message": "Mejlen \u00e4r p\u00e5 engelska."
+},
+"watchAlready": {
+"message": "Vi bevakar redan den h\u00e4r vistelsen. Din tidigare bekr\u00e4ftelse g\u00e4ller fortfarande."
+},
+"watchSpamNew": {
+"message": "En bekr\u00e4ftelse (p\u00e5 engelska) fr\u00e5n alerts@underbook.co \u00e4r p\u00e5 v\u00e4g. Om den inte finns i inkorgen om n\u00e5gra minuter, titta i mappen f\u00f6r skr\u00e4ppost och markera den som inte skr\u00e4ppost, s\u00e5 att prislarmet ocks\u00e5 n\u00e5r dig."
+},
+"watchSpamAlready": {
+"message": "Din tidigare bekr\u00e4ftelse kom fr\u00e5n alerts@underbook.co. Om du inte hittar den, titta i mappen f\u00f6r skr\u00e4ppost och markera den som inte skr\u00e4ppost, s\u00e5 att prislarmet ocks\u00e5 n\u00e5r dig."
+},
+"settingUp": {
+"message": "St\u00e4ller in din bevakning\u2026"
+},
+"watchFailed": {
+"message": "Kunde inte st\u00e4lla in bevakningen. F\u00f6rs\u00f6k igen."
+},
+"errEmail": {
+"message": "Ange en giltig e-postadress."
+},
+"priceWatchOn": {
+"message": "Prisbevakning p\u00e5"
+},
+"watchOn": {
+"message": "Bevakning p\u00e5"
+},
+"onetapWatching": {
+"message": "Prisbevakning p\u00e5. Vi mejlar dig om det g\u00e4ngse priset \u00e4r minst 5\u00a0% l\u00e4gre vid tv\u00e5 dagliga kontroller."
+},
+"onetapPending": {
+"message": "Bevakning p\u00e5. Vi mejlar dig n\u00e4r ett pris dyker upp, och sedan om det \u00e4r minst 5\u00a0% l\u00e4gre vid tv\u00e5 dagliga kontroller."
+},
+"changeEmail": {
+"message": "inte du? byt e-post"
+},
+"watchingAt": {
+"message": "Bevakar fr\u00e5n \ue0001\ue001 (det g\u00e4ngse priset f\u00f6r de h\u00e4r datumen, \ue0002\ue001). Vi mejlar \ue0003\ue001 om det \u00e4r minst 5\u00a0% l\u00e4gre vid tv\u00e5 dagliga kontroller i rad."
+},
+"watchingPending": {
+"message": "Vi bevakar. Vi kollar en g\u00e5ng om dagen och mejlar \ue0001\ue001 n\u00e4r ett pris dyker upp f\u00f6r de h\u00e4r datumen, och d\u00e4refter om det g\u00e4ngse priset \u00e4r minst 5\u00a0% l\u00e4gre vid tv\u00e5 dagliga kontroller i rad."
+},
+"bookedCheck": {
+"message": "Jag har redan bokat den h\u00e4r vistelsen"
+},
+"bookedHelp": {
+"message": "Vi kollar en g\u00e5ng om dagen tills din fria avbokning g\u00e5r ut. Om ett angivet pris \u00e4r minst 5\u00a0% l\u00e4gre vid tv\u00e5 dagliga kontroller i rad mejlar vi dig s\u00e5 att du kan boka om. Kontrollera rummet innan du bokar om."
+},
+"bookedPaidLabel": {
+"message": "Betalt pris per natt, inkl. skatter och avgifter (\ue0001\ue001)"
+},
+"bookedCancelLabel": {
+"message": "Fri avbokning fram till"
+},
+"optional": {
+"message": "(valfritt)"
+},
+"watchMyBooking": {
+"message": "Bevaka min bokning"
+},
+"bookingWatchOn": {
+"message": "Bokningsbevakning p\u00e5"
+},
+"errPaid": {
+"message": "Ange priset du betalade per natt."
+},
+"errDate": {
+"message": "Ange ett fullst\u00e4ndigt datum eller l\u00e4mna f\u00e4ltet tomt."
+},
+"bookedEnded": {
+"message": "Den fria avbokningen har redan g\u00e5tt ut, s\u00e5 det finns inget att boka om."
+},
+"bookedAfterCi": {
+"message": "Datumet f\u00f6r fri avbokning m\u00e5ste vara senast p\u00e5 incheckningsdagen."
+},
+"bookedDone": {
+"message": "Vi bevakar din bokning. Vi mejlar dig om ett l\u00e4gre pris dyker upp f\u00f6re \ue0001\ue001."
+},
+"bookedDoneCheckin": {
+"message": "Vi bevakar din bokning. Vi mejlar dig om ett l\u00e4gre pris dyker upp f\u00f6re incheckningen."
+},
+"werrDates": {
+"message": "Ange datumen f\u00f6r din vistelse."
+},
+"werrPaid": {
+"message": "Ange priset du betalade per natt, inklusive skatter och avgifter."
+},
+"werrCurrency": {
+"message": "Vi kan inte kolla priser i den valutan \u00e4n."
+},
+"werrCancelDate": {
+"message": "Ange sista dagen f\u00f6r fri avbokning som ett datum."
+},
+"werrStarted": {
+"message": "Din vistelse har redan b\u00f6rjat, s\u00e5 det finns inget att boka om."
+},
+"werrPast": {
+"message": "Incheckningsdagen har passerat. V\u00e4lj en vistelse fr\u00e5n och med i dag."
+},
+"headLower": {
+"message": "\ue0001\ue001 l\u00e4gre p\u00e5 \ue0002\ue001, \ue0003\ue001"
+},
+"headLowerStay": {
+"message": "\ue0001\ue001 l\u00e4gre p\u00e5 \ue0002\ue001"
+},
+"headLowerNoAmt": {
+"message": "Ett l\u00e4gre pris anges p\u00e5 \ue0001\ue001, \ue0002\ue001"
+},
+"headLowerStayNoAmt": {
+"message": "Ett l\u00e4gre pris anges p\u00e5 \ue0001\ue001"
+},
+"stRoomNotConfirmed": {
+"message": "rummet ej bekr\u00e4ftat"
+},
+"listStateMay": {
+"message": "kan g\u00e4lla ett annat rum"
+},
+"stDifferentRoom": {
+"message": "annat rum"
+},
+"stSameRoomName": {
+"message": "samma rumsnamn"
+},
+"stSameRoomNameAs": {
+"message": "samma rumsnamn som p\u00e5 \ue0001\ue001"
+},
+"goingRate": {
+"message": "G\u00e4ngse pris"
+},
+"openGrab": {
+"message": "\u00d6ppna p\u00e5 \ue0001\ue001 och boka"
+},
+"openCheckRoom": {
+"message": "\u00d6ppna p\u00e5 \ue0001\ue001 och kolla rummet"
+},
+"openOn": {
+"message": "\u00d6ppna p\u00e5 \ue0001\ue001"
+},
+"preEst": {
+"message": "\ue0001\ue001 anger \ue0002\ue001 och redovisar inga skatter; i \ue0003\ue001 har vi lagt till de skatter som de andra sajterna redovisar. J\u00e4mf\u00f6r totalbeloppet i kassan."
+},
+"prePos": {
+"message": "F\u00f6re skatt anger \ue0001\ue001 \ue0002\ue001."
+},
+"preStay": {
+"message": "\ue0001\ue001 f\u00f6re skatt: cirka \ue0002\ue001, \ue0003\ue001 f\u00f6r \ue0004\ue001. Sajter delar upp skatter och avgifter p\u00e5 olika s\u00e4tt, s\u00e5 j\u00e4mf\u00f6r totalbeloppet i kassan."
+},
+"preNight": {
+"message": "\ue0001\ue001 f\u00f6re skatt: cirka \ue0002\ue001. Sajter delar upp skatter och avgifter p\u00e5 olika s\u00e4tt, s\u00e5 j\u00e4mf\u00f6r totalbeloppet i kassan."
+},
+"preOwn": {
+"message": "Siffran f\u00f6r \ue0001\ue001 \u00e4r det l\u00e4gsta pris som sajten anger f\u00f6r de h\u00e4r datumen, cirka \ue0002\ue001 f\u00f6r \ue0003\ue001 f\u00f6re skatt. Den h\u00e4r sidan kan visa ett dyrare pris f\u00f6rst (till exempel med frukost)."
+},
+"allInUnavailable": {
+"message": "Totalpriser inkl. skatter och avgifter saknas f\u00f6r den h\u00e4r vistelsen."
+},
+"allInUnavailableLine": {
+"message": "Totalpriser inkl. skatter och avgifter saknas f\u00f6r den h\u00e4r vistelsen. J\u00e4mf\u00f6r totalbeloppen i kassan innan du bokar."
+},
+"roomNameMatches": {
+"message": "Rumsnamnet st\u00e4mmer: \ue0001\ue001"
+},
+"namedRoomMatched": {
+"message": "Rumsnamnet matchade"
+},
+"roomLinePrice": {
+"message": "Priset p\u00e5 \ue0001\ue001 g\u00e4ller: \ue0002\ue001."
+},
+"roomLineGoing": {
+"message": "Det g\u00e4ngse priset g\u00e4ller: \ue0001\ue001."
+},
+"diffRoomPossible": {
+"message": "Kan vara en annan rumstyp, kontrollera innan du bokar"
+},
+"listAnyRoom": {
+"message": "Kan g\u00e4lla ett annat rum"
+},
+"listAnyRoomNonref": {
+"message": "Kan g\u00e4lla ett annat rum eller vara utan \u00e5terbetalning"
+},
+"listRoomOther": {
+"message": "kan vara ett annat \u00e4n rummet p\u00e5 den h\u00e4r sidan"
+},
+"listNonref": {
+"message": "Kan vara utan \u00e5terbetalning"
+},
+"listLowest": {
+"message": "L\u00e4gsta pris"
+},
+"listBaseLow": {
+"message": "Sajtens l\u00e4gsta pris f\u00f6r de h\u00e4r datumen"
+},
+"evSame": {
+"message": "Samma rumsnamn: \ue0001\ue001 \ue0002\ue001 och \ue0003\ue001 \ue0004\ue001."
+},
+"onSite": {
+"message": "p\u00e5 \ue0001\ue001"
+},
+"here": {
+"message": "h\u00e4r"
+},
+"evNotMatchedPage": {
+"message": "Inte matchat mot n\u00e5got rum p\u00e5 \ue0001\ue001, s\u00e5 kontrollera rummet innan du bokar."
+},
+"evNotCompared": {
+"message": "Inte j\u00e4mf\u00f6rt med rummet p\u00e5 \ue0001\ue001."
+},
+"evSiteRoomNotCompared": {
+"message": "Rummet p\u00e5 \ue0001\ue001 har inte j\u00e4mf\u00f6rts, s\u00e5 kontrollera det innan du bokar."
+},
+"evPageRoomNotCompared": {
+"message": "Rummet p\u00e5 den h\u00e4r sidan har inte j\u00e4mf\u00f6rts, s\u00e5 kontrollera det innan du bokar."
+},
+"evNoRoom": {
+"message": "\ue0001\ue001 anger inget rumsnamn. Kontrollera rummet innan du bokar."
+},
+"evNoGoing": {
+"message": "\ue0001\ue001 anger \ue0002\ue001; ingen sajt med det g\u00e4ngse priset anger sitt rumsnamn."
+},
+"evGoing": {
+"message": "\ue0001\ue001 anger \ue0002\ue001; det g\u00e4ngse priset g\u00e4ller \ue0003\ue001."
+},
+"relDifferent": {
+"message": "Annat rum."
+},
+"relSimilar": {
+"message": "Liknande, men inget bevis."
+},
+"relUnclear": {
+"message": "Oklart om det \u00e4r samma rum."
+},
+"lowestLine": {
+"message": "L\u00e4gst p\u00e5 \ue0003\ue001: \ue0001\ue001 \ue0002\ue001 (\ue0004\ue001)."
+},
+"roomNotConfirmedQ": {
+"message": "rummet ej bekr\u00e4ftat: \ue0001\ue001"
+},
+"noRoomNamed": {
+"message": "inget rumsnamn"
+},
+"flexNote": {
+"message": "Fri avbokning anges p\u00e5 \ue0001\ue001: du kan boka, kontrollera rummet i din bekr\u00e4ftelse och avboka f\u00f6re tidsgr\u00e4nsen om det inte \u00e4r det rum du vill ha."
+},
+"flexSay": {
+"message": "Fri avbokning anges p\u00e5 \ue0001\ue001."
+},
+"memberOwn": {
+"message": "\ue0001\ue001 visar \ue0002\ue001 \ue0003\ue001 f\u00f6r medlemmar som loggar in. Priset ovan, \ue0004\ue001, \u00e4r sajtens pris utan inloggning."
+},
+"memberOther": {
+"message": "Medlemspriser r\u00e4knas inte med: \ue0001\ue001 visar \ue0002\ue001 \ue0003\ue001 f\u00f6r medlemmar som loggar in och \ue0004\ue001 utan inloggning."
+},
+"ownRow": {
+"message": "Hotellets egen sajt"
+},
+"ownIs": {
+"message": "\ue0001\ue001 \u00e4r hotellets egen sajt."
+},
+"ownNone": {
+"message": "Google visar inget pris fr\u00e5n hotellets egen sajt f\u00f6r de h\u00e4r datumen. Hotellet kan \u00e4nd\u00e5 ha ett."
+},
+"trustSignIn": {
+"message": "Den h\u00e4r sajten kan be dig logga in f\u00f6r att se det h\u00e4r priset."
+},
+"trustLegit": {
+"message": "\u00c4r \ue0001\ue001 p\u00e5litlig? (p\u00e5 engelska)"
+},
+"notePricedFor": {
+"message": "Priserna g\u00e4ller per rum f\u00f6r \ue0001\ue001. Ingen sajt publicerade n\u00e5got pris f\u00f6r \ue0002\ue001 i ett rum, s\u00e5 boka rummen var f\u00f6r sig."
+},
+"noteClamped": {
+"message": "Priserna g\u00e4ller 6 vuxna per rum, det h\u00f6gsta antal en s\u00f6kning kan f\u00e5 priser f\u00f6r. Ni \u00e4r \ue0001\ue001 i s\u00e4llskapet, s\u00e5 boka rummen var f\u00f6r sig."
+},
+"notePos": {
+"message": "Det h\u00e4r \u00e4r priserna som sajterna anger f\u00f6r en bes\u00f6kare fr\u00e5n \ue0001\ue001, i \ue0002\ue001. En sajt kan visa dig ett annat pris."
+},
+"noteCur": {
+"message": "Den h\u00e4r sidan anger priser i \ue0001\ue001, som Underbook inte kan kontrollera \u00e4n, s\u00e5 de h\u00e4r priserna \u00e4r i \ue0002\ue001."
+},
+"feesListed": {
+"message": "Angivet pris. Resort- eller boendeavgifter kanske inte ing\u00e5r, kontrollera i kassan."
+},
+"allInDef": {
+"message": "Inkl. skatter och avgifter: skatter och avgifter s\u00e5 som varje sajt anger dem; en resort- eller destinationsavgift kan tillkomma."
+},
+"listAllInDef": {
+"message": "Inkl. skatter och avgifter: skatter och avgifter s\u00e5 som varje sajt anger dem; en resort- eller destinationsavgift kan tillkomma."
+},
+"feeResort": {
+"message": "resortavgift"
+},
+"feeDestination": {
+"message": "destinationsavgift"
+},
+"feeProperty": {
+"message": "boendeavgift"
+},
+"feeIn": {
+"message": "Priset p\u00e5 \ue0001\ue001 inkluderar den \ue0003\ue001 p\u00e5 \ue0002\ue001 som den h\u00e4r sidan visar."
+},
+"feeInStay": {
+"message": "Priset p\u00e5 \ue0001\ue001 inkluderar den \ue0003\ue001 p\u00e5 \ue0002\ue001 f\u00f6r hela vistelsen som den h\u00e4r sidan visar."
+},
+"feeOther": {
+"message": "Priset p\u00e5 \ue0001\ue001 kanske inte inkluderar den h\u00e4r avgiften; i s\u00e5 fall tar hotellet ut den p\u00e5 plats."
+},
+"feeOtherFlip": {
+"message": "Priset p\u00e5 \ue0001\ue001 kanske inte inkluderar den h\u00e4r avgiften; i s\u00e5 fall tar hotellet ut den p\u00e5 plats och priset p\u00e5 \ue0001\ue001 kanske inte \u00e4r l\u00e4gre."
+},
+"feeFine": {
+"message": "Det finstilta p\u00e5 den h\u00e4r sidan n\u00e4mner en avgift som rumspriserna inte visar: \ue0001\ue001. Priserna ovan kanske inte inkluderar den."
+},
+"allFiguresIn": {
+"message": "Alla belopp i \ue0001\ue001."
+},
+"affil": {
+"message": "Det h\u00e4r \u00e4r varje sajts egna l\u00e4nkar; Underbook tj\u00e4nar inget p\u00e5 dem och \u00e4ndrar aldrig vilka priser Underbook visar."
+},
+"youBook": {
+"message": "Du bokar p\u00e5 den sajt du v\u00e4ljer."
+},
+"checkRoomCancel": {
+"message": "Kontrollera rummet och avbokningsvillkoren innan du bokar."
+},
+"shareRow": {
+"message": "\ue0001\ue001: \ue0002\ue001."
+},
+"hostLowest": {
+"message": "\ue0001\ue001 anger redan det l\u00e4gsta pris vi hittade: \ue0002\ue001 \ue0003\ue001."
+},
+"hostLowestSay": {
+"message": "\ue0001\ue001 anger det l\u00e4gsta pris Underbook hittade: \ue0002\ue001 \ue0003\ue001."
+},
+"parityRoomed": {
+"message": "Ingen sajt som anger ett rumsnamn har ett pris under \ue0001\ue001."
+},
+"parityNoRooms": {
+"message": "Ingen sajt har ett pris under \ue0001\ue001, men ingen av dem visade n\u00e5gra rumsuppgifter."
+},
+"parityCheckedSite": {
+"message": "Ingen av sajterna vi kollade ligger just nu 5\u00a0% eller mer under \ue0001\ue001."
+},
+"parityForYouSite": {
+"message": "Ingen sajt med priser f\u00f6r dig ligger just nu 5\u00a0% eller mer under \ue0001\ue001."
+},
+"parityCheckedGoing": {
+"message": "Ingen av sajterna vi kollade ligger just nu 5\u00a0% eller mer under det g\u00e4ngse priset."
+},
+"parityForYouGoing": {
+"message": "Ingen sajt med priser f\u00f6r dig ligger just nu 5\u00a0% eller mer under det g\u00e4ngse priset."
+},
+"openAt": {
+"message": "\u00d6ppna \ue0001\ue001: \ue0002\ue001 \ue0003\ue001"
+},
+"parityLow": {
+"message": "L\u00e4gsta pris vi hittade: \ue0001\ue001, \ue0002\ue001, j\u00e4mf\u00f6rt med \ue0004\ue001 p\u00e5 \ue0003\ue001."
+},
+"floorEst": {
+"message": "\ue0001\ue001 \u00e4r det angivna priset, utan redovisade skatter. Cirka \ue0002\ue001 med uppskattade skatter."
+},
+"floorPre": {
+"message": "\ue0001\ue001 \u00e4r f\u00f6re skatt."
+},
+"floorListed": {
+"message": "Angivet med skatter: cirka \ue0001\ue001."
+},
+"floorAllIn": {
+"message": "Cirka \ue0001\ue001 inkl. skatter och avgifter."
+},
+"aboutPrice": {
+"message": "Cirka \ue0001\ue001 \ue0002\ue001."
+},
+"hostAboveNote": {
+"message": "\ue0001\ue001 har ett pris f\u00f6r dina datum som \u00e4r \ue0002\ue001\u00a0% l\u00e4gre \u00e4n det l\u00e4gsta angivna priset p\u00e5 \ue0003\ue001."
+},
+"hostAboveSay": {
+"message": "\ue0001\ue001 har ett pris f\u00f6r de h\u00e4r datumen som \u00e4r \ue0002\ue001\u00a0% l\u00e4gre \u00e4n det l\u00e4gsta angivna priset p\u00e5 \ue0003\ue001."
+},
+"theirRoom": {
+"message": "Deras pris g\u00e4ller: \ue0001\ue001."
+},
+"theirNoRoom": {
+"message": "De anger inte vilket rum priset g\u00e4ller, s\u00e5 kontrollera rummet innan du bokar."
+},
+"fcListed": {
+"message": "Fri avbokning anges."
+},
+"watchLead": {
+"message": "F\u00e5 ett mejl om priset p\u00e5 vistelsen sjunker"
+},
+"watchBack": {
+"message": "Tittar du p\u00e5 den h\u00e4r vistelsen igen? Vi kan kolla den varje dag \u00e5t dig."
+},
+"watchRule": {
+"message": "Vi kollar det g\u00e4ngse priset en g\u00e5ng om dagen och mejlar dig om det \u00e4r minst 5\u00a0% l\u00e4gre vid tv\u00e5 dagliga kontroller i rad."
+},
+"bookingTip": {
+"message": "Bokar du nu? V\u00e4lj ett pris med fri avbokning s\u00e5 att du kan boka om ifall priset sjunker."
+},
+"notReady": {
+"message": "Inte redo att boka?"
+},
+"seenNote": {
+"message": "Senast kollat den \ue0001\ue001: g\u00e4ngse pris \ue0002\ue001 \ue0003\ue001. Nu \ue0004\ue001, \ue0005\ue001."
+},
+"moveSame": {
+"message": "ungef\u00e4r of\u00f6r\u00e4ndrat"
+},
+"moveDown": {
+"message": "\ue0001\ue001 l\u00e4gre"
+},
+"moveUp": {
+"message": "\ue0001\ue001 h\u00f6gre"
+},
+"shareBtn": {
+"message": "Dela priskollen"
+},
+"shareLinkLabel": {
+"message": "L\u00e4nk till priskollen"
+},
+"shareCopied": {
+"message": "Kopierade en l\u00e4nk till priskollen, med det den hittade."
+},
+"shareCopyHand": {
+"message": "Kopiera l\u00e4nken f\u00f6r att dela priskollen."
+},
+"shareIntro": {
+"message": "Hotellpriskoll den \ue0001\ue001: \ue0002\ue001, \ue0003\ue001 (\ue0004\ue001)."
+},
+"sharePerRoom": {
+"message": "Priserna g\u00e4ller per rum f\u00f6r \ue0001\ue001."
+},
+"shareClamped": {
+"message": "Priserna g\u00e4ller 6 vuxna per rum."
+},
+"shareFees": {
+"message": "Resort- eller boendeavgifter kanske inte ing\u00e5r."
+},
+"shareAgain": {
+"message": "L\u00e4nken g\u00f6r en ny priskoll med dagens priser."
+},
+"tbResult": {
+"message": "Underbook: \ue0001\ue001 Klicka f\u00f6r att se kortet."
+},
+"tbSite": {
+"message": "Underbook fungerar p\u00e5 \ue0001\ue001. \u00d6ppna ett hotell med dina datum s\u00e5 kollar den de andra bokningssajterna av sig sj\u00e4lv. Klicka f\u00f6r att kolla den h\u00e4r sidan."
+},
+"tbChecking": {
+"message": "Underbook kollar de andra bokningssajterna f\u00f6r den h\u00e4r vistelsen."
+},
+"dropLabel": {
+"message": "Markera i verktygsf\u00e4ltet om priset p\u00e5 vistelsen sjunker"
+},
+"dropOn": {
+"message": "P\u00e5. Underbook kollar vistelsen en g\u00e5ng om dagen i upp till 14 dagar, skickar samma uppgifter som den h\u00e4r priskollen skickade och markerar sin ikon om det g\u00e4ngse priset sjunker 5\u00a0% eller mer."
+},
+"dropOff": {
+"message": "Av. Underbook kollar inte dina vistelser igen av sig sj\u00e4lv."
+},
+"dropPin": {
+"message": "F\u00e4st Underbook via pusselbitsmenyn (Till\u00e4gg) f\u00f6r att se markeringen."
+},
+"dropOpened": {
+"message": "Underbook markerade sin ikon f\u00f6r den h\u00e4r vistelsen eftersom det g\u00e4ngse priset har sjunkit 5\u00a0% eller mer sedan du kollade den."
+},
+"dropStop": {
+"message": "Stoppa markeringarna"
+},
+"dropDone": {
+"message": "Klart. Underbook kollar inte l\u00e4ngre av sig sj\u00e4lv de vistelser du har kollat och markerar inte heller sin ikon."
+},
+"reviewAskText": {
+"message": "Ett betyg i \ue0001\ue001, bra eller d\u00e5ligt, hj\u00e4lper andra resen\u00e4rer att hitta Underbook."
+},
+"rateAskWin": {
+"message": "Du \u00f6ppnade ett l\u00e4gre pris som Underbook hittade. Ett betyg i \ue0001\ue001, bra eller d\u00e5ligt, hj\u00e4lper andra resen\u00e4rer att hitta Underbook."
+},
+"reviewAskLink": {
+"message": "Betygs\u00e4tt Underbook"
+},
+"storeCws": {
+"message": "Chrome Web Store"
+},
+"storeEdge": {
+"message": "Edge Add-ons"
+},
+"storeAmo": {
+"message": "Firefox Add-ons"
+},
+"storeOpera": {
+"message": "Opera add-ons"
+},
+"notNow": {
+"message": "Inte nu"
+},
+"tipList": {
+"message": "Underbook \u00e4r ig\u00e5ng. Den kollar ett hotell i taget, p\u00e5 hotellets egen sida. \u00d6ppna ett hotell i listan s\u00e5 visar den om en annan bokningssajt har ett l\u00e4gre pris f\u00f6r dina datum."
+},
+"tipSite": {
+"message": "Underbook fungerar p\u00e5 \ue0001\ue001. \u00d6ppna ett hotell med dina datum s\u00e5 visar den om en annan bokningssajt har ett l\u00e4gre pris f\u00f6r den vistelsen."
+},
+"tipCap": {
+"message": "Underbook visar ett s\u00e5dant tips h\u00f6gst en g\u00e5ng var \ue0001\ue001:e dag p\u00e5 \ue0002\ue001."
+},
+"tipPin": {
+"message": "F\u00e4st Underbook via pusselbitsmenyn (Till\u00e4gg) s\u00e5 visar ikonen ON p\u00e5 sajter d\u00e4r den fungerar."
+},
+"tipOk": {
+"message": "Uppfattat"
+},
+"tipOff": {
+"message": "Visa inte fler tips"
+},
+"cfRegion": {
+"message": "Underbook: bevaka den h\u00e4r bokningen"
+},
+"cfHead": {
+"message": "Bevaka bokningen ifall ett l\u00e4gre pris dyker upp?"
+},
+"cfRule": {
+"message": "Underbook kan kolla vistelsen en g\u00e5ng om dagen tills din fria avbokning g\u00e5r ut. Om ett angivet pris \u00e4r minst 5\u00a0% l\u00e4gre vid tv\u00e5 dagliga kontroller i rad mejlar vi dig en g\u00e5ng s\u00e5 att du kan boka om."
+},
+"cfRemind7": {
+"message": "Vi p\u00e5minner dig ocks\u00e5 en vecka innan och dagen innan din fria avbokning g\u00e5r ut."
+},
+"cfRemind1": {
+"message": "Vi p\u00e5minner dig ocks\u00e5 dagen innan din fria avbokning g\u00e5r ut."
+},
+"cfHelpTotal": {
+"message": "Fr\u00e5n totalbeloppet \ue0001\ue001 p\u00e5 den h\u00e4r sidan, f\u00f6r \ue0002\ue001. \u00c4ndra det om totalbeloppet inte inkluderar skatter eller avgifter."
+},
+"cfHelpNightly": {
+"message": "Fr\u00e5n den h\u00e4r sidan. \u00c4ndra det om skatter eller avgifter inte ing\u00e5r."
+},
+"cfHelpNone": {
+"message": "Ange vad du betalade per natt, inklusive skatter och avgifter."
+},
+"cfCancelHelp": {
+"message": "Fr\u00e5n den h\u00e4r sidan. Kontrollera exakt tid i din bekr\u00e4ftelse."
+},
+"adultsLabel": {
+"message": "Vuxna"
+},
+"cfEmailLabel": {
+"message": "Din e-postadress f\u00f6r larm om den h\u00e4r bokningen"
+},
+"cfGo": {
+"message": "Bevaka bokningen"
+},
+"noThanks": {
+"message": "Nej tack"
+},
+"cfFine": {
+"message": "Inget fr\u00e5n den h\u00e4r sidan skickas f\u00f6rr\u00e4n du trycker p\u00e5 knappen. Underbook l\u00e4ser inte ditt bokningsnummer, ditt namn eller dina betalningsuppgifter. Bara mejl om den h\u00e4r bokningen. Avregistrera dig med ett klick."
+},
+"errAdults": {
+"message": "Ange antal vuxna."
+},
+"cfAlready": {
+"message": "Vi bevakar redan den h\u00e4r bokningen. Din tidigare bekr\u00e4ftelse g\u00e4ller fortfarande."
+},
+"cfDone7": {
+"message": "Vi bevakar din bokning. Vi mejlar dig om ett l\u00e4gre pris dyker upp f\u00f6re \ue0001\ue001 och p\u00e5minner dig en vecka innan och dagen innan din fria avbokning g\u00e5r ut."
+},
+"cfDone1": {
+"message": "Vi bevakar din bokning. Vi mejlar dig om ett l\u00e4gre pris dyker upp f\u00f6re \ue0001\ue001 och p\u00e5minner dig dagen innan din fria avbokning g\u00e5r ut."
+},
+"confirmNone": {
+"message": "Underbook kunde inte l\u00e4sa bokningens hotell, datum och sista dag f\u00f6r fri avbokning p\u00e5 den h\u00e4r sidan, s\u00e5 det finns inget att bevaka h\u00e4r."
+},
+"noDates": {
+"message": "V\u00e4lj datum f\u00f6r incheckning och utcheckning p\u00e5 hotellsidan. Underbook kollar sedan de andra bokningssajterna automatiskt."
+},
+"ndWhy": {
+"message": "Datumen f\u00f6r den senaste vistelsen du kollade med Underbook."
+},
+"ndLead": {
+"message": "Eller kolla hotellet f\u00f6r dina datum h\u00e4r:"
+},
+"ndIn": {
+"message": "Incheckning"
+},
+"ndOut": {
+"message": "Utcheckning"
+},
+"ndGo": {
+"message": "Kolla priser"
+},
+"ndErrName": {
+"message": "Underbook kunde inte l\u00e4sa hotellets namn h\u00e4r. V\u00e4lj dina datum p\u00e5 hotellsidan i st\u00e4llet."
+},
+"ndErrDates": {
+"message": "V\u00e4lj ett incheckningsdatum och ett utcheckningsdatum."
+},
+"ndErrPast": {
+"message": "V\u00e4lj ett incheckningsdatum fr\u00e5n och med i dag."
+},
+"ndErrOrder": {
+"message": "V\u00e4lj ett utcheckningsdatum efter incheckningsdatumet."
+},
+"ndErrLong": {
+"message": "Underbook kollar vistelser p\u00e5 upp till \ue0001\ue001 n\u00e4tter."
+},
+"ndAuto": {
+"message": "Datum fr\u00e5n n\u00e4r du senast kollade hotellet: \ue0001\ue001, \ue0002\ue001."
+},
+"ndAutoLast": {
+"message": "Datum fr\u00e5n din senaste koll: \ue0001\ue001, \ue0002\ue001."
+},
+"ndChange": {
+"message": "\u00c4ndra datum"
+},
+"noHotelSite": {
+"message": "Vi hittade inget hotell p\u00e5 den h\u00e4r sidan. Underbook fungerar p\u00e5 hotellsidor p\u00e5 \ue0001\ue001: \u00f6ppna ett hotell med dina datum s\u00e5 kollar den de andra bokningssajterna av sig sj\u00e4lv."
+},
+"noHotelClick": {
+"message": "Vi hittade inget hotell p\u00e5 den h\u00e4r sidan. \u00d6ppna ett hotells bokningssida och klicka p\u00e5 Underbook igen."
+},
+"noHotelChoose": {
+"message": "Vi hittade inget hotell p\u00e5 den h\u00e4r sidan. \u00d6ppna ett hotells bokningssida och v\u00e4lj Underbook igen."
+},
+"noHotelAndroid": {
+"message": "Vi hittade inget hotell p\u00e5 den h\u00e4r sidan. \u00d6ppna ett hotells bokningssida och v\u00e4lj Underbook igen i menyn Till\u00e4gg i Firefox."
+},
+"noStayClick": {
+"message": "Underbook beh\u00f6ver ett hotell och dina datum f\u00f6r in- och utcheckning, men hittade inga datum p\u00e5 den h\u00e4r sidan. V\u00e4lj dina datum p\u00e5 ett hotells bokningssida och klicka sedan p\u00e5 Underbook igen."
+},
+"noStayChoose": {
+"message": "Underbook beh\u00f6ver ett hotell och dina datum f\u00f6r in- och utcheckning, men hittade inga datum p\u00e5 den h\u00e4r sidan. V\u00e4lj dina datum p\u00e5 ett hotells bokningssida och v\u00e4lj sedan Underbook igen."
+},
+"noStayAndroid": {
+"message": "Underbook beh\u00f6ver ett hotell och dina datum f\u00f6r in- och utcheckning, men hittade inga datum p\u00e5 den h\u00e4r sidan. V\u00e4lj dina datum p\u00e5 ett hotells bokningssida och v\u00e4lj sedan Underbook igen i menyn Till\u00e4gg i Firefox."
+},
+"tbxHead": {
+"message": "Var ska du bo h\u00e4rn\u00e4st?"
+},
+"tbxWhat": {
+"message": "S\u00f6k h\u00e4r, \u00f6ppna sedan ett hotell i resultaten s\u00e5 kollar Underbook priset."
+},
+"tbxPlace": {
+"message": "Stad eller hotell"
+},
+"tbxPlaceHint": {
+"message": "t.ex. Lissabon eller ett hotellnamn"
+},
+"tbxBooking": {
+"message": "S\u00f6k p\u00e5 Booking.com"
+},
+"tbxExpedia": {
+"message": "Eller Expedia"
+},
+"tbxNote": {
+"message": "\u00d6ppnas i en ny flik, f\u00f6r tv\u00e5 vuxna (det kan du \u00e4ndra d\u00e4r). Inget bokas."
+},
+"tbxErrPlace": {
+"message": "Skriv en stad eller ett hotell."
+},
+"usageNote": {
+"message": "Underbook skickar anonym anv\u00e4ndningsstatistik (aldrig hotell, datum eller sidor) s\u00e5 att vi kan r\u00e4tta till det som inte fungerar."
+},
+"usageOn": {
+"message": "Anonym anv\u00e4ndningsstatistik \u00e4r p\u00e5."
+},
+"usageOff": {
+"message": "Anonym anv\u00e4ndningsstatistik \u00e4r av."
+},
+"usageTurnOff": {
+"message": "St\u00e4ng av"
+},
+"usageTurnOn": {
+"message": "Sl\u00e5 p\u00e5"
+},
+"menuMore": {
+"message": "Underbook-meny"
+},
+"menuSiteOff": {
+"message": "Visa inte p\u00e5 \ue0001\ue001"
+},
+"menuSettings": {
+"message": "Inst\u00e4llningar"
+},
+"undo": {
+"message": "\u00c5ngra"
+},
+"gatePaused": {
+"message": "Underbook \u00e4r pausad. Den kollar inga hotell och visar inget kort f\u00f6rr\u00e4n du sl\u00e5r p\u00e5 den igen."
+},
+"gatePausedUntil": {
+"message": "Underbook \u00e4r pausad till \ue0001\ue001. Fram till dess kollar den inga hotell och visar inget kort."
+},
+"gateSiteOff": {
+"message": "Underbook \u00e4r avst\u00e4ngd p\u00e5 \ue0001\ue001. D\u00e4r kollar den inga hotell och visar inget kort."
+},
+"gateResume": {
+"message": "Sl\u00e5 p\u00e5 Underbook igen"
+},
+"gateSiteOn": {
+"message": "Sl\u00e5 p\u00e5 f\u00f6r \ue0001\ue001"
+},
+"tbPaused": {
+"message": "Underbook \u00e4r pausad. Klicka f\u00f6r att sl\u00e5 p\u00e5 den igen."
+},
+"tbPausedUntil": {
+"message": "Underbook \u00e4r pausad till \ue0001\ue001. Klicka f\u00f6r att sl\u00e5 p\u00e5 den igen."
+},
+"tbSiteOff": {
+"message": "Underbook \u00e4r avst\u00e4ngd p\u00e5 \ue0001\ue001. Klicka f\u00f6r att sl\u00e5 p\u00e5 den d\u00e4r igen."
+},
+"optTitle": {
+"message": "Inst\u00e4llningar f\u00f6r Underbook"
+},
+"optPauseHead": {
+"message": "Pausa Underbook"
+},
+"optStateOn": {
+"message": "Underbook \u00e4r p\u00e5."
+},
+"optStatePaused": {
+"message": "Underbook \u00e4r pausad tills du sl\u00e5r p\u00e5 den igen."
+},
+"optStatePausedUntil": {
+"message": "Underbook \u00e4r pausad till \ue0001\ue001."
+},
+"optPauseWhat": {
+"message": "Medan den \u00e4r pausad kollar Underbook inga hotell, visar inget kort och skickar ingenting. Dina prisbevakningar forts\u00e4tter: varje mejl fr\u00e5n dem har en l\u00e4nk som stoppar bevakningen med ett klick."
+},
+"optPause24": {
+"message": "Pausa i 24 timmar"
+},
+"optPauseOn": {
+"message": "Pausa tills jag sl\u00e5r p\u00e5 den igen"
+},
+"optSitesHead": {
+"message": "Sajter d\u00e4r Underbook \u00e4r avst\u00e4ngd"
+},
+"optSitesWhat": {
+"message": "P\u00e5 de h\u00e4r sajterna kollar Underbook inga hotell och visar inget kort. L\u00e4gg till en sajt genom att \u00f6ppna \u22ef-menyn p\u00e5 Underbooks kort p\u00e5 den sajten."
+},
+"optSitesNone": {
+"message": "Inga \u00e4n. Underbook k\u00f6rs p\u00e5 alla sajter."
+},
+"optSiteOn": {
+"message": "Sl\u00e5 p\u00e5"
+},
+"optWatchesHead": {
+"message": "Dina prisbevakningar"
+},
+"optWatchesWhat": {
+"message": "Prisbevakningar som har lagts till fr\u00e5n den h\u00e4r webbl\u00e4saren. Att stoppa en h\u00e4r fungerar som l\u00e4nken med ett klick l\u00e4ngst ner i dess mejl."
+},
+"optWatchesNone": {
+"message": "Ingen prisbevakning har lagts till fr\u00e5n den h\u00e4r webbl\u00e4saren \u00e4n."
+},
+"optWatchesOlder": {
+"message": "Visas inte h\u00e4r: bevakningar som lades till med en \u00e4ldre version av Underbook, i en annan webbl\u00e4sare eller p\u00e5 underbook.co. Stoppa en s\u00e5dan med l\u00e4nken med ett klick l\u00e4ngst ner i n\u00e5got av mejlen om den."
+},
+"optWatchSince": {
+"message": "Tillagd \ue0001\ue001"
+},
+"optWatchStop": {
+"message": "Stoppa bevakningen"
+},
+"optWatchStopLabel": {
+"message": "Stoppa prisbevakningen f\u00f6r \ue0001\ue001"
+},
+"optWatchStopping": {
+"message": "Stoppar\u2026"
+},
+"optWatchStopped": {
+"message": "Stoppad. Inga fler mejl om den h\u00e4r vistelsen."
+},
+"optWatchStopFail": {
+"message": "Det gick inte att stoppa just nu. F\u00f6rs\u00f6k igen om en minut eller anv\u00e4nd l\u00e4nken i dess mejl."
+},
+"optWatchNoStop": {
+"message": "Stoppa den h\u00e4r med l\u00e4nken med ett klick l\u00e4ngst ner i dess mejl."
+},
+"optLangHead": {
+"message": "Spr\u00e5k"
+},
+"optLangLabel": {
+"message": "Spr\u00e5k f\u00f6r kortet och den h\u00e4r sidan"
+},
+"optLangAuto": {
+"message": "Webbl\u00e4sarens spr\u00e5k (\ue0001\ue001)"
+},
+"optLangFail": {
+"message": "Det gick inte att byta spr\u00e5k. F\u00f6rs\u00f6k igen."
+},
+"optPrivacy": {
+"message": "De h\u00e4r inst\u00e4llningarna stannar i den h\u00e4r webbl\u00e4saren och skickas inte till Underbook. Bara ett tryck skickar n\u00e5got: \u201dStoppa bevakningen\u201d skickar bevakningens kod, samma som l\u00e4nken i dess mejl inneh\u00e5ller."
+}
+}

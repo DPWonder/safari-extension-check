@@ -1,0 +1,974 @@
+{
+"termsFree": {
+"message": "\u00dccretsiz iptal"
+},
+"termsNoFree": {
+"message": "\u00dccretsiz iptal belirtilmemi\u015f"
+},
+"termsCancelUnknown": {
+"message": "\u0130ptal ko\u015fullar\u0131 belirtilmemi\u015f"
+},
+"termsRoom": {
+"message": "Oda: \ue0001\ue001"
+},
+"termsNoRoom": {
+"message": "Oda ad\u0131 belirtilmemi\u015f"
+},
+"termsAdults": {
+"message": "\ue0001\ue001 yeti\u015fkin"
+},
+"termsAdult": {
+"message": "1 yeti\u015fkin"
+},
+"cardLocale": {
+"message": "tr"
+},
+"perNight": {
+"message": "\ue0001\ue001/gece"
+},
+"approx": {
+"message": "~\ue0001\ue001"
+},
+"basisAllIn": {
+"message": "vergi ve \u00fccretler dahil"
+},
+"listAllIn": {
+"message": "vergi ve \u00fccretler dahil"
+},
+"basisListed": {
+"message": "listelenen fiyat"
+},
+"basisEst": {
+"message": "tahmini vergiler dahil"
+},
+"basisPre": {
+"message": "vergiler hari\u00e7"
+},
+"rowPrice": {
+"message": "\ue0001\ue001 \ue0002\ue001"
+},
+"na": {
+"message": "fiyat yok"
+},
+"quoteRoom": {
+"message": "\u201c\ue0001\ue001\u201d"
+},
+"dateRange": {
+"message": "\ue0001\ue001 ile \ue0002\ue001 aras\u0131"
+},
+"sentence": {
+"message": "\ue0001\ue001."
+},
+"nNights_one": {
+"message": "\ue0001\ue001 gece"
+},
+"nNights_other": {
+"message": "\ue0001\ue001 gece"
+},
+"nAdults_one": {
+"message": "\ue0001\ue001 yeti\u015fkin"
+},
+"nAdults_other": {
+"message": "\ue0001\ue001 yeti\u015fkin"
+},
+"receipt_one": {
+"message": "\ue0001\ue001 rezervasyon sitesi kontrol edildi."
+},
+"receipt_other": {
+"message": "\ue0001\ue001 rezervasyon sitesi kontrol edildi."
+},
+"shareChecked_one": {
+"message": "Underbook \ue0001\ue001 rezervasyon sitesini kontrol etti."
+},
+"shareChecked_other": {
+"message": "Underbook \ue0001\ue001 rezervasyon sitesini kontrol etti."
+},
+"introFirstRun": {
+"message": "Underbook a\u00e7\u0131k. Tarihlerinizle bir otel sayfas\u0131 a\u00e7t\u0131\u011f\u0131n\u0131zda di\u011fer rezervasyon sitelerini kendili\u011finden kontrol eder."
+},
+"btnSmall": {
+"message": "Kart\u0131 k\u00fc\u00e7\u00fclt"
+},
+"btnWhole": {
+"message": "Kart\u0131n tamam\u0131n\u0131 g\u00f6ster"
+},
+"btnClose": {
+"message": "Kapat"
+},
+"checking": {
+"message": "Di\u011fer siteler kontrol ediliyor\u2026"
+},
+"stillChecking": {
+"message": "Di\u011fer siteler h\u00e2l\u00e2 kontrol ediliyor\u2026"
+},
+"stillCheckingNote": {
+"message": "Baz\u0131 konaklamalar\u0131n kontrol\u00fc daha uzun s\u00fcrer. Yan\u0131t geldi\u011finde bu kart g\u00fcncellenir."
+},
+"noAnswer": {
+"message": "\u015eu anda fiyatlar al\u0131namad\u0131."
+},
+"tryAgain": {
+"message": "Tekrar dene"
+},
+"emptyNotFound": {
+"message": "Bu tesisi, fiyatlar\u0131m\u0131z\u0131n kayna\u011f\u0131 olan Google Hotels'te bulamad\u0131k."
+},
+"emptyParty": {
+"message": "Kar\u015f\u0131la\u015ft\u0131rd\u0131\u011f\u0131m\u0131z rezervasyon sitelerinin hi\u00e7biri bu tarihler i\u00e7in \ue0001\ue001 ya da oda ba\u015f\u0131na 2 ki\u015fi i\u00e7in fiyat yay\u0131nlam\u0131yor."
+},
+"emptyZero": {
+"message": "Fiyatlar\u0131m\u0131z\u0131n kayna\u011f\u0131 olan Google Hotels, bu otel i\u00e7in bu tarihlerde \u015fu anda hi\u00e7 fiyat g\u00f6stermiyor."
+},
+"emptyFar": {
+"message": "Fiyatlar\u0131m\u0131z\u0131n kayna\u011f\u0131 olan Google Hotels, fiyatlar\u0131 yakla\u015f\u0131k 330 g\u00fcn \u00f6ncesinden g\u00f6sterir. Bu konaklaman\u0131n fiyatlar\u0131n\u0131n \ue0001\ue001 civar\u0131nda g\u00f6r\u00fcnmesi bekleniyor."
+},
+"emptyGeneric": {
+"message": "Kar\u015f\u0131la\u015ft\u0131rd\u0131\u011f\u0131m\u0131z rezervasyon sitelerini kontrol ettik ama \u015fu anda bu otelin fiyatlar\u0131n\u0131 do\u011frulayamad\u0131k."
+},
+"npWatchLead": {
+"message": "Kar\u015f\u0131la\u015ft\u0131rd\u0131\u011f\u0131m\u0131z rezervasyon sitelerini g\u00fcnde bir kez kontrol edece\u011fiz ve biri bu konaklama i\u00e7in fiyat g\u00f6sterdi\u011finde size e-posta g\u00f6nderece\u011fiz."
+},
+"streakNotFound": {
+"message": "Bu tesisi, fiyatlar\u0131m\u0131z\u0131n kayna\u011f\u0131 olan Google Hotels'te bulamad\u0131k."
+},
+"streakParty": {
+"message": "Burada \ue0001\ue001 ya da oda ba\u015f\u0131na 2 ki\u015fi i\u00e7in h\u00e2l\u00e2 yay\u0131nlanm\u0131\u015f bir fiyat yok."
+},
+"streakGeneric": {
+"message": "Burada h\u00e2l\u00e2 yay\u0131nlanm\u0131\u015f bir fiyat yok. Her otel sayfas\u0131n\u0131 kontrol etmeye devam ediyoruz."
+},
+"watchRateAppears": {
+"message": "Bir site fiyat g\u00f6sterince bana e-posta g\u00f6nder"
+},
+"npSearchLead": {
+"message": "Ba\u015fka bir sitede aray\u0131n (\ue0001\ue001, \ue0002\ue001):"
+},
+"noneLinkLabel": {
+"message": "\ue0001\ue001 sitesinde aray\u0131n: \ue0002\ue001 (yeni sekmede a\u00e7\u0131l\u0131r)"
+},
+"noneStay": {
+"message": "\ue0001\ue001, \ue0002\ue001, \ue0003\ue001"
+},
+"npSearchNote": {
+"message": "Bu sitelerden fiyat\u0131m\u0131z yok ve bu ba\u011flant\u0131lardan hi\u00e7bir \u015fey kazanm\u0131yoruz."
+},
+"stayLine": {
+"message": "\ue0001\ue001 \u00b7 \ue0002\ue001 (\ue0003\ue001) \u00b7 \ue0004\ue001"
+},
+"stayLineNoNights": {
+"message": "\ue0001\ue001 \u00b7 \ue0002\ue001 \u00b7 \ue0003\ue001"
+},
+"stayLineNoAdults": {
+"message": "\ue0001\ue001 \u00b7 \ue0002\ue001 (\ue0003\ue001)"
+},
+"watchIfPriceDrops": {
+"message": "Fiyat d\u00fc\u015ferse bana e-posta g\u00f6nder"
+},
+"watchIfDrops": {
+"message": "D\u00fc\u015ferse bana e-posta g\u00f6nder"
+},
+"watchSet": {
+"message": "Fiyat d\u00fc\u015f\u00fc\u015f\u00fc uyar\u0131m\u0131 kur"
+},
+"emailLabel": {
+"message": "Fiyat d\u00fc\u015f\u00fc\u015f\u00fc uyar\u0131s\u0131 i\u00e7in e-posta adresiniz"
+},
+"watchPrivacy": {
+"message": "Yaln\u0131zca bu konaklamayla ilgili e-postalar ve en fazla bir d\u00fc\u015f\u00fc\u015f uyar\u0131s\u0131. Hesap gerekmez. Tek t\u0131kla abonelikten \u00e7\u0131kabilirsiniz."
+},
+"npWatchPrivacy": {
+"message": "Yaln\u0131zca bu konaklamayla ilgili e-postalar. Hesap gerekmez. Tek t\u0131kla abonelikten \u00e7\u0131kabilirsiniz."
+},
+"emailsEnglish": {
+"message": "E-postalar \u0130ngilizcedir."
+},
+"watchAlready": {
+"message": "Bu konaklama zaten takip ediliyor. \u00d6nceki onay\u0131n\u0131z h\u00e2l\u00e2 ge\u00e7erli."
+},
+"watchSpamNew": {
+"message": "alerts@underbook.co adresinden bir onay e-postas\u0131 (\u0130ngilizce) yolda. Birka\u00e7 dakika i\u00e7inde gelen kutunuzda de\u011filse spam veya gereksiz klas\u00f6r\u00fcne bak\u0131n ve spam de\u011fil olarak i\u015faretleyin; b\u00f6ylece fiyat uyar\u0131s\u0131 da size ula\u015f\u0131r."
+},
+"watchSpamAlready": {
+"message": "\u00d6nceki onay\u0131n\u0131z alerts@underbook.co adresinden geldi. Bulamazsan\u0131z spam veya gereksiz klas\u00f6r\u00fcne bak\u0131n ve spam de\u011fil olarak i\u015faretleyin; b\u00f6ylece fiyat uyar\u0131s\u0131 da size ula\u015f\u0131r."
+},
+"settingUp": {
+"message": "Takibiniz kuruluyor\u2026"
+},
+"watchFailed": {
+"message": "Takip kurulamad\u0131. Tekrar deneyin."
+},
+"errEmail": {
+"message": "Ge\u00e7erli bir e-posta adresi girin."
+},
+"priceWatchOn": {
+"message": "Fiyat takibi a\u00e7\u0131k"
+},
+"watchOn": {
+"message": "Takip a\u00e7\u0131k"
+},
+"onetapWatching": {
+"message": "Fiyat takibi a\u00e7\u0131k. Piyasa fiyat\u0131 iki g\u00fcnl\u00fck kontrolde %5 veya daha fazla d\u00fc\u015f\u00fck olursa size e-posta g\u00f6nderece\u011fiz."
+},
+"onetapPending": {
+"message": "Takip a\u00e7\u0131k. Bir fiyat g\u00f6r\u00fcnd\u00fc\u011f\u00fcnde, ard\u0131ndan da fiyat iki g\u00fcnl\u00fck kontrolde %5 veya daha fazla d\u00fc\u015f\u00fck olursa size e-posta g\u00f6nderece\u011fiz."
+},
+"changeEmail": {
+"message": "siz de\u011fil misiniz? e-postay\u0131 de\u011fi\u015ftir"
+},
+"watchingAt": {
+"message": "Takip edilen fiyat: \ue0001\ue001 (bu tarihler i\u00e7in piyasa fiyat\u0131, \ue0002\ue001). Fiyat art arda iki g\u00fcnl\u00fck kontrolde en az %5 daha d\u00fc\u015f\u00fck olursa \ue0003\ue001 adresine e-posta g\u00f6nderece\u011fiz."
+},
+"watchingPending": {
+"message": "Takip ediliyor. G\u00fcnde bir kez kontrol ediyoruz; bu tarihler i\u00e7in bir fiyat g\u00f6r\u00fcnd\u00fc\u011f\u00fcnde \ue0001\ue001 adresine e-posta g\u00f6nderece\u011fiz, sonras\u0131nda da piyasa fiyat\u0131 art arda iki g\u00fcnl\u00fck kontrolde en az %5 daha d\u00fc\u015f\u00fck olursa yine e-posta g\u00f6nderece\u011fiz."
+},
+"bookedCheck": {
+"message": "Bu konaklamay\u0131 zaten ay\u0131rtt\u0131m"
+},
+"bookedHelp": {
+"message": "\u00dccretsiz iptal s\u00fcreniz bitene kadar g\u00fcnde bir kez kontrol ediyoruz. Listelenen bir fiyat art arda iki g\u00fcnl\u00fck kontrolde en az %5 daha d\u00fc\u015f\u00fck olursa, yeniden rezervasyon yapabilmeniz i\u00e7in size e-posta g\u00f6nderece\u011fiz. Yeniden rezervasyon yapmadan \u00f6nce oday\u0131 kontrol edin."
+},
+"bookedPaidLabel": {
+"message": "Gecelik \u00f6dedi\u011finiz fiyat, vergi ve \u00fccretler dahil (\ue0001\ue001)"
+},
+"bookedCancelLabel": {
+"message": "\u00dccretsiz iptal son tarihi"
+},
+"optional": {
+"message": "(iste\u011fe ba\u011fl\u0131)"
+},
+"watchMyBooking": {
+"message": "Rezervasyonumu takip et"
+},
+"bookingWatchOn": {
+"message": "Rezervasyon takibi a\u00e7\u0131k"
+},
+"errPaid": {
+"message": "Gecelik \u00f6dedi\u011finiz fiyat\u0131 girin."
+},
+"errDate": {
+"message": "Tarihi eksiksiz girin veya bo\u015f b\u0131rak\u0131n."
+},
+"bookedEnded": {
+"message": "\u00dccretsiz iptal s\u00fcresi zaten sona erdi, bu y\u00fczden yeniden rezervasyon s\u00f6z konusu de\u011fil."
+},
+"bookedAfterCi": {
+"message": "\u00dccretsiz iptal tarihi, giri\u015f tarihiyle ayn\u0131 g\u00fcn veya daha \u00f6nce olmal\u0131d\u0131r."
+},
+"bookedDone": {
+"message": "Rezervasyonunuz takip ediliyor. \ue0001\ue001 tarihinden \u00f6nce daha d\u00fc\u015f\u00fck bir fiyat \u00e7\u0131karsa size e-posta g\u00f6nderece\u011fiz."
+},
+"bookedDoneCheckin": {
+"message": "Rezervasyonunuz takip ediliyor. Giri\u015f tarihinden \u00f6nce daha d\u00fc\u015f\u00fck bir fiyat \u00e7\u0131karsa size e-posta g\u00f6nderece\u011fiz."
+},
+"werrDates": {
+"message": "Konaklama tarihlerinizi girin."
+},
+"werrPaid": {
+"message": "Gecelik \u00f6dedi\u011finiz fiyat\u0131 vergi ve \u00fccretler dahil girin."
+},
+"werrCurrency": {
+"message": "Bu para biriminde hen\u00fcz fiyat kontrol edemiyoruz."
+},
+"werrCancelDate": {
+"message": "\u00dccretsiz iptal tarihini tarih olarak girin."
+},
+"werrStarted": {
+"message": "Konaklaman\u0131z zaten ba\u015flad\u0131, bu y\u00fczden yeniden rezervasyon s\u00f6z konusu de\u011fil."
+},
+"werrPast": {
+"message": "Giri\u015f tarihi ge\u00e7ti. Bug\u00fcnden itibaren bir konaklama se\u00e7in."
+},
+"headLower": {
+"message": "\ue0002\ue001 sitesinde \ue0001\ue001 daha d\u00fc\u015f\u00fck, \ue0003\ue001"
+},
+"headLowerStay": {
+"message": "\ue0002\ue001 sitesinde \ue0001\ue001 daha d\u00fc\u015f\u00fck"
+},
+"headLowerNoAmt": {
+"message": "\ue0001\ue001 sitesinde daha d\u00fc\u015f\u00fck bir fiyat listeleniyor, \ue0002\ue001"
+},
+"headLowerStayNoAmt": {
+"message": "\ue0001\ue001 sitesinde daha d\u00fc\u015f\u00fck bir fiyat listeleniyor"
+},
+"stRoomNotConfirmed": {
+"message": "oda do\u011frulanmad\u0131"
+},
+"listStateMay": {
+"message": "ba\u015fka bir oda i\u00e7in olabilir"
+},
+"stDifferentRoom": {
+"message": "farkl\u0131 oda"
+},
+"stSameRoomName": {
+"message": "ayn\u0131 oda ad\u0131"
+},
+"stSameRoomNameAs": {
+"message": "oda ad\u0131 \ue0001\ue001 sitesindekiyle ayn\u0131"
+},
+"goingRate": {
+"message": "Piyasa fiyat\u0131"
+},
+"openGrab": {
+"message": "Bu fiyat i\u00e7in \ue0001\ue001 sitesini a\u00e7"
+},
+"openCheckRoom": {
+"message": "\ue0001\ue001 sitesini a\u00e7, oday\u0131 kontrol et"
+},
+"openOn": {
+"message": "\ue0001\ue001 sitesini a\u00e7"
+},
+"preEst": {
+"message": "\ue0001\ue001, fiyat\u0131 \ue0002\ue001 olarak listeliyor ve vergi bildirmiyor; \ue0003\ue001 ise di\u011fer sitelerin bildirdi\u011fi vergileri de i\u00e7erir. \u00d6deme sayfas\u0131nda toplam\u0131 kar\u015f\u0131la\u015ft\u0131r\u0131n."
+},
+"prePos": {
+"message": "\ue0001\ue001, vergiler hari\u00e7 fiyat\u0131 \ue0002\ue001 olarak listeliyor."
+},
+"preStay": {
+"message": "\ue0001\ue001 (vergiler hari\u00e7): yakla\u015f\u0131k \ue0002\ue001; \ue0004\ue001 i\u00e7in \ue0003\ue001. Siteler vergi ve \u00fccretleri farkl\u0131 \u015fekilde ay\u0131r\u0131r, bu y\u00fczden \u00f6deme sayfas\u0131nda toplam\u0131 kar\u015f\u0131la\u015ft\u0131r\u0131n."
+},
+"preNight": {
+"message": "\ue0001\ue001 (vergiler hari\u00e7): yakla\u015f\u0131k \ue0002\ue001. Siteler vergi ve \u00fccretleri farkl\u0131 \u015fekilde ay\u0131r\u0131r, bu y\u00fczden \u00f6deme sayfas\u0131nda toplam\u0131 kar\u015f\u0131la\u015ft\u0131r\u0131n."
+},
+"preOwn": {
+"message": "\ue0001\ue001 i\u00e7in g\u00f6sterilen rakam, sitenin bu tarihler i\u00e7in listeledi\u011fi en d\u00fc\u015f\u00fck fiyatt\u0131r: vergiler hari\u00e7 \ue0003\ue001 i\u00e7in yakla\u015f\u0131k \ue0002\ue001. Bu sayfa \u00f6nce daha y\u00fcksek bir fiyat g\u00f6sterebilir (\u00f6rne\u011fin kahvalt\u0131 dahil)."
+},
+"allInUnavailable": {
+"message": "Bu konaklama i\u00e7in vergi ve \u00fccretler dahil toplamlar mevcut de\u011fil."
+},
+"allInUnavailableLine": {
+"message": "Bu konaklama i\u00e7in vergi ve \u00fccretler dahil toplamlar mevcut de\u011fil. Rezervasyondan \u00f6nce \u00f6deme sayfas\u0131ndaki toplamlar\u0131 kar\u015f\u0131la\u015ft\u0131r\u0131n."
+},
+"roomNameMatches": {
+"message": "Oda ad\u0131 e\u015fle\u015fiyor: \ue0001\ue001"
+},
+"namedRoomMatched": {
+"message": "Oda ad\u0131 e\u015fle\u015fti"
+},
+"roomLinePrice": {
+"message": "\ue0001\ue001 sitesindeki fiyat \u015fu oda i\u00e7in: \ue0002\ue001."
+},
+"roomLineGoing": {
+"message": "Piyasa fiyat\u0131 \u015fu oda i\u00e7in: \ue0001\ue001."
+},
+"diffRoomPossible": {
+"message": "Farkl\u0131 oda tipi olabilir, rezervasyondan \u00f6nce kontrol edin"
+},
+"listAnyRoom": {
+"message": "Ba\u015fka bir oda i\u00e7in olabilir"
+},
+"listAnyRoomNonref": {
+"message": "Ba\u015fka bir oda i\u00e7in veya iadesiz olabilir"
+},
+"listRoomOther": {
+"message": "bu sayfadaki odadan farkl\u0131 olabilir"
+},
+"listNonref": {
+"message": "\u0130adesiz olabilir"
+},
+"listLowest": {
+"message": "En d\u00fc\u015f\u00fck fiyat"
+},
+"listBaseLow": {
+"message": "Sitenin bu tarihler i\u00e7in en d\u00fc\u015f\u00fck fiyat\u0131"
+},
+"evSame": {
+"message": "Ayn\u0131 oda ad\u0131: \ue0002\ue001 \ue0001\ue001 ve \ue0004\ue001 \ue0003\ue001."
+},
+"onSite": {
+"message": "\ue0001\ue001 sitesinde"
+},
+"here": {
+"message": "burada"
+},
+"evNotMatchedPage": {
+"message": "\ue0001\ue001 sitesindeki bir odayla e\u015fle\u015ftirilmedi, bu y\u00fczden rezervasyondan \u00f6nce oday\u0131 kontrol edin."
+},
+"evNotCompared": {
+"message": "\ue0001\ue001 sitesindeki odayla kar\u015f\u0131la\u015ft\u0131r\u0131lmad\u0131."
+},
+"evSiteRoomNotCompared": {
+"message": "\ue0001\ue001 sitesindeki oda kar\u015f\u0131la\u015ft\u0131r\u0131lmad\u0131, bu y\u00fczden rezervasyondan \u00f6nce kontrol edin."
+},
+"evPageRoomNotCompared": {
+"message": "Bu sayfadaki oda kar\u015f\u0131la\u015ft\u0131r\u0131lmad\u0131, bu y\u00fczden rezervasyondan \u00f6nce kontrol edin."
+},
+"evNoRoom": {
+"message": "\ue0001\ue001 odan\u0131n ad\u0131n\u0131 vermiyor. Rezervasyondan \u00f6nce kontrol edin."
+},
+"evNoGoing": {
+"message": "\ue0001\ue001 sitesindeki oda: \ue0002\ue001; piyasa fiyat\u0131n\u0131 veren sitelerin hi\u00e7biri oda ad\u0131 belirtmiyor."
+},
+"evGoing": {
+"message": "\ue0001\ue001 sitesindeki oda: \ue0002\ue001; piyasa fiyat\u0131ndaki oda: \ue0003\ue001."
+},
+"relDifferent": {
+"message": "Farkl\u0131 oda."
+},
+"relSimilar": {
+"message": "Benzer, ama kan\u0131t de\u011fil."
+},
+"relUnclear": {
+"message": "Ayn\u0131 oda oldu\u011fu net de\u011fil."
+},
+"lowestLine": {
+"message": "En d\u00fc\u015f\u00fck: \ue0003\ue001 sitesinde \ue0001\ue001 \ue0002\ue001 (\ue0004\ue001)."
+},
+"roomNotConfirmedQ": {
+"message": "oda do\u011frulanmad\u0131: \ue0001\ue001"
+},
+"noRoomNamed": {
+"message": "oda ad\u0131 belirtilmemi\u015f"
+},
+"flexNote": {
+"message": "\ue0001\ue001 sitesinde \u00fccretsiz iptal belirtilmi\u015f: rezervasyon yapabilir, oday\u0131 onay belgenizde kontrol edebilir ve istedi\u011finiz oda de\u011filse son tarihten \u00f6nce iptal edebilirsiniz."
+},
+"flexSay": {
+"message": "\ue0001\ue001 sitesinde \u00fccretsiz iptal belirtilmi\u015f."
+},
+"memberOwn": {
+"message": "\ue0001\ue001 sitesinde giri\u015f yapan \u00fcyeler i\u00e7in fiyat: \ue0002\ue001 \ue0003\ue001. Yukar\u0131daki \ue0004\ue001, sitenin giri\u015f yapmadan g\u00f6sterdi\u011fi fiyatt\u0131r."
+},
+"memberOther": {
+"message": "Yaln\u0131zca \u00fcyelere \u00f6zel fiyatlar hesaba kat\u0131lmaz: \ue0001\ue001 sitesinde giri\u015f yapan \u00fcyeler i\u00e7in \ue0002\ue001 \ue0003\ue001, giri\u015f yapmadan \ue0004\ue001."
+},
+"ownRow": {
+"message": "Otelin kendi sitesi"
+},
+"ownIs": {
+"message": "Otelin kendi sitesi: \ue0001\ue001."
+},
+"ownNone": {
+"message": "Google bu tarihler i\u00e7in otelin kendi sitesinden bir fiyat g\u00f6stermiyor. Otelin yine de bir fiyat\u0131 olabilir."
+},
+"trustSignIn": {
+"message": "Bu site, bu fiyat\u0131 g\u00f6rmeniz i\u00e7in giri\u015f yapman\u0131z\u0131 isteyebilir."
+},
+"trustLegit": {
+"message": "\ue0001\ue001 g\u00fcvenilir mi? (\u0130ngilizce)"
+},
+"notePricedFor": {
+"message": "Fiyatlar oda ba\u015f\u0131na, \ue0001\ue001 i\u00e7indir. Hi\u00e7bir site tek odada \ue0002\ue001 i\u00e7in fiyat yay\u0131nlamad\u0131, bu y\u00fczden oda ba\u015f\u0131na rezervasyon yap\u0131n."
+},
+"noteClamped": {
+"message": "Fiyatlar oda ba\u015f\u0131na 6 yeti\u015fkin i\u00e7indir; bir aramada fiyat\u0131 al\u0131nabilen en y\u00fcksek say\u0131 budur. Grubunuz \ue0001\ue001 ki\u015fi, bu y\u00fczden oda ba\u015f\u0131na rezervasyon yap\u0131n."
+},
+"notePos": {
+"message": "Bunlar, sitelerin ba\u015fka bir \u00fclkedeki (\ue0001\ue001) bir ziyaret\u00e7i i\u00e7in listeledi\u011fi fiyatlard\u0131r ve \ue0002\ue001 cinsinden g\u00f6sterilir. Bir site size farkl\u0131 bir fiyat g\u00f6sterebilir."
+},
+"noteCur": {
+"message": "Bu sayfa fiyatlar\u0131 \ue0001\ue001 cinsinden g\u00f6steriyor; Underbook bu para birimini hen\u00fcz kontrol edemiyor, bu y\u00fczden bu fiyatlar \ue0002\ue001 cinsinden."
+},
+"feesListed": {
+"message": "Listelenen fiyat. Tesis/tatil k\u00f6y\u00fc \u00fccretleri dahil olmayabilir, \u00f6deme sayfas\u0131nda do\u011frulay\u0131n."
+},
+"allInDef": {
+"message": "Vergi ve \u00fccretler dahil = her sitenin bildirdi\u011fi vergi ve \u00fccretler; ayr\u0131ca tatil k\u00f6y\u00fc \u00fccreti veya destinasyon \u00fccreti al\u0131nabilir."
+},
+"listAllInDef": {
+"message": "Vergi ve \u00fccretler dahil = her sitenin bildirdi\u011fi vergi ve \u00fccretler; ayr\u0131ca tatil k\u00f6y\u00fc \u00fccreti veya destinasyon \u00fccreti al\u0131nabilir."
+},
+"feeResort": {
+"message": "tatil k\u00f6y\u00fc \u00fccreti"
+},
+"feeDestination": {
+"message": "destinasyon \u00fccreti"
+},
+"feeProperty": {
+"message": "tesis \u00fccreti"
+},
+"feeIn": {
+"message": "\ue0001\ue001 fiyat\u0131na bu sayfada g\u00f6sterilen \ue0002\ue001 \ue0003\ue001 dahildir."
+},
+"feeInStay": {
+"message": "\ue0001\ue001 fiyat\u0131na bu sayfada g\u00f6sterilen, konaklaman\u0131n tamam\u0131 i\u00e7in \ue0002\ue001 tutar\u0131ndaki \ue0003\ue001 dahildir."
+},
+"feeOther": {
+"message": "\ue0001\ue001 fiyat\u0131na bu \u00fccret dahil olmayabilir; bu durumda otel bu \u00fccreti tesiste tahsil eder."
+},
+"feeOtherFlip": {
+"message": "\ue0001\ue001 fiyat\u0131na bu \u00fccret dahil olmayabilir; bu durumda otel bu \u00fccreti tesiste tahsil eder ve \ue0001\ue001 fiyat\u0131 daha d\u00fc\u015f\u00fck olmayabilir."
+},
+"feeFine": {
+"message": "Bu sayfadaki k\u00fc\u00e7\u00fck puntolu notlarda, oda fiyatlar\u0131nda g\u00f6r\u00fcnmeyen bir \u00fccret belirtiliyor: \ue0001\ue001. Yukar\u0131daki fiyatlara bu \u00fccret dahil olmayabilir."
+},
+"allFiguresIn": {
+"message": "T\u00fcm rakamlar \ue0001\ue001 cinsindendir."
+},
+"affil": {
+"message": "Bunlar her sitenin kendi ba\u011flant\u0131lar\u0131d\u0131r; Underbook bunlardan hi\u00e7bir \u015fey kazanmaz ve hangi fiyatlar\u0131 g\u00f6sterdi\u011fini asla de\u011fi\u015ftirmez."
+},
+"youBook": {
+"message": "Rezervasyonu se\u00e7ti\u011finiz sitede siz yapars\u0131n\u0131z."
+},
+"checkRoomCancel": {
+"message": "Rezervasyondan \u00f6nce oday\u0131 ve iptal ko\u015fullar\u0131n\u0131 kontrol edin."
+},
+"shareRow": {
+"message": "\ue0001\ue001: \ue0002\ue001."
+},
+"hostLowest": {
+"message": "\ue0001\ue001 zaten buldu\u011fumuz en d\u00fc\u015f\u00fck fiyat\u0131 listeliyor: \ue0002\ue001 \ue0003\ue001."
+},
+"hostLowestSay": {
+"message": "\ue0001\ue001, Underbook'un buldu\u011fu en d\u00fc\u015f\u00fck fiyat\u0131 listeliyor: \ue0002\ue001 \ue0003\ue001."
+},
+"parityRoomed": {
+"message": "Oda ad\u0131 veren sitelerin hi\u00e7biri \ue0001\ue001 alt\u0131nda fiyat listelemiyor."
+},
+"parityNoRooms": {
+"message": "Hi\u00e7bir site \ue0001\ue001 alt\u0131nda fiyat listelemiyor, ancak hi\u00e7biri oda ayr\u0131nt\u0131s\u0131 g\u00f6stermedi."
+},
+"parityCheckedSite": {
+"message": "Kontrol etti\u011fimiz sitelerin hi\u00e7biri \u015fu anda \ue0001\ue001 sitesindeki fiyat\u0131n %5 veya daha fazla alt\u0131nda fiyat listelemiyor."
+},
+"parityForYouSite": {
+"message": "Size y\u00f6nelik fiyat g\u00f6steren sitelerin hi\u00e7biri \u015fu anda \ue0001\ue001 sitesindeki fiyat\u0131n %5 veya daha fazla alt\u0131nda fiyat listelemiyor."
+},
+"parityCheckedGoing": {
+"message": "Kontrol etti\u011fimiz sitelerin hi\u00e7biri \u015fu anda piyasa fiyat\u0131n\u0131n %5 veya daha fazla alt\u0131nda fiyat listelemiyor."
+},
+"parityForYouGoing": {
+"message": "Size y\u00f6nelik fiyat g\u00f6steren sitelerin hi\u00e7biri \u015fu anda piyasa fiyat\u0131n\u0131n %5 veya daha fazla alt\u0131nda fiyat listelemiyor."
+},
+"openAt": {
+"message": "\ue0001\ue001 sitesini a\u00e7: \ue0002\ue001 \ue0003\ue001"
+},
+"parityLow": {
+"message": "Buldu\u011fumuz en d\u00fc\u015f\u00fck fiyat: \ue0001\ue001, \ue0002\ue001 (\ue0003\ue001 sitesinde: \ue0004\ue001)."
+},
+"floorEst": {
+"message": "\ue0001\ue001 listelenen fiyatt\u0131r, vergi bildirilmemi\u015ftir. Tahmini vergilerle yakla\u015f\u0131k \ue0002\ue001."
+},
+"floorPre": {
+"message": "\ue0001\ue001 vergiler hari\u00e7tir."
+},
+"floorListed": {
+"message": "Vergilerle listelenen fiyat: yakla\u015f\u0131k \ue0001\ue001."
+},
+"floorAllIn": {
+"message": "Vergi ve \u00fccretler dahil yakla\u015f\u0131k \ue0001\ue001."
+},
+"aboutPrice": {
+"message": "Yakla\u015f\u0131k \ue0001\ue001 \ue0002\ue001."
+},
+"hostAboveNote": {
+"message": "\ue0001\ue001, tarihleriniz i\u00e7in \ue0003\ue001 sitesinde listelenen en d\u00fc\u015f\u00fck fiyattan %\ue0002\ue001 daha d\u00fc\u015f\u00fck fiyat listeliyor."
+},
+"hostAboveSay": {
+"message": "\ue0001\ue001, bu tarihler i\u00e7in \ue0003\ue001 sitesinde listelenen en d\u00fc\u015f\u00fck fiyattan %\ue0002\ue001 daha d\u00fc\u015f\u00fck fiyat listeliyor."
+},
+"theirRoom": {
+"message": "O sitenin fiyat\u0131 \u015fu oda i\u00e7in: \ue0001\ue001."
+},
+"theirNoRoom": {
+"message": "O site bu fiyat\u0131n hangi oda i\u00e7in oldu\u011funu belirtmiyor, bu y\u00fczden rezervasyondan \u00f6nce oday\u0131 kontrol edin."
+},
+"fcListed": {
+"message": "\u00dccretsiz iptal belirtilmi\u015f."
+},
+"watchLead": {
+"message": "Bu konaklaman\u0131n fiyat\u0131 d\u00fc\u015ferse e-posta al\u0131n"
+},
+"watchBack": {
+"message": "Bu konaklamaya geri mi d\u00f6nd\u00fcn\u00fcz? Sizin i\u00e7in her g\u00fcn kontrol edebiliriz."
+},
+"watchRule": {
+"message": "Piyasa fiyat\u0131n\u0131 g\u00fcnde bir kez kontrol ederiz ve art arda iki g\u00fcnl\u00fck kontrolde en az %5 daha d\u00fc\u015f\u00fck olursa size e-posta g\u00f6ndeririz."
+},
+"bookingTip": {
+"message": "\u015eimdi mi rezervasyon yap\u0131yorsunuz? Fiyat d\u00fc\u015ferse yeniden rezervasyon yapabilmek i\u00e7in \u00fccretsiz iptalli bir fiyat se\u00e7in."
+},
+"notReady": {
+"message": "Rezervasyona haz\u0131r de\u011fil misiniz?"
+},
+"seenNote": {
+"message": "Son kontrol (\ue0001\ue001): piyasa fiyat\u0131 \ue0002\ue001 \ue0003\ue001. \u015eimdi \ue0004\ue001, \ue0005\ue001."
+},
+"moveSame": {
+"message": "yakla\u015f\u0131k ayn\u0131"
+},
+"moveDown": {
+"message": "\ue0001\ue001 d\u00fc\u015ft\u00fc"
+},
+"moveUp": {
+"message": "\ue0001\ue001 artt\u0131"
+},
+"shareBtn": {
+"message": "Bu kontrol\u00fc payla\u015f"
+},
+"shareLinkLabel": {
+"message": "Bu kontrol\u00fcn ba\u011flant\u0131s\u0131"
+},
+"shareCopied": {
+"message": "Bu kontrol\u00fcn ba\u011flant\u0131s\u0131, bulduklar\u0131yla birlikte kopyaland\u0131."
+},
+"shareCopyHand": {
+"message": "Kontrol\u00fc payla\u015fmak i\u00e7in bu ba\u011flant\u0131y\u0131 kopyalay\u0131n."
+},
+"shareIntro": {
+"message": "\ue0001\ue001 tarihli otel fiyat\u0131 kontrol\u00fc: \ue0002\ue001, \ue0003\ue001 (\ue0004\ue001)."
+},
+"sharePerRoom": {
+"message": "Fiyatlar oda ba\u015f\u0131na, \ue0001\ue001 i\u00e7indir."
+},
+"shareClamped": {
+"message": "Fiyatlar oda ba\u015f\u0131na 6 yeti\u015fkin i\u00e7indir."
+},
+"shareFees": {
+"message": "Tesis/tatil k\u00f6y\u00fc \u00fccretleri dahil olmayabilir."
+},
+"shareAgain": {
+"message": "Ba\u011flant\u0131, kontrol\u00fc bug\u00fcn\u00fcn fiyatlar\u0131yla yeniden \u00e7al\u0131\u015ft\u0131r\u0131r."
+},
+"tbResult": {
+"message": "Underbook: \ue0001\ue001 Kart\u0131 g\u00f6rmek i\u00e7in t\u0131klay\u0131n."
+},
+"tbSite": {
+"message": "Underbook \ue0001\ue001 sitesinde \u00e7al\u0131\u015f\u0131r. Tarihlerinizle bir otel a\u00e7t\u0131\u011f\u0131n\u0131zda di\u011fer rezervasyon sitelerini kendili\u011finden kontrol eder. Bu sayfay\u0131 kontrol etmek i\u00e7in t\u0131klay\u0131n."
+},
+"tbChecking": {
+"message": "Underbook bu konaklama i\u00e7in di\u011fer rezervasyon sitelerini kontrol ediyor."
+},
+"dropLabel": {
+"message": "Bu konaklaman\u0131n fiyat\u0131 d\u00fc\u015ferse ara\u00e7 \u00e7ubu\u011funda i\u015faret g\u00f6ster"
+},
+"dropOn": {
+"message": "A\u00e7\u0131k. Underbook bu konaklamay\u0131 en fazla 14 g\u00fcn boyunca g\u00fcnde bir kez, bu kontrol\u00fcn g\u00f6nderdi\u011fi bilgileri g\u00f6ndererek kontrol edecek ve piyasa fiyat\u0131 %5 veya daha fazla d\u00fc\u015ferse simgesini i\u015faretleyecek."
+},
+"dropOff": {
+"message": "Kapal\u0131. Underbook konaklamalar\u0131n\u0131z\u0131 kendili\u011finden yeniden kontrol etmeyecek."
+},
+"dropPin": {
+"message": "\u0130\u015fareti g\u00f6rmek i\u00e7in Underbook'u yapboz par\u00e7as\u0131 (Uzant\u0131lar) men\u00fcs\u00fcnden sabitleyin."
+},
+"dropOpened": {
+"message": "Underbook bu konaklama i\u00e7in simgesini i\u015faretledi, \u00e7\u00fcnk\u00fc siz kontrol etti\u011finizden bu yana piyasa fiyat\u0131 %5 veya daha fazla d\u00fc\u015ft\u00fc."
+},
+"dropStop": {
+"message": "Bu i\u015faretleri durdur"
+},
+"dropDone": {
+"message": "Tamam. Underbook kontrol etti\u011finiz konaklamalara kendili\u011finden yeniden bakmayacak ve simgesini i\u015faretlemeyecek."
+},
+"reviewAskText": {
+"message": "\ue0001\ue001 \u00fczerinde verilen bir puan, iyi ya da k\u00f6t\u00fc, di\u011fer gezginlerin Underbook'u bulmas\u0131na yard\u0131mc\u0131 olur."
+},
+"rateAskWin": {
+"message": "Underbook'un buldu\u011fu daha d\u00fc\u015f\u00fck fiyat\u0131 a\u00e7t\u0131n\u0131z. \ue0001\ue001 \u00fczerinde verilen bir puan, iyi ya da k\u00f6t\u00fc, di\u011fer gezginlerin Underbook'u bulmas\u0131na yard\u0131mc\u0131 olur."
+},
+"reviewAskLink": {
+"message": "Underbook'u puanlay\u0131n"
+},
+"storeCws": {
+"message": "Chrome Web Store"
+},
+"storeEdge": {
+"message": "Edge Add-ons"
+},
+"storeAmo": {
+"message": "Firefox Add-ons"
+},
+"storeOpera": {
+"message": "Opera add-ons"
+},
+"notNow": {
+"message": "\u015eimdi de\u011fil"
+},
+"tipList": {
+"message": "Underbook a\u00e7\u0131k. Her seferinde tek bir oteli, otelin kendi sayfas\u0131nda kontrol eder. Bu listeden bir otel a\u00e7\u0131n; ba\u015fka bir rezervasyon sitesinin tarihleriniz i\u00e7in daha d\u00fc\u015f\u00fck fiyat verip vermedi\u011fini size g\u00f6sterir."
+},
+"tipSite": {
+"message": "Underbook \ue0001\ue001 sitesinde \u00e7al\u0131\u015f\u0131r. Tarihlerinizle bir otel a\u00e7\u0131n; ba\u015fka bir rezervasyon sitesinin o konaklama i\u00e7in daha d\u00fc\u015f\u00fck fiyat verip vermedi\u011fini size g\u00f6sterir."
+},
+"tipCap": {
+"message": "Underbook, \ue0002\ue001 sitesinde bunun gibi bir ipucunu en fazla \ue0001\ue001 g\u00fcnde bir g\u00f6sterir."
+},
+"tipPin": {
+"message": "Underbook'u yapboz par\u00e7as\u0131 (Uzant\u0131lar) men\u00fcs\u00fcnden sabitleyin; \u00e7al\u0131\u015ft\u0131\u011f\u0131 sitelerde simgesinde ON yazar."
+},
+"tipOk": {
+"message": "Anlad\u0131m"
+},
+"tipOff": {
+"message": "\u0130pu\u00e7lar\u0131n\u0131 bir daha g\u00f6sterme"
+},
+"cfRegion": {
+"message": "Underbook: bu rezervasyonu takip et"
+},
+"cfHead": {
+"message": "Bu rezervasyon daha d\u00fc\u015f\u00fck bir fiyat i\u00e7in takip edilsin mi?"
+},
+"cfRule": {
+"message": "Underbook, \u00fccretsiz iptal s\u00fcreniz bitene kadar bu konaklamay\u0131 g\u00fcnde bir kez kontrol edebilir. Listelenen bir fiyat art arda iki g\u00fcnl\u00fck kontrolde en az %5 daha d\u00fc\u015f\u00fck olursa, yeniden rezervasyon yapabilmeniz i\u00e7in size bir kez e-posta g\u00f6ndeririz."
+},
+"cfRemind7": {
+"message": "Ayr\u0131ca \u00fccretsiz iptal s\u00fcreniz bitmeden bir hafta \u00f6nce ve bir g\u00fcn \u00f6nce size hat\u0131rlat\u0131r\u0131z."
+},
+"cfRemind1": {
+"message": "Ayr\u0131ca \u00fccretsiz iptal s\u00fcreniz bitmeden bir g\u00fcn \u00f6nce size hat\u0131rlat\u0131r\u0131z."
+},
+"cfHelpTotal": {
+"message": "Bu sayfadaki toplamdan hesapland\u0131: \ue0002\ue001 i\u00e7in \ue0001\ue001. Bu toplam vergi veya \u00fccretleri i\u00e7ermiyorsa de\u011fi\u015ftirin."
+},
+"cfHelpNightly": {
+"message": "Bu sayfadan al\u0131nd\u0131. Vergi veya \u00fccretleri i\u00e7ermiyorsa de\u011fi\u015ftirin."
+},
+"cfHelpNone": {
+"message": "Gecelik \u00f6dedi\u011finiz tutar\u0131 vergi ve \u00fccretler dahil girin."
+},
+"cfCancelHelp": {
+"message": "Bu sayfadan al\u0131nd\u0131. Tam saati onay belgenizde kontrol edin."
+},
+"adultsLabel": {
+"message": "Yeti\u015fkin"
+},
+"cfEmailLabel": {
+"message": "Bu rezervasyonun uyar\u0131lar\u0131 i\u00e7in e-posta adresiniz"
+},
+"cfGo": {
+"message": "Bu rezervasyonu takip et"
+},
+"noThanks": {
+"message": "Hay\u0131r, te\u015fekk\u00fcrler"
+},
+"cfFine": {
+"message": "D\u00fc\u011fmeye basana kadar bu sayfadan hi\u00e7bir \u015fey g\u00f6nderilmez. Underbook rezervasyon numaran\u0131z\u0131, ad\u0131n\u0131z\u0131 veya \u00f6deme bilgilerinizi okumaz. Yaln\u0131zca bu rezervasyonla ilgili e-postalar. Tek t\u0131kla abonelikten \u00e7\u0131kabilirsiniz."
+},
+"errAdults": {
+"message": "Yeti\u015fkin say\u0131s\u0131n\u0131 girin."
+},
+"cfAlready": {
+"message": "Bu rezervasyon zaten takip ediliyor. \u00d6nceki onay\u0131n\u0131z h\u00e2l\u00e2 ge\u00e7erli."
+},
+"cfDone7": {
+"message": "Rezervasyonunuz takip ediliyor. \ue0001\ue001 tarihinden \u00f6nce daha d\u00fc\u015f\u00fck bir fiyat \u00e7\u0131karsa size e-posta g\u00f6nderece\u011fiz ve \u00fccretsiz iptal s\u00fcreniz bitmeden bir hafta \u00f6nce ve bir g\u00fcn \u00f6nce size hat\u0131rlataca\u011f\u0131z."
+},
+"cfDone1": {
+"message": "Rezervasyonunuz takip ediliyor. \ue0001\ue001 tarihinden \u00f6nce daha d\u00fc\u015f\u00fck bir fiyat \u00e7\u0131karsa size e-posta g\u00f6nderece\u011fiz ve \u00fccretsiz iptal s\u00fcreniz bitmeden bir g\u00fcn \u00f6nce size hat\u0131rlataca\u011f\u0131z."
+},
+"confirmNone": {
+"message": "Underbook bu sayfada rezervasyonun otelini, tarihlerini ve \u00fccretsiz iptal tarihini okuyamad\u0131, bu y\u00fczden burada takip edecek bir \u015fey yok."
+},
+"noDates": {
+"message": "Otel sayfas\u0131nda giri\u015f ve \u00e7\u0131k\u0131\u015f tarihlerinizi se\u00e7in. Underbook ard\u0131ndan di\u011fer rezervasyon sitelerini otomatik olarak kontrol eder."
+},
+"ndWhy": {
+"message": "Underbook ile kontrol etti\u011finiz son konaklaman\u0131n tarihleri."
+},
+"ndLead": {
+"message": "Ya da bu oteli kendi tarihleriniz i\u00e7in burada kontrol edin:"
+},
+"ndIn": {
+"message": "Giri\u015f"
+},
+"ndOut": {
+"message": "\u00c7\u0131k\u0131\u015f"
+},
+"ndGo": {
+"message": "Fiyatlar\u0131 kontrol et"
+},
+"ndErrName": {
+"message": "Underbook bu otelin ad\u0131n\u0131 burada okuyamad\u0131. Tarihlerinizi bunun yerine otel sayfas\u0131nda se\u00e7in."
+},
+"ndErrDates": {
+"message": "Bir giri\u015f ve bir \u00e7\u0131k\u0131\u015f tarihi se\u00e7in."
+},
+"ndErrPast": {
+"message": "Bug\u00fcnden itibaren bir giri\u015f tarihi se\u00e7in."
+},
+"ndErrOrder": {
+"message": "Giri\u015f tarihinden sonra bir \u00e7\u0131k\u0131\u015f tarihi se\u00e7in."
+},
+"ndErrLong": {
+"message": "Underbook en fazla \ue0001\ue001 gecelik konaklamalar\u0131 kontrol eder."
+},
+"ndAuto": {
+"message": "Bu oteli son kontrol etti\u011finiz tarihler: \ue0001\ue001, \ue0002\ue001."
+},
+"ndAutoLast": {
+"message": "Son kontrol\u00fcn\u00fczdeki tarihler: \ue0001\ue001, \ue0002\ue001."
+},
+"ndChange": {
+"message": "Tarihleri de\u011fi\u015ftir"
+},
+"noHotelSite": {
+"message": "Bu sayfada bir otel bulamad\u0131k. Underbook \ue0001\ue001 otel sayfalar\u0131nda \u00e7al\u0131\u015f\u0131r: tarihlerinizle bir otel a\u00e7t\u0131\u011f\u0131n\u0131zda di\u011fer rezervasyon sitelerini kendili\u011finden kontrol eder."
+},
+"noHotelClick": {
+"message": "Bu sayfada bir otel bulamad\u0131k. Bir otelin rezervasyon sayfas\u0131n\u0131 a\u00e7\u0131n ve Underbook'a yeniden t\u0131klay\u0131n."
+},
+"noHotelChoose": {
+"message": "Bu sayfada bir otel bulamad\u0131k. Bir otelin rezervasyon sayfas\u0131n\u0131 a\u00e7\u0131n ve Underbook'u yeniden se\u00e7in."
+},
+"noHotelAndroid": {
+"message": "Bu sayfada bir otel bulamad\u0131k. Bir otelin rezervasyon sayfas\u0131n\u0131 a\u00e7\u0131n ve Firefox'un Uzant\u0131lar men\u00fcs\u00fcnden Underbook'u yeniden se\u00e7in."
+},
+"noStayClick": {
+"message": "Underbook'un bir otele ve giri\u015f/\u00e7\u0131k\u0131\u015f tarihlerinize ihtiyac\u0131 var; bu sayfada tarih bulamad\u0131. Bir otelin rezervasyon sayfas\u0131nda tarihlerinizi se\u00e7in, ard\u0131ndan Underbook'a yeniden t\u0131klay\u0131n."
+},
+"noStayChoose": {
+"message": "Underbook'un bir otele ve giri\u015f/\u00e7\u0131k\u0131\u015f tarihlerinize ihtiyac\u0131 var; bu sayfada tarih bulamad\u0131. Bir otelin rezervasyon sayfas\u0131nda tarihlerinizi se\u00e7in, ard\u0131ndan Underbook'u yeniden se\u00e7in."
+},
+"noStayAndroid": {
+"message": "Underbook'un bir otele ve giri\u015f/\u00e7\u0131k\u0131\u015f tarihlerinize ihtiyac\u0131 var; bu sayfada tarih bulamad\u0131. Bir otelin rezervasyon sayfas\u0131nda tarihlerinizi se\u00e7in, ard\u0131ndan Firefox'un Uzant\u0131lar men\u00fcs\u00fcnden Underbook'u yeniden se\u00e7in."
+},
+"tbxHead": {
+"message": "Bir sonraki konaklaman\u0131z nerede?"
+},
+"tbxWhat": {
+"message": "Burada aray\u0131n, ard\u0131ndan sonu\u00e7lardan bir otel a\u00e7\u0131n; Underbook fiyat\u0131n\u0131 kontrol eder."
+},
+"tbxPlace": {
+"message": "\u015eehir veya otel"
+},
+"tbxPlaceHint": {
+"message": "\u00f6rn. Lizbon veya bir otelin ad\u0131"
+},
+"tbxBooking": {
+"message": "Booking.com'da ara"
+},
+"tbxExpedia": {
+"message": "Ya da Expedia'da"
+},
+"tbxNote": {
+"message": "Yeni bir sekmede, iki yeti\u015fkin i\u00e7in a\u00e7\u0131l\u0131r (orada de\u011fi\u015ftirebilirsiniz). Hi\u00e7bir rezervasyon yap\u0131lmaz."
+},
+"tbxErrPlace": {
+"message": "Bir \u015fehir veya otel yaz\u0131n."
+},
+"usageNote": {
+"message": "Underbook, \u00e7al\u0131\u015fmayan \u015feyleri d\u00fczeltebilmemiz i\u00e7in anonim kullan\u0131m istatistikleri g\u00f6nderir (otel, tarih veya sayfa asla g\u00f6nderilmez)."
+},
+"usageOn": {
+"message": "Anonim kullan\u0131m istatistikleri a\u00e7\u0131k."
+},
+"usageOff": {
+"message": "Anonim kullan\u0131m istatistikleri kapal\u0131."
+},
+"usageTurnOff": {
+"message": "Kapat"
+},
+"usageTurnOn": {
+"message": "A\u00e7"
+},
+"menuMore": {
+"message": "Underbook men\u00fcs\u00fc"
+},
+"menuSiteOff": {
+"message": "\ue0001\ue001 sitesinde g\u00f6sterme"
+},
+"menuSettings": {
+"message": "Ayarlar"
+},
+"undo": {
+"message": "Geri al"
+},
+"gatePaused": {
+"message": "Underbook duraklat\u0131ld\u0131. Siz yeniden a\u00e7ana kadar hi\u00e7bir oteli kontrol etmez ve kart g\u00f6stermez."
+},
+"gatePausedUntil": {
+"message": "Underbook \u015fu zamana kadar duraklat\u0131ld\u0131: \ue0001\ue001. O zamana kadar hi\u00e7bir oteli kontrol etmez ve kart g\u00f6stermez."
+},
+"gateSiteOff": {
+"message": "Underbook \ue0001\ue001 sitesinde kapal\u0131. Orada hi\u00e7bir oteli kontrol etmez ve kart g\u00f6stermez."
+},
+"gateResume": {
+"message": "Underbook'u yeniden a\u00e7"
+},
+"gateSiteOn": {
+"message": "\ue0001\ue001 sitesinde a\u00e7"
+},
+"tbPaused": {
+"message": "Underbook duraklat\u0131ld\u0131. Yeniden a\u00e7mak i\u00e7in t\u0131klay\u0131n."
+},
+"tbPausedUntil": {
+"message": "Underbook \u015fu zamana kadar duraklat\u0131ld\u0131: \ue0001\ue001. Yeniden a\u00e7mak i\u00e7in t\u0131klay\u0131n."
+},
+"tbSiteOff": {
+"message": "Underbook \ue0001\ue001 sitesinde kapal\u0131. Orada yeniden a\u00e7mak i\u00e7in t\u0131klay\u0131n."
+},
+"optTitle": {
+"message": "Underbook ayarlar\u0131"
+},
+"optPauseHead": {
+"message": "Underbook'u duraklat"
+},
+"optStateOn": {
+"message": "Underbook a\u00e7\u0131k."
+},
+"optStatePaused": {
+"message": "Underbook siz yeniden a\u00e7ana kadar duraklat\u0131ld\u0131."
+},
+"optStatePausedUntil": {
+"message": "Underbook \u015fu zamana kadar duraklat\u0131ld\u0131: \ue0001\ue001."
+},
+"optPauseWhat": {
+"message": "Duraklat\u0131ld\u0131\u011f\u0131 s\u00fcrece Underbook hi\u00e7bir oteli kontrol etmez, kart g\u00f6stermez ve hi\u00e7bir \u015fey g\u00f6ndermez. Fiyat takipleriniz s\u00fcrer: her e-postas\u0131nda takibi tek t\u0131kla durduran bir ba\u011flant\u0131 vard\u0131r."
+},
+"optPause24": {
+"message": "24 saat duraklat"
+},
+"optPauseOn": {
+"message": "Ben yeniden a\u00e7ana kadar duraklat"
+},
+"optSitesHead": {
+"message": "Underbook'un kapal\u0131 oldu\u011fu siteler"
+},
+"optSitesWhat": {
+"message": "Bu sitelerde Underbook hi\u00e7bir oteli kontrol etmez ve kart g\u00f6stermez. Site eklemek i\u00e7in o sitede Underbook kart\u0131ndaki \u22ef men\u00fcs\u00fcn\u00fc a\u00e7\u0131n."
+},
+"optSitesNone": {
+"message": "Hen\u00fcz yok. Underbook t\u00fcm sitelerde \u00e7al\u0131\u015f\u0131r."
+},
+"optSiteOn": {
+"message": "A\u00e7"
+},
+"optWatchesHead": {
+"message": "Fiyat takipleriniz"
+},
+"optWatchesWhat": {
+"message": "Bu taray\u0131c\u0131dan kurulan fiyat takipleri. Birini burada durdurmak, e-postalar\u0131n\u0131n alt\u0131ndaki tek t\u0131k ba\u011flant\u0131s\u0131yla ayn\u0131 i\u015fi g\u00f6r\u00fcr."
+},
+"optWatchesNone": {
+"message": "Bu taray\u0131c\u0131dan hen\u00fcz fiyat takibi kurulmad\u0131."
+},
+"optWatchesOlder": {
+"message": "Burada listelenmeyenler: Underbook'un eski bir s\u00fcr\u00fcm\u00fcyle, ba\u015fka bir taray\u0131c\u0131da veya underbook.co'da kurulan takipler. Bunlardan birini durdurmak i\u00e7in onunla ilgili herhangi bir e-postan\u0131n alt\u0131ndaki tek t\u0131k ba\u011flant\u0131s\u0131n\u0131 kullan\u0131n."
+},
+"optWatchSince": {
+"message": "Kurulma tarihi: \ue0001\ue001"
+},
+"optWatchStop": {
+"message": "Bu takibi durdur"
+},
+"optWatchStopLabel": {
+"message": "\ue0001\ue001 i\u00e7in fiyat takibini durdur"
+},
+"optWatchStopping": {
+"message": "Durduruluyor\u2026"
+},
+"optWatchStopped": {
+"message": "Durduruldu. Bu konaklama hakk\u0131nda art\u0131k e-posta gelmeyecek."
+},
+"optWatchStopFail": {
+"message": "\u015eu anda durdurulamad\u0131. Bir dakika sonra yeniden deneyin veya e-postalar\u0131ndaki ba\u011flant\u0131y\u0131 kullan\u0131n."
+},
+"optWatchNoStop": {
+"message": "Bunu durdurmak i\u00e7in e-postalar\u0131n\u0131n alt\u0131ndaki tek t\u0131k ba\u011flant\u0131s\u0131n\u0131 kullan\u0131n."
+},
+"optLangHead": {
+"message": "Dil"
+},
+"optLangLabel": {
+"message": "Kart\u0131n ve bu sayfan\u0131n dili"
+},
+"optLangAuto": {
+"message": "Taray\u0131c\u0131n\u0131z\u0131n dili (\ue0001\ue001)"
+},
+"optLangFail": {
+"message": "Dil de\u011fi\u015ftirilemedi. Yeniden deneyin."
+},
+"optPrivacy": {
+"message": "Bu ayarlar bu taray\u0131c\u0131da kal\u0131r ve Underbook'a g\u00f6nderilmez. Yaln\u0131zca bir d\u00fc\u011fme bir \u015fey g\u00f6nderir: \"Bu takibi durdur\" o takibin kodunu, yani e-postalar\u0131ndaki ba\u011flant\u0131n\u0131n ta\u015f\u0131d\u0131\u011f\u0131 kodun ayn\u0131s\u0131n\u0131 g\u00f6nderir."
+}
+}

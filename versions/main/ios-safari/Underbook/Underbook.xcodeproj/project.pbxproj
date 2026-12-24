@@ -1,0 +1,1030 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		83D1FE5C30704B1900BF9CDE /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 83D1FE5B30704B1900BF9CDE /* AppDelegate.swift */; };
+		83D1FE5E30704B1900BF9CDE /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 83D1FE5D30704B1900BF9CDE /* SceneDelegate.swift */; };
+		83D1FE6130704B1900BF9CDE /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 83D1FE5F30704B1900BF9CDE /* LaunchScreen.storyboard */; };
+		83D1FE6430704B1900BF9CDE /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 83D1FE6230704B1900BF9CDE /* Main.storyboard */; };
+		83D1FE6D30704B1900BF9CDE /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 83D1FE6C30704B1900BF9CDE /* AppDelegate.swift */; };
+		83D1FE7030704B1900BF9CDE /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 83D1FE6E30704B1900BF9CDE /* Main.storyboard */; };
+		83D1FE7730704B1900BF9CDE /* Underbook Extension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 83D1FE7630704B1900BF9CDE /* Underbook Extension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		83D1FE8130704B1900BF9CDE /* Underbook Extension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 83D1FE8030704B1900BF9CDE /* Underbook Extension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		83D1FE8630704B1900BF9CDE /* Main.html in Resources */ = {isa = PBXBuildFile; fileRef = 83D1FE4B30704B1800BF9CDE /* Main.html */; };
+		83D1FE8730704B1900BF9CDE /* Main.html in Resources */ = {isa = PBXBuildFile; fileRef = 83D1FE4B30704B1800BF9CDE /* Main.html */; };
+		83D1FE8830704B1900BF9CDE /* Icon.png in Resources */ = {isa = PBXBuildFile; fileRef = 83D1FE4D30704B1800BF9CDE /* Icon.png */; };
+		83D1FE8930704B1900BF9CDE /* Icon.png in Resources */ = {isa = PBXBuildFile; fileRef = 83D1FE4D30704B1800BF9CDE /* Icon.png */; };
+		83D1FE8A30704B1900BF9CDE /* Style.css in Resources */ = {isa = PBXBuildFile; fileRef = 83D1FE4E30704B1800BF9CDE /* Style.css */; };
+		83D1FE8B30704B1900BF9CDE /* Style.css in Resources */ = {isa = PBXBuildFile; fileRef = 83D1FE4E30704B1800BF9CDE /* Style.css */; };
+		83D1FE8C30704B1900BF9CDE /* Script.js in Resources */ = {isa = PBXBuildFile; fileRef = 83D1FE4F30704B1800BF9CDE /* Script.js */; };
+		83D1FE8D30704B1900BF9CDE /* Script.js in Resources */ = {isa = PBXBuildFile; fileRef = 83D1FE4F30704B1800BF9CDE /* Script.js */; };
+		83D1FE8E30704B1900BF9CDE /* ViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 83D1FE5030704B1800BF9CDE /* ViewController.swift */; };
+		83D1FE8F30704B1900BF9CDE /* ViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 83D1FE5030704B1800BF9CDE /* ViewController.swift */; };
+		83D1FE9030704B1900BF9CDE /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 83D1FE5130704B1900BF9CDE /* Assets.xcassets */; };
+		83D1FE9130704B1900BF9CDE /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 83D1FE5130704B1900BF9CDE /* Assets.xcassets */; };
+		83D1FE9230704B1900BF9CDE /* SafariWebExtensionHandler.swift in Sources */ = {isa = PBXBuildFile; fileRef = 83D1FE5330704B1900BF9CDE /* SafariWebExtensionHandler.swift */; };
+		83D1FE9330704B1900BF9CDE /* SafariWebExtensionHandler.swift in Sources */ = {isa = PBXBuildFile; fileRef = 83D1FE5330704B1900BF9CDE /* SafariWebExtensionHandler.swift */; };
+		83D1FEA830704B1900BF9CDE /* icons in Resources */ = {isa = PBXBuildFile; fileRef = 83D1FEA530704B1900BF9CDE /* icons */; };
+		83D1FEA930704B1900BF9CDE /* manifest.json in Resources */ = {isa = PBXBuildFile; fileRef = 83D1FEA630704B1900BF9CDE /* manifest.json */; };
+		83D1FEAA30704B1900BF9CDE /* src in Resources */ = {isa = PBXBuildFile; fileRef = 83D1FEA730704B1900BF9CDE /* src */; };
+		A11CE5AFA11CE5AF00000003 /* _locales in Resources */ = {isa = PBXBuildFile; fileRef = A11CE5AFA11CE5AF00000002 /* _locales */; };
+		83D1FEAB30704B1900BF9CDE /* icons in Resources */ = {isa = PBXBuildFile; fileRef = 83D1FEA530704B1900BF9CDE /* icons */; };
+		83D1FEAC30704B1900BF9CDE /* manifest.json in Resources */ = {isa = PBXBuildFile; fileRef = 83D1FEA630704B1900BF9CDE /* manifest.json */; };
+		83D1FEAD30704B1900BF9CDE /* src in Resources */ = {isa = PBXBuildFile; fileRef = 83D1FEA730704B1900BF9CDE /* src */; };
+		A11CE5AFA11CE5AF00000004 /* _locales in Resources */ = {isa = PBXBuildFile; fileRef = A11CE5AFA11CE5AF00000002 /* _locales */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		83D1FE7830704B1900BF9CDE /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 83D1FE4530704B1800BF9CDE /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 83D1FE7530704B1900BF9CDE;
+			remoteInfo = "Underbook Extension (iOS)";
+		};
+		83D1FE8230704B1900BF9CDE /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 83D1FE4530704B1800BF9CDE /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 83D1FE7F30704B1900BF9CDE;
+			remoteInfo = "Underbook Extension (macOS)";
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		83D1FE9930704B1900BF9CDE /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				83D1FE7730704B1900BF9CDE /* Underbook Extension.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		83D1FEA030704B1900BF9CDE /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				83D1FE8130704B1900BF9CDE /* Underbook Extension.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		83D1FE4C30704B1800BF9CDE /* Base */ = {isa = PBXFileReference; lastKnownFileType = text.html; name = Base; path = Base.lproj/Main.html; sourceTree = "<group>"; };
+		83D1FE4D30704B1800BF9CDE /* Icon.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = Icon.png; sourceTree = "<group>"; };
+		83D1FE4E30704B1800BF9CDE /* Style.css */ = {isa = PBXFileReference; lastKnownFileType = text.css; path = Style.css; sourceTree = "<group>"; };
+		83D1FE4F30704B1800BF9CDE /* Script.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = Script.js; sourceTree = "<group>"; };
+		83D1FE5030704B1800BF9CDE /* ViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewController.swift; sourceTree = "<group>"; };
+		83D1FE5130704B1900BF9CDE /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		83D1FE5330704B1900BF9CDE /* SafariWebExtensionHandler.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SafariWebExtensionHandler.swift; sourceTree = "<group>"; };
+		83D1FE5830704B1900BF9CDE /* Underbook.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Underbook.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		83D1FE5B30704B1900BF9CDE /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		83D1FE5D30704B1900BF9CDE /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
+		83D1FE6030704B1900BF9CDE /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
+		83D1FE6330704B1900BF9CDE /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
+		83D1FE6530704B1900BF9CDE /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		83D1FE6A30704B1900BF9CDE /* Underbook.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Underbook.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		83D1FE6C30704B1900BF9CDE /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		83D1FE6F30704B1900BF9CDE /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
+		83D1FE7130704B1900BF9CDE /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		83D1FE7630704B1900BF9CDE /* Underbook Extension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = "Underbook Extension.appex"; sourceTree = BUILT_PRODUCTS_DIR; };
+		83D1FE7B30704B1900BF9CDE /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		83D1FE8030704B1900BF9CDE /* Underbook Extension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = "Underbook Extension.appex"; sourceTree = BUILT_PRODUCTS_DIR; };
+		83D1FE8530704B1900BF9CDE /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		83D1FEA530704B1900BF9CDE /* icons */ = {isa = PBXFileReference; lastKnownFileType = folder; name = icons; path = Resources/icons; sourceTree = "<group>"; };
+		83D1FEA630704B1900BF9CDE /* manifest.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; name = manifest.json; path = Resources/manifest.json; sourceTree = "<group>"; };
+		83D1FEA730704B1900BF9CDE /* src */ = {isa = PBXFileReference; lastKnownFileType = folder; name = src; path = Resources/src; sourceTree = "<group>"; };
+		A11CE5AFA11CE5AF00000002 /* _locales */ = {isa = PBXFileReference; lastKnownFileType = folder; name = _locales; path = Resources/_locales; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		83D1FE5530704B1900BF9CDE /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		83D1FE6730704B1900BF9CDE /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		83D1FE7330704B1900BF9CDE /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		83D1FE7D30704B1900BF9CDE /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		83D1FE4430704B1800BF9CDE = {
+			isa = PBXGroup;
+			children = (
+				83D1FE4930704B1800BF9CDE /* Shared (App) */,
+				83D1FE5230704B1900BF9CDE /* Shared (Extension) */,
+				83D1FE5A30704B1900BF9CDE /* iOS (App) */,
+				83D1FE6B30704B1900BF9CDE /* macOS (App) */,
+				83D1FE7A30704B1900BF9CDE /* iOS (Extension) */,
+				83D1FE8430704B1900BF9CDE /* macOS (Extension) */,
+				83D1FE5930704B1900BF9CDE /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		83D1FE4930704B1800BF9CDE /* Shared (App) */ = {
+			isa = PBXGroup;
+			children = (
+				83D1FE5030704B1800BF9CDE /* ViewController.swift */,
+				83D1FE5130704B1900BF9CDE /* Assets.xcassets */,
+				83D1FE4A30704B1800BF9CDE /* Resources */,
+			);
+			path = "Shared (App)";
+			sourceTree = "<group>";
+		};
+		83D1FE4A30704B1800BF9CDE /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				83D1FE4B30704B1800BF9CDE /* Main.html */,
+				83D1FE4D30704B1800BF9CDE /* Icon.png */,
+				83D1FE4E30704B1800BF9CDE /* Style.css */,
+				83D1FE4F30704B1800BF9CDE /* Script.js */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		83D1FE5230704B1900BF9CDE /* Shared (Extension) */ = {
+			isa = PBXGroup;
+			children = (
+				83D1FEA430704B1900BF9CDE /* Resources */,
+				83D1FE5330704B1900BF9CDE /* SafariWebExtensionHandler.swift */,
+			);
+			path = "Shared (Extension)";
+			sourceTree = "<group>";
+		};
+		83D1FE5930704B1900BF9CDE /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				83D1FE5830704B1900BF9CDE /* Underbook.app */,
+				83D1FE6A30704B1900BF9CDE /* Underbook.app */,
+				83D1FE7630704B1900BF9CDE /* Underbook Extension.appex */,
+				83D1FE8030704B1900BF9CDE /* Underbook Extension.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		83D1FE5A30704B1900BF9CDE /* iOS (App) */ = {
+			isa = PBXGroup;
+			children = (
+				83D1FE5B30704B1900BF9CDE /* AppDelegate.swift */,
+				83D1FE5D30704B1900BF9CDE /* SceneDelegate.swift */,
+				83D1FE5F30704B1900BF9CDE /* LaunchScreen.storyboard */,
+				83D1FE6230704B1900BF9CDE /* Main.storyboard */,
+				83D1FE6530704B1900BF9CDE /* Info.plist */,
+			);
+			path = "iOS (App)";
+			sourceTree = "<group>";
+		};
+		83D1FE6B30704B1900BF9CDE /* macOS (App) */ = {
+			isa = PBXGroup;
+			children = (
+				83D1FE6C30704B1900BF9CDE /* AppDelegate.swift */,
+				83D1FE6E30704B1900BF9CDE /* Main.storyboard */,
+				83D1FE7130704B1900BF9CDE /* Info.plist */,
+			);
+			path = "macOS (App)";
+			sourceTree = "<group>";
+		};
+		83D1FE7A30704B1900BF9CDE /* iOS (Extension) */ = {
+			isa = PBXGroup;
+			children = (
+				83D1FE7B30704B1900BF9CDE /* Info.plist */,
+			);
+			path = "iOS (Extension)";
+			sourceTree = "<group>";
+		};
+		83D1FE8430704B1900BF9CDE /* macOS (Extension) */ = {
+			isa = PBXGroup;
+			children = (
+				83D1FE8530704B1900BF9CDE /* Info.plist */,
+			);
+			path = "macOS (Extension)";
+			sourceTree = "<group>";
+		};
+		83D1FEA430704B1900BF9CDE /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				83D1FEA530704B1900BF9CDE /* icons */,
+				83D1FEA630704B1900BF9CDE /* manifest.json */,
+				83D1FEA730704B1900BF9CDE /* src */,
+				A11CE5AFA11CE5AF00000002 /* _locales */,
+			);
+			name = Resources;
+			path = "Shared (Extension)";
+			sourceTree = SOURCE_ROOT;
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		83D1FE5730704B1900BF9CDE /* Underbook (iOS) */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 83D1FE9A30704B1900BF9CDE /* Build configuration list for PBXNativeTarget "Underbook (iOS)" */;
+			buildPhases = (
+				83D1FE5430704B1900BF9CDE /* Sources */,
+				83D1FE5530704B1900BF9CDE /* Frameworks */,
+				83D1FE5630704B1900BF9CDE /* Resources */,
+				A11CE5AFA11CE5AF00000005 /* Write the app's screen in every language */,
+				83D1FE9930704B1900BF9CDE /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				83D1FE7930704B1900BF9CDE /* PBXTargetDependency */,
+			);
+			name = "Underbook (iOS)";
+			packageProductDependencies = (
+			);
+			productName = "Underbook (iOS)";
+			productReference = 83D1FE5830704B1900BF9CDE /* Underbook.app */;
+			productType = "com.apple.product-type.application";
+		};
+		83D1FE6930704B1900BF9CDE /* Underbook (macOS) */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 83D1FEA130704B1900BF9CDE /* Build configuration list for PBXNativeTarget "Underbook (macOS)" */;
+			buildPhases = (
+				83D1FE6630704B1900BF9CDE /* Sources */,
+				83D1FE6730704B1900BF9CDE /* Frameworks */,
+				83D1FE6830704B1900BF9CDE /* Resources */,
+				A11CE5AFA11CE5AF00000005 /* Write the app's screen in every language */,
+				83D1FEA030704B1900BF9CDE /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				83D1FE8330704B1900BF9CDE /* PBXTargetDependency */,
+			);
+			name = "Underbook (macOS)";
+			packageProductDependencies = (
+			);
+			productName = "Underbook (macOS)";
+			productReference = 83D1FE6A30704B1900BF9CDE /* Underbook.app */;
+			productType = "com.apple.product-type.application";
+		};
+		83D1FE7530704B1900BF9CDE /* Underbook Extension (iOS) */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 83D1FE9630704B1900BF9CDE /* Build configuration list for PBXNativeTarget "Underbook Extension (iOS)" */;
+			buildPhases = (
+				A11CE5AFA11CE5AF00000001 /* Stage Underbook extension */,
+				83D1FE7230704B1900BF9CDE /* Sources */,
+				83D1FE7330704B1900BF9CDE /* Frameworks */,
+				83D1FE7430704B1900BF9CDE /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "Underbook Extension (iOS)";
+			packageProductDependencies = (
+			);
+			productName = "Underbook Extension (iOS)";
+			productReference = 83D1FE7630704B1900BF9CDE /* Underbook Extension.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		83D1FE7F30704B1900BF9CDE /* Underbook Extension (macOS) */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 83D1FE9D30704B1900BF9CDE /* Build configuration list for PBXNativeTarget "Underbook Extension (macOS)" */;
+			buildPhases = (
+				A11CE5AFA11CE5AF00000001 /* Stage Underbook extension */,
+				83D1FE7C30704B1900BF9CDE /* Sources */,
+				83D1FE7D30704B1900BF9CDE /* Frameworks */,
+				83D1FE7E30704B1900BF9CDE /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "Underbook Extension (macOS)";
+			packageProductDependencies = (
+			);
+			productName = "Underbook Extension (macOS)";
+			productReference = 83D1FE8030704B1900BF9CDE /* Underbook Extension.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		83D1FE4530704B1800BF9CDE /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2630;
+				LastUpgradeCheck = 2630;
+				TargetAttributes = {
+					83D1FE5730704B1900BF9CDE = {
+						CreatedOnToolsVersion = 26.3;
+					};
+					83D1FE6930704B1900BF9CDE = {
+						CreatedOnToolsVersion = 26.3;
+					};
+					83D1FE7530704B1900BF9CDE = {
+						CreatedOnToolsVersion = 26.3;
+					};
+					83D1FE7F30704B1900BF9CDE = {
+						CreatedOnToolsVersion = 26.3;
+					};
+				};
+			};
+			buildConfigurationList = 83D1FE4830704B1800BF9CDE /* Build configuration list for PBXProject "Underbook" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 83D1FE4430704B1800BF9CDE;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 83D1FE5930704B1900BF9CDE /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				83D1FE5730704B1900BF9CDE /* Underbook (iOS) */,
+				83D1FE6930704B1900BF9CDE /* Underbook (macOS) */,
+				83D1FE7530704B1900BF9CDE /* Underbook Extension (iOS) */,
+				83D1FE7F30704B1900BF9CDE /* Underbook Extension (macOS) */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		83D1FE5630704B1900BF9CDE /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				83D1FE8830704B1900BF9CDE /* Icon.png in Resources */,
+				83D1FE6130704B1900BF9CDE /* LaunchScreen.storyboard in Resources */,
+				83D1FE8630704B1900BF9CDE /* Main.html in Resources */,
+				83D1FE8C30704B1900BF9CDE /* Script.js in Resources */,
+				83D1FE9030704B1900BF9CDE /* Assets.xcassets in Resources */,
+				83D1FE6430704B1900BF9CDE /* Main.storyboard in Resources */,
+				83D1FE8A30704B1900BF9CDE /* Style.css in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		83D1FE6830704B1900BF9CDE /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				83D1FE8930704B1900BF9CDE /* Icon.png in Resources */,
+				83D1FE8B30704B1900BF9CDE /* Style.css in Resources */,
+				83D1FE7030704B1900BF9CDE /* Main.storyboard in Resources */,
+				83D1FE8D30704B1900BF9CDE /* Script.js in Resources */,
+				83D1FE9130704B1900BF9CDE /* Assets.xcassets in Resources */,
+				83D1FE8730704B1900BF9CDE /* Main.html in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		83D1FE7430704B1900BF9CDE /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				83D1FEAD30704B1900BF9CDE /* src in Resources */,
+				A11CE5AFA11CE5AF00000004 /* _locales in Resources */,
+				83D1FEAC30704B1900BF9CDE /* manifest.json in Resources */,
+				83D1FEAB30704B1900BF9CDE /* icons in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		83D1FE7E30704B1900BF9CDE /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				83D1FEAA30704B1900BF9CDE /* src in Resources */,
+				A11CE5AFA11CE5AF00000003 /* _locales in Resources */,
+				83D1FEA930704B1900BF9CDE /* manifest.json in Resources */,
+				83D1FEA830704B1900BF9CDE /* icons in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		A11CE5AFA11CE5AF00000001 /* Stage Underbook extension */ = {
+			isa = PBXShellScriptBuildPhase;
+			alwaysOutOfDate = 1;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+			);
+			name = "Stage Underbook extension";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(SRCROOT)/Shared (Extension)/Resources/manifest.json",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "exec \"$SRCROOT/../../scripts/build_safari.sh\" --stage-only\n";
+			showEnvVarsInLog = 0;
+		};
+		A11CE5AFA11CE5AF00000005 /* Write the app's screen in every language */ = {
+			isa = PBXShellScriptBuildPhase;
+			alwaysOutOfDate = 1;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+			);
+			name = "Write the app's screen in every language";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(TARGET_BUILD_DIR)/$(UNLOCALIZED_RESOURCES_FOLDER_PATH)/en.lproj/Main.html",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "exec \"$SRCROOT/../../scripts/build_safari.sh\" --app-pages\n";
+			showEnvVarsInLog = 0;
+		};
+/* End PBXShellScriptBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		83D1FE5430704B1900BF9CDE /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				83D1FE8E30704B1900BF9CDE /* ViewController.swift in Sources */,
+				83D1FE5C30704B1900BF9CDE /* AppDelegate.swift in Sources */,
+				83D1FE5E30704B1900BF9CDE /* SceneDelegate.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		83D1FE6630704B1900BF9CDE /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				83D1FE8F30704B1900BF9CDE /* ViewController.swift in Sources */,
+				83D1FE6D30704B1900BF9CDE /* AppDelegate.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		83D1FE7230704B1900BF9CDE /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				83D1FE9230704B1900BF9CDE /* SafariWebExtensionHandler.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		83D1FE7C30704B1900BF9CDE /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				83D1FE9330704B1900BF9CDE /* SafariWebExtensionHandler.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		83D1FE7930704B1900BF9CDE /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 83D1FE7530704B1900BF9CDE /* Underbook Extension (iOS) */;
+			targetProxy = 83D1FE7830704B1900BF9CDE /* PBXContainerItemProxy */;
+		};
+		83D1FE8330704B1900BF9CDE /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 83D1FE7F30704B1900BF9CDE /* Underbook Extension (macOS) */;
+			targetProxy = 83D1FE8230704B1900BF9CDE /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin PBXVariantGroup section */
+		83D1FE4B30704B1800BF9CDE /* Main.html */ = {
+			isa = PBXVariantGroup;
+			children = (
+				83D1FE4C30704B1800BF9CDE /* Base */,
+			);
+			name = Main.html;
+			sourceTree = "<group>";
+		};
+		83D1FE5F30704B1900BF9CDE /* LaunchScreen.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				83D1FE6030704B1900BF9CDE /* Base */,
+			);
+			name = LaunchScreen.storyboard;
+			sourceTree = "<group>";
+		};
+		83D1FE6230704B1900BF9CDE /* Main.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				83D1FE6330704B1900BF9CDE /* Base */,
+			);
+			name = Main.storyboard;
+			sourceTree = "<group>";
+		};
+		83D1FE6E30704B1900BF9CDE /* Main.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				83D1FE6F30704B1900BF9CDE /* Base */,
+			);
+			name = Main.storyboard;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
+/* Begin XCBuildConfiguration section */
+		83D1FE9430704B1900BF9CDE /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		83D1FE9530704B1900BF9CDE /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SWIFT_COMPILATION_MODE = wholemodule;
+			};
+			name = Release;
+		};
+		83D1FE9730704B1900BF9CDE /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 11;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "iOS (Extension)/Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "Underbook Extension";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 0.5.92;
+				OTHER_LDFLAGS = (
+					"-framework",
+					SafariServices,
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = co.underbook.safari.Extension;
+				PRODUCT_NAME = "Underbook Extension";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		83D1FE9830704B1900BF9CDE /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 11;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "iOS (Extension)/Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "Underbook Extension";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 0.5.92;
+				OTHER_LDFLAGS = (
+					"-framework",
+					SafariServices,
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = co.underbook.safari.Extension;
+				PRODUCT_NAME = "Underbook Extension";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		83D1FE9B30704B1900BF9CDE /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 11;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "iOS (App)/Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = Underbook;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 0.5.92;
+				OTHER_LDFLAGS = (
+					"-framework",
+					SafariServices,
+					"-framework",
+					WebKit,
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = co.underbook.safari;
+				PRODUCT_NAME = Underbook;
+				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		83D1FE9C30704B1900BF9CDE /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 11;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "iOS (App)/Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = Underbook;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 0.5.92;
+				OTHER_LDFLAGS = (
+					"-framework",
+					SafariServices,
+					"-framework",
+					WebKit,
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = co.underbook.safari;
+				PRODUCT_NAME = Underbook;
+				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		83D1FE9E30704B1900BF9CDE /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 11;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_USER_SELECTED_FILES = readonly;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "macOS (Extension)/Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "Underbook Extension";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@executable_path/../../../../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 12.0;
+				MARKETING_VERSION = 0.5.92;
+				OTHER_LDFLAGS = (
+					"-framework",
+					SafariServices,
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = co.underbook.safari.Extension;
+				PRODUCT_NAME = "Underbook Extension";
+				SDKROOT = macosx;
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		83D1FE9F30704B1900BF9CDE /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 11;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_USER_SELECTED_FILES = readonly;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "macOS (Extension)/Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "Underbook Extension";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@executable_path/../../../../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 12.0;
+				MARKETING_VERSION = 0.5.92;
+				OTHER_LDFLAGS = (
+					"-framework",
+					SafariServices,
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = co.underbook.safari.Extension;
+				PRODUCT_NAME = "Underbook Extension";
+				SDKROOT = macosx;
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		83D1FEA230704B1900BF9CDE /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 11;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_OUTGOING_NETWORK_CONNECTIONS = YES;
+				ENABLE_USER_SELECTED_FILES = readonly;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "macOS (App)/Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = Underbook;
+				INFOPLIST_KEY_NSMainStoryboardFile = Main;
+				INFOPLIST_KEY_NSPrincipalClass = NSApplication;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 12.0;
+				MARKETING_VERSION = 0.5.92;
+				OTHER_LDFLAGS = (
+					"-framework",
+					SafariServices,
+					"-framework",
+					WebKit,
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = co.underbook.safari;
+				PRODUCT_NAME = Underbook;
+				REGISTER_APP_GROUPS = YES;
+				SDKROOT = macosx;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		83D1FEA330704B1900BF9CDE /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 11;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_OUTGOING_NETWORK_CONNECTIONS = YES;
+				ENABLE_USER_SELECTED_FILES = readonly;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "macOS (App)/Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = Underbook;
+				INFOPLIST_KEY_NSMainStoryboardFile = Main;
+				INFOPLIST_KEY_NSPrincipalClass = NSApplication;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 12.0;
+				MARKETING_VERSION = 0.5.92;
+				OTHER_LDFLAGS = (
+					"-framework",
+					SafariServices,
+					"-framework",
+					WebKit,
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = co.underbook.safari;
+				PRODUCT_NAME = Underbook;
+				REGISTER_APP_GROUPS = YES;
+				SDKROOT = macosx;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		83D1FE4830704B1800BF9CDE /* Build configuration list for PBXProject "Underbook" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				83D1FE9430704B1900BF9CDE /* Debug */,
+				83D1FE9530704B1900BF9CDE /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		83D1FE9630704B1900BF9CDE /* Build configuration list for PBXNativeTarget "Underbook Extension (iOS)" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				83D1FE9730704B1900BF9CDE /* Debug */,
+				83D1FE9830704B1900BF9CDE /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		83D1FE9A30704B1900BF9CDE /* Build configuration list for PBXNativeTarget "Underbook (iOS)" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				83D1FE9B30704B1900BF9CDE /* Debug */,
+				83D1FE9C30704B1900BF9CDE /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		83D1FE9D30704B1900BF9CDE /* Build configuration list for PBXNativeTarget "Underbook Extension (macOS)" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				83D1FE9E30704B1900BF9CDE /* Debug */,
+				83D1FE9F30704B1900BF9CDE /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		83D1FEA130704B1900BF9CDE /* Build configuration list for PBXNativeTarget "Underbook (macOS)" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				83D1FEA230704B1900BF9CDE /* Debug */,
+				83D1FEA330704B1900BF9CDE /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 83D1FE4530704B1800BF9CDE /* Project object */;
+}

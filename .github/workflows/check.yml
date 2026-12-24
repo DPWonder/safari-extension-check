@@ -1,0 +1,39 @@
+name: check
+on:
+  workflow_dispatch:
+    inputs:
+      images:
+        description: 'Runner images, as a JSON list'
+        default: '["macos-15-intel"]'
+      script:
+        description: 'probe or loop'
+        default: 'probe'
+      version:
+        description: 'Folder under versions/'
+        default: 'main'
+      welcome:
+        description: '1: the page after installing may be opened, once'
+        default: '0'
+      minutes:
+        default: '17'
+permissions:
+  contents: write
+jobs:
+  safari:
+    strategy:
+      fail-fast: false
+      matrix:
+        image: ${{ fromJSON(inputs.images) }}
+    runs-on: ${{ matrix.image }}
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v5
+      - name: Look
+        env:
+          SCRIPT: ${{ inputs.script }}
+          SET: ${{ inputs.version }}
+          WELCOME: ${{ inputs.welcome }}
+          LOOP_MINUTES: ${{ inputs.minutes }}
+          OUT_BRANCH: out/${{ github.run_number }}-${{ matrix.image }}
+        run: |
+          case "$SCRIPT" in probe|loop) bash "run/$SCRIPT.sh" ;; *) echo "unknown script"; exit 1 ;; esac

@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en-us">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>@@NAME@@, @@TOWN@@</title>
+<meta property="og:title" content="@@NAME@@, @@TOWN@@">
+<meta property="og:type" content="hotel">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Hotel","name":"@@NAME@@","address":{"@type":"PostalAddress","streetAddress":"@@STREET@@","addressLocality":"@@TOWN@@","addressCountry":"US"}}</script>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; font: 15px/1.5 -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif; color: #1d2430; background: #fff; }
+  header { background: #22484f; color: #fff; }
+  .in { max-width: 1060px; margin: 0 auto; padding: 0 24px; }
+  header .in { display: flex; align-items: center; gap: 28px; height: 58px; }
+  header b { font-size: 20px; letter-spacing: -.01em; }
+  header span { opacity: .85; font-size: 14px; }
+  .stay { background: #eef3f2; border-bottom: 1px solid #dbe5e3; }
+  .stay .in { display: flex; gap: 12px; padding-top: 12px; padding-bottom: 12px; }
+  .stay div div { background: #fff; border: 1px solid #c6d5d2; border-radius: 8px; padding: 6px 14px; font-size: 14px; }
+  .stay small { display: block; color: #60707a; font-size: 12px; }
+  h1 { font-size: 28px; line-height: 1.2; margin: 22px 0 4px; }
+  .where { color: #52606b; margin: 0 0 14px; }
+  .pics { display: grid; grid-template-columns: 2fr 1fr 1fr; grid-template-rows: 130px 130px; gap: 8px; }
+  .pics i { border-radius: 8px; background: linear-gradient(165deg, #9cc8d8 0%, #5d9db5 48%, #e6d3a8 49%, #cdb482 100%); }
+  .pics i:first-child { grid-row: span 2; }
+  .pics i:nth-child(2) { background: linear-gradient(#f1e7d6 60%, #b98f63 60%); }
+  .pics i:nth-child(3) { background: linear-gradient(#dfe9ea 55%, #7f9ca2 55%); }
+  .pics i:nth-child(4) { background: linear-gradient(120deg, #cfe0c3, #7ea06b); }
+  .pics i:nth-child(5) { background: linear-gradient(120deg, #f3d9c4, #c98a63); }
+  .about { max-width: 660px; margin: 18px 0; color: #36424d; }
+  h2 { font-size: 21px; margin: 22px 0 10px; }
+  table { width: 100%; border-collapse: collapse; margin: 0 0 40px; }
+  th { text-align: left; background: #22484f; color: #fff; font-weight: 600; font-size: 13px; padding: 9px 12px; }
+  td { border: 1px solid #d5dfdd; padding: 13px 12px; vertical-align: top; }
+  td b { display: block; font-size: 16px; }
+  td small { color: #52606b; }
+  .cost { font-size: 20px; font-weight: 700; }
+  button { background: #1f7a6b; color: #fff; border: 0; border-radius: 6px; font: 600 15px -apple-system, BlinkMacSystemFont, sans-serif; padding: 10px 20px; }
+  footer { color: #7a8792; font-size: 13px; padding: 18px 0 40px; border-top: 1px solid #e4eae9; }
+</style>
+</head>
+<body>
+<header><div class="in"><b>Example Stays</b><span>A made-up booking page for a test</span></div></header>
+<div class="stay"><div class="in">
+  <div><small>Where</small>@@TOWN@@</div>
+  <div><small>Dates</small>Fri, Jan 29 to Sun, Jan 31</div>
+  <div><small>Guests</small>2 adults, 1 room</div>
+</div></div>
+<main class="in">
+  <h1>@@NAME@@</h1>
+  <p class="where">@@STREET@@, @@TOWN@@</p>
+  <div class="pics"><i></i><i></i><i></i><i></i><i></i></div>
+  <p class="about">A small house by the water with a breakfast room, a garden and bicycles for guests. This hotel does not exist. The page is a stand-in for a test of a browser extension.</p>
+  <h2>Rooms for your dates</h2>
+  <table>
+    <tr><th>Room</th><th>Conditions</th><th>Price for 2 nights</th><th></th></tr>
+    <tr><td><b>Deluxe Room, 1 Queen Bed</b><small>1 queen bed, 260 sq ft</small></td><td><small>Free cancellation until January 26</small></td><td><span class="cost">$@@TOTAL@@</span><br><small>$@@NIGHT@@ a night before taxes</small></td><td><button type="button">Reserve</button></td></tr>
+    <tr><td><b>Garden Suite, 1 King Bed</b><small>1 king bed, 410 sq ft</small></td><td><small>Not refundable</small></td><td><span class="cost">$@@TOTAL2@@</span><br><small>Before taxes</small></td><td><button type="button">Reserve</button></td></tr>
+  </table>
+  <footer>Example Stays is not a company. Hotel, town and prices are made up.</footer>
+</main>
+</body>
+</html>

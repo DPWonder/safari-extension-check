@@ -1,0 +1,974 @@
+{
+"termsFree": {
+"message": "Ingyenes lemond\u00e1s"
+},
+"termsNoFree": {
+"message": "Ingyenes lemond\u00e1s nincs felt\u00fcntetve"
+},
+"termsCancelUnknown": {
+"message": "Lemond\u00e1si felt\u00e9telek nincsenek felt\u00fcntetve"
+},
+"termsRoom": {
+"message": "Szoba: \ue0001\ue001"
+},
+"termsNoRoom": {
+"message": "A szoba nincs megnevezve"
+},
+"termsAdults": {
+"message": "\ue0001\ue001 feln\u0151tt"
+},
+"termsAdult": {
+"message": "1 feln\u0151tt"
+},
+"cardLocale": {
+"message": "hu"
+},
+"perNight": {
+"message": "\ue0001\ue001/\u00e9j"
+},
+"approx": {
+"message": "kb. \ue0001\ue001"
+},
+"basisAllIn": {
+"message": "ad\u00f3kkal \u00e9s d\u00edjakkal"
+},
+"listAllIn": {
+"message": "ad\u00f3kkal \u00e9s d\u00edjakkal"
+},
+"basisListed": {
+"message": "felt\u00fcntetett \u00e1r"
+},
+"basisEst": {
+"message": "becs\u00fclt ad\u00f3kkal"
+},
+"basisPre": {
+"message": "ad\u00f3k n\u00e9lk\u00fcl"
+},
+"rowPrice": {
+"message": "\ue0001\ue001 \ue0002\ue001"
+},
+"na": {
+"message": "nincs adat"
+},
+"quoteRoom": {
+"message": "\u201e\ue0001\ue001\u201d"
+},
+"dateRange": {
+"message": "\ue0001\ue001 \u00e9s \ue0002\ue001 k\u00f6z\u00f6tt"
+},
+"sentence": {
+"message": "\ue0001\ue001."
+},
+"nNights_one": {
+"message": "\ue0001\ue001 \u00e9jszaka"
+},
+"nNights_other": {
+"message": "\ue0001\ue001 \u00e9jszaka"
+},
+"nAdults_one": {
+"message": "\ue0001\ue001 feln\u0151tt"
+},
+"nAdults_other": {
+"message": "\ue0001\ue001 feln\u0151tt"
+},
+"receipt_one": {
+"message": "\ue0001\ue001 foglal\u00e1si oldalt ellen\u0151rizt\u00fcnk."
+},
+"receipt_other": {
+"message": "\ue0001\ue001 foglal\u00e1si oldalt ellen\u0151rizt\u00fcnk."
+},
+"shareChecked_one": {
+"message": "Az Underbook \ue0001\ue001 foglal\u00e1si oldalt ellen\u0151rz\u00f6tt."
+},
+"shareChecked_other": {
+"message": "Az Underbook \ue0001\ue001 foglal\u00e1si oldalt ellen\u0151rz\u00f6tt."
+},
+"introFirstRun": {
+"message": "Az Underbook be van kapcsolva. Ha megnyit egy sz\u00e1llodaoldalt a d\u00e1tumaival, mag\u00e1t\u00f3l ellen\u0151rzi a t\u00f6bbi foglal\u00e1si oldalt."
+},
+"btnSmall": {
+"message": "K\u00e1rtya kicsiny\u00edt\u00e9se"
+},
+"btnWhole": {
+"message": "Teljes k\u00e1rtya megjelen\u00edt\u00e9se"
+},
+"btnClose": {
+"message": "Bez\u00e1r\u00e1s"
+},
+"checking": {
+"message": "A t\u00f6bbi oldal ellen\u0151rz\u00e9se\u2026"
+},
+"stillChecking": {
+"message": "M\u00e9g ellen\u0151rizz\u00fck a t\u00f6bbi oldalt\u2026"
+},
+"stillCheckingNote": {
+"message": "Egyes sz\u00e1ll\u00e1sok ellen\u0151rz\u00e9se tov\u00e1bb tart. A k\u00e1rtya friss\u00fcl, amint megj\u00f6n a v\u00e1lasz."
+},
+"noAnswer": {
+"message": "Most nem siker\u00fclt \u00e1rakat lek\u00e9rni."
+},
+"tryAgain": {
+"message": "\u00dajra"
+},
+"emptyNotFound": {
+"message": "Ezt a sz\u00e1ll\u00e1shelyet nem tal\u00e1ltuk a Google Hotelsben, ahonnan az \u00e1raink sz\u00e1rmaznak."
+},
+"emptyParty": {
+"message": "Az \u00e1ltalunk \u00f6sszehasonl\u00edtott foglal\u00e1si oldalak egyike sem tesz k\u00f6zz\u00e9 \u00e1rat ezekre a d\u00e1tumokra sem az \u00d6n csoportj\u00e1ra (\ue0001\ue001), sem szob\u00e1nk\u00e9nt 2 f\u0151re."
+},
+"emptyZero": {
+"message": "A Google Hotels, ahonnan az \u00e1raink sz\u00e1rmaznak, most nem mutat \u00e1rat ehhez a sz\u00e1llod\u00e1hoz ezekre a d\u00e1tumokra."
+},
+"emptyFar": {
+"message": "A Google Hotels, ahonnan az \u00e1raink sz\u00e1rmaznak, nagyj\u00e1b\u00f3l 330 napra el\u0151re mutat \u00e1rakat. Ezekre a d\u00e1tumokra v\u00e1rhat\u00f3an \ue0001\ue001 k\u00f6r\u00fcl jelennek meg."
+},
+"emptyGeneric": {
+"message": "Ellen\u0151rizt\u00fck az \u00e1ltalunk \u00f6sszehasonl\u00edtott foglal\u00e1si oldalakat, de most nem tudtuk meger\u0151s\u00edteni a sz\u00e1lloda \u00e1rait."
+},
+"npWatchLead": {
+"message": "Naponta egyszer ellen\u0151rizz\u00fck az \u00e1ltalunk \u00f6sszehasonl\u00edtott foglal\u00e1si oldalakat, \u00e9s e-mailt k\u00fcld\u00fcnk, amikor valamelyik \u00e1rat mutat erre a sz\u00e1ll\u00e1sra."
+},
+"streakNotFound": {
+"message": "Ezt a sz\u00e1llod\u00e1t nem tal\u00e1ltuk a Google Hotelsben, ahonnan az \u00e1raink sz\u00e1rmaznak."
+},
+"streakParty": {
+"message": "Itt m\u00e9g mindig nincs k\u00f6zz\u00e9tett \u00e1r az \u00d6n csoportj\u00e1ra (\ue0001\ue001) vagy szob\u00e1nk\u00e9nt 2 f\u0151re."
+},
+"streakGeneric": {
+"message": "Itt m\u00e9g mindig nincs k\u00f6zz\u00e9tett \u00e1r. Tov\u00e1bbra is ellen\u0151rizz\u00fck az \u00f6sszes sz\u00e1llodaoldalt."
+},
+"watchRateAppears": {
+"message": "K\u00e9rek e-mailt, ha egy oldal \u00e1rat mutat"
+},
+"npSearchLead": {
+"message": "Keressen r\u00e1 egy m\u00e1sik oldalon (\ue0001\ue001, \ue0002\ue001):"
+},
+"noneLinkLabel": {
+"message": "Keres\u00e9s itt: \ue0001\ue001, \ue0002\ue001 (\u00faj lapon ny\u00edlik meg)"
+},
+"noneStay": {
+"message": "\ue0001\ue001, \ue0002\ue001, \ue0003\ue001"
+},
+"npSearchNote": {
+"message": "Ezekr\u0151l az oldalakr\u00f3l nincs \u00e1runk, \u00e9s ezek a linkek nem hoznak nek\u00fcnk bev\u00e9telt."
+},
+"stayLine": {
+"message": "\ue0001\ue001 \u00b7 \ue0002\ue001 (\ue0003\ue001) \u00b7 \ue0004\ue001"
+},
+"stayLineNoNights": {
+"message": "\ue0001\ue001 \u00b7 \ue0002\ue001 \u00b7 \ue0003\ue001"
+},
+"stayLineNoAdults": {
+"message": "\ue0001\ue001 \u00b7 \ue0002\ue001 (\ue0003\ue001)"
+},
+"watchIfPriceDrops": {
+"message": "K\u00e9rek e-mailt, ha cs\u00f6kken az \u00e1r"
+},
+"watchIfDrops": {
+"message": "K\u00e9rek e-mailt, ha cs\u00f6kken"
+},
+"watchSet": {
+"message": "\u00c1rcs\u00f6kken\u00e9s-\u00e9rtes\u00edt\u0151 be\u00e1ll\u00edt\u00e1sa"
+},
+"emailLabel": {
+"message": "Az \u00d6n e-mail-c\u00edme az \u00e1rcs\u00f6kken\u00e9s-\u00e9rtes\u00edt\u0151h\u00f6z"
+},
+"watchPrivacy": {
+"message": "Csak err\u0151l a sz\u00e1ll\u00e1sr\u00f3l k\u00fcld\u00fcnk e-mailt, \u00e9s legfeljebb egy \u00e1rcs\u00f6kken\u00e9s-\u00e9rtes\u00edt\u0151t. Fi\u00f3k n\u00e9lk\u00fcl. Leiratkoz\u00e1s egy kattint\u00e1ssal."
+},
+"npWatchPrivacy": {
+"message": "Csak err\u0151l a sz\u00e1ll\u00e1sr\u00f3l k\u00fcld\u00fcnk e-mailt. Fi\u00f3k n\u00e9lk\u00fcl. Leiratkoz\u00e1s egy kattint\u00e1ssal."
+},
+"emailsEnglish": {
+"message": "Az e-mailek angol nyelv\u0171ek."
+},
+"watchAlready": {
+"message": "Ezt a sz\u00e1ll\u00e1st m\u00e1r figyelj\u00fck. A kor\u00e1bbi meger\u0151s\u00edt\u00e9se tov\u00e1bbra is \u00e9rv\u00e9nyes."
+},
+"watchSpamNew": {
+"message": "A meger\u0151s\u00edt\u0151 e-mail \u00faton van az alerts@underbook.co c\u00edmr\u0151l. Ha n\u00e9h\u00e1ny percen bel\u00fcl nem \u00e9rkezik meg a be\u00e9rkezett \u00fczenetek k\u00f6z\u00e9, n\u00e9zze meg a spam vagy lev\u00e9lszem\u00e9t mapp\u00e1t, \u00e9s jel\u00f6lje meg, hogy nem spam, hogy az \u00e1r\u00e9rtes\u00edt\u0151 is eljusson \u00d6nh\u00f6z."
+},
+"watchSpamAlready": {
+"message": "A kor\u00e1bbi meger\u0151s\u00edt\u00e9s az alerts@underbook.co c\u00edmr\u0151l \u00e9rkezett. Ha nem tal\u00e1lja, n\u00e9zze meg a spam vagy lev\u00e9lszem\u00e9t mapp\u00e1t, \u00e9s jel\u00f6lje meg, hogy nem spam, hogy az \u00e1r\u00e9rtes\u00edt\u0151 is eljusson \u00d6nh\u00f6z."
+},
+"settingUp": {
+"message": "A figyel\u00e9s be\u00e1ll\u00edt\u00e1sa\u2026"
+},
+"watchFailed": {
+"message": "Nem siker\u00fclt be\u00e1ll\u00edtani a figyel\u00e9st. Pr\u00f3b\u00e1lja \u00fajra."
+},
+"errEmail": {
+"message": "Adjon meg egy \u00e9rv\u00e9nyes e-mail-c\u00edmet."
+},
+"priceWatchOn": {
+"message": "\u00c1rfigyel\u00e9s bekapcsolva"
+},
+"watchOn": {
+"message": "Figyel\u00e9s bekapcsolva"
+},
+"onetapWatching": {
+"message": "Az \u00e1rfigyel\u00e9s be van kapcsolva. E-mailt k\u00fcld\u00fcnk, ha a piaci \u00e1r k\u00e9t napi ellen\u0151rz\u00e9sen legal\u00e1bb 5%-kal alacsonyabb."
+},
+"onetapPending": {
+"message": "A figyel\u00e9s be van kapcsolva. E-mailt k\u00fcld\u00fcnk, amikor megjelenik egy \u00e1r, majd akkor, ha k\u00e9t napi ellen\u0151rz\u00e9sen legal\u00e1bb 5%-kal alacsonyabb."
+},
+"changeEmail": {
+"message": "nem \u00d6n az? e-mail-c\u00edm m\u00f3dos\u00edt\u00e1sa"
+},
+"watchingAt": {
+"message": "Kiindul\u00f3 \u00e1r: \ue0001\ue001 (a piaci \u00e1r ezekre a d\u00e1tumokra, \ue0002\ue001). E-mailt k\u00fcld\u00fcnk ide: \ue0003\ue001, ha k\u00e9t egym\u00e1st k\u00f6vet\u0151 napi ellen\u0151rz\u00e9sen legal\u00e1bb 5%-kal alacsonyabb."
+},
+"watchingPending": {
+"message": "Figyelj\u00fck. Naponta egyszer ellen\u0151rizz\u00fck, \u00e9s e-mailt k\u00fcld\u00fcnk erre a c\u00edmre: \ue0001\ue001, amikor megjelenik egy \u00e1r ezekre a d\u00e1tumokra, ut\u00e1na pedig akkor, ha a piaci \u00e1r k\u00e9t egym\u00e1st k\u00f6vet\u0151 napi ellen\u0151rz\u00e9sen legal\u00e1bb 5%-kal alacsonyabb."
+},
+"bookedCheck": {
+"message": "Ezt a sz\u00e1ll\u00e1st m\u00e1r lefoglaltam"
+},
+"bookedHelp": {
+"message": "Naponta egyszer ellen\u0151rizz\u00fck, am\u00edg az ingyenes lemond\u00e1s le nem j\u00e1r. Ha egy felt\u00fcntetett \u00e1r k\u00e9t egym\u00e1st k\u00f6vet\u0151 napi ellen\u0151rz\u00e9sen legal\u00e1bb 5%-kal alacsonyabb, e-mailt k\u00fcld\u00fcnk, hogy \u00fajrafoglalhasson. \u00dajrafoglal\u00e1s el\u0151tt ellen\u0151rizze a szob\u00e1t."
+},
+"bookedPaidLabel": {
+"message": "Az \u00e9jszak\u00e1nk\u00e9nt fizetett \u00e1r, ad\u00f3kkal \u00e9s d\u00edjakkal (\ue0001\ue001)"
+},
+"bookedCancelLabel": {
+"message": "Ingyenes lemond\u00e1s eddig"
+},
+"optional": {
+"message": "(nem k\u00f6telez\u0151)"
+},
+"watchMyBooking": {
+"message": "Foglal\u00e1som figyel\u00e9se"
+},
+"bookingWatchOn": {
+"message": "Foglal\u00e1sfigyel\u00e9s bekapcsolva"
+},
+"errPaid": {
+"message": "Adja meg az \u00e9jszak\u00e1nk\u00e9nt fizetett \u00e1rat."
+},
+"errDate": {
+"message": "Adjon meg egy teljes d\u00e1tumot, vagy hagyja \u00fcresen."
+},
+"bookedEnded": {
+"message": "Az ingyenes lemond\u00e1s m\u00e1r lej\u00e1rt, \u00edgy nincs mit \u00fajrafoglalni."
+},
+"bookedAfterCi": {
+"message": "Az ingyenes lemond\u00e1s d\u00e1tuma legk\u00e9s\u0151bb a bejelentkez\u00e9s napja lehet."
+},
+"bookedDone": {
+"message": "Figyelj\u00fck a foglal\u00e1s\u00e1t. E-mailt k\u00fcld\u00fcnk, ha \ue0001\ue001 el\u0151tt alacsonyabb \u00e1r jelenik meg."
+},
+"bookedDoneCheckin": {
+"message": "Figyelj\u00fck a foglal\u00e1s\u00e1t. E-mailt k\u00fcld\u00fcnk, ha a bejelentkez\u00e9s el\u0151tt alacsonyabb \u00e1r jelenik meg."
+},
+"werrDates": {
+"message": "Adja meg a sz\u00e1ll\u00e1s d\u00e1tumait."
+},
+"werrPaid": {
+"message": "Adja meg az \u00e9jszak\u00e1nk\u00e9nt fizetett \u00e1rat, ad\u00f3kkal \u00e9s d\u00edjakkal."
+},
+"werrCurrency": {
+"message": "Ebben a p\u00e9nznemben m\u00e9g nem tudunk \u00e1rakat ellen\u0151rizni."
+},
+"werrCancelDate": {
+"message": "Az ingyenes lemond\u00e1s d\u00e1tum\u00e1t d\u00e1tumk\u00e9nt adja meg."
+},
+"werrStarted": {
+"message": "A sz\u00e1ll\u00e1sa m\u00e1r elkezd\u0151d\u00f6tt, \u00edgy nincs mit \u00fajrafoglalni."
+},
+"werrPast": {
+"message": "A bejelentkez\u00e9s napja m\u00e1r elm\u00falt. V\u00e1lasszon m\u00e1t\u00f3l kezd\u0151d\u0151 sz\u00e1ll\u00e1st."
+},
+"headLower": {
+"message": "\ue0002\ue001: \ue0001\ue001 k\u00fcl\u00f6nbs\u00e9ggel alacsonyabb \u00e1r, \ue0003\ue001"
+},
+"headLowerStay": {
+"message": "\ue0002\ue001: \ue0001\ue001 k\u00fcl\u00f6nbs\u00e9ggel alacsonyabb \u00e1r"
+},
+"headLowerNoAmt": {
+"message": "\ue0001\ue001: alacsonyabb \u00e1r, \ue0002\ue001"
+},
+"headLowerStayNoAmt": {
+"message": "\ue0001\ue001: alacsonyabb \u00e1r"
+},
+"stRoomNotConfirmed": {
+"message": "a szoba nincs meger\u0151s\u00edtve"
+},
+"listStateMay": {
+"message": "lehet, hogy m\u00e1sik szob\u00e1ra sz\u00f3l"
+},
+"stDifferentRoom": {
+"message": "m\u00e1sik szoba"
+},
+"stSameRoomName": {
+"message": "azonos szoban\u00e9v"
+},
+"stSameRoomNameAs": {
+"message": "ugyanaz a szoban\u00e9v, mint itt: \ue0001\ue001"
+},
+"goingRate": {
+"message": "Piaci \u00e1r"
+},
+"openGrab": {
+"message": "Tov\u00e1bb a foglal\u00e1shoz: \ue0001\ue001"
+},
+"openCheckRoom": {
+"message": "Szoba ellen\u0151rz\u00e9se: \ue0001\ue001"
+},
+"openOn": {
+"message": "Tov\u00e1bb ide: \ue0001\ue001"
+},
+"preEst": {
+"message": "\ue0001\ue001: \ue0002\ue001, ad\u00f3k felt\u00fcntet\u00e9se n\u00e9lk\u00fcl; a t\u00f6bbi oldal \u00e1ltal jelzett ad\u00f3kkal egy\u00fctt \ue0003\ue001. Fizet\u00e9skor vesse \u00f6ssze a v\u00e9g\u00f6sszeget."
+},
+"prePos": {
+"message": "Ad\u00f3k n\u00e9lk\u00fcl, \ue0001\ue001: \ue0002\ue001."
+},
+"preStay": {
+"message": "\ue0001\ue001 ad\u00f3k n\u00e9lk\u00fcl: kb. \ue0002\ue001, \u00f6sszesen \ue0003\ue001 (\ue0004\ue001). Az oldalak elt\u00e9r\u0151en bontj\u00e1k az ad\u00f3kat \u00e9s d\u00edjakat, ez\u00e9rt fizet\u00e9skor vesse \u00f6ssze a v\u00e9g\u00f6sszeget."
+},
+"preNight": {
+"message": "\ue0001\ue001 ad\u00f3k n\u00e9lk\u00fcl: kb. \ue0002\ue001. Az oldalak elt\u00e9r\u0151en bontj\u00e1k az ad\u00f3kat \u00e9s d\u00edjakat, ez\u00e9rt fizet\u00e9skor vesse \u00f6ssze a v\u00e9g\u00f6sszeget."
+},
+"preOwn": {
+"message": "\ue0001\ue001 \u00f6sszege a legalacsonyabb \u00e1r, amelyet ez az oldal ezekre a d\u00e1tumokra felt\u00fcntet: ad\u00f3k n\u00e9lk\u00fcl kb. \ue0002\ue001 (\ue0003\ue001). Ez az oldal el\u0151sz\u00f6r egy magasabb \u00e1rat is mutathat (p\u00e9ld\u00e1ul reggelivel)."
+},
+"allInUnavailable": {
+"message": "Ad\u00f3kat \u00e9s d\u00edjakat tartalmaz\u00f3 v\u00e9g\u00f6sszeg ehhez a sz\u00e1ll\u00e1shoz nem \u00e9rhet\u0151 el."
+},
+"allInUnavailableLine": {
+"message": "Ad\u00f3kat \u00e9s d\u00edjakat tartalmaz\u00f3 v\u00e9g\u00f6sszeg ehhez a sz\u00e1ll\u00e1shoz nem \u00e9rhet\u0151 el. Foglal\u00e1s el\u0151tt vesse \u00f6ssze a fizet\u00e9skori v\u00e9g\u00f6sszegeket."
+},
+"roomNameMatches": {
+"message": "A szoba neve egyezik: \ue0001\ue001"
+},
+"namedRoomMatched": {
+"message": "A megnevezett szoba egyezik"
+},
+"roomLinePrice": {
+"message": "\ue0001\ue001 \u00e1ra erre vonatkozik: \ue0002\ue001."
+},
+"roomLineGoing": {
+"message": "A piaci \u00e1r erre vonatkozik: \ue0001\ue001."
+},
+"diffRoomPossible": {
+"message": "Lehet, hogy m\u00e1sik szobat\u00edpus, foglal\u00e1s el\u0151tt ellen\u0151rizze"
+},
+"listAnyRoom": {
+"message": "Lehet, hogy m\u00e1sik szob\u00e1ra sz\u00f3l"
+},
+"listAnyRoomNonref": {
+"message": "Lehet, hogy m\u00e1sik szob\u00e1ra sz\u00f3l, vagy nem visszat\u00e9r\u00edthet\u0151"
+},
+"listRoomOther": {
+"message": "elt\u00e9rhet az ezen az oldalon l\u00e9v\u0151 szob\u00e1t\u00f3l"
+},
+"listNonref": {
+"message": "Lehet, hogy nem visszat\u00e9r\u00edthet\u0151"
+},
+"listLowest": {
+"message": "Legalacsonyabb \u00e1r"
+},
+"listBaseLow": {
+"message": "Az oldal legalacsonyabb \u00e1ra ezekre a d\u00e1tumokra"
+},
+"evSame": {
+"message": "Azonos szoban\u00e9v: \ue0001\ue001 \ue0002\ue001 \u00e9s \ue0003\ue001 \ue0004\ue001."
+},
+"onSite": {
+"message": "(\ue0001\ue001)"
+},
+"here": {
+"message": "(itt)"
+},
+"evNotMatchedPage": {
+"message": "\ue0001\ue001: nem tal\u00e1ltunk hozz\u00e1 ill\u0151 szob\u00e1t, ez\u00e9rt foglal\u00e1s el\u0151tt ellen\u0151rizze a szob\u00e1t."
+},
+"evNotCompared": {
+"message": "\ue0001\ue001: a szob\u00e1t nem vetett\u00fck \u00f6ssze."
+},
+"evSiteRoomNotCompared": {
+"message": "\ue0001\ue001 szob\u00e1j\u00e1t nem vetett\u00fck \u00f6ssze, ez\u00e9rt foglal\u00e1s el\u0151tt ellen\u0151rizze."
+},
+"evPageRoomNotCompared": {
+"message": "Az ezen az oldalon l\u00e1that\u00f3 szob\u00e1t nem vetett\u00fck \u00f6ssze, ez\u00e9rt foglal\u00e1s el\u0151tt ellen\u0151rizze."
+},
+"evNoRoom": {
+"message": "\ue0001\ue001: a szoba nincs megnevezve. Foglal\u00e1s el\u0151tt ellen\u0151rizze."
+},
+"evNoGoing": {
+"message": "\ue0001\ue001: \ue0002\ue001; a piaci \u00e1rat k\u00edn\u00e1l\u00f3 oldalak egyike sem nevezi meg a szob\u00e1j\u00e1t."
+},
+"evGoing": {
+"message": "\ue0001\ue001: \ue0002\ue001; a piaci \u00e1r erre vonatkozik: \ue0003\ue001."
+},
+"relDifferent": {
+"message": "M\u00e1sik szoba."
+},
+"relSimilar": {
+"message": "Hasonl\u00f3, de nem bizony\u00edt\u00e9k."
+},
+"relUnclear": {
+"message": "Nem egy\u00e9rtelm\u0171, hogy ugyanaz a szoba."
+},
+"lowestLine": {
+"message": "Legalacsonyabb: \ue0001\ue001 \ue0002\ue001, \ue0003\ue001 (\ue0004\ue001)."
+},
+"roomNotConfirmedQ": {
+"message": "a szoba nincs meger\u0151s\u00edtve: \ue0001\ue001"
+},
+"noRoomNamed": {
+"message": "nincs megnevezett szoba"
+},
+"flexNote": {
+"message": "\ue0001\ue001: ingyenes lemond\u00e1s felt\u00fcntetve. Foglalhat, a visszaigazol\u00e1sban ellen\u0151rizheti a szob\u00e1t, \u00e9s a hat\u00e1rid\u0151 el\u0151tt lemondhatja, ha nem az, amit szeretne."
+},
+"flexSay": {
+"message": "\ue0001\ue001: ingyenes lemond\u00e1s felt\u00fcntetve."
+},
+"memberOwn": {
+"message": "\ue0001\ue001: \ue0002\ue001 \ue0003\ue001 a bejelentkezett tagoknak. A fenti \ue0004\ue001 az \u00e1ra bejelentkez\u00e9s n\u00e9lk\u00fcl."
+},
+"memberOther": {
+"message": "A csak tagoknak sz\u00f3l\u00f3 \u00e1rakat nem sz\u00e1moljuk: \ue0001\ue001: \ue0002\ue001 \ue0003\ue001 a bejelentkezett tagoknak, bejelentkez\u00e9s n\u00e9lk\u00fcl \ue0004\ue001."
+},
+"ownRow": {
+"message": "A sz\u00e1lloda saj\u00e1t honlapja"
+},
+"ownIs": {
+"message": "A sz\u00e1lloda saj\u00e1t honlapja: \ue0001\ue001."
+},
+"ownNone": {
+"message": "A Google nem mutat \u00e1rat a sz\u00e1lloda saj\u00e1t honlapj\u00e1r\u00f3l ezekre a d\u00e1tumokra. A sz\u00e1llod\u00e1n\u00e1l ett\u0151l m\u00e9g lehet \u00e1r."
+},
+"trustSignIn": {
+"message": "Lehet, hogy az oldal bejelentkez\u00e9st k\u00e9r az \u00e1r megtekint\u00e9s\u00e9hez."
+},
+"trustLegit": {
+"message": "\ue0001\ue001: megb\u00edzhat\u00f3 oldal?"
+},
+"notePricedFor": {
+"message": "Az \u00e1rak szob\u00e1nk\u00e9nt \u00e9rtend\u0151k, \ue0001\ue001 sz\u00e1m\u00e1ra. Egyik oldal sem tett k\u00f6zz\u00e9 \u00e1rat az \u00d6n csoportj\u00e1ra (\ue0002\ue001) egy szob\u00e1ban, ez\u00e9rt szob\u00e1nk\u00e9nt foglaljon."
+},
+"noteClamped": {
+"message": "Az \u00e1rak szob\u00e1nk\u00e9nt 6 feln\u0151ttre sz\u00f3lnak, ennyire tud a keres\u00e9s legfeljebb \u00e1rat adni. Az \u00d6n csoportja \ue0001\ue001 f\u0151s, ez\u00e9rt szob\u00e1nk\u00e9nt foglaljon."
+},
+"notePos": {
+"message": "Ezeket az \u00e1rakat mutatj\u00e1k az oldalak egy m\u00e1sik orsz\u00e1gb\u00f3l (\ue0001\ue001) \u00e9rkez\u0151 l\u00e1togat\u00f3nak, \ue0002\ue001 p\u00e9nznemben. \u00d6nnek egy oldal m\u00e1s \u00e1rat is mutathat."
+},
+"noteCur": {
+"message": "Ez az oldal \ue0001\ue001 p\u00e9nznemben ad \u00e1rat, amelyet az Underbook m\u00e9g nem tud ellen\u0151rizni, ez\u00e9rt ezek az \u00e1rak \ue0002\ue001 p\u00e9nznemben vannak."
+},
+"feesListed": {
+"message": "Felt\u00fcntetett \u00e1r. El\u0151fordulhat, hogy az \u00fcd\u00fcl\u0151helyi vagy sz\u00e1ll\u00e1shelyi d\u00edjak nincsenek benne, fizet\u00e9skor ellen\u0151rizze."
+},
+"allInDef": {
+"message": "Ad\u00f3kkal \u00e9s d\u00edjakkal = ad\u00f3k \u00e9s d\u00edjak \u00fagy, ahogy az egyes oldalak felt\u00fcntetik \u0151ket; \u00fcd\u00fcl\u0151helyi vagy idegenforgalmi d\u00edj k\u00fcl\u00f6n is felmer\u00fclhet."
+},
+"listAllInDef": {
+"message": "Ad\u00f3kkal \u00e9s d\u00edjakkal = ad\u00f3k \u00e9s d\u00edjak \u00fagy, ahogy az egyes oldalak felt\u00fcntetik \u0151ket; \u00fcd\u00fcl\u0151helyi vagy idegenforgalmi d\u00edj k\u00fcl\u00f6n is felmer\u00fclhet."
+},
+"feeResort": {
+"message": "\u00fcd\u00fcl\u0151helyi d\u00edj"
+},
+"feeDestination": {
+"message": "idegenforgalmi d\u00edj"
+},
+"feeProperty": {
+"message": "sz\u00e1ll\u00e1shelyi d\u00edj"
+},
+"feeIn": {
+"message": "\ue0001\ue001 \u00e1ra tartalmazza az ezen az oldalon l\u00e1that\u00f3 d\u00edjat (\ue0003\ue001, \ue0002\ue001)."
+},
+"feeInStay": {
+"message": "\ue0001\ue001 \u00e1ra tartalmazza a teljes sz\u00e1ll\u00e1sra sz\u00f3l\u00f3 d\u00edjat (\ue0003\ue001, \ue0002\ue001), ahogy ez az oldal mutatja."
+},
+"feeOther": {
+"message": "\ue0001\ue001 \u00f6sszeg\u00e9b\u0151l ez a d\u00edj kimaradhat; ilyenkor a sz\u00e1lloda a helysz\u00ednen sz\u00e1molja fel."
+},
+"feeOtherFlip": {
+"message": "\ue0001\ue001 \u00f6sszeg\u00e9b\u0151l ez a d\u00edj kimaradhat; ilyenkor a sz\u00e1lloda a helysz\u00ednen sz\u00e1molja fel, \u00e9s lehet, hogy \ue0001\ue001 \u00e1ra m\u00e9gsem alacsonyabb."
+},
+"feeFine": {
+"message": "Az oldal apr\u00f3 bet\u0171s r\u00e9sze olyan d\u00edjat eml\u00edt, amelyet a szoba\u00e1rak nem mutatnak: \ue0001\ue001. A fenti \u00e1rakb\u00f3l ez kimaradhat."
+},
+"allFiguresIn": {
+"message": "Minden \u00f6sszeg \ue0001\ue001 p\u00e9nznemben."
+},
+"affil": {
+"message": "Ezek az egyes oldalak saj\u00e1t linkjei; az Underbook semmit sem keres rajtuk, \u00e9s sosem befoly\u00e1solja, hogy mely \u00e1rakat mutatja."
+},
+"youBook": {
+"message": "\u00d6n azon az oldalon foglal, amelyet v\u00e1laszt."
+},
+"checkRoomCancel": {
+"message": "Foglal\u00e1s el\u0151tt ellen\u0151rizze a szob\u00e1t \u00e9s a lemond\u00e1si felt\u00e9teleket."
+},
+"shareRow": {
+"message": "\ue0001\ue001: \ue0002\ue001."
+},
+"hostLowest": {
+"message": "M\u00e1r ezen az oldalon (\ue0001\ue001) szerepel a legalacsonyabb \u00e1r, amelyet tal\u00e1ltunk: \ue0002\ue001 \ue0003\ue001."
+},
+"hostLowestSay": {
+"message": "Az Underbook \u00e1ltal tal\u00e1lt legalacsonyabb \u00e1r itt szerepel: \ue0001\ue001, \ue0002\ue001 \ue0003\ue001."
+},
+"parityRoomed": {
+"message": "A szob\u00e1t megnevez\u0151 oldalak egyike sem k\u00edn\u00e1l \ue0001\ue001 alatti \u00e1rat."
+},
+"parityNoRooms": {
+"message": "Egyik oldal sem k\u00edn\u00e1l \ue0001\ue001 alatti \u00e1rat, b\u00e1r egyik sem mutatott szobaadatokat."
+},
+"parityCheckedSite": {
+"message": "Az \u00e1ltalunk ellen\u0151rz\u00f6tt oldalak egyike sem k\u00edn\u00e1lja most legal\u00e1bb 5%-kal alacsonyabb \u00e1ron, mint \ue0001\ue001."
+},
+"parityForYouSite": {
+"message": "Az \u00d6nnek \u00e1rat ad\u00f3 oldalak egyike sem k\u00edn\u00e1lja most legal\u00e1bb 5%-kal alacsonyabb \u00e1ron, mint \ue0001\ue001."
+},
+"parityCheckedGoing": {
+"message": "Az \u00e1ltalunk ellen\u0151rz\u00f6tt oldalak egyike sem k\u00edn\u00e1lja most legal\u00e1bb 5%-kal a piaci \u00e1r alatt."
+},
+"parityForYouGoing": {
+"message": "Az \u00d6nnek \u00e1rat ad\u00f3 oldalak egyike sem k\u00edn\u00e1lja most legal\u00e1bb 5%-kal a piaci \u00e1r alatt."
+},
+"openAt": {
+"message": "\ue0001\ue001 megnyit\u00e1sa: \ue0002\ue001 \ue0003\ue001"
+},
+"parityLow": {
+"message": "A legalacsonyabb \u00e1r, amit tal\u00e1ltunk: \ue0001\ue001, \ue0002\ue001 (\ue0003\ue001: \ue0004\ue001)."
+},
+"floorEst": {
+"message": "\ue0001\ue001 a felt\u00fcntetett \u00e1r, ad\u00f3k felt\u00fcntet\u00e9se n\u00e9lk\u00fcl. Becs\u00fclt ad\u00f3kkal kb. \ue0002\ue001."
+},
+"floorPre": {
+"message": "\ue0001\ue001 ad\u00f3k n\u00e9lk\u00fcl \u00e9rtend\u0151."
+},
+"floorListed": {
+"message": "Ad\u00f3kkal felt\u00fcntetve: kb. \ue0001\ue001."
+},
+"floorAllIn": {
+"message": "Kb. \ue0001\ue001 ad\u00f3kkal \u00e9s d\u00edjakkal."
+},
+"aboutPrice": {
+"message": "Kb. \ue0001\ue001 \ue0002\ue001."
+},
+"hostAboveNote": {
+"message": "\ue0001\ue001: az \u00d6n d\u00e1tumaira \ue0002\ue001 sz\u00e1zal\u00e9kkal alacsonyabb \u00e1r, mint a legalacsonyabb felt\u00fcntetett \u00e1r itt: \ue0003\ue001."
+},
+"hostAboveSay": {
+"message": "\ue0001\ue001: ezekre a d\u00e1tumokra \ue0002\ue001 sz\u00e1zal\u00e9kkal alacsonyabb \u00e1r, mint a legalacsonyabb felt\u00fcntetett \u00e1r itt: \ue0003\ue001."
+},
+"theirRoom": {
+"message": "Az \u0151 \u00e1ruk erre vonatkozik: \ue0001\ue001."
+},
+"theirNoRoom": {
+"message": "Nem \u00edrj\u00e1k meg, melyik szob\u00e1ra vonatkozik ez az \u00e1r, ez\u00e9rt foglal\u00e1s el\u0151tt ellen\u0151rizze a szob\u00e1t."
+},
+"fcListed": {
+"message": "Ingyenes lemond\u00e1s felt\u00fcntetve."
+},
+"watchLead": {
+"message": "K\u00e9rjen e-mailt, ha ennek a sz\u00e1ll\u00e1snak cs\u00f6kken az \u00e1ra"
+},
+"watchBack": {
+"message": "Visszat\u00e9rt ehhez a sz\u00e1ll\u00e1shoz? Naponta ellen\u0151rizhetj\u00fck \u00d6nnek."
+},
+"watchRule": {
+"message": "Naponta egyszer ellen\u0151rizz\u00fck a piaci \u00e1rat, \u00e9s e-mailt k\u00fcld\u00fcnk, ha k\u00e9t egym\u00e1st k\u00f6vet\u0151 napi ellen\u0151rz\u00e9sen legal\u00e1bb 5%-kal alacsonyabb."
+},
+"bookingTip": {
+"message": "Most foglal? V\u00e1lasszon ingyenes lemond\u00e1s\u00fa \u00e1rat, hogy \u00fajrafoglalhasson, ha cs\u00f6kken."
+},
+"notReady": {
+"message": "M\u00e9g nem foglalna?"
+},
+"seenNote": {
+"message": "Utols\u00f3 ellen\u0151rz\u00e9s: \ue0001\ue001, piaci \u00e1r \ue0002\ue001 \ue0003\ue001. Most \ue0004\ue001, \ue0005\ue001."
+},
+"moveSame": {
+"message": "nagyj\u00e1b\u00f3l ugyanannyi"
+},
+"moveDown": {
+"message": "\ue0001\ue001 cs\u00f6kken\u00e9s"
+},
+"moveUp": {
+"message": "\ue0001\ue001 emelked\u00e9s"
+},
+"shareBtn": {
+"message": "Ellen\u0151rz\u00e9s megoszt\u00e1sa"
+},
+"shareLinkLabel": {
+"message": "Link ehhez az ellen\u0151rz\u00e9shez"
+},
+"shareCopied": {
+"message": "Kim\u00e1soltuk az ellen\u0151rz\u00e9s linkj\u00e9t, az eredm\u00e9nyeivel egy\u00fctt."
+},
+"shareCopyHand": {
+"message": "M\u00e1solja ki ezt a linket az ellen\u0151rz\u00e9s megoszt\u00e1s\u00e1hoz."
+},
+"shareIntro": {
+"message": "Sz\u00e1lloda\u00e1r-ellen\u0151rz\u00e9s, \ue0001\ue001: \ue0002\ue001, \ue0003\ue001 (\ue0004\ue001)."
+},
+"sharePerRoom": {
+"message": "Az \u00e1rak szob\u00e1nk\u00e9nt \u00e9rtend\u0151k, \ue0001\ue001 sz\u00e1m\u00e1ra."
+},
+"shareClamped": {
+"message": "Az \u00e1rak szob\u00e1nk\u00e9nt 6 feln\u0151ttre sz\u00f3lnak."
+},
+"shareFees": {
+"message": "El\u0151fordulhat, hogy az \u00fcd\u00fcl\u0151helyi vagy sz\u00e1ll\u00e1shelyi d\u00edjak nincsenek benne."
+},
+"shareAgain": {
+"message": "A link a mai \u00e1rakkal \u00fajra lefuttatja az ellen\u0151rz\u00e9st."
+},
+"tbResult": {
+"message": "Underbook: \ue0001\ue001 Kattintson a k\u00e1rtya megtekint\u00e9s\u00e9hez."
+},
+"tbSite": {
+"message": "Az Underbook ezen az oldalon is m\u0171k\u00f6dik (\ue0001\ue001). Nyisson meg egy sz\u00e1llod\u00e1t a d\u00e1tumaival, \u00e9s mag\u00e1t\u00f3l ellen\u0151rzi a t\u00f6bbi foglal\u00e1si oldalt. Kattintson az oldal ellen\u0151rz\u00e9s\u00e9hez."
+},
+"tbChecking": {
+"message": "Az Underbook ellen\u0151rzi a t\u00f6bbi foglal\u00e1si oldalt ehhez a sz\u00e1ll\u00e1shoz."
+},
+"dropLabel": {
+"message": "Jel\u00f6l\u00e9s az eszk\u00f6zt\u00e1ron, ha ennek a sz\u00e1ll\u00e1snak cs\u00f6kken az \u00e1ra"
+},
+"dropOn": {
+"message": "Bekapcsolva. Az Underbook legfeljebb 14 napig naponta egyszer ellen\u0151rzi ezt a sz\u00e1ll\u00e1st, ugyanazokkal az adatokkal, mint ez az ellen\u0151rz\u00e9s, \u00e9s megjel\u00f6li az ikonj\u00e1t, ha a piaci \u00e1r legal\u00e1bb 5%-kal cs\u00f6kken."
+},
+"dropOff": {
+"message": "Kikapcsolva. Az Underbook mag\u00e1t\u00f3l nem ellen\u0151rzi \u00fajra a sz\u00e1ll\u00e1sait."
+},
+"dropPin": {
+"message": "R\u00f6gz\u00edtse az Underbookot a puzzle ikonos (B\u0151v\u00edtm\u00e9nyek) men\u00fcb\u0151l, hogy l\u00e1ssa a jel\u00f6l\u00e9st."
+},
+"dropOpened": {
+"message": "Az Underbook megjel\u00f6lte az ikonj\u00e1t enn\u00e9l a sz\u00e1ll\u00e1sn\u00e1l, mert a piaci \u00e1ra legal\u00e1bb 5%-kal cs\u00f6kkent az\u00f3ta, hogy ellen\u0151rizte."
+},
+"dropStop": {
+"message": "Jel\u00f6l\u00e9sek le\u00e1ll\u00edt\u00e1sa"
+},
+"dropDone": {
+"message": "K\u00e9sz. Az Underbook mag\u00e1t\u00f3l nem n\u00e9zi meg \u00fajra az \u00d6n \u00e1ltal ellen\u0151rz\u00f6tt sz\u00e1ll\u00e1sokat, \u00e9s nem jel\u00f6li meg az ikonj\u00e1t."
+},
+"reviewAskText": {
+"message": "\u00c9rt\u00e9kelje az Underbookot (\ue0001\ue001): ak\u00e1r j\u00f3, ak\u00e1r rossz, seg\u00edt m\u00e1s utaz\u00f3knak megtal\u00e1lni."
+},
+"rateAskWin": {
+"message": "Megnyitotta az Underbook \u00e1ltal tal\u00e1lt alacsonyabb \u00e1rat. \u00c9rt\u00e9kelje az Underbookot (\ue0001\ue001): ak\u00e1r j\u00f3, ak\u00e1r rossz, seg\u00edt m\u00e1s utaz\u00f3knak megtal\u00e1lni."
+},
+"reviewAskLink": {
+"message": "Underbook \u00e9rt\u00e9kel\u00e9se"
+},
+"storeCws": {
+"message": "Chrome Web Store"
+},
+"storeEdge": {
+"message": "Edge Add-ons"
+},
+"storeAmo": {
+"message": "Firefox Add-ons"
+},
+"storeOpera": {
+"message": "Opera add-ons"
+},
+"notNow": {
+"message": "Most nem"
+},
+"tipList": {
+"message": "Az Underbook be van kapcsolva. Egyszerre egy sz\u00e1llod\u00e1t ellen\u0151riz, a sz\u00e1lloda saj\u00e1t oldal\u00e1n. Nyisson meg egy sz\u00e1llod\u00e1t ebb\u0151l a list\u00e1b\u00f3l, \u00e9s megmutatja, hogy egy m\u00e1sik foglal\u00e1si oldalon alacsonyabb-e az \u00e1r az \u00d6n d\u00e1tumaira."
+},
+"tipSite": {
+"message": "Az Underbook ezen az oldalon is m\u0171k\u00f6dik (\ue0001\ue001). Nyisson meg egy sz\u00e1llod\u00e1t a d\u00e1tumaival, \u00e9s megmutatja, hogy egy m\u00e1sik foglal\u00e1si oldalon alacsonyabb-e az \u00e1r erre a sz\u00e1ll\u00e1sra."
+},
+"tipCap": {
+"message": "Az Underbook ilyen tippet legfeljebb \ue0001\ue001 naponta egyszer mutat ezen az oldalon (\ue0002\ue001)."
+},
+"tipPin": {
+"message": "R\u00f6gz\u00edtse az Underbookot a puzzle ikonos (B\u0151v\u00edtm\u00e9nyek) men\u00fcb\u0151l, \u00e9s az ikonja ON feliratot mutat azokon az oldalakon, ahol m\u0171k\u00f6dik."
+},
+"tipOk": {
+"message": "\u00c9rtem"
+},
+"tipOff": {
+"message": "Ne mutasson t\u00f6bb tippet"
+},
+"cfRegion": {
+"message": "Underbook: foglal\u00e1s figyel\u00e9se"
+},
+"cfHead": {
+"message": "Figyelj\u00fck, cs\u00f6kken-e a foglal\u00e1s \u00e1ra?"
+},
+"cfRule": {
+"message": "Az Underbook naponta egyszer ellen\u0151rizheti ezt a sz\u00e1ll\u00e1st, am\u00edg az ingyenes lemond\u00e1s le nem j\u00e1r. Ha egy felt\u00fcntetett \u00e1r k\u00e9t egym\u00e1st k\u00f6vet\u0151 napi ellen\u0151rz\u00e9sen legal\u00e1bb 5%-kal alacsonyabb, egyszer e-mailt k\u00fcld\u00fcnk, hogy \u00fajrafoglalhasson."
+},
+"cfRemind7": {
+"message": "Az ingyenes lemond\u00e1s lej\u00e1rta el\u0151tt egy h\u00e9ttel \u00e9s egy nappal eml\u00e9keztet\u0151t is k\u00fcld\u00fcnk."
+},
+"cfRemind1": {
+"message": "Az ingyenes lemond\u00e1s lej\u00e1rta el\u0151tti napon eml\u00e9keztet\u0151t is k\u00fcld\u00fcnk."
+},
+"cfHelpTotal": {
+"message": "Az oldalon l\u00e1that\u00f3 v\u00e9g\u00f6sszegb\u0151l (\ue0001\ue001, \ue0002\ue001). M\u00f3dos\u00edtsa, ha ebb\u0151l a v\u00e9g\u00f6sszegb\u0151l kimaradtak ad\u00f3k vagy d\u00edjak."
+},
+"cfHelpNightly": {
+"message": "Err\u0151l az oldalr\u00f3l. M\u00f3dos\u00edtsa, ha kimaradtak bel\u0151le ad\u00f3k vagy d\u00edjak."
+},
+"cfHelpNone": {
+"message": "Adja meg, mennyit fizetett \u00e9jszak\u00e1nk\u00e9nt, ad\u00f3kkal \u00e9s d\u00edjakkal."
+},
+"cfCancelHelp": {
+"message": "Err\u0151l az oldalr\u00f3l. A pontos id\u0151pontot a visszaigazol\u00e1sban ellen\u0151rizze."
+},
+"adultsLabel": {
+"message": "Feln\u0151ttek"
+},
+"cfEmailLabel": {
+"message": "Az \u00d6n e-mail-c\u00edme a foglal\u00e1s \u00e9rtes\u00edt\u00e9seihez"
+},
+"cfGo": {
+"message": "Foglal\u00e1s figyel\u00e9se"
+},
+"noThanks": {
+"message": "Nem, k\u00f6sz\u00f6n\u00f6m"
+},
+"cfFine": {
+"message": "Err\u0151l az oldalr\u00f3l semmit sem k\u00fcld\u00fcnk el, am\u00edg meg nem nyomja a gombot. Az Underbook nem olvassa a foglal\u00e1si sz\u00e1m\u00e1t, a nev\u00e9t \u00e9s a fizet\u00e9si adatait. Csak err\u0151l a foglal\u00e1sr\u00f3l k\u00fcld\u00fcnk e-mailt. Leiratkoz\u00e1s egy kattint\u00e1ssal."
+},
+"errAdults": {
+"message": "Adja meg a feln\u0151ttek sz\u00e1m\u00e1t."
+},
+"cfAlready": {
+"message": "Ezt a foglal\u00e1st m\u00e1r figyelj\u00fck. A kor\u00e1bbi meger\u0151s\u00edt\u00e9se tov\u00e1bbra is \u00e9rv\u00e9nyes."
+},
+"cfDone7": {
+"message": "Figyelj\u00fck a foglal\u00e1s\u00e1t. E-mailt k\u00fcld\u00fcnk, ha \ue0001\ue001 el\u0151tt alacsonyabb \u00e1r jelenik meg, \u00e9s az ingyenes lemond\u00e1s lej\u00e1rta el\u0151tt egy h\u00e9ttel \u00e9s egy nappal eml\u00e9keztet\u00fcnk."
+},
+"cfDone1": {
+"message": "Figyelj\u00fck a foglal\u00e1s\u00e1t. E-mailt k\u00fcld\u00fcnk, ha \ue0001\ue001 el\u0151tt alacsonyabb \u00e1r jelenik meg, \u00e9s az ingyenes lemond\u00e1s lej\u00e1rta el\u0151tti napon eml\u00e9keztet\u00fcnk."
+},
+"confirmNone": {
+"message": "Az Underbook ezen az oldalon nem tudta kiolvasni a foglal\u00e1s sz\u00e1llod\u00e1j\u00e1t, d\u00e1tumait \u00e9s ingyenes lemond\u00e1si hat\u00e1ridej\u00e9t, \u00edgy itt nincs mit figyelnie."
+},
+"noDates": {
+"message": "V\u00e1lassza ki a be- \u00e9s kijelentkez\u00e9s d\u00e1tum\u00e1t a sz\u00e1lloda oldal\u00e1n. Az Underbook ezut\u00e1n automatikusan ellen\u0151rzi a t\u00f6bbi foglal\u00e1si oldalt."
+},
+"ndWhy": {
+"message": "Az utols\u00f3 sz\u00e1ll\u00e1s d\u00e1tumai, amelyet az Underbookkal ellen\u0151rz\u00f6tt."
+},
+"ndLead": {
+"message": "Vagy ellen\u0151rizze itt ezt a sz\u00e1llod\u00e1t a saj\u00e1t d\u00e1tumaira:"
+},
+"ndIn": {
+"message": "Bejelentkez\u00e9s"
+},
+"ndOut": {
+"message": "Kijelentkez\u00e9s"
+},
+"ndGo": {
+"message": "\u00c1rak ellen\u0151rz\u00e9se"
+},
+"ndErrName": {
+"message": "Az Underbook itt nem tudta kiolvasni a sz\u00e1lloda nev\u00e9t. V\u00e1lassza ki ink\u00e1bb a d\u00e1tumokat a sz\u00e1lloda oldal\u00e1n."
+},
+"ndErrDates": {
+"message": "V\u00e1lasszon bejelentkez\u00e9si \u00e9s kijelentkez\u00e9si d\u00e1tumot."
+},
+"ndErrPast": {
+"message": "M\u00e1t\u00f3l kezd\u0151d\u0151 bejelentkez\u00e9si d\u00e1tumot v\u00e1lasszon."
+},
+"ndErrOrder": {
+"message": "A kijelentkez\u00e9s d\u00e1tuma legyen a bejelentkez\u00e9s ut\u00e1n."
+},
+"ndErrLong": {
+"message": "Az Underbook legfeljebb \ue0001\ue001 \u00e9jszak\u00e1s sz\u00e1ll\u00e1sokat ellen\u0151riz."
+},
+"ndAuto": {
+"message": "D\u00e1tumok a sz\u00e1lloda legut\u00f3bbi ellen\u0151rz\u00e9s\u00e9b\u0151l: \ue0001\ue001, \ue0002\ue001."
+},
+"ndAutoLast": {
+"message": "D\u00e1tumok a legut\u00f3bbi ellen\u0151rz\u00e9s\u00e9b\u0151l: \ue0001\ue001, \ue0002\ue001."
+},
+"ndChange": {
+"message": "D\u00e1tumok m\u00f3dos\u00edt\u00e1sa"
+},
+"noHotelSite": {
+"message": "Ezen az oldalon nem tal\u00e1ltunk sz\u00e1llod\u00e1t. Az Underbook a sz\u00e1llodaoldalakon m\u0171k\u00f6dik (\ue0001\ue001): nyisson meg egy sz\u00e1llod\u00e1t a d\u00e1tumaival, \u00e9s mag\u00e1t\u00f3l ellen\u0151rzi a t\u00f6bbi foglal\u00e1si oldalt."
+},
+"noHotelClick": {
+"message": "Ezen az oldalon nem tal\u00e1ltunk sz\u00e1llod\u00e1t. Nyissa meg egy sz\u00e1lloda foglal\u00e1si oldal\u00e1t, \u00e9s kattintson \u00fajra az Underbookra."
+},
+"noHotelChoose": {
+"message": "Ezen az oldalon nem tal\u00e1ltunk sz\u00e1llod\u00e1t. Nyissa meg egy sz\u00e1lloda foglal\u00e1si oldal\u00e1t, \u00e9s v\u00e1lassza \u00fajra az Underbookot."
+},
+"noHotelAndroid": {
+"message": "Ezen az oldalon nem tal\u00e1ltunk sz\u00e1llod\u00e1t. Nyissa meg egy sz\u00e1lloda foglal\u00e1si oldal\u00e1t, \u00e9s v\u00e1lassza \u00fajra az Underbookot a Firefox B\u0151v\u00edtm\u00e9nyek men\u00fcj\u00e9ben."
+},
+"noStayClick": {
+"message": "Az Underbooknak sz\u00fcks\u00e9ge van egy sz\u00e1llod\u00e1ra \u00e9s a be- \u00e9s kijelentkez\u00e9s d\u00e1tum\u00e1ra, de ezen az oldalon nem tal\u00e1lt d\u00e1tumot. Egy sz\u00e1lloda foglal\u00e1si oldal\u00e1n v\u00e1lassza ki a d\u00e1tumokat, majd kattintson \u00fajra az Underbookra."
+},
+"noStayChoose": {
+"message": "Az Underbooknak sz\u00fcks\u00e9ge van egy sz\u00e1llod\u00e1ra \u00e9s a be- \u00e9s kijelentkez\u00e9s d\u00e1tum\u00e1ra, de ezen az oldalon nem tal\u00e1lt d\u00e1tumot. Egy sz\u00e1lloda foglal\u00e1si oldal\u00e1n v\u00e1lassza ki a d\u00e1tumokat, majd v\u00e1lassza \u00fajra az Underbookot."
+},
+"noStayAndroid": {
+"message": "Az Underbooknak sz\u00fcks\u00e9ge van egy sz\u00e1llod\u00e1ra \u00e9s a be- \u00e9s kijelentkez\u00e9s d\u00e1tum\u00e1ra, de ezen az oldalon nem tal\u00e1lt d\u00e1tumot. Egy sz\u00e1lloda foglal\u00e1si oldal\u00e1n v\u00e1lassza ki a d\u00e1tumokat, majd v\u00e1lassza \u00fajra az Underbookot a Firefox B\u0151v\u00edtm\u00e9nyek men\u00fcj\u00e9ben."
+},
+"tbxHead": {
+"message": "Hol sz\u00e1ll meg legk\u00f6zelebb?"
+},
+"tbxWhat": {
+"message": "Keressen r\u00e1 itt, nyisson meg egy sz\u00e1llod\u00e1t a tal\u00e1latok k\u00f6z\u00fcl, \u00e9s az Underbook ellen\u0151rzi az \u00e1r\u00e1t."
+},
+"tbxPlace": {
+"message": "V\u00e1ros vagy sz\u00e1lloda"
+},
+"tbxPlaceHint": {
+"message": "pl. Lisszabon vagy egy sz\u00e1lloda neve"
+},
+"tbxBooking": {
+"message": "Keres\u00e9s a Booking.com-on"
+},
+"tbxExpedia": {
+"message": "Vagy az Expedi\u00e1n"
+},
+"tbxNote": {
+"message": "\u00daj lapon ny\u00edlik meg, k\u00e9t feln\u0151ttre (ott m\u00f3dos\u00edthatja). Semmit nem foglalunk le."
+},
+"tbxErrPlace": {
+"message": "\u00cdrjon be egy v\u00e1rost vagy sz\u00e1llod\u00e1t."
+},
+"usageNote": {
+"message": "Az Underbook n\u00e9vtelen haszn\u00e1lati statisztik\u00e1t k\u00fcld (soha nem sz\u00e1llod\u00e1kat, d\u00e1tumokat vagy oldalakat), hogy kijav\u00edthassuk, ami nem m\u0171k\u00f6dik."
+},
+"usageOn": {
+"message": "A n\u00e9vtelen haszn\u00e1lati statisztika be van kapcsolva."
+},
+"usageOff": {
+"message": "A n\u00e9vtelen haszn\u00e1lati statisztika ki van kapcsolva."
+},
+"usageTurnOff": {
+"message": "Kikapcsol\u00e1s"
+},
+"usageTurnOn": {
+"message": "Bekapcsol\u00e1s"
+},
+"menuMore": {
+"message": "Underbook men\u00fc"
+},
+"menuSiteOff": {
+"message": "Ne jelenjen meg itt: \ue0001\ue001"
+},
+"menuSettings": {
+"message": "Be\u00e1ll\u00edt\u00e1sok"
+},
+"undo": {
+"message": "Visszavon\u00e1s"
+},
+"gatePaused": {
+"message": "Az Underbook sz\u00fcnetel. Nem ellen\u0151riz sz\u00e1llod\u00e1t \u00e9s nem mutat k\u00e1rty\u00e1t, am\u00edg vissza nem kapcsolja."
+},
+"gatePausedUntil": {
+"message": "Az Underbook sz\u00fcnetel eddig: \ue0001\ue001. Addig nem ellen\u0151riz sz\u00e1llod\u00e1t \u00e9s nem mutat k\u00e1rty\u00e1t."
+},
+"gateSiteOff": {
+"message": "Az Underbook ki van kapcsolva itt: \ue0001\ue001. Itt nem ellen\u0151riz sz\u00e1llod\u00e1t \u00e9s nem mutat k\u00e1rty\u00e1t."
+},
+"gateResume": {
+"message": "Underbook visszakapcsol\u00e1sa"
+},
+"gateSiteOn": {
+"message": "Bekapcsol\u00e1s itt: \ue0001\ue001"
+},
+"tbPaused": {
+"message": "Az Underbook sz\u00fcnetel. Kattintson a visszakapcsol\u00e1shoz."
+},
+"tbPausedUntil": {
+"message": "Az Underbook sz\u00fcnetel eddig: \ue0001\ue001. Kattintson a visszakapcsol\u00e1shoz."
+},
+"tbSiteOff": {
+"message": "Az Underbook ki van kapcsolva itt: \ue0001\ue001. Kattintson, hogy itt visszakapcsolja."
+},
+"optTitle": {
+"message": "Underbook be\u00e1ll\u00edt\u00e1sai"
+},
+"optPauseHead": {
+"message": "Underbook sz\u00fcneteltet\u00e9se"
+},
+"optStateOn": {
+"message": "Az Underbook be van kapcsolva."
+},
+"optStatePaused": {
+"message": "Az Underbook sz\u00fcnetel, am\u00edg vissza nem kapcsolja."
+},
+"optStatePausedUntil": {
+"message": "Az Underbook sz\u00fcnetel eddig: \ue0001\ue001."
+},
+"optPauseWhat": {
+"message": "Sz\u00fcneteltet\u00e9s alatt az Underbook nem ellen\u0151riz sz\u00e1llod\u00e1t, nem mutat k\u00e1rty\u00e1t \u00e9s semmit sem k\u00fcld. Az \u00e1rfigyel\u00e9sei tov\u00e1bb futnak: minden e-mailj\u00fckben van egy link, amely egy kattint\u00e1ssal le\u00e1ll\u00edtja a figyel\u00e9st."
+},
+"optPause24": {
+"message": "Sz\u00fcneteltet\u00e9s 24 \u00f3r\u00e1ra"
+},
+"optPauseOn": {
+"message": "Sz\u00fcneteltet\u00e9s, am\u00edg vissza nem kapcsolom"
+},
+"optSitesHead": {
+"message": "Oldalak, ahol az Underbook ki van kapcsolva"
+},
+"optSitesWhat": {
+"message": "Ezeken az oldalakon az Underbook nem ellen\u0151riz sz\u00e1llod\u00e1t \u00e9s nem mutat k\u00e1rty\u00e1t. Oldal hozz\u00e1ad\u00e1s\u00e1hoz nyissa meg a \u22ef men\u00fct az Underbook k\u00e1rty\u00e1j\u00e1n az adott oldalon."
+},
+"optSitesNone": {
+"message": "M\u00e9g nincs ilyen. Az Underbook minden oldalon fut."
+},
+"optSiteOn": {
+"message": "Bekapcsol\u00e1s"
+},
+"optWatchesHead": {
+"message": "Az \u00d6n \u00e1rfigyel\u00e9sei"
+},
+"optWatchesWhat": {
+"message": "Ebb\u0151l a b\u00f6ng\u00e9sz\u0151b\u0151l be\u00e1ll\u00edtott \u00e1rfigyel\u00e9sek. Ha itt le\u00e1ll\u00edt egyet, az ugyan\u00fagy m\u0171k\u00f6dik, mint az e-mailjei alj\u00e1n l\u00e9v\u0151 egykattint\u00e1sos link."
+},
+"optWatchesNone": {
+"message": "Ebb\u0151l a b\u00f6ng\u00e9sz\u0151b\u0151l m\u00e9g nem \u00e1ll\u00edtott be \u00e1rfigyel\u00e9st."
+},
+"optWatchesOlder": {
+"message": "Nem szerepelnek itt: az Underbook r\u00e9gebbi verzi\u00f3j\u00e1val, m\u00e1sik b\u00f6ng\u00e9sz\u0151ben vagy az underbook.co oldalon be\u00e1ll\u00edtott figyel\u00e9sek. Ezek le\u00e1ll\u00edt\u00e1s\u00e1hoz haszn\u00e1lja a r\u00f3luk sz\u00f3l\u00f3 b\u00e1rmelyik e-mail alj\u00e1n l\u00e9v\u0151 egykattint\u00e1sos linket."
+},
+"optWatchSince": {
+"message": "Be\u00e1ll\u00edtva: \ue0001\ue001"
+},
+"optWatchStop": {
+"message": "Figyel\u00e9s le\u00e1ll\u00edt\u00e1sa"
+},
+"optWatchStopLabel": {
+"message": "\u00c1rfigyel\u00e9s le\u00e1ll\u00edt\u00e1sa: \ue0001\ue001"
+},
+"optWatchStopping": {
+"message": "Le\u00e1ll\u00edt\u00e1s\u2026"
+},
+"optWatchStopped": {
+"message": "Le\u00e1ll\u00edtva. Err\u0151l a sz\u00e1ll\u00e1sr\u00f3l nem k\u00fcld\u00fcnk t\u00f6bb e-mailt."
+},
+"optWatchStopFail": {
+"message": "Most nem siker\u00fclt le\u00e1ll\u00edtani. Pr\u00f3b\u00e1lja \u00fajra egy perc m\u00falva, vagy haszn\u00e1lja az e-mailjeiben l\u00e9v\u0151 linket."
+},
+"optWatchNoStop": {
+"message": "Ennek le\u00e1ll\u00edt\u00e1s\u00e1hoz haszn\u00e1lja az e-mailjei alj\u00e1n l\u00e9v\u0151 egykattint\u00e1sos linket."
+},
+"optLangHead": {
+"message": "Nyelv"
+},
+"optLangLabel": {
+"message": "A k\u00e1rtya \u00e9s ennek az oldalnak a nyelve"
+},
+"optLangAuto": {
+"message": "A b\u00f6ng\u00e9sz\u0151 nyelve (\ue0001\ue001)"
+},
+"optLangFail": {
+"message": "Nem siker\u00fclt m\u00f3dos\u00edtani a nyelvet. Pr\u00f3b\u00e1lja \u00fajra."
+},
+"optPrivacy": {
+"message": "Ezek a be\u00e1ll\u00edt\u00e1sok ebben a b\u00f6ng\u00e9sz\u0151ben maradnak, \u00e9s nem ker\u00fclnek el az Underbookhoz. Csak egy gomb k\u00fcld valamit: a \u201eFigyel\u00e9s le\u00e1ll\u00edt\u00e1sa\u201d az adott figyel\u00e9s k\u00f3dj\u00e1t k\u00fcldi, ugyanazt, amelyet az e-mailjeiben l\u00e9v\u0151 link is tartalmaz."
+}
+}

@@ -1,0 +1,998 @@
+{
+"termsFree": {
+"message": "Bezp\u0142atne anulowanie"
+},
+"termsNoFree": {
+"message": "Brak informacji o bezp\u0142atnym anulowaniu"
+},
+"termsCancelUnknown": {
+"message": "Brak informacji o warunkach anulowania"
+},
+"termsRoom": {
+"message": "Pok\u00f3j: \ue0001\ue001"
+},
+"termsNoRoom": {
+"message": "Brak nazwy pokoju"
+},
+"termsAdults": {
+"message": "Doro\u015bli: \ue0001\ue001"
+},
+"termsAdult": {
+"message": "Doro\u015bli: 1"
+},
+"cardLocale": {
+"message": "pl"
+},
+"perNight": {
+"message": "\ue0001\ue001/noc"
+},
+"approx": {
+"message": "~\ue0001\ue001"
+},
+"basisAllIn": {
+"message": "z podatkami i op\u0142atami"
+},
+"listAllIn": {
+"message": "z podatkami i op\u0142atami"
+},
+"basisListed": {
+"message": "wg og\u0142oszenia"
+},
+"basisEst": {
+"message": "z szacowanymi podatkami"
+},
+"basisPre": {
+"message": "bez podatk\u00f3w"
+},
+"rowPrice": {
+"message": "\ue0001\ue001 \ue0002\ue001"
+},
+"na": {
+"message": "b.d."
+},
+"quoteRoom": {
+"message": "\u201e\ue0001\ue001\u201d"
+},
+"dateRange": {
+"message": "od \ue0001\ue001 do \ue0002\ue001"
+},
+"sentence": {
+"message": "\ue0001\ue001."
+},
+"nNights_one": {
+"message": "\ue0001\ue001 noc"
+},
+"nNights_few": {
+"message": "\ue0001\ue001 noce"
+},
+"nNights_many": {
+"message": "\ue0001\ue001 nocy"
+},
+"nNights_other": {
+"message": "\ue0001\ue001 nocy"
+},
+"nAdults_one": {
+"message": "doro\u015bli: \ue0001\ue001"
+},
+"nAdults_few": {
+"message": "doro\u015bli: \ue0001\ue001"
+},
+"nAdults_many": {
+"message": "doro\u015bli: \ue0001\ue001"
+},
+"nAdults_other": {
+"message": "doro\u015bli: \ue0001\ue001"
+},
+"receipt_one": {
+"message": "Sprawdzono \ue0001\ue001 serwis rezerwacyjny."
+},
+"receipt_few": {
+"message": "Sprawdzono \ue0001\ue001 serwisy rezerwacyjne."
+},
+"receipt_many": {
+"message": "Sprawdzono \ue0001\ue001 serwis\u00f3w rezerwacyjnych."
+},
+"receipt_other": {
+"message": "Sprawdzono \ue0001\ue001 serwis\u00f3w rezerwacyjnych."
+},
+"shareChecked_one": {
+"message": "Underbook sprawdzi\u0142 \ue0001\ue001 serwis rezerwacyjny."
+},
+"shareChecked_few": {
+"message": "Underbook sprawdzi\u0142 \ue0001\ue001 serwisy rezerwacyjne."
+},
+"shareChecked_many": {
+"message": "Underbook sprawdzi\u0142 \ue0001\ue001 serwis\u00f3w rezerwacyjnych."
+},
+"shareChecked_other": {
+"message": "Underbook sprawdzi\u0142 \ue0001\ue001 serwis\u00f3w rezerwacyjnych."
+},
+"introFirstRun": {
+"message": "Underbook jest w\u0142\u0105czony. Gdy otworzysz stron\u0119 hotelu z wybranymi datami, sam sprawdzi pozosta\u0142e serwisy rezerwacyjne."
+},
+"btnSmall": {
+"message": "Zwi\u0144 kart\u0119"
+},
+"btnWhole": {
+"message": "Poka\u017c ca\u0142\u0105 kart\u0119"
+},
+"btnClose": {
+"message": "Zamknij"
+},
+"checking": {
+"message": "Sprawdzamy inne serwisy\u2026"
+},
+"stillChecking": {
+"message": "Wci\u0105\u017c sprawdzamy inne serwisy\u2026"
+},
+"stillCheckingNote": {
+"message": "Sprawdzanie niekt\u00f3rych pobyt\u00f3w trwa d\u0142u\u017cej. Karta zaktualizuje si\u0119, gdy przyjdzie odpowied\u017a."
+},
+"noAnswer": {
+"message": "Nie uda\u0142o si\u0119 teraz pobra\u0107 cen."
+},
+"tryAgain": {
+"message": "Spr\u00f3buj ponownie"
+},
+"emptyNotFound": {
+"message": "Nie uda\u0142o nam si\u0119 znale\u017a\u0107 tego obiektu w Google Hotels, sk\u0105d pochodz\u0105 nasze ceny."
+},
+"emptyParty": {
+"message": "\u017baden z por\u00f3wnywanych serwis\u00f3w rezerwacyjnych nie podaje ceny na te daty ani dla Twojej grupy (\ue0001\ue001), ani za pok\u00f3j dla 2 os\u00f3b."
+},
+"emptyZero": {
+"message": "Google Hotels, sk\u0105d pochodz\u0105 nasze ceny, nie pokazuje teraz cen tego hotelu na te daty."
+},
+"emptyFar": {
+"message": "Google Hotels, sk\u0105d pochodz\u0105 nasze ceny, pokazuje ceny na oko\u0142o 330 dni naprz\u00f3d. Dla tego pobytu powinny pojawi\u0107 si\u0119 oko\u0142o \ue0001\ue001."
+},
+"emptyGeneric": {
+"message": "Sprawdzili\u015bmy por\u00f3wnywane serwisy rezerwacyjne, ale nie uda\u0142o si\u0119 teraz potwierdzi\u0107 cen tego hotelu."
+},
+"npWatchLead": {
+"message": "Raz dziennie sprawdzimy por\u00f3wnywane przez nas serwisy rezerwacyjne i wy\u015blemy Ci e-mail, gdy kt\u00f3ry\u015b z nich poda cen\u0119 za ten pobyt."
+},
+"streakNotFound": {
+"message": "Nie uda\u0142o nam si\u0119 znale\u017a\u0107 tego obiektu w Google Hotels, sk\u0105d pochodz\u0105 nasze ceny."
+},
+"streakParty": {
+"message": "Wci\u0105\u017c nie ma tu opublikowanej ceny ani dla Twojej grupy (\ue0001\ue001), ani za pok\u00f3j dla 2 os\u00f3b."
+},
+"streakGeneric": {
+"message": "Wci\u0105\u017c nie ma tu opublikowanej ceny. Nadal sprawdzamy ka\u017cd\u0105 stron\u0119 hotelu."
+},
+"watchRateAppears": {
+"message": "Daj zna\u0107, gdy serwis poda cen\u0119"
+},
+"npSearchLead": {
+"message": "Wyszukaj go w innym serwisie (\ue0001\ue001, \ue0002\ue001):"
+},
+"noneLinkLabel": {
+"message": "Szukaj na \ue0001\ue001: \ue0002\ue001 (otwiera si\u0119 w nowej karcie)"
+},
+"noneStay": {
+"message": "\ue0001\ue001, \ue0002\ue001, \ue0003\ue001"
+},
+"npSearchNote": {
+"message": "Nie mamy cen z tych serwis\u00f3w i nic nie zarabiamy na tych linkach."
+},
+"stayLine": {
+"message": "\ue0001\ue001 \u00b7 \ue0002\ue001 (\ue0003\ue001) \u00b7 \ue0004\ue001"
+},
+"stayLineNoNights": {
+"message": "\ue0001\ue001 \u00b7 \ue0002\ue001 \u00b7 \ue0003\ue001"
+},
+"stayLineNoAdults": {
+"message": "\ue0001\ue001 \u00b7 \ue0002\ue001 (\ue0003\ue001)"
+},
+"watchIfPriceDrops": {
+"message": "Wy\u015blij mi e-mail, je\u015bli cena spadnie"
+},
+"watchIfDrops": {
+"message": "Daj zna\u0107, je\u015bli cena spadnie"
+},
+"watchSet": {
+"message": "Ustaw alert o spadku ceny"
+},
+"emailLabel": {
+"message": "Tw\u00f3j e-mail do alertu o spadku ceny"
+},
+"watchPrivacy": {
+"message": "E-maile tylko w sprawie tego pobytu i maksymalnie jeden alert o spadku ceny. Bez zak\u0142adania konta. Rezygnacja jednym klikni\u0119ciem."
+},
+"npWatchPrivacy": {
+"message": "E-maile tylko w sprawie tego pobytu. Bez zak\u0142adania konta. Rezygnacja jednym klikni\u0119ciem."
+},
+"emailsEnglish": {
+"message": "E-maile s\u0105 w j\u0119zyku angielskim."
+},
+"watchAlready": {
+"message": "Ten pobyt jest ju\u017c obserwowany. Wcze\u015bniejsze potwierdzenie nadal obowi\u0105zuje."
+},
+"watchSpamNew": {
+"message": "Potwierdzenie (po angielsku) z adresu alerts@underbook.co jest ju\u017c w drodze. Je\u015bli za kilka minut nie b\u0119dzie go w skrzynce odbiorczej, zajrzyj do folderu spam lub wiadomo\u015bci-\u015bmieci i oznacz je jako nieb\u0119d\u0105ce spamem, aby alert cenowy te\u017c do ciebie dotar\u0142."
+},
+"watchSpamAlready": {
+"message": "Wcze\u015bniejsze potwierdzenie przysz\u0142o z adresu alerts@underbook.co. Je\u015bli nie mo\u017cesz go znale\u017a\u0107, zajrzyj do folderu spam lub wiadomo\u015bci-\u015bmieci i oznacz je jako nieb\u0119d\u0105ce spamem, aby alert cenowy te\u017c do ciebie dotar\u0142."
+},
+"settingUp": {
+"message": "Ustawiamy obserwowanie ceny\u2026"
+},
+"watchFailed": {
+"message": "Nie uda\u0142o si\u0119 ustawi\u0107 obserwowania. Spr\u00f3buj ponownie."
+},
+"errEmail": {
+"message": "Podaj prawid\u0142owy adres e-mail."
+},
+"priceWatchOn": {
+"message": "Obserwowanie ceny w\u0142\u0105czone"
+},
+"watchOn": {
+"message": "Obserwowanie w\u0142\u0105czone"
+},
+"onetapWatching": {
+"message": "Obserwowanie ceny w\u0142\u0105czone. Wy\u015blemy Ci e-mail, je\u015bli cena rynkowa b\u0119dzie ni\u017csza o 5% lub wi\u0119cej w dw\u00f3ch codziennych sprawdzeniach."
+},
+"onetapPending": {
+"message": "Obserwowanie w\u0142\u0105czone. Wy\u015blemy Ci e-mail, gdy pojawi si\u0119 cena, a potem, je\u015bli b\u0119dzie ni\u017csza o 5% lub wi\u0119cej w dw\u00f3ch codziennych sprawdzeniach."
+},
+"changeEmail": {
+"message": "to nie Ty? zmie\u0144 e-mail"
+},
+"watchingAt": {
+"message": "Obserwujemy cen\u0119 \ue0001\ue001 (cena rynkowa dla tych dat, \ue0002\ue001). Wy\u015blemy e-mail na \ue0003\ue001, je\u015bli b\u0119dzie ni\u017csza o co najmniej 5% w dw\u00f3ch kolejnych codziennych sprawdzeniach."
+},
+"watchingPending": {
+"message": "Obserwowanie w\u0142\u0105czone. Sprawdzamy raz dziennie i wy\u015blemy e-mail na \ue0001\ue001, gdy pojawi si\u0119 cena na te daty, a potem, je\u015bli cena rynkowa b\u0119dzie ni\u017csza o co najmniej 5% w dw\u00f3ch kolejnych codziennych sprawdzeniach."
+},
+"bookedCheck": {
+"message": "Ten pobyt jest ju\u017c zarezerwowany"
+},
+"bookedHelp": {
+"message": "Sprawdzamy raz dziennie do ko\u0144ca okresu bezp\u0142atnego anulowania. Je\u015bli kt\u00f3ra\u015b z podanych cen b\u0119dzie ni\u017csza o co najmniej 5% w dw\u00f3ch kolejnych codziennych sprawdzeniach, wy\u015blemy Ci e-mail, \u017ceby mo\u017cna by\u0142o zarezerwowa\u0107 ponownie. Przed ponown\u0105 rezerwacj\u0105 sprawd\u017a pok\u00f3j."
+},
+"bookedPaidLabel": {
+"message": "Cena zap\u0142acona za noc, z podatkami i op\u0142atami (\ue0001\ue001)"
+},
+"bookedCancelLabel": {
+"message": "Bezp\u0142atne anulowanie do"
+},
+"optional": {
+"message": "(opcjonalnie)"
+},
+"watchMyBooking": {
+"message": "Obserwuj moj\u0105 rezerwacj\u0119"
+},
+"bookingWatchOn": {
+"message": "Obserwowanie rezerwacji w\u0142\u0105czone"
+},
+"errPaid": {
+"message": "Podaj cen\u0119 zap\u0142acon\u0105 za noc."
+},
+"errDate": {
+"message": "Podaj pe\u0142n\u0105 dat\u0119 albo zostaw pole puste."
+},
+"bookedEnded": {
+"message": "Okres bezp\u0142atnego anulowania ju\u017c min\u0105\u0142, wi\u0119c nie ma czego rezerwowa\u0107 ponownie."
+},
+"bookedAfterCi": {
+"message": "Data bezp\u0142atnego anulowania musi przypada\u0107 najp\u00f3\u017aniej w dniu zameldowania."
+},
+"bookedDone": {
+"message": "Obserwujemy Twoj\u0105 rezerwacj\u0119. Wy\u015blemy Ci e-mail, je\u015bli ni\u017csza cena pojawi si\u0119 przed \ue0001\ue001."
+},
+"bookedDoneCheckin": {
+"message": "Obserwujemy Twoj\u0105 rezerwacj\u0119. Wy\u015blemy Ci e-mail, je\u015bli ni\u017csza cena pojawi si\u0119 przed zameldowaniem."
+},
+"werrDates": {
+"message": "Podaj daty pobytu."
+},
+"werrPaid": {
+"message": "Podaj cen\u0119 zap\u0142acon\u0105 za noc, z podatkami i op\u0142atami."
+},
+"werrCurrency": {
+"message": "Nie mo\u017cemy jeszcze sprawdza\u0107 cen w tej walucie."
+},
+"werrCancelDate": {
+"message": "Podaj dat\u0119 ko\u0144ca bezp\u0142atnego anulowania w formacie daty."
+},
+"werrStarted": {
+"message": "Tw\u00f3j pobyt ju\u017c si\u0119 rozpocz\u0105\u0142, wi\u0119c nie ma czego rezerwowa\u0107 ponownie."
+},
+"werrPast": {
+"message": "Data zameldowania ju\u017c min\u0119\u0142a. Wybierz pobyt od dzi\u015b."
+},
+"headLower": {
+"message": "Na \ue0002\ue001 cena ni\u017csza o \ue0001\ue001, \ue0003\ue001"
+},
+"headLowerStay": {
+"message": "Na \ue0002\ue001 cena ni\u017csza o \ue0001\ue001"
+},
+"headLowerNoAmt": {
+"message": "Ni\u017csza cena na \ue0001\ue001, \ue0002\ue001"
+},
+"headLowerStayNoAmt": {
+"message": "Ni\u017csza cena na \ue0001\ue001"
+},
+"stRoomNotConfirmed": {
+"message": "pok\u00f3j niepotwierdzony"
+},
+"listStateMay": {
+"message": "mo\u017ce dotyczy\u0107 innego pokoju"
+},
+"stDifferentRoom": {
+"message": "inny pok\u00f3j"
+},
+"stSameRoomName": {
+"message": "ta sama nazwa pokoju"
+},
+"stSameRoomNameAs": {
+"message": "ta sama nazwa pokoju co na \ue0001\ue001"
+},
+"goingRate": {
+"message": "Cena rynkowa"
+},
+"openGrab": {
+"message": "Otw\u00f3rz na \ue0001\ue001 i zarezerwuj"
+},
+"openCheckRoom": {
+"message": "Sprawd\u017a pok\u00f3j na \ue0001\ue001"
+},
+"openOn": {
+"message": "Otw\u00f3rz na \ue0001\ue001"
+},
+"preEst": {
+"message": "\ue0001\ue001 podaje cen\u0119 \ue0002\ue001, ale nie podaje podatk\u00f3w; kwota \ue0003\ue001 uwzgl\u0119dnia podatki podawane przez inne serwisy. Por\u00f3wnaj \u0142\u0105czn\u0105 kwot\u0119 przy p\u0142atno\u015bci."
+},
+"prePos": {
+"message": "Cena na \ue0001\ue001 bez podatk\u00f3w: \ue0002\ue001."
+},
+"preStay": {
+"message": "\ue0001\ue001 bez podatk\u00f3w: oko\u0142o \ue0002\ue001, \ue0003\ue001 za \ue0004\ue001. Serwisy r\u00f3\u017cnie rozdzielaj\u0105 podatki i op\u0142aty, wi\u0119c por\u00f3wnaj \u0142\u0105czn\u0105 kwot\u0119 przy p\u0142atno\u015bci."
+},
+"preNight": {
+"message": "\ue0001\ue001 bez podatk\u00f3w: oko\u0142o \ue0002\ue001. Serwisy r\u00f3\u017cnie rozdzielaj\u0105 podatki i op\u0142aty, wi\u0119c por\u00f3wnaj \u0142\u0105czn\u0105 kwot\u0119 przy p\u0142atno\u015bci."
+},
+"preOwn": {
+"message": "Kwota dla \ue0001\ue001 to najni\u017csza cena, jak\u0105 ten serwis podaje na te daty: oko\u0142o \ue0002\ue001 za \ue0003\ue001 bez podatk\u00f3w. Ta strona mo\u017ce najpierw pokazywa\u0107 wy\u017csz\u0105 cen\u0119 (np. ze \u015bniadaniem)."
+},
+"allInUnavailable": {
+"message": "Brak \u0142\u0105cznych kwot z podatkami i op\u0142atami dla tego pobytu."
+},
+"allInUnavailableLine": {
+"message": "Brak \u0142\u0105cznych kwot z podatkami i op\u0142atami dla tego pobytu. Przed rezerwacj\u0105 por\u00f3wnaj \u0142\u0105czne kwoty przy p\u0142atno\u015bci."
+},
+"roomNameMatches": {
+"message": "Nazwa pokoju si\u0119 zgadza: \ue0001\ue001"
+},
+"namedRoomMatched": {
+"message": "Dopasowano pok\u00f3j po nazwie"
+},
+"roomLinePrice": {
+"message": "Cena na \ue0001\ue001 dotyczy pokoju: \ue0002\ue001."
+},
+"roomLineGoing": {
+"message": "Cena rynkowa dotyczy pokoju: \ue0001\ue001."
+},
+"diffRoomPossible": {
+"message": "Mo\u017cliwy inny typ pokoju, sprawd\u017a przed rezerwacj\u0105"
+},
+"listAnyRoom": {
+"message": "Mo\u017ce dotyczy\u0107 innego pokoju"
+},
+"listAnyRoomNonref": {
+"message": "Mo\u017ce dotyczy\u0107 innego pokoju lub by\u0107 bezzwrotna"
+},
+"listRoomOther": {
+"message": "mo\u017ce by\u0107 inny ni\u017c pok\u00f3j na tej stronie"
+},
+"listNonref": {
+"message": "Cena mo\u017ce by\u0107 bezzwrotna"
+},
+"listLowest": {
+"message": "Najni\u017csza cena"
+},
+"listBaseLow": {
+"message": "Najni\u017csza cena w tym serwisie na te daty"
+},
+"evSame": {
+"message": "Ta sama nazwa pokoju: \ue0001\ue001 \ue0002\ue001 i \ue0003\ue001 \ue0004\ue001."
+},
+"onSite": {
+"message": "na \ue0001\ue001"
+},
+"here": {
+"message": "tutaj"
+},
+"evNotMatchedPage": {
+"message": "Nie dopasowano do pokoju na \ue0001\ue001, wi\u0119c sprawd\u017a pok\u00f3j przed rezerwacj\u0105."
+},
+"evNotCompared": {
+"message": "Nie por\u00f3wnano z pokojem na \ue0001\ue001."
+},
+"evSiteRoomNotCompared": {
+"message": "Nie por\u00f3wnano pokoju na \ue0001\ue001, wi\u0119c sprawd\u017a go przed rezerwacj\u0105."
+},
+"evPageRoomNotCompared": {
+"message": "Nie por\u00f3wnano pokoju z tej strony, wi\u0119c sprawd\u017a go przed rezerwacj\u0105."
+},
+"evNoRoom": {
+"message": "\ue0001\ue001 nie podaje nazwy pokoju. Sprawd\u017a go przed rezerwacj\u0105."
+},
+"evNoGoing": {
+"message": "\ue0001\ue001 podaje pok\u00f3j \ue0002\ue001; \u017caden serwis z cen\u0105 rynkow\u0105 nie podaje nazwy swojego pokoju."
+},
+"evGoing": {
+"message": "\ue0001\ue001 podaje pok\u00f3j \ue0002\ue001; cena rynkowa dotyczy pokoju \ue0003\ue001."
+},
+"relDifferent": {
+"message": "Inny pok\u00f3j."
+},
+"relSimilar": {
+"message": "Podobny, ale to nie dow\u00f3d."
+},
+"relUnclear": {
+"message": "Nie wiadomo, czy to ten sam pok\u00f3j."
+},
+"lowestLine": {
+"message": "Najni\u017csza: \ue0001\ue001 \ue0002\ue001 na \ue0003\ue001 (\ue0004\ue001)."
+},
+"roomNotConfirmedQ": {
+"message": "pok\u00f3j niepotwierdzony: \ue0001\ue001"
+},
+"noRoomNamed": {
+"message": "bez nazwy pokoju"
+},
+"flexNote": {
+"message": "Na \ue0001\ue001 podano bezp\u0142atne anulowanie: mo\u017cesz zarezerwowa\u0107, sprawdzi\u0107 pok\u00f3j w potwierdzeniu i anulowa\u0107 przed terminem, je\u015bli to nie ten, kt\u00f3rego chcesz."
+},
+"flexSay": {
+"message": "Na \ue0001\ue001 podano bezp\u0142atne anulowanie."
+},
+"memberOwn": {
+"message": "\ue0001\ue001 podaje \ue0002\ue001 \ue0003\ue001 dla cz\u0142onk\u00f3w po zalogowaniu. Kwota \ue0004\ue001 powy\u017cej to cena tego serwisu bez logowania."
+},
+"memberOther": {
+"message": "Ceny tylko dla cz\u0142onk\u00f3w nie s\u0105 uwzgl\u0119dniane: \ue0001\ue001 podaje \ue0002\ue001 \ue0003\ue001 dla cz\u0142onk\u00f3w po zalogowaniu, a bez logowania \ue0004\ue001."
+},
+"ownRow": {
+"message": "W\u0142asna strona hotelu"
+},
+"ownIs": {
+"message": "\ue0001\ue001 to w\u0142asna strona hotelu."
+},
+"ownNone": {
+"message": "Google nie pokazuje na te daty ceny z w\u0142asnej strony hotelu. Hotel mo\u017ce j\u0105 jednak mie\u0107."
+},
+"trustSignIn": {
+"message": "Ten serwis mo\u017ce poprosi\u0107 o zalogowanie, aby pokaza\u0107 t\u0119 cen\u0119."
+},
+"trustLegit": {
+"message": "Czy \ue0001\ue001 to wiarygodny serwis? (po angielsku)"
+},
+"notePricedFor": {
+"message": "Ceny dotycz\u0105 jednego pokoju (\ue0001\ue001). \u017baden serwis nie poda\u0142 ceny za jeden pok\u00f3j dla ca\u0142ej grupy (\ue0002\ue001), wi\u0119c rezerwuj pokoje osobno."
+},
+"noteClamped": {
+"message": "Ceny dotycz\u0105 pokoju dla 6 os\u00f3b doros\u0142ych, bo tyle maksymalnie obejmuje wyszukiwanie. Liczba os\u00f3b w Twojej grupie: \ue0001\ue001, wi\u0119c rezerwuj pokoje osobno."
+},
+"notePos": {
+"message": "To ceny, kt\u00f3re serwisy podaj\u0105 u\u017cytkownikom z innego kraju (\ue0001\ue001), w walucie \ue0002\ue001. Serwis mo\u017ce pokaza\u0107 Ci inn\u0105 cen\u0119."
+},
+"noteCur": {
+"message": "Ta strona podaje ceny w walucie \ue0001\ue001, kt\u00f3rej Underbook nie mo\u017ce jeszcze sprawdza\u0107, wi\u0119c te ceny s\u0105 w walucie \ue0002\ue001."
+},
+"feesListed": {
+"message": "Cena wg og\u0142oszenia. Op\u0142aty o\u015brodka lub obiektu mog\u0105 nie by\u0107 wliczone, sprawd\u017a przy p\u0142atno\u015bci."
+},
+"allInDef": {
+"message": "\u201eZ podatkami i op\u0142atami\u201d = podatki i op\u0142aty tak, jak podaje je ka\u017cdy serwis; op\u0142ata o\u015brodka lub op\u0142ata destynacyjna mo\u017ce zosta\u0107 doliczona osobno."
+},
+"listAllInDef": {
+"message": "\u201eZ podatkami i op\u0142atami\u201d = podatki i op\u0142aty tak, jak podaje je ka\u017cdy serwis; op\u0142ata o\u015brodka lub op\u0142ata destynacyjna mo\u017ce zosta\u0107 doliczona osobno."
+},
+"feeResort": {
+"message": "op\u0142ata o\u015brodka"
+},
+"feeDestination": {
+"message": "op\u0142ata destynacyjna"
+},
+"feeProperty": {
+"message": "op\u0142ata obiektu"
+},
+"feeIn": {
+"message": "W cenie na \ue0001\ue001 jest ju\u017c \ue0003\ue001 (\ue0002\ue001), kt\u00f3r\u0105 podaje ta strona."
+},
+"feeInStay": {
+"message": "W cenie na \ue0001\ue001 jest ju\u017c \ue0003\ue001 (\ue0002\ue001 za ca\u0142y pobyt), kt\u00f3r\u0105 podaje ta strona."
+},
+"feeOther": {
+"message": "Cena na \ue0001\ue001 mo\u017ce nie obejmowa\u0107 tej op\u0142aty; wtedy hotel pobiera j\u0105 na miejscu."
+},
+"feeOtherFlip": {
+"message": "Cena na \ue0001\ue001 mo\u017ce nie obejmowa\u0107 tej op\u0142aty; wtedy hotel pobiera j\u0105 na miejscu i cena na \ue0001\ue001 mo\u017ce nie by\u0107 ni\u017csza."
+},
+"feeFine": {
+"message": "W drobnym druku na tej stronie wymieniono op\u0142at\u0119, kt\u00f3rej nie pokazuj\u0105 ceny pokoi: \ue0001\ue001. Powy\u017csze ceny mog\u0105 jej nie obejmowa\u0107."
+},
+"allFiguresIn": {
+"message": "Wszystkie kwoty w walucie \ue0001\ue001."
+},
+"affil": {
+"message": "To w\u0142asne linki ka\u017cdego serwisu; Underbook nic na nich nie zarabia i nigdy nie zmienia tego, jakie ceny pokazuje."
+},
+"youBook": {
+"message": "Rezerwujesz w wybranym przez siebie serwisie."
+},
+"checkRoomCancel": {
+"message": "Przed rezerwacj\u0105 sprawd\u017a pok\u00f3j i warunki anulowania."
+},
+"shareRow": {
+"message": "\ue0001\ue001: \ue0002\ue001."
+},
+"hostLowest": {
+"message": "\ue0001\ue001 ju\u017c podaje najni\u017csz\u0105 cen\u0119, jak\u0105 znale\u017ali\u015bmy: \ue0002\ue001 \ue0003\ue001."
+},
+"hostLowestSay": {
+"message": "\ue0001\ue001 podaje najni\u017csz\u0105 cen\u0119 znalezion\u0105 przez Underbook: \ue0002\ue001 \ue0003\ue001."
+},
+"parityRoomed": {
+"message": "\u017baden serwis podaj\u0105cy nazw\u0119 pokoju nie ma ceny poni\u017cej \ue0001\ue001."
+},
+"parityNoRooms": {
+"message": "\u017baden serwis nie podaje ceny poni\u017cej \ue0001\ue001, cho\u0107 \u017caden nie pokaza\u0142 szczeg\u00f3\u0142\u00f3w pokoju."
+},
+"parityCheckedSite": {
+"message": "\u017baden sprawdzony serwis nie podaje teraz ceny ni\u017cszej o 5% lub wi\u0119cej ni\u017c na \ue0001\ue001."
+},
+"parityForYouSite": {
+"message": "\u017baden serwis z cenami dla Ciebie nie podaje teraz ceny ni\u017cszej o 5% lub wi\u0119cej ni\u017c na \ue0001\ue001."
+},
+"parityCheckedGoing": {
+"message": "\u017baden sprawdzony serwis nie podaje teraz ceny ni\u017cszej o 5% lub wi\u0119cej od ceny rynkowej."
+},
+"parityForYouGoing": {
+"message": "\u017baden serwis z cenami dla Ciebie nie podaje teraz ceny ni\u017cszej o 5% lub wi\u0119cej od ceny rynkowej."
+},
+"openAt": {
+"message": "Otw\u00f3rz \ue0001\ue001: \ue0002\ue001 \ue0003\ue001"
+},
+"parityLow": {
+"message": "Najni\u017csza cena, jak\u0105 znale\u017ali\u015bmy: \ue0001\ue001, \ue0002\ue001, wobec \ue0004\ue001 na \ue0003\ue001."
+},
+"floorEst": {
+"message": "\ue0001\ue001 to cena wg og\u0142oszenia, bez informacji o podatkach. Oko\u0142o \ue0002\ue001 z szacowanymi podatkami."
+},
+"floorPre": {
+"message": "\ue0001\ue001 to cena bez podatk\u00f3w."
+},
+"floorListed": {
+"message": "Cena podana z podatkami: oko\u0142o \ue0001\ue001."
+},
+"floorAllIn": {
+"message": "Oko\u0142o \ue0001\ue001 z podatkami i op\u0142atami."
+},
+"aboutPrice": {
+"message": "Oko\u0142o \ue0001\ue001 \ue0002\ue001."
+},
+"hostAboveNote": {
+"message": "\ue0001\ue001 podaje na Twoje daty cen\u0119 o \ue0002\ue001% ni\u017csz\u0105 ni\u017c najni\u017csza podana cena na \ue0003\ue001."
+},
+"hostAboveSay": {
+"message": "\ue0001\ue001 podaje na te daty cen\u0119 o \ue0002\ue001% ni\u017csz\u0105 ni\u017c najni\u017csza podana cena na \ue0003\ue001."
+},
+"theirRoom": {
+"message": "Ich cena dotyczy pokoju: \ue0001\ue001."
+},
+"theirNoRoom": {
+"message": "Nie podaj\u0105, kt\u00f3rego pokoju dotyczy ta cena, wi\u0119c sprawd\u017a pok\u00f3j przed rezerwacj\u0105."
+},
+"fcListed": {
+"message": "Podano bezp\u0142atne anulowanie."
+},
+"watchLead": {
+"message": "Otrzymaj e-mail, je\u015bli cena tego pobytu spadnie"
+},
+"watchBack": {
+"message": "Wracasz do tego pobytu? Mo\u017cemy codziennie go dla Ciebie sprawdza\u0107."
+},
+"watchRule": {
+"message": "Raz dziennie sprawdzamy cen\u0119 rynkow\u0105 i wy\u015blemy Ci e-mail, je\u015bli b\u0119dzie ni\u017csza o co najmniej 5% w dw\u00f3ch kolejnych codziennych sprawdzeniach."
+},
+"bookingTip": {
+"message": "Rezerwujesz teraz? Wybierz cen\u0119 z bezp\u0142atnym anulowaniem, aby m\u00f3c zarezerwowa\u0107 ponownie, je\u015bli cena spadnie."
+},
+"notReady": {
+"message": "Jeszcze nie rezerwujesz?"
+},
+"seenNote": {
+"message": "Ostatnie sprawdzenie (\ue0001\ue001): cena rynkowa \ue0002\ue001 \ue0003\ue001. Teraz \ue0004\ue001, \ue0005\ue001."
+},
+"moveSame": {
+"message": "mniej wi\u0119cej tyle samo"
+},
+"moveDown": {
+"message": "spadek o \ue0001\ue001"
+},
+"moveUp": {
+"message": "wzrost o \ue0001\ue001"
+},
+"shareBtn": {
+"message": "Udost\u0119pnij sprawdzenie"
+},
+"shareLinkLabel": {
+"message": "Link do tego sprawdzenia"
+},
+"shareCopied": {
+"message": "Skopiowano link do tego sprawdzenia razem z jego wynikami."
+},
+"shareCopyHand": {
+"message": "Skopiuj ten link, aby udost\u0119pni\u0107 sprawdzenie."
+},
+"shareIntro": {
+"message": "Sprawdzenie cen hotelu z dnia \ue0001\ue001: \ue0002\ue001, \ue0003\ue001 (\ue0004\ue001)."
+},
+"sharePerRoom": {
+"message": "Ceny dotycz\u0105 jednego pokoju (\ue0001\ue001)."
+},
+"shareClamped": {
+"message": "Ceny dotycz\u0105 pokoju dla 6 os\u00f3b doros\u0142ych."
+},
+"shareFees": {
+"message": "Op\u0142aty o\u015brodka lub obiektu mog\u0105 nie by\u0107 wliczone."
+},
+"shareAgain": {
+"message": "Link ponownie uruchamia sprawdzenie z dzisiejszymi cenami."
+},
+"tbResult": {
+"message": "Underbook: \ue0001\ue001 Kliknij, aby zobaczy\u0107 kart\u0119."
+},
+"tbSite": {
+"message": "Underbook dzia\u0142a na \ue0001\ue001. Otw\u00f3rz hotel z wybranymi datami, a Underbook sam sprawdzi inne serwisy rezerwacyjne. Kliknij, aby sprawdzi\u0107 t\u0119 stron\u0119."
+},
+"tbChecking": {
+"message": "Underbook sprawdza inne serwisy rezerwacyjne dla tego pobytu."
+},
+"dropLabel": {
+"message": "Poka\u017c znacznik na pasku narz\u0119dzi, je\u015bli cena tego pobytu spadnie"
+},
+"dropOn": {
+"message": "W\u0142\u0105czone. Underbook b\u0119dzie sprawdza\u0107 ten pobyt raz dziennie przez maksymalnie 14 dni, wysy\u0142aj\u0105c te same dane, co to sprawdzenie, i oznaczy swoj\u0105 ikon\u0119, je\u015bli cena rynkowa spadnie o 5% lub wi\u0119cej."
+},
+"dropOff": {
+"message": "Wy\u0142\u0105czone. Underbook nie b\u0119dzie ju\u017c sam ponownie sprawdza\u0107 Twoich pobyt\u00f3w."
+},
+"dropPin": {
+"message": "Przypnij Underbook w menu z ikon\u0105 puzzla (Rozszerzenia), aby widzie\u0107 znacznik."
+},
+"dropOpened": {
+"message": "Underbook oznaczy\u0142 swoj\u0105 ikon\u0119 dla tego pobytu, bo jego cena rynkowa spad\u0142a o 5% lub wi\u0119cej od Twojego sprawdzenia."
+},
+"dropStop": {
+"message": "Wy\u0142\u0105cz te znaczniki"
+},
+"dropDone": {
+"message": "Gotowe. Underbook nie b\u0119dzie ju\u017c sam zagl\u0105da\u0107 do sprawdzonych przez Ciebie pobyt\u00f3w ani oznacza\u0107 swojej ikony."
+},
+"reviewAskText": {
+"message": "Ocena w \ue0001\ue001, dobra czy z\u0142a, pomaga innym podr\u00f3\u017cnym znale\u017a\u0107 Underbook."
+},
+"rateAskWin": {
+"message": "Otwierasz ni\u017csz\u0105 cen\u0119 znalezion\u0105 przez Underbook. Ocena w \ue0001\ue001, dobra czy z\u0142a, pomaga innym podr\u00f3\u017cnym znale\u017a\u0107 Underbook."
+},
+"reviewAskLink": {
+"message": "Oce\u0144 Underbook"
+},
+"storeCws": {
+"message": "Chrome Web Store"
+},
+"storeEdge": {
+"message": "Edge Add-ons"
+},
+"storeAmo": {
+"message": "Firefox Add-ons"
+},
+"storeOpera": {
+"message": "Opera add-ons"
+},
+"notNow": {
+"message": "Nie teraz"
+},
+"tipList": {
+"message": "Underbook jest w\u0142\u0105czony. Sprawdza jeden hotel naraz, na stronie danego hotelu. Otw\u00f3rz hotel z tej listy, a poka\u017ce Ci, czy inny serwis rezerwacyjny ma ni\u017csz\u0105 cen\u0119 na Twoje daty."
+},
+"tipSite": {
+"message": "Underbook dzia\u0142a na \ue0001\ue001. Otw\u00f3rz hotel z wybranymi datami, a poka\u017ce Ci, czy inny serwis rezerwacyjny ma ni\u017csz\u0105 cen\u0119 na ten pobyt."
+},
+"tipCap": {
+"message": "Underbook pokazuje tak\u0105 wskaz\u00f3wk\u0119 na \ue0002\ue001 maksymalnie raz na \ue0001\ue001 dni."
+},
+"tipPin": {
+"message": "Przypnij Underbook w menu z ikon\u0105 puzzla (Rozszerzenia), a jego ikona b\u0119dzie pokazywa\u0107 ON na stronach, na kt\u00f3rych dzia\u0142a."
+},
+"tipOk": {
+"message": "Rozumiem"
+},
+"tipOff": {
+"message": "Nie pokazuj wi\u0119cej wskaz\u00f3wek"
+},
+"cfRegion": {
+"message": "Underbook: obserwuj t\u0119 rezerwacj\u0119"
+},
+"cfHead": {
+"message": "Obserwowa\u0107 t\u0119 rezerwacj\u0119 pod k\u0105tem ni\u017cszej ceny?"
+},
+"cfRule": {
+"message": "Underbook mo\u017ce sprawdza\u0107 ten pobyt raz dziennie do ko\u0144ca okresu bezp\u0142atnego anulowania. Je\u015bli kt\u00f3ra\u015b z podanych cen b\u0119dzie ni\u017csza o co najmniej 5% w dw\u00f3ch kolejnych codziennych sprawdzeniach, wy\u015blemy Ci jeden e-mail, \u017ceby mo\u017cna by\u0142o zarezerwowa\u0107 ponownie."
+},
+"cfRemind7": {
+"message": "Przypomnimy Ci te\u017c na tydzie\u0144 i na dzie\u0144 przed ko\u0144cem bezp\u0142atnego anulowania."
+},
+"cfRemind1": {
+"message": "Przypomnimy Ci te\u017c na dzie\u0144 przed ko\u0144cem bezp\u0142atnego anulowania."
+},
+"cfHelpTotal": {
+"message": "Na podstawie \u0142\u0105cznej kwoty \ue0001\ue001 z tej strony, za \ue0002\ue001. Zmie\u0144, je\u015bli ta kwota nie obejmuje podatk\u00f3w lub op\u0142at."
+},
+"cfHelpNightly": {
+"message": "Z tej strony. Zmie\u0144, je\u015bli nie obejmuje podatk\u00f3w lub op\u0142at."
+},
+"cfHelpNone": {
+"message": "Podaj kwot\u0119 zap\u0142acon\u0105 za noc, z podatkami i op\u0142atami."
+},
+"cfCancelHelp": {
+"message": "Z tej strony. Dok\u0142adn\u0105 godzin\u0119 sprawd\u017a w potwierdzeniu."
+},
+"adultsLabel": {
+"message": "Doro\u015bli"
+},
+"cfEmailLabel": {
+"message": "Tw\u00f3j e-mail do alert\u00f3w o tej rezerwacji"
+},
+"cfGo": {
+"message": "Obserwuj t\u0119 rezerwacj\u0119"
+},
+"noThanks": {
+"message": "Nie, dzi\u0119kuj\u0119"
+},
+"cfFine": {
+"message": "Nic z tej strony nie zostanie wys\u0142ane, dop\u00f3ki nie naci\u015bniesz przycisku. Underbook nie odczytuje Twojego numeru rezerwacji, imienia i nazwiska ani danych p\u0142atno\u015bci. E-maile tylko w sprawie tej rezerwacji. Rezygnacja jednym klikni\u0119ciem."
+},
+"errAdults": {
+"message": "Podaj liczb\u0119 os\u00f3b doros\u0142ych."
+},
+"cfAlready": {
+"message": "Ta rezerwacja jest ju\u017c obserwowana. Wcze\u015bniejsze potwierdzenie nadal obowi\u0105zuje."
+},
+"cfDone7": {
+"message": "Obserwujemy Twoj\u0105 rezerwacj\u0119. Wy\u015blemy Ci e-mail, je\u015bli ni\u017csza cena pojawi si\u0119 przed \ue0001\ue001, i przypomnimy na tydzie\u0144 i na dzie\u0144 przed ko\u0144cem bezp\u0142atnego anulowania."
+},
+"cfDone1": {
+"message": "Obserwujemy Twoj\u0105 rezerwacj\u0119. Wy\u015blemy Ci e-mail, je\u015bli ni\u017csza cena pojawi si\u0119 przed \ue0001\ue001, i przypomnimy na dzie\u0144 przed ko\u0144cem bezp\u0142atnego anulowania."
+},
+"confirmNone": {
+"message": "Underbook nie m\u00f3g\u0142 odczyta\u0107 z tej strony hotelu, dat ani daty bezp\u0142atnego anulowania tej rezerwacji, wi\u0119c nie ma tu czego obserwowa\u0107."
+},
+"noDates": {
+"message": "Wybierz daty zameldowania i wymeldowania na stronie hotelu. Underbook sprawdzi wtedy automatycznie inne serwisy rezerwacyjne."
+},
+"ndWhy": {
+"message": "Daty ostatniego pobytu sprawdzanego w Underbook."
+},
+"ndLead": {
+"message": "Albo sprawd\u017a ten hotel na swoje daty tutaj:"
+},
+"ndIn": {
+"message": "Zameldowanie"
+},
+"ndOut": {
+"message": "Wymeldowanie"
+},
+"ndGo": {
+"message": "Sprawd\u017a ceny"
+},
+"ndErrName": {
+"message": "Underbook nie m\u00f3g\u0142 tu odczyta\u0107 nazwy tego hotelu. Zamiast tego wybierz daty na stronie hotelu."
+},
+"ndErrDates": {
+"message": "Wybierz dat\u0119 zameldowania i wymeldowania."
+},
+"ndErrPast": {
+"message": "Wybierz dat\u0119 zameldowania od dzi\u015b."
+},
+"ndErrOrder": {
+"message": "Wybierz dat\u0119 wymeldowania p\u00f3\u017aniejsz\u0105 ni\u017c data zameldowania."
+},
+"ndErrLong": {
+"message": "Underbook sprawdza pobyty do \ue0001\ue001 nocy."
+},
+"ndAuto": {
+"message": "Daty z ostatniego sprawdzenia tego hotelu: \ue0001\ue001, \ue0002\ue001."
+},
+"ndAutoLast": {
+"message": "Daty z ostatniego sprawdzenia: \ue0001\ue001, \ue0002\ue001."
+},
+"ndChange": {
+"message": "Zmie\u0144 daty"
+},
+"noHotelSite": {
+"message": "Nie uda\u0142o nam si\u0119 znale\u017a\u0107 hotelu na tej stronie. Underbook dzia\u0142a na stronach hoteli w serwisie \ue0001\ue001: otw\u00f3rz hotel z wybranymi datami, a Underbook sam sprawdzi inne serwisy rezerwacyjne."
+},
+"noHotelClick": {
+"message": "Nie uda\u0142o nam si\u0119 znale\u017a\u0107 hotelu na tej stronie. Otw\u00f3rz stron\u0119 rezerwacji hotelu i ponownie kliknij Underbook."
+},
+"noHotelChoose": {
+"message": "Nie uda\u0142o nam si\u0119 znale\u017a\u0107 hotelu na tej stronie. Otw\u00f3rz stron\u0119 rezerwacji hotelu i ponownie wybierz Underbook."
+},
+"noHotelAndroid": {
+"message": "Nie uda\u0142o nam si\u0119 znale\u017a\u0107 hotelu na tej stronie. Otw\u00f3rz stron\u0119 rezerwacji hotelu i ponownie wybierz Underbook w menu Rozszerzenia przegl\u0105darki Firefox."
+},
+"noStayClick": {
+"message": "Underbook potrzebuje hotelu oraz dat zameldowania i wymeldowania, a na tej stronie nie znalaz\u0142 dat. Na stronie rezerwacji hotelu wybierz daty, a potem ponownie kliknij Underbook."
+},
+"noStayChoose": {
+"message": "Underbook potrzebuje hotelu oraz dat zameldowania i wymeldowania, a na tej stronie nie znalaz\u0142 dat. Na stronie rezerwacji hotelu wybierz daty, a potem ponownie wybierz Underbook."
+},
+"noStayAndroid": {
+"message": "Underbook potrzebuje hotelu oraz dat zameldowania i wymeldowania, a na tej stronie nie znalaz\u0142 dat. Na stronie rezerwacji hotelu wybierz daty, a potem ponownie wybierz Underbook w menu Rozszerzenia przegl\u0105darki Firefox."
+},
+"tbxHead": {
+"message": "Gdzie zatrzymasz si\u0119 nast\u0119pnym razem?"
+},
+"tbxWhat": {
+"message": "Wyszukaj tutaj, otw\u00f3rz hotel z\u00a0wynik\u00f3w, a\u00a0Underbook sprawdzi jego cen\u0119."
+},
+"tbxPlace": {
+"message": "Miasto lub hotel"
+},
+"tbxPlaceHint": {
+"message": "np. Lizbona lub nazwa hotelu"
+},
+"tbxBooking": {
+"message": "Szukaj w\u00a0Booking.com"
+},
+"tbxExpedia": {
+"message": "Lub Expedia"
+},
+"tbxNote": {
+"message": "Otwiera si\u0119 w\u00a0nowej karcie, dla dw\u00f3ch os\u00f3b doros\u0142ych (mo\u017cesz to tam zmieni\u0107). Nic nie zostanie zarezerwowane."
+},
+"tbxErrPlace": {
+"message": "Wpisz miasto lub hotel."
+},
+"usageNote": {
+"message": "Underbook wysy\u0142a anonimowe statystyki u\u017cycia (nigdy hoteli, dat ani stron), aby\u015bmy mogli naprawi\u0107 to, co nie dzia\u0142a."
+},
+"usageOn": {
+"message": "Anonimowe statystyki u\u017cycia s\u0105 w\u0142\u0105czone."
+},
+"usageOff": {
+"message": "Anonimowe statystyki u\u017cycia s\u0105 wy\u0142\u0105czone."
+},
+"usageTurnOff": {
+"message": "Wy\u0142\u0105cz"
+},
+"usageTurnOn": {
+"message": "W\u0142\u0105cz"
+},
+"menuMore": {
+"message": "Menu Underbooka"
+},
+"menuSiteOff": {
+"message": "Nie pokazuj na \ue0001\ue001"
+},
+"menuSettings": {
+"message": "Ustawienia"
+},
+"undo": {
+"message": "Cofnij"
+},
+"gatePaused": {
+"message": "Underbook jest wstrzymany. Nie sprawdza \u017cadnego hotelu i nie pokazuje karty, dop\u00f3ki go nie w\u0142\u0105czysz."
+},
+"gatePausedUntil": {
+"message": "Underbook jest wstrzymany do \ue0001\ue001. Do tego czasu nie sprawdza \u017cadnego hotelu i nie pokazuje karty."
+},
+"gateSiteOff": {
+"message": "Underbook jest wy\u0142\u0105czony na \ue0001\ue001. Nie sprawdza tam \u017cadnego hotelu i nie pokazuje karty."
+},
+"gateResume": {
+"message": "W\u0142\u0105cz Underbooka ponownie"
+},
+"gateSiteOn": {
+"message": "W\u0142\u0105cz na \ue0001\ue001"
+},
+"tbPaused": {
+"message": "Underbook jest wstrzymany. Kliknij, aby go ponownie w\u0142\u0105czy\u0107."
+},
+"tbPausedUntil": {
+"message": "Underbook jest wstrzymany do \ue0001\ue001. Kliknij, aby go ponownie w\u0142\u0105czy\u0107."
+},
+"tbSiteOff": {
+"message": "Underbook jest wy\u0142\u0105czony na \ue0001\ue001. Kliknij, aby go tam ponownie w\u0142\u0105czy\u0107."
+},
+"optTitle": {
+"message": "Ustawienia Underbooka"
+},
+"optPauseHead": {
+"message": "Wstrzymaj Underbooka"
+},
+"optStateOn": {
+"message": "Underbook jest w\u0142\u0105czony."
+},
+"optStatePaused": {
+"message": "Underbook jest wstrzymany, dop\u00f3ki go ponownie nie w\u0142\u0105czysz."
+},
+"optStatePausedUntil": {
+"message": "Underbook jest wstrzymany do \ue0001\ue001."
+},
+"optPauseWhat": {
+"message": "Gdy jest wstrzymany, Underbook nie sprawdza \u017cadnego hotelu, nie pokazuje karty i niczego nie wysy\u0142a. Obserwowanie cen dzia\u0142a dalej: ka\u017cdy e-mail z obserwowania zawiera link, kt\u00f3ry zatrzymuje je jednym klikni\u0119ciem."
+},
+"optPause24": {
+"message": "Wstrzymaj na 24 godziny"
+},
+"optPauseOn": {
+"message": "Wstrzymaj, dop\u00f3ki go nie w\u0142\u0105cz\u0119"
+},
+"optSitesHead": {
+"message": "Strony, na kt\u00f3rych Underbook jest wy\u0142\u0105czony"
+},
+"optSitesWhat": {
+"message": "Na tych stronach Underbook nie sprawdza \u017cadnego hotelu i nie pokazuje karty. Aby doda\u0107 stron\u0119, otw\u00f3rz menu \u22ef na karcie Underbooka na tej stronie."
+},
+"optSitesNone": {
+"message": "Na razie \u017cadnych. Underbook dzia\u0142a na wszystkich stronach."
+},
+"optSiteOn": {
+"message": "W\u0142\u0105cz"
+},
+"optWatchesHead": {
+"message": "Twoje obserwowania cen"
+},
+"optWatchesWhat": {
+"message": "Obserwowania cen ustawione w tej przegl\u0105darce. Zatrzymanie tutaj dzia\u0142a jak link na dole ich e-maili, kt\u00f3ry zatrzymuje jednym klikni\u0119ciem."
+},
+"optWatchesNone": {
+"message": "W tej przegl\u0105darce nie ustawiono jeszcze \u017cadnego obserwowania ceny."
+},
+"optWatchesOlder": {
+"message": "Nie ma ich tutaj: obserwowania ustawione w starszej wersji Underbooka, w innej przegl\u0105darce lub na underbook.co. Aby zatrzyma\u0107 takie obserwowanie, u\u017cyj linku na dole dowolnego e-maila na jego temat, kt\u00f3ry dzia\u0142a jednym klikni\u0119ciem."
+},
+"optWatchSince": {
+"message": "Ustawiono \ue0001\ue001"
+},
+"optWatchStop": {
+"message": "Zatrzymaj to obserwowanie"
+},
+"optWatchStopLabel": {
+"message": "Zatrzymaj obserwowanie ceny dla \ue0001\ue001"
+},
+"optWatchStopping": {
+"message": "Zatrzymywanie\u2026"
+},
+"optWatchStopped": {
+"message": "Zatrzymano. Nie dostaniesz wi\u0119cej e-maili o tym pobycie."
+},
+"optWatchStopFail": {
+"message": "Nie uda\u0142o si\u0119 teraz zatrzyma\u0107. Spr\u00f3buj ponownie za minut\u0119 albo u\u017cyj linku w jego e-mailach."
+},
+"optWatchNoStop": {
+"message": "To obserwowanie zatrzymasz linkiem na dole jego e-maili, jednym klikni\u0119ciem."
+},
+"optLangHead": {
+"message": "J\u0119zyk"
+},
+"optLangLabel": {
+"message": "J\u0119zyk karty i tej strony"
+},
+"optLangAuto": {
+"message": "J\u0119zyk Twojej przegl\u0105darki (\ue0001\ue001)"
+},
+"optLangFail": {
+"message": "Nie uda\u0142o si\u0119 zmieni\u0107 j\u0119zyka. Spr\u00f3buj ponownie."
+},
+"optPrivacy": {
+"message": "Te ustawienia zostaj\u0105 w tej przegl\u0105darce i nie s\u0105 wysy\u0142ane do Underbooka. Co\u015b wysy\u0142a tylko jeden przycisk: \u201eZatrzymaj to obserwowanie\u201d wysy\u0142a kod tego obserwowania, ten sam, kt\u00f3ry zawiera link w jego e-mailach."
+}
+}

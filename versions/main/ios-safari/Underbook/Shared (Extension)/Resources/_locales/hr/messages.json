@@ -1,0 +1,986 @@
+{
+"termsFree": {
+"message": "Besplatno otkazivanje"
+},
+"termsNoFree": {
+"message": "Besplatno otkazivanje nije navedeno"
+},
+"termsCancelUnknown": {
+"message": "Uvjeti otkazivanja nisu navedeni"
+},
+"termsRoom": {
+"message": "Soba: \ue0001\ue001"
+},
+"termsNoRoom": {
+"message": "Naziv sobe nije naveden"
+},
+"termsAdults": {
+"message": "Odrasli: \ue0001\ue001"
+},
+"termsAdult": {
+"message": "1 odrasla osoba"
+},
+"cardLocale": {
+"message": "hr"
+},
+"perNight": {
+"message": "\ue0001\ue001/no\u0107"
+},
+"approx": {
+"message": "~\ue0001\ue001"
+},
+"basisAllIn": {
+"message": "s porezima i naknadama"
+},
+"listAllIn": {
+"message": "s porezima i naknadama"
+},
+"basisListed": {
+"message": "navedena cijena"
+},
+"basisEst": {
+"message": "s procijenjenim porezima"
+},
+"basisPre": {
+"message": "bez poreza"
+},
+"rowPrice": {
+"message": "\ue0001\ue001 \ue0002\ue001"
+},
+"na": {
+"message": "nije navedeno"
+},
+"quoteRoom": {
+"message": "\u201e\ue0001\ue001\u201d"
+},
+"dateRange": {
+"message": "od \ue0001\ue001 do \ue0002\ue001"
+},
+"sentence": {
+"message": "\ue0001\ue001."
+},
+"nNights_one": {
+"message": "\ue0001\ue001 no\u0107"
+},
+"nNights_few": {
+"message": "\ue0001\ue001 no\u0107i"
+},
+"nNights_other": {
+"message": "\ue0001\ue001 no\u0107i"
+},
+"nAdults_one": {
+"message": "\ue0001\ue001 odrasla osoba"
+},
+"nAdults_few": {
+"message": "\ue0001\ue001 odrasle osobe"
+},
+"nAdults_other": {
+"message": "\ue0001\ue001 odraslih osoba"
+},
+"receipt_one": {
+"message": "Provjerili smo \ue0001\ue001 stranicu za rezervacije."
+},
+"receipt_few": {
+"message": "Provjerili smo \ue0001\ue001 stranice za rezervacije."
+},
+"receipt_other": {
+"message": "Provjerili smo \ue0001\ue001 stranica za rezervacije."
+},
+"shareChecked_one": {
+"message": "Underbook je provjerio \ue0001\ue001 stranicu za rezervacije."
+},
+"shareChecked_few": {
+"message": "Underbook je provjerio \ue0001\ue001 stranice za rezervacije."
+},
+"shareChecked_other": {
+"message": "Underbook je provjerio \ue0001\ue001 stranica za rezervacije."
+},
+"introFirstRun": {
+"message": "Underbook je uklju\u010den. Kad otvorite stranicu hotela sa svojim datumima, sam provjerava ostale stranice za rezervacije."
+},
+"btnSmall": {
+"message": "Smanji karticu"
+},
+"btnWhole": {
+"message": "Prika\u017ei cijelu karticu"
+},
+"btnClose": {
+"message": "Zatvori"
+},
+"checking": {
+"message": "Provjeravamo ostale stranice\u2026"
+},
+"stillChecking": {
+"message": "Jo\u0161 provjeravamo ostale stranice\u2026"
+},
+"stillCheckingNote": {
+"message": "Provjera nekih boravaka traje dulje. Ova se kartica a\u017eurira kad stigne odgovor."
+},
+"noAnswer": {
+"message": "Trenuta\u010dno nije mogu\u0107e dohvatiti cijene."
+},
+"tryAgain": {
+"message": "Poku\u0161aj ponovno"
+},
+"emptyNotFound": {
+"message": "Ovaj smje\u0161taj nismo prona\u0161li na Google Hotelsu, odakle dolaze na\u0161e cijene."
+},
+"emptyParty": {
+"message": "Nijedna stranica za rezervacije koju uspore\u0111ujemo ne navodi cijenu za ove datume, ni za va\u0161u grupu (\ue0001\ue001) ni po sobi za 2 osobe."
+},
+"emptyZero": {
+"message": "Google Hotels, odakle dolaze na\u0161e cijene, trenuta\u010dno ne prikazuje cijene za ovaj hotel na ove datume."
+},
+"emptyFar": {
+"message": "Google Hotels, odakle dolaze na\u0161e cijene, prikazuje cijene oko 330 dana unaprijed. Za ovaj boravak trebale bi se pojaviti oko \ue0001\ue001."
+},
+"emptyGeneric": {
+"message": "Provjerili smo stranice za rezervacije koje uspore\u0111ujemo, ali trenuta\u010dno ne mo\u017eemo potvrditi cijene za ovaj hotel."
+},
+"npWatchLead": {
+"message": "Jednom dnevno provjeravat \u0107emo stranice za rezervacije koje uspore\u0111ujemo i poslati vam e-poruku kad neka od njih prika\u017ee cijenu za ovaj boravak."
+},
+"streakNotFound": {
+"message": "Ovaj smje\u0161taj nismo prona\u0161li na Google Hotelsu, odakle dolaze na\u0161e cijene."
+},
+"streakParty": {
+"message": "Jo\u0161 nema navedene cijene za va\u0161u grupu (\ue0001\ue001) ni po sobi za 2 osobe."
+},
+"streakGeneric": {
+"message": "Jo\u0161 nema navedene cijene. I dalje provjeravamo svaku stranicu hotela."
+},
+"watchRateAppears": {
+"message": "Po\u0161alji mi e-poruku kad stranica prika\u017ee cijenu"
+},
+"npSearchLead": {
+"message": "Potra\u017eite ga na drugoj stranici (\ue0001\ue001, \ue0002\ue001):"
+},
+"noneLinkLabel": {
+"message": "Tra\u017ei na \ue0001\ue001: \ue0002\ue001 (otvara se u novoj kartici)"
+},
+"noneStay": {
+"message": "\ue0001\ue001, \ue0002\ue001, \ue0003\ue001"
+},
+"npSearchNote": {
+"message": "S ovih stranica nemamo cijenu i ne zara\u0111ujemo ni\u0161ta od ovih poveznica."
+},
+"stayLine": {
+"message": "\ue0001\ue001 \u00b7 \ue0002\ue001 (\ue0003\ue001) \u00b7 \ue0004\ue001"
+},
+"stayLineNoNights": {
+"message": "\ue0001\ue001 \u00b7 \ue0002\ue001 \u00b7 \ue0003\ue001"
+},
+"stayLineNoAdults": {
+"message": "\ue0001\ue001 \u00b7 \ue0002\ue001 (\ue0003\ue001)"
+},
+"watchIfPriceDrops": {
+"message": "Po\u0161alji mi e-poruku ako cijena padne"
+},
+"watchIfDrops": {
+"message": "Po\u0161alji mi e-poruku ako padne"
+},
+"watchSet": {
+"message": "Postavi obavijest o padu cijene"
+},
+"emailLabel": {
+"message": "Va\u0161a e-adresa za obavijest o padu cijene"
+},
+"watchPrivacy": {
+"message": "E-poruke samo o ovom boravku i najvi\u0161e jedna obavijest o padu cijene. Bez ra\u010duna. Odjava jednim klikom."
+},
+"npWatchPrivacy": {
+"message": "E-poruke samo o ovom boravku. Bez ra\u010duna. Odjava jednim klikom."
+},
+"emailsEnglish": {
+"message": "E-poruke su na engleskom."
+},
+"watchAlready": {
+"message": "Ovaj boravak ve\u0107 pratite. Va\u0161a ranija potvrda i dalje vrijedi."
+},
+"watchSpamNew": {
+"message": "Potvrda vam sti\u017ee s adrese alerts@underbook.co. Ako za nekoliko minuta nije u pristigloj po\u0161ti, pogledajte u mapu ne\u017eeljene po\u0161te i ozna\u010dite je kao po\u0161tu koja nije ne\u017eeljena, kako bi i obavijest o cijeni stigla do vas."
+},
+"watchSpamAlready": {
+"message": "Ranija potvrda stigla je s adrese alerts@underbook.co. Ako je ne mo\u017eete prona\u0107i, pogledajte u mapu ne\u017eeljene po\u0161te i ozna\u010dite je kao po\u0161tu koja nije ne\u017eeljena, kako bi i obavijest o cijeni stigla do vas."
+},
+"settingUp": {
+"message": "Postavljamo pra\u0107enje\u2026"
+},
+"watchFailed": {
+"message": "Pra\u0107enje nije postavljeno. Poku\u0161ajte ponovno."
+},
+"errEmail": {
+"message": "Unesite valjanu e-adresu."
+},
+"priceWatchOn": {
+"message": "Pra\u0107enje cijene uklju\u010deno"
+},
+"watchOn": {
+"message": "Pra\u0107enje uklju\u010deno"
+},
+"onetapWatching": {
+"message": "Pra\u0107enje cijene je uklju\u010deno. Poslat \u0107emo vam e-poruku ako tr\u017ei\u0161na cijena u dvije dnevne provjere bude ni\u017ea za najmanje 5 %."
+},
+"onetapPending": {
+"message": "Pra\u0107enje je uklju\u010deno. Poslat \u0107emo vam e-poruku kad se pojavi cijena, a zatim ako u dvije dnevne provjere bude ni\u017ea za najmanje 5 %."
+},
+"changeEmail": {
+"message": "niste vi? promijenite e-adresu"
+},
+"watchingAt": {
+"message": "Polazna cijena: \ue0001\ue001 (tr\u017ei\u0161na cijena za ove datume, \ue0002\ue001). Poslat \u0107emo e-poruku na \ue0003\ue001 ako u dvije uzastopne dnevne provjere bude ni\u017ea za najmanje 5 %."
+},
+"watchingPending": {
+"message": "Pratimo. Provjeravamo jednom dnevno i poslat \u0107emo e-poruku na \ue0001\ue001 kad se za ove datume pojavi cijena, a nakon toga ako tr\u017ei\u0161na cijena u dvije uzastopne dnevne provjere bude ni\u017ea za najmanje 5 %."
+},
+"bookedCheck": {
+"message": "Ovaj boravak ve\u0107 je rezerviran"
+},
+"bookedHelp": {
+"message": "Provjeravamo jednom dnevno dok ne istekne besplatno otkazivanje. Ako navedena cijena u dvije uzastopne dnevne provjere bude ni\u017ea za najmanje 5 %, poslat \u0107emo vam e-poruku kako biste mogli ponovno rezervirati. Prije nove rezervacije provjerite sobu."
+},
+"bookedPaidLabel": {
+"message": "Cijena koju ste platili po no\u0107i, s porezima i naknadama (\ue0001\ue001)"
+},
+"bookedCancelLabel": {
+"message": "Besplatno otkazivanje do"
+},
+"optional": {
+"message": "(neobavezno)"
+},
+"watchMyBooking": {
+"message": "Prati moju rezervaciju"
+},
+"bookingWatchOn": {
+"message": "Pra\u0107enje rezervacije uklju\u010deno"
+},
+"errPaid": {
+"message": "Unesite cijenu koju ste platili po no\u0107i."
+},
+"errDate": {
+"message": "Unesite cijeli datum ili ostavite polje prazno."
+},
+"bookedEnded": {
+"message": "Besplatno otkazivanje ve\u0107 je isteklo, pa nema \u0161to ponovno rezervirati."
+},
+"bookedAfterCi": {
+"message": "Datum besplatnog otkazivanja mora biti na dan prijave ili prije."
+},
+"bookedDone": {
+"message": "Pratimo va\u0161u rezervaciju. Poslat \u0107emo vam e-poruku ako se prije \ue0001\ue001 pojavi ni\u017ea cijena."
+},
+"bookedDoneCheckin": {
+"message": "Pratimo va\u0161u rezervaciju. Poslat \u0107emo vam e-poruku ako se prije prijave pojavi ni\u017ea cijena."
+},
+"werrDates": {
+"message": "Unesite datume svog boravka."
+},
+"werrPaid": {
+"message": "Unesite cijenu koju ste platili po no\u0107i, s porezima i naknadama."
+},
+"werrCurrency": {
+"message": "Cijene u toj valuti jo\u0161 ne mo\u017eemo provjeriti."
+},
+"werrCancelDate": {
+"message": "Unesite datum besplatnog otkazivanja kao datum."
+},
+"werrStarted": {
+"message": "Va\u0161 je boravak ve\u0107 po\u010deo, pa nema \u0161to ponovno rezervirati."
+},
+"werrPast": {
+"message": "Datum prijave je pro\u0161ao. Odaberite boravak od danas nadalje."
+},
+"headLower": {
+"message": "Na \ue0002\ue001 cijena ni\u017ea za \ue0001\ue001, \ue0003\ue001"
+},
+"headLowerStay": {
+"message": "Na \ue0002\ue001 cijena ni\u017ea za \ue0001\ue001"
+},
+"headLowerNoAmt": {
+"message": "Na \ue0001\ue001 navedena je ni\u017ea cijena, \ue0002\ue001"
+},
+"headLowerStayNoAmt": {
+"message": "Na \ue0001\ue001 navedena je ni\u017ea cijena"
+},
+"stRoomNotConfirmed": {
+"message": "soba nije potvr\u0111ena"
+},
+"listStateMay": {
+"message": "mo\u017eda za drugu sobu"
+},
+"stDifferentRoom": {
+"message": "druga soba"
+},
+"stSameRoomName": {
+"message": "isti naziv sobe"
+},
+"stSameRoomNameAs": {
+"message": "isti naziv sobe kao na \ue0001\ue001"
+},
+"goingRate": {
+"message": "Tr\u017ei\u0161na cijena"
+},
+"openGrab": {
+"message": "Otvori na \ue0001\ue001 i rezerviraj"
+},
+"openCheckRoom": {
+"message": "Otvori na \ue0001\ue001 i provjeri sobu"
+},
+"openOn": {
+"message": "Otvori na \ue0001\ue001"
+},
+"preEst": {
+"message": "\ue0001\ue001 navodi \ue0002\ue001 i ne navodi poreze; \ue0003\ue001 dodaje poreze koje navode ostale stranice. Usporedite ukupan iznos pri pla\u0107anju."
+},
+"prePos": {
+"message": "Bez poreza \ue0001\ue001 navodi \ue0002\ue001."
+},
+"preStay": {
+"message": "\ue0001\ue001 bez poreza: oko \ue0002\ue001, \ue0003\ue001 za \ue0004\ue001. Stranice razli\u010dito raspore\u0111uju poreze i naknade, pa usporedite ukupan iznos pri pla\u0107anju."
+},
+"preNight": {
+"message": "\ue0001\ue001 bez poreza: oko \ue0002\ue001. Stranice razli\u010dito raspore\u0111uju poreze i naknade, pa usporedite ukupan iznos pri pla\u0107anju."
+},
+"preOwn": {
+"message": "Iznos za \ue0001\ue001 najni\u017ea je cijena koju ta stranica navodi za ove datume, oko \ue0002\ue001 za \ue0003\ue001 bez poreza. Ova stranica mo\u017ee najprije prikazati vi\u0161u cijenu (na primjer s doru\u010dkom)."
+},
+"allInUnavailable": {
+"message": "Ukupne cijene s porezima i naknadama nisu dostupne za ovaj boravak."
+},
+"allInUnavailableLine": {
+"message": "Ukupne cijene s porezima i naknadama nisu dostupne za ovaj boravak. Prije rezervacije usporedite ukupne iznose pri pla\u0107anju."
+},
+"roomNameMatches": {
+"message": "Naziv sobe se podudara: \ue0001\ue001"
+},
+"namedRoomMatched": {
+"message": "Naziv sobe se podudara"
+},
+"roomLinePrice": {
+"message": "Cijena na \ue0001\ue001 vrijedi za: \ue0002\ue001."
+},
+"roomLineGoing": {
+"message": "Tr\u017ei\u0161na cijena vrijedi za: \ue0001\ue001."
+},
+"diffRoomPossible": {
+"message": "Mogu\u0107a je druga vrsta sobe, provjerite prije rezervacije"
+},
+"listAnyRoom": {
+"message": "Mo\u017eda je za drugu sobu"
+},
+"listAnyRoomNonref": {
+"message": "Mo\u017eda je za drugu sobu ili bez povrata novca"
+},
+"listRoomOther": {
+"message": "mo\u017ee se razlikovati od sobe na ovoj stranici"
+},
+"listNonref": {
+"message": "Mo\u017eda je bez povrata novca"
+},
+"listLowest": {
+"message": "Najni\u017ea cijena"
+},
+"listBaseLow": {
+"message": "Najni\u017ea cijena te stranice za ove datume"
+},
+"evSame": {
+"message": "Isti naziv sobe: \ue0001\ue001 \ue0002\ue001 i \ue0003\ue001 \ue0004\ue001."
+},
+"onSite": {
+"message": "na \ue0001\ue001"
+},
+"here": {
+"message": "ovdje"
+},
+"evNotMatchedPage": {
+"message": "Nije povezano sa sobom na \ue0001\ue001, pa provjerite sobu prije rezervacije."
+},
+"evNotCompared": {
+"message": "Nije uspore\u0111eno sa sobom na \ue0001\ue001."
+},
+"evSiteRoomNotCompared": {
+"message": "Soba na \ue0001\ue001 nije uspore\u0111ena, pa je provjerite prije rezervacije."
+},
+"evPageRoomNotCompared": {
+"message": "Soba na ovoj stranici nije uspore\u0111ena, pa je provjerite prije rezervacije."
+},
+"evNoRoom": {
+"message": "\ue0001\ue001 ne navodi naziv sobe. Provjerite je prije rezervacije."
+},
+"evNoGoing": {
+"message": "\ue0001\ue001 navodi \ue0002\ue001; nijedna stranica s tr\u017ei\u0161nom cijenom ne navodi naziv svoje sobe."
+},
+"evGoing": {
+"message": "\ue0001\ue001 navodi \ue0002\ue001; tr\u017ei\u0161na cijena vrijedi za \ue0003\ue001."
+},
+"relDifferent": {
+"message": "Druga soba."
+},
+"relSimilar": {
+"message": "Sli\u010dno, ali nije dokaz."
+},
+"relUnclear": {
+"message": "Nije sigurno da je to ista soba."
+},
+"lowestLine": {
+"message": "Najni\u017ea: \ue0001\ue001 \ue0002\ue001 na \ue0003\ue001 (\ue0004\ue001)."
+},
+"roomNotConfirmedQ": {
+"message": "soba nije potvr\u0111ena: \ue0001\ue001"
+},
+"noRoomNamed": {
+"message": "soba nije navedena"
+},
+"flexNote": {
+"message": "Na \ue0001\ue001 navedeno je besplatno otkazivanje: mo\u017eete rezervirati, provjeriti sobu u potvrdi i otkazati prije roka ako to nije ona koju \u017eelite."
+},
+"flexSay": {
+"message": "Na \ue0001\ue001 navedeno je besplatno otkazivanje."
+},
+"memberOwn": {
+"message": "\ue0001\ue001 navodi \ue0002\ue001 \ue0003\ue001 za prijavljene \u010dlanove. Gornja cijena od \ue0004\ue001 vrijedi bez prijave."
+},
+"memberOther": {
+"message": "Cijene samo za \u010dlanove ne ubrajaju se: \ue0001\ue001 navodi \ue0002\ue001 \ue0003\ue001 za prijavljene \u010dlanove, a \ue0004\ue001 bez prijave."
+},
+"ownRow": {
+"message": "Vlastita web-stranica hotela"
+},
+"ownIs": {
+"message": "\ue0001\ue001 je vlastita web-stranica hotela."
+},
+"ownNone": {
+"message": "Google za ove datume ne prikazuje cijenu s vlastite web-stranice hotela. Hotel mo\u017eda ipak ima cijenu."
+},
+"trustSignIn": {
+"message": "Ova stranica mo\u017ee tra\u017eiti da se prijavite kako biste vidjeli ovu cijenu."
+},
+"trustLegit": {
+"message": "Mo\u017ee li se vjerovati stranici \ue0001\ue001?"
+},
+"notePricedFor": {
+"message": "Cijene su po sobi za grupu: \ue0001\ue001. Nijedna stranica nije navela cijenu za grupu (\ue0002\ue001) u jednoj sobi, pa rezervirajte po sobama."
+},
+"noteClamped": {
+"message": "Cijene su za 6 odraslih osoba po sobi, najvi\u0161e \u0161to pretraga mo\u017ee izra\u010dunati. Broj osoba u va\u0161oj grupi: \ue0001\ue001, pa rezervirajte po sobama."
+},
+"notePos": {
+"message": "To su cijene koje stranice prikazuju posjetitelju iz zemlje \ue0001\ue001, u valuti \ue0002\ue001. Stranica vam mo\u017ee prikazati drugu cijenu."
+},
+"noteCur": {
+"message": "Ova stranica prikazuje cijene u valuti \ue0001\ue001, koju Underbook jo\u0161 ne mo\u017ee provjeriti, pa su ove cijene u valuti \ue0002\ue001."
+},
+"feesListed": {
+"message": "Navedena cijena. Naknade odmarali\u0161ta ili objekta mo\u017eda nisu uklju\u010dene, provjerite pri pla\u0107anju."
+},
+"allInDef": {
+"message": "S porezima i naknadama = porezi i naknade kako ih navodi svaka stranica; naknada odmarali\u0161ta ili odredi\u0161ta mo\u017ee se platiti dodatno."
+},
+"listAllInDef": {
+"message": "S porezima i naknadama = porezi i naknade kako ih navodi svaka stranica; naknada odmarali\u0161ta ili odredi\u0161ta mo\u017ee se platiti dodatno."
+},
+"feeResort": {
+"message": "naknada odmarali\u0161ta"
+},
+"feeDestination": {
+"message": "naknada odredi\u0161ta"
+},
+"feeProperty": {
+"message": "naknada objekta"
+},
+"feeIn": {
+"message": "Cijena na \ue0001\ue001 uklju\u010duje naknadu koju prikazuje ova stranica (\ue0003\ue001: \ue0002\ue001)."
+},
+"feeInStay": {
+"message": "Cijena na \ue0001\ue001 uklju\u010duje naknadu koju ova stranica prikazuje za cijeli boravak (\ue0003\ue001: \ue0002\ue001)."
+},
+"feeOther": {
+"message": "Iznos na \ue0001\ue001 mo\u017eda ne uklju\u010duje ovu naknadu; u tom je slu\u010daju hotel napla\u0107uje u objektu."
+},
+"feeOtherFlip": {
+"message": "Iznos na \ue0001\ue001 mo\u017eda ne uklju\u010duje ovu naknadu; u tom je slu\u010daju hotel napla\u0107uje u objektu, a cijena na \ue0001\ue001 mo\u017eda nije ni\u017ea."
+},
+"feeFine": {
+"message": "Sitna slova na ovoj stranici navode naknadu koju cijene soba ne prikazuju: \ue0001\ue001. Gornje cijene mo\u017eda je ne uklju\u010duju."
+},
+"allFiguresIn": {
+"message": "Svi iznosi u valuti \ue0001\ue001."
+},
+"affil": {
+"message": "Ovo su vlastite poveznice svake stranice; Underbook od njih ne zara\u0111uje ni\u0161ta i nikad ne mijenja koje cijene Underbook prikazuje."
+},
+"youBook": {
+"message": "Rezervirate na stranici koju odaberete."
+},
+"checkRoomCancel": {
+"message": "Prije rezervacije provjerite sobu i uvjete otkazivanja."
+},
+"shareRow": {
+"message": "\ue0001\ue001: \ue0002\ue001."
+},
+"hostLowest": {
+"message": "\ue0001\ue001 ve\u0107 navodi najni\u017eu cijenu koju smo prona\u0161li: \ue0002\ue001 \ue0003\ue001."
+},
+"hostLowestSay": {
+"message": "\ue0001\ue001 navodi najni\u017eu cijenu koju je Underbook prona\u0161ao: \ue0002\ue001 \ue0003\ue001."
+},
+"parityRoomed": {
+"message": "Nijedna stranica koja navodi naziv sobe nema cijenu ispod \ue0001\ue001."
+},
+"parityNoRooms": {
+"message": "Nijedna stranica nema cijenu ispod \ue0001\ue001, iako nijedna nije prikazala pojedinosti o sobi."
+},
+"parityCheckedSite": {
+"message": "Nijedna stranica koju smo provjerili trenuta\u010dno nema cijenu ni\u017eu za 5 % ili vi\u0161e od cijene na \ue0001\ue001."
+},
+"parityForYouSite": {
+"message": "Nijedna stranica s cijenama za vas trenuta\u010dno nema cijenu ni\u017eu za 5 % ili vi\u0161e od cijene na \ue0001\ue001."
+},
+"parityCheckedGoing": {
+"message": "Nijedna stranica koju smo provjerili trenuta\u010dno nema cijenu ni\u017eu za 5 % ili vi\u0161e od tr\u017ei\u0161ne cijene."
+},
+"parityForYouGoing": {
+"message": "Nijedna stranica s cijenama za vas trenuta\u010dno nema cijenu ni\u017eu za 5 % ili vi\u0161e od tr\u017ei\u0161ne cijene."
+},
+"openAt": {
+"message": "Otvori \ue0001\ue001: \ue0002\ue001 \ue0003\ue001"
+},
+"parityLow": {
+"message": "Najni\u017ea cijena koju smo prona\u0161li: \ue0001\ue001, \ue0002\ue001, naspram \ue0004\ue001 na \ue0003\ue001."
+},
+"floorEst": {
+"message": "\ue0001\ue001 je navedena cijena, bez navedenih poreza. Oko \ue0002\ue001 s procijenjenim porezima."
+},
+"floorPre": {
+"message": "\ue0001\ue001 je bez poreza."
+},
+"floorListed": {
+"message": "Navedeno s porezima: oko \ue0001\ue001."
+},
+"floorAllIn": {
+"message": "Oko \ue0001\ue001 s porezima i naknadama."
+},
+"aboutPrice": {
+"message": "Oko \ue0001\ue001 \ue0002\ue001."
+},
+"hostAboveNote": {
+"message": "\ue0001\ue001 za va\u0161e datume navodi cijenu \ue0002\ue001 % ni\u017eu od najni\u017ee navedene cijene na \ue0003\ue001."
+},
+"hostAboveSay": {
+"message": "\ue0001\ue001 za ove datume navodi cijenu \ue0002\ue001 % ni\u017eu od najni\u017ee navedene cijene na \ue0003\ue001."
+},
+"theirRoom": {
+"message": "Njihova cijena vrijedi za: \ue0001\ue001."
+},
+"theirNoRoom": {
+"message": "Ne navode za koju sobu vrijedi ova cijena, pa provjerite sobu prije rezervacije."
+},
+"fcListed": {
+"message": "Besplatno otkazivanje je navedeno."
+},
+"watchLead": {
+"message": "Primite e-poruku ako cijena ovog boravka padne"
+},
+"watchBack": {
+"message": "Opet gledate ovaj boravak? Mo\u017eemo ga provjeravati za vas svaki dan."
+},
+"watchRule": {
+"message": "Jednom dnevno provjeravamo tr\u017ei\u0161nu cijenu i \u0161aljemo vam e-poruku ako u dvije uzastopne dnevne provjere bude ni\u017ea za najmanje 5 %."
+},
+"bookingTip": {
+"message": "Rezervirate sada? Odaberite cijenu s besplatnim otkazivanjem kako biste mogli ponovno rezervirati ako cijena padne."
+},
+"notReady": {
+"message": "Jo\u0161 niste spremni za rezervaciju?"
+},
+"seenNote": {
+"message": "Zadnja provjera \ue0001\ue001: tr\u017ei\u0161na cijena \ue0002\ue001 \ue0003\ue001. Sada \ue0004\ue001, \ue0005\ue001."
+},
+"moveSame": {
+"message": "otprilike isto"
+},
+"moveDown": {
+"message": "ni\u017ee za \ue0001\ue001"
+},
+"moveUp": {
+"message": "vi\u0161e za \ue0001\ue001"
+},
+"shareBtn": {
+"message": "Podijeli ovu provjeru"
+},
+"shareLinkLabel": {
+"message": "Poveznica na ovu provjeru"
+},
+"shareCopied": {
+"message": "Kopirana je poveznica na ovu provjeru, s onim \u0161to je prona\u0161la."
+},
+"shareCopyHand": {
+"message": "Kopirajte ovu poveznicu da biste podijelili provjeru."
+},
+"shareIntro": {
+"message": "Provjera cijena hotela \ue0001\ue001: \ue0002\ue001, \ue0003\ue001 (\ue0004\ue001)."
+},
+"sharePerRoom": {
+"message": "Cijene su po sobi za grupu: \ue0001\ue001."
+},
+"shareClamped": {
+"message": "Cijene su za 6 odraslih osoba po sobi."
+},
+"shareFees": {
+"message": "Naknade odmarali\u0161ta ili objekta mo\u017eda nisu uklju\u010dene."
+},
+"shareAgain": {
+"message": "Poveznica ponovno pokre\u0107e provjeru s dana\u0161njim cijenama."
+},
+"tbResult": {
+"message": "Underbook: \ue0001\ue001 Kliknite za prikaz kartice."
+},
+"tbSite": {
+"message": "Underbook radi na \ue0001\ue001. Otvorite hotel sa svojim datumima i sam \u0107e provjeriti ostale stranice za rezervacije. Kliknite da biste provjerili ovu stranicu."
+},
+"tbChecking": {
+"message": "Underbook provjerava ostale stranice za rezervacije za ovaj boravak."
+},
+"dropLabel": {
+"message": "Ozna\u010di alatnu traku ako cijena ovog boravka padne"
+},
+"dropOn": {
+"message": "Uklju\u010deno. Underbook \u0107e provjeravati ovaj boravak jednom dnevno do 14 dana, slati isto \u0161to je slala ova provjera i ozna\u010diti svoju ikonu ako tr\u017ei\u0161na cijena padne za 5 % ili vi\u0161e."
+},
+"dropOff": {
+"message": "Isklju\u010deno. Underbook vi\u0161e ne\u0107e sam ponovno provjeravati va\u0161e boravke."
+},
+"dropPin": {
+"message": "Prikva\u010dite Underbook iz izbornika s dijelom slagalice (Pro\u0161irenja) da biste vidjeli oznaku."
+},
+"dropOpened": {
+"message": "Underbook je ozna\u010dio svoju ikonu za ovaj boravak jer je tr\u017ei\u0161na cijena pala za 5 % ili vi\u0161e otkako ste ga provjerili."
+},
+"dropStop": {
+"message": "Zaustavi ove oznake"
+},
+"dropDone": {
+"message": "Gotovo. Underbook vi\u0161e ne\u0107e sam gledati boravke koje ste provjerili niti ozna\u010davati svoju ikonu."
+},
+"reviewAskText": {
+"message": "Ocjena u trgovini \ue0001\ue001, dobra ili lo\u0161a, poma\u017ee drugim putnicima da prona\u0111u Underbook."
+},
+"rateAskWin": {
+"message": "Otvorili ste ni\u017eu cijenu koju je prona\u0161ao Underbook. Ocjena u trgovini \ue0001\ue001, dobra ili lo\u0161a, poma\u017ee drugim putnicima da prona\u0111u Underbook."
+},
+"reviewAskLink": {
+"message": "Ocijeni Underbook"
+},
+"storeCws": {
+"message": "Chrome Web Store"
+},
+"storeEdge": {
+"message": "Edge Add-ons"
+},
+"storeAmo": {
+"message": "Firefox Add-ons"
+},
+"storeOpera": {
+"message": "Opera add-ons"
+},
+"notNow": {
+"message": "Ne sada"
+},
+"tipList": {
+"message": "Underbook je uklju\u010den. Provjerava jedan po jedan hotel, na vlastitoj stranici hotela. Otvorite hotel s ovog popisa i pokazat \u0107e vam ima li druga stranica za rezervacije ni\u017eu cijenu za va\u0161e datume."
+},
+"tipSite": {
+"message": "Underbook radi na \ue0001\ue001. Otvorite hotel sa svojim datumima i pokazat \u0107e vam ima li druga stranica za rezervacije ni\u017eu cijenu za taj boravak."
+},
+"tipCap": {
+"message": "Underbook ovakav savjet prikazuje na \ue0002\ue001 najvi\u0161e jednom u \ue0001\ue001 dana."
+},
+"tipPin": {
+"message": "Prikva\u010dite Underbook iz izbornika s dijelom slagalice (Pro\u0161irenja) i njegova \u0107e ikona pokazivati ON na stranicama na kojima radi."
+},
+"tipOk": {
+"message": "Razumijem"
+},
+"tipOff": {
+"message": "Ne prikazuj vi\u0161e savjete"
+},
+"cfRegion": {
+"message": "Underbook: prati ovu rezervaciju"
+},
+"cfHead": {
+"message": "Pratiti ovu rezervaciju radi ni\u017ee cijene?"
+},
+"cfRule": {
+"message": "Underbook mo\u017ee provjeravati ovaj boravak jednom dnevno dok ne istekne besplatno otkazivanje. Ako navedena cijena u dvije uzastopne dnevne provjere bude ni\u017ea za najmanje 5 %, poslat \u0107emo vam jednu e-poruku kako biste mogli ponovno rezervirati."
+},
+"cfRemind7": {
+"message": "Podsjetit \u0107emo vas i tjedan dana prije te dan prije isteka besplatnog otkazivanja."
+},
+"cfRemind1": {
+"message": "Podsjetit \u0107emo vas i dan prije isteka besplatnog otkazivanja."
+},
+"cfHelpTotal": {
+"message": "Iz ukupnog iznosa od \ue0001\ue001 na ovoj stranici, za \ue0002\ue001. Promijenite ga ako taj iznos ne uklju\u010duje poreze ili naknade."
+},
+"cfHelpNightly": {
+"message": "S ove stranice. Promijenite ga ako ne uklju\u010duje poreze ili naknade."
+},
+"cfHelpNone": {
+"message": "Unesite koliko ste platili po no\u0107i, s porezima i naknadama."
+},
+"cfCancelHelp": {
+"message": "S ove stranice. To\u010dno vrijeme provjerite u svojoj potvrdi."
+},
+"adultsLabel": {
+"message": "Odrasli"
+},
+"cfEmailLabel": {
+"message": "Va\u0161a e-adresa za obavijesti o ovoj rezervaciji"
+},
+"cfGo": {
+"message": "Prati ovu rezervaciju"
+},
+"noThanks": {
+"message": "Ne, hvala"
+},
+"cfFine": {
+"message": "S ove stranice ni\u0161ta se ne \u0161alje dok ne pritisnete gumb. Underbook ne \u010dita broj va\u0161e rezervacije, ime ni podatke o pla\u0107anju. E-poruke samo o ovoj rezervaciji. Odjava jednim klikom."
+},
+"errAdults": {
+"message": "Unesite broj odraslih osoba."
+},
+"cfAlready": {
+"message": "Ovu rezervaciju ve\u0107 pratite. Va\u0161a ranija potvrda i dalje vrijedi."
+},
+"cfDone7": {
+"message": "Pratimo va\u0161u rezervaciju. Poslat \u0107emo vam e-poruku ako se prije \ue0001\ue001 pojavi ni\u017ea cijena te vas podsjetiti tjedan dana prije i dan prije isteka besplatnog otkazivanja."
+},
+"cfDone1": {
+"message": "Pratimo va\u0161u rezervaciju. Poslat \u0107emo vam e-poruku ako se prije \ue0001\ue001 pojavi ni\u017ea cijena te vas podsjetiti dan prije isteka besplatnog otkazivanja."
+},
+"confirmNone": {
+"message": "Underbook na ovoj stranici nije mogao pro\u010ditati hotel, datume i datum besplatnog otkazivanja ove rezervacije, pa ovdje nema \u0161to pratiti."
+},
+"noDates": {
+"message": "Odaberite datume prijave i odjave na stranici hotela. Underbook \u0107e zatim automatski provjeriti ostale stranice za rezervacije."
+},
+"ndWhy": {
+"message": "Datumi posljednjeg boravka koji ste provjerili s Underbookom."
+},
+"ndLead": {
+"message": "Ili ovdje provjerite ovaj hotel za svoje datume:"
+},
+"ndIn": {
+"message": "Prijava"
+},
+"ndOut": {
+"message": "Odjava"
+},
+"ndGo": {
+"message": "Provjeri cijene"
+},
+"ndErrName": {
+"message": "Underbook ovdje nije mogao pro\u010ditati naziv hotela. Umjesto toga odaberite datume na stranici hotela."
+},
+"ndErrDates": {
+"message": "Odaberite datum prijave i datum odjave."
+},
+"ndErrPast": {
+"message": "Odaberite datum prijave od danas nadalje."
+},
+"ndErrOrder": {
+"message": "Odaberite datum odjave nakon datuma prijave."
+},
+"ndErrLong": {
+"message": "Underbook provjerava boravke do \ue0001\ue001 no\u0107i."
+},
+"ndAuto": {
+"message": "Datumi iz va\u0161e posljednje provjere ovog hotela: \ue0001\ue001, \ue0002\ue001."
+},
+"ndAutoLast": {
+"message": "Datumi iz va\u0161e posljednje provjere: \ue0001\ue001, \ue0002\ue001."
+},
+"ndChange": {
+"message": "Promijeni datume"
+},
+"noHotelSite": {
+"message": "Na ovoj stranici nismo prona\u0161li hotel. Underbook radi na stranicama hotela na \ue0001\ue001: otvorite hotel sa svojim datumima i sam \u0107e provjeriti ostale stranice za rezervacije."
+},
+"noHotelClick": {
+"message": "Na ovoj stranici nismo prona\u0161li hotel. Otvorite stranicu za rezervaciju hotela i ponovno kliknite Underbook."
+},
+"noHotelChoose": {
+"message": "Na ovoj stranici nismo prona\u0161li hotel. Otvorite stranicu za rezervaciju hotela i ponovno odaberite Underbook."
+},
+"noHotelAndroid": {
+"message": "Na ovoj stranici nismo prona\u0161li hotel. Otvorite stranicu za rezervaciju hotela i ponovno odaberite Underbook u izborniku Pro\u0161irenja u Firefoxu."
+},
+"noStayClick": {
+"message": "Underbooku su potrebni hotel i va\u0161i datumi prijave i odjave, a na ovoj stranici nije prona\u0161ao datume. Na stranici za rezervaciju hotela odaberite datume, a zatim ponovno kliknite Underbook."
+},
+"noStayChoose": {
+"message": "Underbooku su potrebni hotel i va\u0161i datumi prijave i odjave, a na ovoj stranici nije prona\u0161ao datume. Na stranici za rezervaciju hotela odaberite datume, a zatim ponovno odaberite Underbook."
+},
+"noStayAndroid": {
+"message": "Underbooku su potrebni hotel i va\u0161i datumi prijave i odjave, a na ovoj stranici nije prona\u0161ao datume. Na stranici za rezervaciju hotela odaberite datume, a zatim ponovno odaberite Underbook u izborniku Pro\u0161irenja u Firefoxu."
+},
+"tbxHead": {
+"message": "Gdje odsjedate sljede\u0107i put?"
+},
+"tbxWhat": {
+"message": "Potra\u017eite ovdje, zatim otvorite hotel iz rezultata i Underbook \u0107e provjeriti njegovu cijenu."
+},
+"tbxPlace": {
+"message": "Grad ili hotel"
+},
+"tbxPlaceHint": {
+"message": "npr. Lisabon ili naziv hotela"
+},
+"tbxBooking": {
+"message": "Tra\u017ei na Booking.com"
+},
+"tbxExpedia": {
+"message": "Ili Expedia"
+},
+"tbxNote": {
+"message": "Otvara se u novoj kartici, za dvije odrasle osobe (promijenite to ondje). Ni\u0161ta se ne rezervira."
+},
+"tbxErrPlace": {
+"message": "Upi\u0161ite grad ili hotel."
+},
+"usageNote": {
+"message": "Underbook \u0161alje anonimnu statistiku kori\u0161tenja (nikad hotele, datume ni stranice) kako bismo mogli popraviti ono \u0161to ne radi."
+},
+"usageOn": {
+"message": "Anonimna statistika kori\u0161tenja je uklju\u010dena."
+},
+"usageOff": {
+"message": "Anonimna statistika kori\u0161tenja je isklju\u010dena."
+},
+"usageTurnOff": {
+"message": "Isklju\u010di"
+},
+"usageTurnOn": {
+"message": "Uklju\u010di"
+},
+"menuMore": {
+"message": "Izbornik Underbooka"
+},
+"menuSiteOff": {
+"message": "Ne prikazuj na \ue0001\ue001"
+},
+"menuSettings": {
+"message": "Postavke"
+},
+"undo": {
+"message": "Poni\u0161ti"
+},
+"gatePaused": {
+"message": "Underbook je pauziran. Ne provjerava hotele i ne prikazuje karticu dok ga ponovno ne uklju\u010dite."
+},
+"gatePausedUntil": {
+"message": "Underbook je pauziran do \ue0001\ue001. Do tada ne provjerava hotele i ne prikazuje karticu."
+},
+"gateSiteOff": {
+"message": "Underbook je isklju\u010den na \ue0001\ue001. Ondje ne provjerava hotele i ne prikazuje karticu."
+},
+"gateResume": {
+"message": "Ponovno uklju\u010di Underbook"
+},
+"gateSiteOn": {
+"message": "Uklju\u010di ga za \ue0001\ue001"
+},
+"tbPaused": {
+"message": "Underbook je pauziran. Kliknite da biste ga ponovno uklju\u010dili."
+},
+"tbPausedUntil": {
+"message": "Underbook je pauziran do \ue0001\ue001. Kliknite da biste ga ponovno uklju\u010dili."
+},
+"tbSiteOff": {
+"message": "Underbook je isklju\u010den na \ue0001\ue001. Kliknite da biste ga ondje ponovno uklju\u010dili."
+},
+"optTitle": {
+"message": "Postavke Underbooka"
+},
+"optPauseHead": {
+"message": "Pauziraj Underbook"
+},
+"optStateOn": {
+"message": "Underbook je uklju\u010den."
+},
+"optStatePaused": {
+"message": "Underbook je pauziran dok ga ponovno ne uklju\u010dite."
+},
+"optStatePausedUntil": {
+"message": "Underbook je pauziran do \ue0001\ue001."
+},
+"optPauseWhat": {
+"message": "Dok je pauziran, Underbook ne provjerava hotele, ne prikazuje karticu i ni\u0161ta ne \u0161alje. Va\u0161a pra\u0107enja cijena i dalje rade: svaka njihova e-poruka ima poveznicu koja zaustavlja pra\u0107enje jednim klikom."
+},
+"optPause24": {
+"message": "Pauziraj na 24 sata"
+},
+"optPauseOn": {
+"message": "Pauziraj dok ga ponovno ne uklju\u010dim"
+},
+"optSitesHead": {
+"message": "Stranice na kojima je Underbook isklju\u010den"
+},
+"optSitesWhat": {
+"message": "Na tim stranicama Underbook ne provjerava hotele i ne prikazuje karticu. Da biste dodali stranicu, otvorite izbornik \u22ef na kartici Underbooka na toj stranici."
+},
+"optSitesNone": {
+"message": "Jo\u0161 nijedna. Underbook radi na svim stranicama."
+},
+"optSiteOn": {
+"message": "Uklju\u010di"
+},
+"optWatchesHead": {
+"message": "Va\u0161a pra\u0107enja cijena"
+},
+"optWatchesWhat": {
+"message": "Pra\u0107enja cijena postavljena iz ovog preglednika. Zaustavljanje ovdje radi kao poveznica za jedan klik na dnu njegovih e-poruka."
+},
+"optWatchesNone": {
+"message": "Iz ovog preglednika jo\u0161 nije postavljeno nijedno pra\u0107enje cijene."
+},
+"optWatchesOlder": {
+"message": "Ovdje nisu navedena: pra\u0107enja postavljena starijom verzijom Underbooka, u drugom pregledniku ili na underbook.co. Da biste zaustavili neko od njih, upotrijebite poveznicu za jedan klik na dnu bilo koje e-poruke o njemu."
+},
+"optWatchSince": {
+"message": "Postavljeno \ue0001\ue001"
+},
+"optWatchStop": {
+"message": "Zaustavi ovo pra\u0107enje"
+},
+"optWatchStopLabel": {
+"message": "Zaustavi pra\u0107enje cijene za \ue0001\ue001"
+},
+"optWatchStopping": {
+"message": "Zaustavljamo\u2026"
+},
+"optWatchStopped": {
+"message": "Zaustavljeno. Vi\u0161e nema e-poruka o ovom boravku."
+},
+"optWatchStopFail": {
+"message": "Trenuta\u010dno ga nije mogu\u0107e zaustaviti. Poku\u0161ajte ponovno za minutu ili upotrijebite poveznicu u njegovim e-porukama."
+},
+"optWatchNoStop": {
+"message": "Da biste zaustavili ovo pra\u0107enje, upotrijebite poveznicu za jedan klik na dnu njegovih e-poruka."
+},
+"optLangHead": {
+"message": "Jezik"
+},
+"optLangLabel": {
+"message": "Jezik kartice i ove stranice"
+},
+"optLangAuto": {
+"message": "Jezik va\u0161eg preglednika (\ue0001\ue001)"
+},
+"optLangFail": {
+"message": "Jezik nije mogu\u0107e promijeniti. Poku\u0161ajte ponovno."
+},
+"optPrivacy": {
+"message": "Ove postavke ostaju u ovom pregledniku i ne \u0161alju se Underbooku. Ne\u0161to \u0161alje samo jedan pritisak: \u201eZaustavi ovo pra\u0107enje\u201d \u0161alje k\u00f4d tog pra\u0107enja, isti onaj koji nosi poveznica u njegovim e-porukama."
+}
+}

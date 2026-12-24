@@ -1,0 +1,986 @@
+{
+"termsFree": {
+"message": "Bezplatn\u00e9 zru\u0161enie"
+},
+"termsNoFree": {
+"message": "Bezplatn\u00e9 zru\u0161enie nie je uveden\u00e9"
+},
+"termsCancelUnknown": {
+"message": "Podmienky zru\u0161enia nie s\u00fa uveden\u00e9"
+},
+"termsRoom": {
+"message": "Izba: \ue0001\ue001"
+},
+"termsNoRoom": {
+"message": "Izba nie je pomenovan\u00e1"
+},
+"termsAdults": {
+"message": "Dospel\u00ed: \ue0001\ue001"
+},
+"termsAdult": {
+"message": "1 dospel\u00fd"
+},
+"cardLocale": {
+"message": "sk"
+},
+"perNight": {
+"message": "\ue0001\ue001/noc"
+},
+"approx": {
+"message": "~\ue0001\ue001"
+},
+"basisAllIn": {
+"message": "vr\u00e1tane dan\u00ed a poplatkov"
+},
+"listAllIn": {
+"message": "vr\u00e1tane dan\u00ed a poplatkov"
+},
+"basisListed": {
+"message": "uveden\u00e1 cena"
+},
+"basisEst": {
+"message": "s odhadovan\u00fdmi da\u0148ami"
+},
+"basisPre": {
+"message": "bez dan\u00ed"
+},
+"rowPrice": {
+"message": "\ue0001\ue001 \ue0002\ue001"
+},
+"na": {
+"message": "neuveden\u00e9"
+},
+"quoteRoom": {
+"message": "\u201e\ue0001\ue001\u201c"
+},
+"dateRange": {
+"message": "\ue0001\ue001 a\u017e \ue0002\ue001"
+},
+"sentence": {
+"message": "\ue0001\ue001."
+},
+"nNights_one": {
+"message": "\ue0001\ue001 noc"
+},
+"nNights_few": {
+"message": "\ue0001\ue001 noci"
+},
+"nNights_other": {
+"message": "\ue0001\ue001 noc\u00ed"
+},
+"nAdults_one": {
+"message": "\ue0001\ue001 dospel\u00fd"
+},
+"nAdults_few": {
+"message": "\ue0001\ue001 dospel\u00ed"
+},
+"nAdults_other": {
+"message": "\ue0001\ue001 dospel\u00fdch"
+},
+"receipt_one": {
+"message": "Skontrolovali sme \ue0001\ue001 rezerva\u010dn\u00fa str\u00e1nku."
+},
+"receipt_few": {
+"message": "Skontrolovali sme \ue0001\ue001 rezerva\u010dn\u00e9 str\u00e1nky."
+},
+"receipt_other": {
+"message": "Skontrolovali sme \ue0001\ue001 rezerva\u010dn\u00fdch str\u00e1nok."
+},
+"shareChecked_one": {
+"message": "Underbook skontroloval \ue0001\ue001 rezerva\u010dn\u00fa str\u00e1nku."
+},
+"shareChecked_few": {
+"message": "Underbook skontroloval \ue0001\ue001 rezerva\u010dn\u00e9 str\u00e1nky."
+},
+"shareChecked_other": {
+"message": "Underbook skontroloval \ue0001\ue001 rezerva\u010dn\u00fdch str\u00e1nok."
+},
+"introFirstRun": {
+"message": "Underbook je zapnut\u00fd. Ke\u010f otvor\u00edte str\u00e1nku hotela so svojimi d\u00e1tumami, s\u00e1m skontroluje ostatn\u00e9 rezerva\u010dn\u00e9 str\u00e1nky."
+},
+"btnSmall": {
+"message": "Zmen\u0161i\u0165 kartu"
+},
+"btnWhole": {
+"message": "Zobrazi\u0165 cel\u00fa kartu"
+},
+"btnClose": {
+"message": "Zavrie\u0165"
+},
+"checking": {
+"message": "Kontrolujeme ostatn\u00e9 str\u00e1nky\u2026"
+},
+"stillChecking": {
+"message": "St\u00e1le kontrolujeme ostatn\u00e9 str\u00e1nky\u2026"
+},
+"stillCheckingNote": {
+"message": "Kontrola niektor\u00fdch pobytov trv\u00e1 dlh\u0161ie. Karta sa aktualizuje, ke\u010f pr\u00edde odpove\u010f."
+},
+"noAnswer": {
+"message": "Ceny sa teraz nepodarilo z\u00edska\u0165."
+},
+"tryAgain": {
+"message": "Sk\u00fasi\u0165 znova"
+},
+"emptyNotFound": {
+"message": "Toto ubytovanie sme nena\u0161li v Google Hotels, odkia\u013e poch\u00e1dzaj\u00fa na\u0161e ceny."
+},
+"emptyParty": {
+"message": "\u017diadna rezerva\u010dn\u00e1 str\u00e1nka, ktor\u00fa porovn\u00e1vame, neuv\u00e1dza na tieto d\u00e1tumy cenu, ani pre va\u0161u skupinu (\ue0001\ue001), ani za izbu pre 2 osoby."
+},
+"emptyZero": {
+"message": "Google Hotels, odkia\u013e poch\u00e1dzaj\u00fa na\u0161e ceny, moment\u00e1lne nezobrazuje pre tento hotel na tieto d\u00e1tumy \u017eiadne ceny."
+},
+"emptyFar": {
+"message": "Google Hotels, odkia\u013e poch\u00e1dzaj\u00fa na\u0161e ceny, zobrazuje ceny pribli\u017ene na 330 dn\u00ed dopredu. Pre tento pobyt by sa mali objavi\u0165 okolo \ue0001\ue001."
+},
+"emptyGeneric": {
+"message": "Skontrolovali sme rezerva\u010dn\u00e9 str\u00e1nky, ktor\u00e9 porovn\u00e1vame, ale ceny pre tento hotel sa teraz nepodarilo potvrdi\u0165."
+},
+"npWatchLead": {
+"message": "Raz denne skontrolujeme rezerva\u010dn\u00e9 weby, ktor\u00e9 porovn\u00e1vame, a po\u0161leme v\u00e1m e-mail, ke\u010f niektor\u00fd z nich pon\u00fakne cenu pre tento pobyt."
+},
+"streakNotFound": {
+"message": "Toto ubytovanie sme nena\u0161li v Google Hotels, odkia\u013e poch\u00e1dzaj\u00fa na\u0161e ceny."
+},
+"streakParty": {
+"message": "St\u00e1le tu nie je uveden\u00e1 cena pre va\u0161u skupinu (\ue0001\ue001) ani za izbu pre 2 osoby."
+},
+"streakGeneric": {
+"message": "St\u00e1le tu nie je uveden\u00e1 cena. Ka\u017ed\u00fa str\u00e1nku hotela kontrolujeme \u010falej."
+},
+"watchRateAppears": {
+"message": "Po\u0161lite mi e-mail, ke\u010f web pon\u00fakne cenu"
+},
+"npSearchLead": {
+"message": "Vyh\u013eadajte ho na inej str\u00e1nke (\ue0001\ue001, \ue0002\ue001):"
+},
+"noneLinkLabel": {
+"message": "H\u013eada\u0165 na \ue0001\ue001: \ue0002\ue001 (otvor\u00ed sa na novej karte)"
+},
+"noneStay": {
+"message": "\ue0001\ue001, \ue0002\ue001, \ue0003\ue001"
+},
+"npSearchNote": {
+"message": "Z t\u00fdchto str\u00e1nok nem\u00e1me \u017eiadnu cenu a z t\u00fdchto odkazov ni\u010d nezar\u00e1bame."
+},
+"stayLine": {
+"message": "\ue0001\ue001 \u00b7 \ue0002\ue001 (\ue0003\ue001) \u00b7 \ue0004\ue001"
+},
+"stayLineNoNights": {
+"message": "\ue0001\ue001 \u00b7 \ue0002\ue001 \u00b7 \ue0003\ue001"
+},
+"stayLineNoAdults": {
+"message": "\ue0001\ue001 \u00b7 \ue0002\ue001 (\ue0003\ue001)"
+},
+"watchIfPriceDrops": {
+"message": "Po\u0161lite mi e-mail, ak cena klesne"
+},
+"watchIfDrops": {
+"message": "Po\u0161lite mi e-mail, ak klesne"
+},
+"watchSet": {
+"message": "Nastavi\u0165 upozornenie na pokles ceny"
+},
+"emailLabel": {
+"message": "V\u00e1\u0161 e-mail pre upozornenie na pokles ceny"
+},
+"watchPrivacy": {
+"message": "E-maily len o tomto pobyte a najviac jedno upozornenie na pokles ceny. Bez \u00fa\u010dtu. Odhl\u00e1senie jedn\u00fdm kliknut\u00edm."
+},
+"npWatchPrivacy": {
+"message": "E-maily len o tomto pobyte. Bez \u00fa\u010dtu. Odhl\u00e1senie jedn\u00fdm kliknut\u00edm."
+},
+"emailsEnglish": {
+"message": "E-maily s\u00fa v angli\u010dtine."
+},
+"watchAlready": {
+"message": "Tento pobyt u\u017e sledujete. Va\u0161e skor\u0161ie potvrdenie st\u00e1le plat\u00ed."
+},
+"watchSpamNew": {
+"message": "Potvrdenie v\u00e1m posielame z adresy alerts@underbook.co. Ak do nieko\u013ek\u00fdch min\u00fat nepr\u00edde do doru\u010denej po\u0161ty, pozrite sa do prie\u010dinka so spamom alebo nevy\u017eiadanou po\u0161tou a ozna\u010dte ho ako \u201eNie je spam\u201c, aby k v\u00e1m pri\u0161lo aj upozornenie na cenu."
+},
+"watchSpamAlready": {
+"message": "Predch\u00e1dzaj\u00face potvrdenie pri\u0161lo z adresy alerts@underbook.co. Ak ho nem\u00f4\u017eete n\u00e1js\u0165, pozrite sa do prie\u010dinka so spamom alebo nevy\u017eiadanou po\u0161tou a ozna\u010dte ho ako \u201eNie je spam\u201c, aby k v\u00e1m pri\u0161lo aj upozornenie na cenu."
+},
+"settingUp": {
+"message": "Nastavujeme sledovanie\u2026"
+},
+"watchFailed": {
+"message": "Sledovanie sa nepodarilo nastavi\u0165. Sk\u00faste to znova."
+},
+"errEmail": {
+"message": "Zadajte platn\u00fd e-mail."
+},
+"priceWatchOn": {
+"message": "Sledovanie ceny je zapnut\u00e9"
+},
+"watchOn": {
+"message": "Sledovanie je zapnut\u00e9"
+},
+"onetapWatching": {
+"message": "Sledovanie ceny je zapnut\u00e9. Po\u0161leme v\u00e1m e-mail, ak bude trhov\u00e1 cena pri dvoch denn\u00fdch kontrol\u00e1ch ni\u017e\u0161ia aspo\u0148 o 5 %."
+},
+"onetapPending": {
+"message": "Sledovanie je zapnut\u00e9. Po\u0161leme v\u00e1m e-mail, ke\u010f sa objav\u00ed cena, a potom, ak bude pri dvoch denn\u00fdch kontrol\u00e1ch ni\u017e\u0161ia aspo\u0148 o 5 %."
+},
+"changeEmail": {
+"message": "nie ste to vy? zmeni\u0165 e-mail"
+},
+"watchingAt": {
+"message": "Sledujeme cenu \ue0001\ue001 (trhov\u00e1 cena na tieto d\u00e1tumy, \ue0002\ue001). Na \ue0003\ue001 po\u0161leme e-mail, ak bude pri dvoch denn\u00fdch kontrol\u00e1ch po sebe ni\u017e\u0161ia aspo\u0148 o 5 %."
+},
+"watchingPending": {
+"message": "Sledujeme. Kontrolujeme raz denne a na \ue0001\ue001 po\u0161leme e-mail, ke\u010f sa na tieto d\u00e1tumy objav\u00ed cena, a potom, ak bude trhov\u00e1 cena pri dvoch denn\u00fdch kontrol\u00e1ch po sebe ni\u017e\u0161ia aspo\u0148 o 5 %."
+},
+"bookedCheck": {
+"message": "Tento pobyt u\u017e m\u00e1m rezervovan\u00fd"
+},
+"bookedHelp": {
+"message": "Kontrolujeme raz denne, k\u00fdm neskon\u010d\u00ed bezplatn\u00e9 zru\u0161enie. Ak bude uveden\u00e1 cena pri dvoch denn\u00fdch kontrol\u00e1ch po sebe ni\u017e\u0161ia aspo\u0148 o 5 %, po\u0161leme v\u00e1m e-mail, aby ste mohli rezervova\u0165 znova. Pred novou rezerv\u00e1ciou skontrolujte izbu."
+},
+"bookedPaidLabel": {
+"message": "Cena, ktor\u00fa ste zaplatili za noc, vr\u00e1tane dan\u00ed a poplatkov (\ue0001\ue001)"
+},
+"bookedCancelLabel": {
+"message": "Bezplatn\u00e9 zru\u0161enie do"
+},
+"optional": {
+"message": "(nepovinn\u00e9)"
+},
+"watchMyBooking": {
+"message": "Sledova\u0165 moju rezerv\u00e1ciu"
+},
+"bookingWatchOn": {
+"message": "Sledovanie rezerv\u00e1cie je zapnut\u00e9"
+},
+"errPaid": {
+"message": "Zadajte cenu, ktor\u00fa ste zaplatili za noc."
+},
+"errDate": {
+"message": "Zadajte cel\u00fd d\u00e1tum alebo nechajte pole pr\u00e1zdne."
+},
+"bookedEnded": {
+"message": "Bezplatn\u00e9 zru\u0161enie sa u\u017e skon\u010dilo, tak\u017ee nie je \u010do rezervova\u0165 znova."
+},
+"bookedAfterCi": {
+"message": "D\u00e1tum bezplatn\u00e9ho zru\u0161enia mus\u00ed by\u0165 v de\u0148 pr\u00edchodu alebo sk\u00f4r."
+},
+"bookedDone": {
+"message": "Sledujeme va\u0161u rezerv\u00e1ciu. Po\u0161leme v\u00e1m e-mail, ak sa pred d\u00e1tumom \ue0001\ue001 objav\u00ed ni\u017e\u0161ia cena."
+},
+"bookedDoneCheckin": {
+"message": "Sledujeme va\u0161u rezerv\u00e1ciu. Po\u0161leme v\u00e1m e-mail, ak sa pred pr\u00edchodom objav\u00ed ni\u017e\u0161ia cena."
+},
+"werrDates": {
+"message": "Zadajte d\u00e1tumy svojho pobytu."
+},
+"werrPaid": {
+"message": "Zadajte cenu, ktor\u00fa ste zaplatili za noc, vr\u00e1tane dan\u00ed a poplatkov."
+},
+"werrCurrency": {
+"message": "Ceny v tejto mene zatia\u013e nevieme skontrolova\u0165."
+},
+"werrCancelDate": {
+"message": "Zadajte d\u00e1tum bezplatn\u00e9ho zru\u0161enia ako d\u00e1tum."
+},
+"werrStarted": {
+"message": "V\u00e1\u0161 pobyt sa u\u017e za\u010dal, tak\u017ee nie je \u010do rezervova\u0165 znova."
+},
+"werrPast": {
+"message": "D\u00e1tum pr\u00edchodu u\u017e uplynul. Vyberte pobyt od dne\u0161n\u00e9ho d\u0148a."
+},
+"headLower": {
+"message": "Na \ue0002\ue001 cena ni\u017e\u0161ia o \ue0001\ue001, \ue0003\ue001"
+},
+"headLowerStay": {
+"message": "Na \ue0002\ue001 cena ni\u017e\u0161ia o \ue0001\ue001"
+},
+"headLowerNoAmt": {
+"message": "Na \ue0001\ue001 je uveden\u00e1 ni\u017e\u0161ia cena, \ue0002\ue001"
+},
+"headLowerStayNoAmt": {
+"message": "Na \ue0001\ue001 je uveden\u00e1 ni\u017e\u0161ia cena"
+},
+"stRoomNotConfirmed": {
+"message": "izba nepotvrden\u00e1"
+},
+"listStateMay": {
+"message": "m\u00f4\u017ee \u00eds\u0165 o in\u00fa izbu"
+},
+"stDifferentRoom": {
+"message": "in\u00e1 izba"
+},
+"stSameRoomName": {
+"message": "rovnak\u00fd n\u00e1zov izby"
+},
+"stSameRoomNameAs": {
+"message": "rovnak\u00fd n\u00e1zov izby ako na \ue0001\ue001"
+},
+"goingRate": {
+"message": "Trhov\u00e1 cena"
+},
+"openGrab": {
+"message": "Otvori\u0165 na \ue0001\ue001 a rezervova\u0165"
+},
+"openCheckRoom": {
+"message": "Otvori\u0165 na \ue0001\ue001 a skontrolova\u0165 izbu"
+},
+"openOn": {
+"message": "Otvori\u0165 na \ue0001\ue001"
+},
+"preEst": {
+"message": "\ue0001\ue001 uv\u00e1dza \ue0002\ue001 a neuv\u00e1dza \u017eiadne dane; \ue0003\ue001 zah\u0155\u0148a aj dane, ktor\u00e9 uv\u00e1dzaj\u00fa ostatn\u00e9 str\u00e1nky. Pri platbe porovnajte celkov\u00fa sumu."
+},
+"prePos": {
+"message": "Bez dan\u00ed uv\u00e1dza \ue0001\ue001 \ue0002\ue001."
+},
+"preStay": {
+"message": "\ue0001\ue001 bez dan\u00ed: pribli\u017ene \ue0002\ue001, \ue0003\ue001 za \ue0004\ue001. Str\u00e1nky rozde\u013euj\u00fa dane a poplatky r\u00f4zne, preto pri platbe porovnajte celkov\u00fa sumu."
+},
+"preNight": {
+"message": "\ue0001\ue001 bez dan\u00ed: pribli\u017ene \ue0002\ue001. Str\u00e1nky rozde\u013euj\u00fa dane a poplatky r\u00f4zne, preto pri platbe porovnajte celkov\u00fa sumu."
+},
+"preOwn": {
+"message": "Suma pre \ue0001\ue001 je najni\u017e\u0161ia cena, ktor\u00fa t\u00e1to str\u00e1nka uv\u00e1dza na tieto d\u00e1tumy, pribli\u017ene \ue0002\ue001 za \ue0003\ue001 bez dan\u00ed. T\u00e1to str\u00e1nka m\u00f4\u017ee ako prv\u00fa zobrazi\u0165 vy\u0161\u0161iu cenu (napr\u00edklad s ra\u0148ajkami)."
+},
+"allInUnavailable": {
+"message": "Celkov\u00e9 ceny vr\u00e1tane dan\u00ed a poplatkov nie s\u00fa pre tento pobyt k dispoz\u00edcii."
+},
+"allInUnavailableLine": {
+"message": "Celkov\u00e9 ceny vr\u00e1tane dan\u00ed a poplatkov nie s\u00fa pre tento pobyt k dispoz\u00edcii. Pred rezerv\u00e1ciou porovnajte celkov\u00e9 sumy pri platbe."
+},
+"roomNameMatches": {
+"message": "N\u00e1zov izby sa zhoduje: \ue0001\ue001"
+},
+"namedRoomMatched": {
+"message": "Pomenovan\u00e1 izba sa zhoduje"
+},
+"roomLinePrice": {
+"message": "Cena na \ue0001\ue001 plat\u00ed pre: \ue0002\ue001."
+},
+"roomLineGoing": {
+"message": "Trhov\u00e1 cena plat\u00ed pre: \ue0001\ue001."
+},
+"diffRoomPossible": {
+"message": "Mo\u017eno in\u00fd typ izby, pred rezerv\u00e1ciou skontrolujte"
+},
+"listAnyRoom": {
+"message": "M\u00f4\u017ee \u00eds\u0165 o in\u00fa izbu"
+},
+"listAnyRoomNonref": {
+"message": "M\u00f4\u017ee \u00eds\u0165 o in\u00fa izbu alebo o nevratn\u00fa cenu"
+},
+"listRoomOther": {
+"message": "m\u00f4\u017ee sa l\u00ed\u0161i\u0165 od izby na tejto str\u00e1nke"
+},
+"listNonref": {
+"message": "Cena m\u00f4\u017ee by\u0165 nevratn\u00e1"
+},
+"listLowest": {
+"message": "Najni\u017e\u0161ia cena"
+},
+"listBaseLow": {
+"message": "Najni\u017e\u0161ia cena tohto webu na tieto d\u00e1tumy"
+},
+"evSame": {
+"message": "Rovnak\u00fd n\u00e1zov izby: \ue0001\ue001 \ue0002\ue001 a \ue0003\ue001 \ue0004\ue001."
+},
+"onSite": {
+"message": "na \ue0001\ue001"
+},
+"here": {
+"message": "tu"
+},
+"evNotMatchedPage": {
+"message": "Nepriraden\u00e9 k izbe na \ue0001\ue001, preto pred rezerv\u00e1ciou skontrolujte izbu."
+},
+"evNotCompared": {
+"message": "Neporovnan\u00e9 s izbou na \ue0001\ue001."
+},
+"evSiteRoomNotCompared": {
+"message": "Izba na \ue0001\ue001 nebola porovnan\u00e1, preto ju pred rezerv\u00e1ciou skontrolujte."
+},
+"evPageRoomNotCompared": {
+"message": "Izba na tejto str\u00e1nke nebola porovnan\u00e1, preto ju pred rezerv\u00e1ciou skontrolujte."
+},
+"evNoRoom": {
+"message": "\ue0001\ue001 neuv\u00e1dza n\u00e1zov izby. Pred rezerv\u00e1ciou ju skontrolujte."
+},
+"evNoGoing": {
+"message": "\ue0001\ue001 uv\u00e1dza \ue0002\ue001; \u017eiadna str\u00e1nka s trhovou cenou neuv\u00e1dza n\u00e1zov svojej izby."
+},
+"evGoing": {
+"message": "\ue0001\ue001 uv\u00e1dza \ue0002\ue001; trhov\u00e1 cena plat\u00ed pre \ue0003\ue001."
+},
+"relDifferent": {
+"message": "In\u00e1 izba."
+},
+"relSimilar": {
+"message": "Podobn\u00e9, ale nie je to d\u00f4kaz."
+},
+"relUnclear": {
+"message": "Nie je ist\u00e9, \u017ee ide o t\u00fa ist\u00fa izbu."
+},
+"lowestLine": {
+"message": "Najni\u017e\u0161ia: \ue0001\ue001 \ue0002\ue001 na \ue0003\ue001 (\ue0004\ue001)."
+},
+"roomNotConfirmedQ": {
+"message": "izba nepotvrden\u00e1: \ue0001\ue001"
+},
+"noRoomNamed": {
+"message": "izba neuveden\u00e1"
+},
+"flexNote": {
+"message": "Na \ue0001\ue001 je uveden\u00e9 bezplatn\u00e9 zru\u0161enie: m\u00f4\u017eete rezervova\u0165, skontrolova\u0165 izbu v potvrden\u00ed a zru\u0161i\u0165 pred term\u00ednom, ak to nie je t\u00e1, ktor\u00fa chcete."
+},
+"flexSay": {
+"message": "Na \ue0001\ue001 je uveden\u00e9 bezplatn\u00e9 zru\u0161enie."
+},
+"memberOwn": {
+"message": "\ue0001\ue001 uv\u00e1dza \ue0002\ue001 \ue0003\ue001 pre prihl\u00e1sen\u00fdch \u010dlenov. Cena \ue0004\ue001 uveden\u00e1 vy\u0161\u0161ie je cena bez prihl\u00e1senia."
+},
+"memberOther": {
+"message": "Ceny len pre \u010dlenov sa nezapo\u010d\u00edtavaj\u00fa: \ue0001\ue001 uv\u00e1dza \ue0002\ue001 \ue0003\ue001 pre prihl\u00e1sen\u00fdch \u010dlenov, bez prihl\u00e1senia \ue0004\ue001."
+},
+"ownRow": {
+"message": "Vlastn\u00fd web hotela"
+},
+"ownIs": {
+"message": "\ue0001\ue001 je vlastn\u00fd web hotela."
+},
+"ownNone": {
+"message": "Google na tieto d\u00e1tumy nezobrazuje \u017eiadnu cenu z vlastn\u00e9ho webu hotela. Hotel ju napriek tomu m\u00f4\u017ee ma\u0165."
+},
+"trustSignIn": {
+"message": "T\u00e1to str\u00e1nka v\u00e1s m\u00f4\u017ee po\u017eiada\u0165 o prihl\u00e1senie, aby ste videli t\u00fato cenu."
+},
+"trustLegit": {
+"message": "D\u00e1 sa \ue0001\ue001 d\u00f4verova\u0165?"
+},
+"notePricedFor": {
+"message": "Ceny s\u00fa za izbu pre skupinu: \ue0001\ue001. \u017diadna str\u00e1nka neuviedla cenu pre skupinu (\ue0002\ue001) v jednej izbe, preto rezervujte po izb\u00e1ch."
+},
+"noteClamped": {
+"message": "Ceny s\u00fa pre 6 dospel\u00fdch na izbu, viac vyh\u013ead\u00e1vanie nedok\u00e1\u017ee naceni\u0165. Va\u0161a skupina m\u00e1 \ue0001\ue001 os\u00f4b, preto rezervujte po izb\u00e1ch."
+},
+"notePos": {
+"message": "Toto s\u00fa ceny, ktor\u00e9 str\u00e1nky uv\u00e1dzaj\u00fa pre n\u00e1v\u0161tevn\u00edka z krajiny \ue0001\ue001, zobrazen\u00e9 v mene \ue0002\ue001. Str\u00e1nka v\u00e1m m\u00f4\u017ee zobrazi\u0165 in\u00fa cenu."
+},
+"noteCur": {
+"message": "T\u00e1to str\u00e1nka uv\u00e1dza ceny v mene \ue0001\ue001, ktor\u00fa Underbook zatia\u013e nevie skontrolova\u0165, preto s\u00fa tieto ceny v mene \ue0002\ue001."
+},
+"feesListed": {
+"message": "Uveden\u00e1 cena. Rezortn\u00e9 poplatky alebo poplatky ubytovania nemusia by\u0165 zahrnut\u00e9, overte pri platbe."
+},
+"allInDef": {
+"message": "Vr\u00e1tane dan\u00ed a poplatkov = dane a poplatky tak, ako ich uv\u00e1dza ka\u017ed\u00e1 str\u00e1nka; rezortn\u00fd alebo destina\u010dn\u00fd poplatok m\u00f4\u017ee by\u0165 navy\u0161e."
+},
+"listAllInDef": {
+"message": "Vr\u00e1tane dan\u00ed a poplatkov = dane a poplatky tak, ako ich uv\u00e1dza ka\u017ed\u00e1 str\u00e1nka; rezortn\u00fd alebo destina\u010dn\u00fd poplatok m\u00f4\u017ee by\u0165 navy\u0161e."
+},
+"feeResort": {
+"message": "rezortn\u00fd poplatok"
+},
+"feeDestination": {
+"message": "destina\u010dn\u00fd poplatok"
+},
+"feeProperty": {
+"message": "poplatok ubytovania"
+},
+"feeIn": {
+"message": "Cena na \ue0001\ue001 zah\u0155\u0148a \ue0003\ue001 \ue0002\ue001, ktor\u00fd uv\u00e1dza t\u00e1to str\u00e1nka."
+},
+"feeInStay": {
+"message": "Cena na \ue0001\ue001 zah\u0155\u0148a \ue0003\ue001 \ue0002\ue001 za pobyt, ako uv\u00e1dza t\u00e1to str\u00e1nka."
+},
+"feeOther": {
+"message": "Suma na \ue0001\ue001 tento poplatok mo\u017eno nezah\u0155\u0148a; v takom pr\u00edpade si ho hotel vyberie na mieste."
+},
+"feeOtherFlip": {
+"message": "Suma na \ue0001\ue001 tento poplatok mo\u017eno nezah\u0155\u0148a; v takom pr\u00edpade si ho hotel vyberie na mieste a cena na \ue0001\ue001 nemus\u00ed by\u0165 ni\u017e\u0161ia."
+},
+"feeFine": {
+"message": "Drobn\u00e9 p\u00edsmo na tejto str\u00e1nke uv\u00e1dza poplatok, ktor\u00fd ceny izieb nezobrazuj\u00fa: \ue0001\ue001. Ceny uveden\u00e9 vy\u0161\u0161ie ho mo\u017eno nezah\u0155\u0148aj\u00fa."
+},
+"allFiguresIn": {
+"message": "V\u0161etky sumy v mene \ue0001\ue001."
+},
+"affil": {
+"message": "S\u00fa to vlastn\u00e9 odkazy ka\u017edej str\u00e1nky; Underbook na nich ni\u010d nezar\u00e1ba a nikdy nemen\u00ed, ktor\u00e9 ceny Underbook zobrazuje."
+},
+"youBook": {
+"message": "Rezervujete na str\u00e1nke, ktor\u00fa si vyberiete."
+},
+"checkRoomCancel": {
+"message": "Pred rezerv\u00e1ciou skontrolujte izbu a podmienky zru\u0161enia."
+},
+"shareRow": {
+"message": "\ue0001\ue001: \ue0002\ue001."
+},
+"hostLowest": {
+"message": "\ue0001\ue001 u\u017e uv\u00e1dza najni\u017e\u0161iu cenu, ktor\u00fa sme na\u0161li: \ue0002\ue001 \ue0003\ue001."
+},
+"hostLowestSay": {
+"message": "\ue0001\ue001 uv\u00e1dza najni\u017e\u0161iu cenu, ktor\u00fa Underbook na\u0161iel: \ue0002\ue001 \ue0003\ue001."
+},
+"parityRoomed": {
+"message": "\u017diadna str\u00e1nka, ktor\u00e1 uv\u00e1dza n\u00e1zov izby, neuv\u00e1dza cenu pod \ue0001\ue001."
+},
+"parityNoRooms": {
+"message": "\u017diadna str\u00e1nka neuv\u00e1dza menej ako \ue0001\ue001, hoci \u017eiadna neuk\u00e1zala podrobnosti o izbe."
+},
+"parityCheckedSite": {
+"message": "\u017diadna str\u00e1nka, ktor\u00fa sme skontrolovali, teraz neuv\u00e1dza tento pobyt o 5 % alebo viac pod cenou na \ue0001\ue001."
+},
+"parityForYouSite": {
+"message": "\u017diadna str\u00e1nka s cenami pre v\u00e1s teraz neuv\u00e1dza tento pobyt o 5 % alebo viac pod cenou na \ue0001\ue001."
+},
+"parityCheckedGoing": {
+"message": "\u017diadna str\u00e1nka, ktor\u00fa sme skontrolovali, teraz neuv\u00e1dza tento pobyt o 5 % alebo viac pod trhovou cenou."
+},
+"parityForYouGoing": {
+"message": "\u017diadna str\u00e1nka s cenami pre v\u00e1s teraz neuv\u00e1dza tento pobyt o 5 % alebo viac pod trhovou cenou."
+},
+"openAt": {
+"message": "Otvori\u0165 \ue0001\ue001: \ue0002\ue001 \ue0003\ue001"
+},
+"parityLow": {
+"message": "Najni\u017e\u0161ia cena, ktor\u00fa sme na\u0161li: \ue0001\ue001, \ue0002\ue001, oproti \ue0004\ue001 na \ue0003\ue001."
+},
+"floorEst": {
+"message": "\ue0001\ue001 je uveden\u00e1 cena bez uveden\u00fdch dan\u00ed. Pribli\u017ene \ue0002\ue001 s odhadovan\u00fdmi da\u0148ami."
+},
+"floorPre": {
+"message": "\ue0001\ue001 je bez dan\u00ed."
+},
+"floorListed": {
+"message": "Uveden\u00e9 s da\u0148ami: pribli\u017ene \ue0001\ue001."
+},
+"floorAllIn": {
+"message": "Pribli\u017ene \ue0001\ue001 vr\u00e1tane dan\u00ed a poplatkov."
+},
+"aboutPrice": {
+"message": "Pribli\u017ene \ue0001\ue001 \ue0002\ue001."
+},
+"hostAboveNote": {
+"message": "\ue0001\ue001 uv\u00e1dza na va\u0161e d\u00e1tumy cenu o \ue0002\ue001 % ni\u017e\u0161iu ne\u017e najni\u017e\u0161ia uveden\u00e1 cena na \ue0003\ue001."
+},
+"hostAboveSay": {
+"message": "\ue0001\ue001 uv\u00e1dza na tieto d\u00e1tumy cenu o \ue0002\ue001 % ni\u017e\u0161iu ne\u017e najni\u017e\u0161ia uveden\u00e1 cena na \ue0003\ue001."
+},
+"theirRoom": {
+"message": "Ich cena plat\u00ed pre: \ue0001\ue001."
+},
+"theirNoRoom": {
+"message": "Neuv\u00e1dzaj\u00fa, pre ktor\u00fa izbu t\u00e1to cena plat\u00ed, preto pred rezerv\u00e1ciou skontrolujte izbu."
+},
+"fcListed": {
+"message": "Bezplatn\u00e9 zru\u0161enie je uveden\u00e9."
+},
+"watchLead": {
+"message": "Dostanete e-mail, ak cena tohto pobytu klesne"
+},
+"watchBack": {
+"message": "Vraciate sa k tomuto pobytu? M\u00f4\u017eeme ho za v\u00e1s kontrolova\u0165 ka\u017ed\u00fd de\u0148."
+},
+"watchRule": {
+"message": "Raz denne kontrolujeme trhov\u00fa cenu a po\u0161leme v\u00e1m e-mail, ak bude pri dvoch denn\u00fdch kontrol\u00e1ch po sebe ni\u017e\u0161ia aspo\u0148 o 5 %."
+},
+"bookingTip": {
+"message": "Rezervujete teraz? Vyberte cenu s bezplatn\u00fdm zru\u0161en\u00edm, aby ste mohli rezervova\u0165 znova, ak cena klesne."
+},
+"notReady": {
+"message": "E\u0161te nie ste pripraven\u00ed rezervova\u0165?"
+},
+"seenNote": {
+"message": "Naposledy skontrolovan\u00e9 \ue0001\ue001: trhov\u00e1 cena \ue0002\ue001 \ue0003\ue001. Teraz \ue0004\ue001, \ue0005\ue001."
+},
+"moveSame": {
+"message": "pribli\u017ene rovnako"
+},
+"moveDown": {
+"message": "ni\u017e\u0161ie o \ue0001\ue001"
+},
+"moveUp": {
+"message": "vy\u0161\u0161ie o \ue0001\ue001"
+},
+"shareBtn": {
+"message": "Zdie\u013ea\u0165 t\u00fato kontrolu"
+},
+"shareLinkLabel": {
+"message": "Odkaz na t\u00fato kontrolu"
+},
+"shareCopied": {
+"message": "Skop\u00edrovali sme odkaz na t\u00fato kontrolu aj s t\u00fdm, \u010do na\u0161la."
+},
+"shareCopyHand": {
+"message": "Skop\u00edrujte tento odkaz a zdie\u013eajte kontrolu."
+},
+"shareIntro": {
+"message": "Kontrola cien hotela \ue0001\ue001: \ue0002\ue001, \ue0003\ue001 (\ue0004\ue001)."
+},
+"sharePerRoom": {
+"message": "Ceny s\u00fa za izbu pre skupinu: \ue0001\ue001."
+},
+"shareClamped": {
+"message": "Ceny s\u00fa pre 6 dospel\u00fdch na izbu."
+},
+"shareFees": {
+"message": "Rezortn\u00e9 poplatky alebo poplatky ubytovania nemusia by\u0165 zahrnut\u00e9."
+},
+"shareAgain": {
+"message": "Odkaz spust\u00ed kontrolu znova s dne\u0161n\u00fdmi cenami."
+},
+"tbResult": {
+"message": "Underbook: \ue0001\ue001 Kliknut\u00edm zobraz\u00edte kartu."
+},
+"tbSite": {
+"message": "Underbook funguje na \ue0001\ue001. Otvorte hotel so svojimi d\u00e1tumami a s\u00e1m skontroluje ostatn\u00e9 rezerva\u010dn\u00e9 str\u00e1nky. Kliknut\u00edm skontrolujete t\u00fato str\u00e1nku."
+},
+"tbChecking": {
+"message": "Underbook kontroluje ostatn\u00e9 rezerva\u010dn\u00e9 str\u00e1nky pre tento pobyt."
+},
+"dropLabel": {
+"message": "Ozna\u010di\u0165 panel s n\u00e1strojmi, ak cena tohto pobytu klesne"
+},
+"dropOn": {
+"message": "Zapnut\u00e9. Underbook bude tento pobyt kontrolova\u0165 raz denne a\u017e 14 dn\u00ed, odo\u0161le pritom tie ist\u00e9 \u00fadaje ako t\u00e1to kontrola a ozna\u010d\u00ed svoju ikonu, ak trhov\u00e1 cena klesne o 5 % alebo viac."
+},
+"dropOff": {
+"message": "Vypnut\u00e9. Underbook u\u017e va\u0161e pobyty s\u00e1m znova kontrolova\u0165 nebude."
+},
+"dropPin": {
+"message": "Pripnite si Underbook z menu s dielikom sklada\u010dky (Roz\u0161\u00edrenia), aby ste ozna\u010denie videli."
+},
+"dropOpened": {
+"message": "Underbook ozna\u010dil svoju ikonu pre tento pobyt, preto\u017ee trhov\u00e1 cena tohto pobytu od va\u0161ej kontroly klesla o 5 % alebo viac."
+},
+"dropStop": {
+"message": "Zastavi\u0165 tieto ozna\u010denia"
+},
+"dropDone": {
+"message": "Hotovo. Underbook sa u\u017e s\u00e1m nebude pozera\u0165 na pobyty, ktor\u00e9 ste skontrolovali, ani ozna\u010dova\u0165 svoju ikonu."
+},
+"reviewAskText": {
+"message": "Hodnotenie v obchode \ue0001\ue001, dobr\u00e9 \u010di zl\u00e9, pom\u00e1ha in\u00fdm cestovate\u013eom n\u00e1js\u0165 Underbook."
+},
+"rateAskWin": {
+"message": "Otvorili ste ni\u017e\u0161iu cenu, ktor\u00fa na\u0161iel Underbook. Hodnotenie v obchode \ue0001\ue001, dobr\u00e9 \u010di zl\u00e9, pom\u00e1ha in\u00fdm cestovate\u013eom n\u00e1js\u0165 Underbook."
+},
+"reviewAskLink": {
+"message": "Ohodnoti\u0165 Underbook"
+},
+"storeCws": {
+"message": "Chrome Web Store"
+},
+"storeEdge": {
+"message": "Edge Add-ons"
+},
+"storeAmo": {
+"message": "Firefox Add-ons"
+},
+"storeOpera": {
+"message": "Opera add-ons"
+},
+"notNow": {
+"message": "Teraz nie"
+},
+"tipList": {
+"message": "Underbook je zapnut\u00fd. Kontroluje jeden hotel naraz, na vlastnej str\u00e1nke hotela. Otvorte hotel z tohto zoznamu a uk\u00e1\u017ee v\u00e1m, \u010di m\u00e1 in\u00e1 rezerva\u010dn\u00e1 str\u00e1nka na va\u0161e d\u00e1tumy ni\u017e\u0161iu cenu."
+},
+"tipSite": {
+"message": "Underbook funguje na \ue0001\ue001. Otvorte hotel so svojimi d\u00e1tumami a uk\u00e1\u017ee v\u00e1m, \u010di m\u00e1 in\u00e1 rezerva\u010dn\u00e1 str\u00e1nka na tento pobyt ni\u017e\u0161iu cenu."
+},
+"tipCap": {
+"message": "Underbook zobrazuje tak\u00fdto tip na \ue0002\ue001 najviac raz za \ue0001\ue001 dn\u00ed."
+},
+"tipPin": {
+"message": "Pripnite si Underbook z menu s dielikom sklada\u010dky (Roz\u0161\u00edrenia) a jeho ikona bude ukazova\u0165 ON na str\u00e1nkach, kde funguje."
+},
+"tipOk": {
+"message": "Rozumiem"
+},
+"tipOff": {
+"message": "U\u017e nezobrazova\u0165 tipy"
+},
+"cfRegion": {
+"message": "Underbook: sledova\u0165 t\u00fato rezerv\u00e1ciu"
+},
+"cfHead": {
+"message": "Sledova\u0165, \u010di sa pre t\u00fato rezerv\u00e1ciu objav\u00ed ni\u017e\u0161ia cena?"
+},
+"cfRule": {
+"message": "Underbook m\u00f4\u017ee tento pobyt kontrolova\u0165 raz denne, k\u00fdm neskon\u010d\u00ed bezplatn\u00e9 zru\u0161enie. Ak bude uveden\u00e1 cena pri dvoch denn\u00fdch kontrol\u00e1ch po sebe ni\u017e\u0161ia aspo\u0148 o 5 %, po\u0161leme v\u00e1m jeden e-mail, aby ste mohli rezervova\u0165 znova."
+},
+"cfRemind7": {
+"message": "Pripomenieme v\u00e1m to aj t\u00fd\u017ede\u0148 pred koncom bezplatn\u00e9ho zru\u0161enia a e\u0161te raz de\u0148 pred n\u00edm."
+},
+"cfRemind1": {
+"message": "Pripomenieme v\u00e1m aj de\u0148 predt\u00fdm, ako skon\u010d\u00ed bezplatn\u00e9 zru\u0161enie."
+},
+"cfHelpTotal": {
+"message": "Vypo\u010d\u00edtan\u00e9 z celkovej sumy \ue0001\ue001 na tejto str\u00e1nke za \ue0002\ue001. Ak t\u00e1to suma nezah\u0155\u0148a dane alebo poplatky, cenu zme\u0148te."
+},
+"cfHelpNightly": {
+"message": "Prevzat\u00e9 z tejto str\u00e1nky. Ak cena nezah\u0155\u0148a dane alebo poplatky, zme\u0148te ju."
+},
+"cfHelpNone": {
+"message": "Zadajte, ko\u013eko ste zaplatili za noc, vr\u00e1tane dan\u00ed a poplatkov."
+},
+"cfCancelHelp": {
+"message": "Z tejto str\u00e1nky. Presn\u00fd \u010das si overte v potvrden\u00ed."
+},
+"adultsLabel": {
+"message": "Dospel\u00ed"
+},
+"cfEmailLabel": {
+"message": "V\u00e1\u0161 e-mail pre upozornenia k tejto rezerv\u00e1cii"
+},
+"cfGo": {
+"message": "Sledova\u0165 t\u00fato rezerv\u00e1ciu"
+},
+"noThanks": {
+"message": "Nie, \u010fakujem"
+},
+"cfFine": {
+"message": "Z tejto str\u00e1nky sa ni\u010d neodo\u0161le, k\u00fdm nestla\u010d\u00edte tla\u010didlo. Underbook ne\u010d\u00edta \u010d\u00edslo va\u0161ej rezerv\u00e1cie, meno ani platobn\u00e9 \u00fadaje. E-maily len o tejto rezerv\u00e1cii. Odhl\u00e1senie jedn\u00fdm kliknut\u00edm."
+},
+"errAdults": {
+"message": "Zadajte po\u010det dospel\u00fdch."
+},
+"cfAlready": {
+"message": "T\u00fato rezerv\u00e1ciu u\u017e sledujete. Va\u0161e skor\u0161ie potvrdenie st\u00e1le plat\u00ed."
+},
+"cfDone7": {
+"message": "Sledujeme va\u0161u rezerv\u00e1ciu. Po\u0161leme v\u00e1m e-mail, ak sa pred d\u00e1tumom \ue0001\ue001 objav\u00ed ni\u017e\u0161ia cena, a pripomenieme v\u00e1m to t\u00fd\u017ede\u0148 pred koncom bezplatn\u00e9ho zru\u0161enia a e\u0161te raz de\u0148 pred n\u00edm."
+},
+"cfDone1": {
+"message": "Sledujeme va\u0161u rezerv\u00e1ciu. Po\u0161leme v\u00e1m e-mail, ak sa pred d\u00e1tumom \ue0001\ue001 objav\u00ed ni\u017e\u0161ia cena, a pripomenieme v\u00e1m de\u0148 predt\u00fdm, ako skon\u010d\u00ed bezplatn\u00e9 zru\u0161enie."
+},
+"confirmNone": {
+"message": "Underbook na tejto str\u00e1nke nedok\u00e1zal pre\u010d\u00edta\u0165 hotel, d\u00e1tumy a d\u00e1tum bezplatn\u00e9ho zru\u0161enia tejto rezerv\u00e1cie, tak\u017ee tu nem\u00e1 \u010do sledova\u0165."
+},
+"noDates": {
+"message": "Vyberte d\u00e1tum pr\u00edchodu a odchodu na str\u00e1nke hotela. Underbook potom automaticky skontroluje ostatn\u00e9 rezerva\u010dn\u00e9 str\u00e1nky."
+},
+"ndWhy": {
+"message": "D\u00e1tumy posledn\u00e9ho pobytu, ktor\u00fd ste skontrolovali s Underbookom."
+},
+"ndLead": {
+"message": "Alebo tu skontrolujte tento hotel na svoje d\u00e1tumy:"
+},
+"ndIn": {
+"message": "Pr\u00edchod"
+},
+"ndOut": {
+"message": "Odchod"
+},
+"ndGo": {
+"message": "Skontrolova\u0165 ceny"
+},
+"ndErrName": {
+"message": "Underbook tu nedok\u00e1zal pre\u010d\u00edta\u0165 n\u00e1zov hotela. Vyberte d\u00e1tumy rad\u0161ej na str\u00e1nke hotela."
+},
+"ndErrDates": {
+"message": "Vyberte d\u00e1tum pr\u00edchodu a d\u00e1tum odchodu."
+},
+"ndErrPast": {
+"message": "Vyberte d\u00e1tum pr\u00edchodu od dne\u0161n\u00e9ho d\u0148a."
+},
+"ndErrOrder": {
+"message": "Vyberte d\u00e1tum odchodu po d\u00e1tume pr\u00edchodu."
+},
+"ndErrLong": {
+"message": "Underbook kontroluje pobyty do \ue0001\ue001 noc\u00ed."
+},
+"ndAuto": {
+"message": "D\u00e1tumy z va\u0161ej poslednej kontroly tohto hotela: \ue0001\ue001, \ue0002\ue001."
+},
+"ndAutoLast": {
+"message": "D\u00e1tumy z va\u0161ej poslednej kontroly: \ue0001\ue001, \ue0002\ue001."
+},
+"ndChange": {
+"message": "Zmeni\u0165 d\u00e1tumy"
+},
+"noHotelSite": {
+"message": "Na tejto str\u00e1nke sme nena\u0161li hotel. Underbook funguje na str\u00e1nkach hotelov na \ue0001\ue001: otvorte hotel so svojimi d\u00e1tumami a s\u00e1m skontroluje ostatn\u00e9 rezerva\u010dn\u00e9 str\u00e1nky."
+},
+"noHotelClick": {
+"message": "Na tejto str\u00e1nke sme nena\u0161li hotel. Otvorte rezerva\u010dn\u00fa str\u00e1nku hotela a znova kliknite na Underbook."
+},
+"noHotelChoose": {
+"message": "Na tejto str\u00e1nke sme nena\u0161li hotel. Otvorte rezerva\u010dn\u00fa str\u00e1nku hotela a znova vyberte Underbook."
+},
+"noHotelAndroid": {
+"message": "Na tejto str\u00e1nke sme nena\u0161li hotel. Otvorte rezerva\u010dn\u00fa str\u00e1nku hotela a znova vyberte Underbook v menu Roz\u0161\u00edrenia vo Firefoxe."
+},
+"noStayClick": {
+"message": "Underbook potrebuje hotel a va\u0161e d\u00e1tumy pr\u00edchodu a odchodu, no na tejto str\u00e1nke \u017eiadne d\u00e1tumy nena\u0161iel. Na rezerva\u010dnej str\u00e1nke hotela vyberte d\u00e1tumy a potom znova kliknite na Underbook."
+},
+"noStayChoose": {
+"message": "Underbook potrebuje hotel a va\u0161e d\u00e1tumy pr\u00edchodu a odchodu, no na tejto str\u00e1nke \u017eiadne d\u00e1tumy nena\u0161iel. Na rezerva\u010dnej str\u00e1nke hotela vyberte d\u00e1tumy a potom znova vyberte Underbook."
+},
+"noStayAndroid": {
+"message": "Underbook potrebuje hotel a va\u0161e d\u00e1tumy pr\u00edchodu a odchodu, no na tejto str\u00e1nke \u017eiadne d\u00e1tumy nena\u0161iel. Na rezerva\u010dnej str\u00e1nke hotela vyberte d\u00e1tumy a potom znova vyberte Underbook v menu Roz\u0161\u00edrenia vo Firefoxe."
+},
+"tbxHead": {
+"message": "Kde budete b\u00fdva\u0165 nabud\u00face?"
+},
+"tbxWhat": {
+"message": "Vyh\u013eadajte tu, potom otvorte hotel z v\u00fdsledkov a Underbook skontroluje jeho cenu."
+},
+"tbxPlace": {
+"message": "Mesto alebo hotel"
+},
+"tbxPlaceHint": {
+"message": "napr. Lisabon alebo n\u00e1zov hotela"
+},
+"tbxBooking": {
+"message": "H\u013eada\u0165 na Booking.com"
+},
+"tbxExpedia": {
+"message": "Alebo Expedia"
+},
+"tbxNote": {
+"message": "Otvor\u00ed sa na novej karte, pre dvoch dospel\u00fdch (zmen\u00edte to tam). Ni\u010d sa nerezervuje."
+},
+"tbxErrPlace": {
+"message": "Zadajte mesto alebo hotel."
+},
+"usageNote": {
+"message": "Underbook posiela anonymn\u00e9 \u0161tatistiky pou\u017e\u00edvania (nikdy hotely, d\u00e1tumy ani str\u00e1nky), aby sme mohli opravi\u0165, \u010do nefunguje."
+},
+"usageOn": {
+"message": "Anonymn\u00e9 \u0161tatistiky pou\u017e\u00edvania s\u00fa zapnut\u00e9."
+},
+"usageOff": {
+"message": "Anonymn\u00e9 \u0161tatistiky pou\u017e\u00edvania s\u00fa vypnut\u00e9."
+},
+"usageTurnOff": {
+"message": "Vypn\u00fa\u0165"
+},
+"usageTurnOn": {
+"message": "Zapn\u00fa\u0165"
+},
+"menuMore": {
+"message": "Menu Underbooku"
+},
+"menuSiteOff": {
+"message": "Nezobrazova\u0165 na \ue0001\ue001"
+},
+"menuSettings": {
+"message": "Nastavenia"
+},
+"undo": {
+"message": "Sp\u00e4\u0165"
+},
+"gatePaused": {
+"message": "Underbook je pozastaven\u00fd. Nekontroluje \u017eiadne hotely a nezobrazuje kartu, k\u00fdm ho znova nezapnete."
+},
+"gatePausedUntil": {
+"message": "Underbook je pozastaven\u00fd do \ue0001\ue001. Dovtedy nekontroluje \u017eiadne hotely a nezobrazuje kartu."
+},
+"gateSiteOff": {
+"message": "Underbook je na \ue0001\ue001 vypnut\u00fd. Nekontroluje tam \u017eiadne hotely a nezobrazuje kartu."
+},
+"gateResume": {
+"message": "Znova zapn\u00fa\u0165 Underbook"
+},
+"gateSiteOn": {
+"message": "Zapn\u00fa\u0165 ho pre \ue0001\ue001"
+},
+"tbPaused": {
+"message": "Underbook je pozastaven\u00fd. Kliknut\u00edm ho znova zapnete."
+},
+"tbPausedUntil": {
+"message": "Underbook je pozastaven\u00fd do \ue0001\ue001. Kliknut\u00edm ho znova zapnete."
+},
+"tbSiteOff": {
+"message": "Underbook je na \ue0001\ue001 vypnut\u00fd. Kliknut\u00edm ho tam znova zapnete."
+},
+"optTitle": {
+"message": "Nastavenia Underbooku"
+},
+"optPauseHead": {
+"message": "Pozastavi\u0165 Underbook"
+},
+"optStateOn": {
+"message": "Underbook je zapnut\u00fd."
+},
+"optStatePaused": {
+"message": "Underbook je pozastaven\u00fd, k\u00fdm ho znova nezapnete."
+},
+"optStatePausedUntil": {
+"message": "Underbook je pozastaven\u00fd do \ue0001\ue001."
+},
+"optPauseWhat": {
+"message": "K\u00fdm je Underbook pozastaven\u00fd, nekontroluje \u017eiadne hotely, nezobrazuje kartu a ni\u010d neposiela. Va\u0161e sledovania cien be\u017eia \u010falej: ka\u017ed\u00fd ich e-mail obsahuje odkaz, ktor\u00fd sledovanie zastav\u00ed jedn\u00fdm kliknut\u00edm."
+},
+"optPause24": {
+"message": "Pozastavi\u0165 na 24 hod\u00edn"
+},
+"optPauseOn": {
+"message": "Pozastavi\u0165, k\u00fdm ho znova nezapnem"
+},
+"optSitesHead": {
+"message": "Str\u00e1nky, kde je Underbook vypnut\u00fd"
+},
+"optSitesWhat": {
+"message": "Na t\u00fdchto str\u00e1nkach Underbook nekontroluje \u017eiadne hotely a nezobrazuje kartu. Ak chcete prida\u0165 str\u00e1nku, otvorte menu \u22ef na karte Underbooku na danej str\u00e1nke."
+},
+"optSitesNone": {
+"message": "Zatia\u013e \u017eiadne. Underbook funguje na v\u0161etk\u00fdch str\u00e1nkach."
+},
+"optSiteOn": {
+"message": "Zapn\u00fa\u0165"
+},
+"optWatchesHead": {
+"message": "Va\u0161e sledovania cien"
+},
+"optWatchesWhat": {
+"message": "Sledovania cien nastaven\u00e9 v tomto prehliada\u010di. Zastavenie tu funguje rovnako ako odkaz na zru\u0161enie jedn\u00fdm kliknut\u00edm v dolnej \u010dasti e-mailov tohto sledovania."
+},
+"optWatchesNone": {
+"message": "V tomto prehliada\u010di zatia\u013e nebolo nastaven\u00e9 \u017eiadne sledovanie ceny."
+},
+"optWatchesOlder": {
+"message": "Nie je tu uveden\u00e9: sledovania nastaven\u00e9 v star\u0161ej verzii Underbooku, v inom prehliada\u010di alebo na underbook.co. Ak chcete niektor\u00e9 z nich zastavi\u0165, pou\u017eite odkaz na zru\u0161enie jedn\u00fdm kliknut\u00edm v dolnej \u010dasti ktor\u00e9hoko\u013evek e-mailu o \u0148om."
+},
+"optWatchSince": {
+"message": "Nastaven\u00e9 \ue0001\ue001"
+},
+"optWatchStop": {
+"message": "Zastavi\u0165 toto sledovanie"
+},
+"optWatchStopLabel": {
+"message": "Zastavi\u0165 sledovanie ceny pre \ue0001\ue001"
+},
+"optWatchStopping": {
+"message": "Zastavujeme\u2026"
+},
+"optWatchStopped": {
+"message": "Zastaven\u00e9. O tomto pobyte v\u00e1m u\u017e nepo\u0161leme \u017eiadny e-mail."
+},
+"optWatchStopFail": {
+"message": "Teraz sa ho nepodarilo zastavi\u0165. Sk\u00faste to znova o min\u00fatu alebo pou\u017eite odkaz v jeho e-mailoch."
+},
+"optWatchNoStop": {
+"message": "Ak chcete zastavi\u0165 toto sledovanie, pou\u017eite odkaz na zru\u0161enie jedn\u00fdm kliknut\u00edm v dolnej \u010dasti jeho e-mailov."
+},
+"optLangHead": {
+"message": "Jazyk"
+},
+"optLangLabel": {
+"message": "Jazyk karty a tejto str\u00e1nky"
+},
+"optLangAuto": {
+"message": "Jazyk v\u00e1\u0161ho prehliada\u010da (\ue0001\ue001)"
+},
+"optLangFail": {
+"message": "Jazyk sa nepodarilo zmeni\u0165. Sk\u00faste to znova."
+},
+"optPrivacy": {
+"message": "Tieto nastavenia zost\u00e1vaj\u00fa v tomto prehliada\u010di a neposielaj\u00fa sa do Underbooku. Nie\u010do posiela iba jedno tla\u010didlo: \u201eZastavi\u0165 toto sledovanie\u201c po\u0161le k\u00f3d dan\u00e9ho sledovania, ten ist\u00fd, ktor\u00fd obsahuje odkaz v jeho e-mailoch."
+}
+}

@@ -1,0 +1,962 @@
+{
+"termsFree": {
+"message": "Pembatalan gratis"
+},
+"termsNoFree": {
+"message": "Pembatalan gratis tidak dicantumkan"
+},
+"termsCancelUnknown": {
+"message": "Ketentuan pembatalan tidak dicantumkan"
+},
+"termsRoom": {
+"message": "Kamar: \ue0001\ue001"
+},
+"termsNoRoom": {
+"message": "Nama kamar tidak dicantumkan"
+},
+"termsAdults": {
+"message": "\ue0001\ue001 dewasa"
+},
+"termsAdult": {
+"message": "1 dewasa"
+},
+"cardLocale": {
+"message": "id"
+},
+"perNight": {
+"message": "\ue0001\ue001/malam"
+},
+"approx": {
+"message": "~\ue0001\ue001"
+},
+"basisAllIn": {
+"message": "termasuk pajak & biaya"
+},
+"listAllIn": {
+"message": "termasuk pajak & biaya"
+},
+"basisListed": {
+"message": "seperti tercantum"
+},
+"basisEst": {
+"message": "dengan perkiraan pajak"
+},
+"basisPre": {
+"message": "sebelum pajak"
+},
+"rowPrice": {
+"message": "\ue0001\ue001 \ue0002\ue001"
+},
+"na": {
+"message": "tidak ada"
+},
+"quoteRoom": {
+"message": "\u201c\ue0001\ue001\u201d"
+},
+"dateRange": {
+"message": "\ue0001\ue001 sampai \ue0002\ue001"
+},
+"sentence": {
+"message": "\ue0001\ue001."
+},
+"nNights_other": {
+"message": "\ue0001\ue001 malam"
+},
+"nAdults_other": {
+"message": "\ue0001\ue001 dewasa"
+},
+"receipt_other": {
+"message": "\ue0001\ue001 situs pemesanan diperiksa."
+},
+"shareChecked_other": {
+"message": "Underbook memeriksa \ue0001\ue001 situs pemesanan."
+},
+"introFirstRun": {
+"message": "Underbook aktif. Saat Anda membuka halaman hotel dengan tanggal Anda, Underbook otomatis memeriksa situs pemesanan lainnya."
+},
+"btnSmall": {
+"message": "Perkecil kartu"
+},
+"btnWhole": {
+"message": "Tampilkan seluruh kartu"
+},
+"btnClose": {
+"message": "Tutup"
+},
+"checking": {
+"message": "Memeriksa situs lain\u2026"
+},
+"stillChecking": {
+"message": "Masih memeriksa situs lain\u2026"
+},
+"stillCheckingNote": {
+"message": "Sebagian pemeriksaan butuh waktu lebih lama. Kartu ini akan diperbarui saat hasilnya tersedia."
+},
+"noAnswer": {
+"message": "Tidak bisa mendapatkan harga saat ini."
+},
+"tryAgain": {
+"message": "Coba lagi"
+},
+"emptyNotFound": {
+"message": "Kami tidak menemukan properti ini di Google Hotels, sumber harga kami."
+},
+"emptyParty": {
+"message": "Tidak satu pun situs pemesanan yang kami bandingkan mencantumkan harga untuk tanggal ini, baik untuk \ue0001\ue001 maupun per kamar untuk 2 orang."
+},
+"emptyZero": {
+"message": "Google Hotels, sumber harga kami, saat ini tidak menampilkan harga untuk hotel ini pada tanggal tersebut."
+},
+"emptyFar": {
+"message": "Google Hotels, sumber harga kami, menampilkan harga sekitar 330 hari ke depan. Untuk masa menginap ini, harga diperkirakan muncul sekitar \ue0001\ue001."
+},
+"emptyGeneric": {
+"message": "Kami sudah memeriksa situs pemesanan yang kami bandingkan, tetapi saat ini belum bisa memastikan harga untuk hotel ini."
+},
+"npWatchLead": {
+"message": "Kami akan memeriksa situs pemesanan yang kami bandingkan sekali sehari dan mengirimi Anda email saat salah satunya menampilkan harga untuk masa menginap ini."
+},
+"streakNotFound": {
+"message": "Kami tidak menemukan properti ini di Google Hotels, sumber harga kami."
+},
+"streakParty": {
+"message": "Masih belum ada harga yang dicantumkan di sini untuk \ue0001\ue001 maupun per kamar untuk 2 orang."
+},
+"streakGeneric": {
+"message": "Masih belum ada harga yang dicantumkan di sini. Kami terus memeriksa setiap halaman hotel."
+},
+"watchRateAppears": {
+"message": "Kirimi saya email saat situs menampilkan harga"
+},
+"npSearchLead": {
+"message": "Cari di situs lain (\ue0001\ue001, \ue0002\ue001):"
+},
+"noneLinkLabel": {
+"message": "Cari di \ue0001\ue001: \ue0002\ue001 (terbuka di tab baru)"
+},
+"noneStay": {
+"message": "\ue0001\ue001, \ue0002\ue001, \ue0003\ue001"
+},
+"npSearchNote": {
+"message": "Kami tidak punya harga dari situs-situs ini dan tidak mendapat apa pun dari tautan ini."
+},
+"stayLine": {
+"message": "\ue0001\ue001 \u00b7 \ue0002\ue001 (\ue0003\ue001) \u00b7 \ue0004\ue001"
+},
+"stayLineNoNights": {
+"message": "\ue0001\ue001 \u00b7 \ue0002\ue001 \u00b7 \ue0003\ue001"
+},
+"stayLineNoAdults": {
+"message": "\ue0001\ue001 \u00b7 \ue0002\ue001 (\ue0003\ue001)"
+},
+"watchIfPriceDrops": {
+"message": "Kirimi saya email jika harga turun"
+},
+"watchIfDrops": {
+"message": "Kabari saya jika harga turun"
+},
+"watchSet": {
+"message": "Aktifkan peringatan harga turun"
+},
+"emailLabel": {
+"message": "Email Anda untuk peringatan harga turun"
+},
+"watchPrivacy": {
+"message": "Email hanya tentang masa menginap ini, dan paling banyak satu peringatan harga turun. Tanpa akun. Berhenti berlangganan dengan satu klik."
+},
+"npWatchPrivacy": {
+"message": "Email hanya tentang masa menginap ini. Tanpa akun. Berhenti berlangganan dengan satu klik."
+},
+"emailsEnglish": {
+"message": "Email dikirim dalam bahasa Inggris."
+},
+"watchAlready": {
+"message": "Masa menginap ini sudah dipantau. Konfirmasi Anda sebelumnya tetap berlaku."
+},
+"watchSpamNew": {
+"message": "Konfirmasi (dalam bahasa Inggris) dari alerts@underbook.co sedang dikirim. Jika dalam beberapa menit email itu belum ada di kotak masuk Anda, periksa folder spam atau sampah dan tandai sebagai bukan spam, agar notifikasi harga juga sampai kepada Anda."
+},
+"watchSpamAlready": {
+"message": "Konfirmasi sebelumnya dikirim dari alerts@underbook.co. Jika Anda tidak menemukannya, periksa folder spam atau sampah dan tandai sebagai bukan spam, agar notifikasi harga juga sampai kepada Anda."
+},
+"settingUp": {
+"message": "Menyiapkan pemantauan Anda\u2026"
+},
+"watchFailed": {
+"message": "Pemantauan gagal diaktifkan. Coba lagi."
+},
+"errEmail": {
+"message": "Masukkan email yang valid."
+},
+"priceWatchOn": {
+"message": "Pemantauan harga aktif"
+},
+"watchOn": {
+"message": "Pemantauan aktif"
+},
+"onetapWatching": {
+"message": "Pemantauan harga aktif. Kami akan mengirimi Anda email jika harga pasaran minimal 5% lebih rendah pada dua pemeriksaan harian."
+},
+"onetapPending": {
+"message": "Pemantauan aktif. Kami akan mengirimi Anda email saat harga muncul, lalu jika harganya minimal 5% lebih rendah pada dua pemeriksaan harian."
+},
+"changeEmail": {
+"message": "bukan Anda? ganti email"
+},
+"watchingAt": {
+"message": "Dipantau dengan harga acuan \ue0001\ue001 (harga pasaran untuk tanggal ini, \ue0002\ue001). Kami akan mengirim email ke \ue0003\ue001 jika harganya setidaknya 5% lebih rendah pada dua pemeriksaan harian berturut-turut."
+},
+"watchingPending": {
+"message": "Sedang dipantau. Kami memeriksa sekali sehari dan akan mengirim email ke \ue0001\ue001 saat harga muncul untuk tanggal ini, dan setelah itu jika harga pasaran setidaknya 5% lebih rendah pada dua pemeriksaan harian berturut-turut."
+},
+"bookedCheck": {
+"message": "Saya sudah memesan untuk masa menginap ini"
+},
+"bookedHelp": {
+"message": "Kami memeriksa sekali sehari sampai masa pembatalan gratis Anda berakhir. Jika ada harga tercantum yang setidaknya 5% lebih rendah pada dua pemeriksaan harian berturut-turut, kami akan mengirimi Anda email agar Anda bisa memesan ulang. Periksa kamarnya sebelum memesan ulang."
+},
+"bookedPaidLabel": {
+"message": "Harga yang Anda bayar per malam, sudah termasuk pajak & biaya (\ue0001\ue001)"
+},
+"bookedCancelLabel": {
+"message": "Pembatalan gratis hingga"
+},
+"optional": {
+"message": "(opsional)"
+},
+"watchMyBooking": {
+"message": "Pantau pesanan saya"
+},
+"bookingWatchOn": {
+"message": "Pemantauan pesanan aktif"
+},
+"errPaid": {
+"message": "Masukkan harga yang Anda bayar per malam."
+},
+"errDate": {
+"message": "Masukkan tanggal lengkap, atau biarkan kosong."
+},
+"bookedEnded": {
+"message": "Masa pembatalan gratis sudah berakhir, jadi tidak ada yang bisa dipesan ulang."
+},
+"bookedAfterCi": {
+"message": "Tanggal pembatalan gratis harus sama dengan atau sebelum tanggal check-in."
+},
+"bookedDone": {
+"message": "Memantau pesanan Anda. Kami akan mengirimi Anda email jika muncul harga lebih rendah sebelum \ue0001\ue001."
+},
+"bookedDoneCheckin": {
+"message": "Memantau pesanan Anda. Kami akan mengirimi Anda email jika muncul harga lebih rendah sebelum check-in."
+},
+"werrDates": {
+"message": "Masukkan tanggal menginap Anda."
+},
+"werrPaid": {
+"message": "Masukkan harga yang Anda bayar per malam, termasuk pajak dan biaya."
+},
+"werrCurrency": {
+"message": "Kami belum bisa memeriksa harga dalam mata uang tersebut."
+},
+"werrCancelDate": {
+"message": "Masukkan tanggal pembatalan gratis dalam format tanggal."
+},
+"werrStarted": {
+"message": "Masa menginap Anda sudah dimulai, jadi tidak ada yang bisa dipesan ulang."
+},
+"werrPast": {
+"message": "Tanggal check-in sudah lewat. Pilih tanggal menginap mulai hari ini."
+},
+"headLower": {
+"message": "\ue0001\ue001 lebih rendah di \ue0002\ue001, \ue0003\ue001"
+},
+"headLowerStay": {
+"message": "\ue0001\ue001 lebih rendah di \ue0002\ue001"
+},
+"headLowerNoAmt": {
+"message": "Harga lebih rendah tercantum di \ue0001\ue001, \ue0002\ue001"
+},
+"headLowerStayNoAmt": {
+"message": "Harga lebih rendah tercantum di \ue0001\ue001"
+},
+"stRoomNotConfirmed": {
+"message": "kamar belum terkonfirmasi"
+},
+"listStateMay": {
+"message": "mungkin untuk kamar lain"
+},
+"stDifferentRoom": {
+"message": "kamar berbeda"
+},
+"stSameRoomName": {
+"message": "nama kamar yang sama"
+},
+"stSameRoomNameAs": {
+"message": "nama kamar sama dengan di \ue0001\ue001"
+},
+"goingRate": {
+"message": "Harga pasaran"
+},
+"openGrab": {
+"message": "Buka di \ue0001\ue001 untuk memesan"
+},
+"openCheckRoom": {
+"message": "Buka di \ue0001\ue001 untuk cek kamar"
+},
+"openOn": {
+"message": "Buka di \ue0001\ue001"
+},
+"preEst": {
+"message": "\ue0001\ue001 mencantumkan \ue0002\ue001 dan tidak melaporkan pajak; \ue0003\ue001 sudah ditambah pajak yang dilaporkan situs lain. Bandingkan totalnya saat pembayaran."
+},
+"prePos": {
+"message": "Sebelum pajak, \ue0001\ue001 mencantumkan \ue0002\ue001."
+},
+"preStay": {
+"message": "\ue0001\ue001 sebelum pajak: sekitar \ue0002\ue001, \ue0003\ue001 untuk \ue0004\ue001. Tiap situs merinci pajak & biaya secara berbeda, jadi bandingkan totalnya saat pembayaran."
+},
+"preNight": {
+"message": "\ue0001\ue001 sebelum pajak: sekitar \ue0002\ue001. Tiap situs merinci pajak & biaya secara berbeda, jadi bandingkan totalnya saat pembayaran."
+},
+"preOwn": {
+"message": "Angka \ue0001\ue001 adalah harga terendah yang dicantumkannya untuk tanggal ini, sekitar \ue0002\ue001 untuk \ue0003\ue001 sebelum pajak. Halaman ini mungkin menampilkan harga yang lebih mahal terlebih dahulu (misalnya dengan sarapan)."
+},
+"allInUnavailable": {
+"message": "Total yang termasuk pajak & biaya tidak tersedia untuk masa menginap ini."
+},
+"allInUnavailableLine": {
+"message": "Total yang termasuk pajak & biaya tidak tersedia untuk masa menginap ini. Bandingkan total saat pembayaran sebelum memesan."
+},
+"roomNameMatches": {
+"message": "Nama kamar cocok: \ue0001\ue001"
+},
+"namedRoomMatched": {
+"message": "Nama kamar cocok"
+},
+"roomLinePrice": {
+"message": "Harga \ue0001\ue001 berlaku untuk: \ue0002\ue001."
+},
+"roomLineGoing": {
+"message": "Harga pasaran berlaku untuk: \ue0001\ue001."
+},
+"diffRoomPossible": {
+"message": "Tipe kamar mungkin berbeda, periksa sebelum memesan"
+},
+"listAnyRoom": {
+"message": "Mungkin untuk kamar lain"
+},
+"listAnyRoomNonref": {
+"message": "Mungkin untuk kamar lain atau tanpa pengembalian dana"
+},
+"listRoomOther": {
+"message": "mungkin berbeda dari kamar di halaman ini"
+},
+"listNonref": {
+"message": "Mungkin tanpa pengembalian dana"
+},
+"listLowest": {
+"message": "Harga terendah"
+},
+"listBaseLow": {
+"message": "Harga terendah situs ini untuk tanggal ini"
+},
+"evSame": {
+"message": "Nama kamar yang sama: \ue0001\ue001 \ue0002\ue001 dan \ue0003\ue001 \ue0004\ue001."
+},
+"onSite": {
+"message": "di \ue0001\ue001"
+},
+"here": {
+"message": "di sini"
+},
+"evNotMatchedPage": {
+"message": "Tidak ditemukan kecocokan dengan kamar di \ue0001\ue001, jadi periksa kamarnya sebelum memesan."
+},
+"evNotCompared": {
+"message": "Tidak dibandingkan dengan kamar di \ue0001\ue001."
+},
+"evSiteRoomNotCompared": {
+"message": "Kamar di \ue0001\ue001 tidak dibandingkan, jadi periksa sebelum memesan."
+},
+"evPageRoomNotCompared": {
+"message": "Kamar di halaman ini tidak dibandingkan, jadi periksa sebelum memesan."
+},
+"evNoRoom": {
+"message": "\ue0001\ue001 tidak menyebutkan nama kamarnya. Periksa sebelum memesan."
+},
+"evNoGoing": {
+"message": "\ue0001\ue001 mencantumkan \ue0002\ue001; tidak ada situs dengan harga pasaran yang menyebutkan nama kamarnya."
+},
+"evGoing": {
+"message": "\ue0001\ue001 mencantumkan \ue0002\ue001; harga pasaran berlaku untuk \ue0003\ue001."
+},
+"relDifferent": {
+"message": "Kamar berbeda."
+},
+"relSimilar": {
+"message": "Mirip, tetapi bukan bukti."
+},
+"relUnclear": {
+"message": "Tidak jelas apakah ini kamar yang sama."
+},
+"lowestLine": {
+"message": "Terendah: \ue0001\ue001 \ue0002\ue001 di \ue0003\ue001 (\ue0004\ue001)."
+},
+"roomNotConfirmedQ": {
+"message": "kamar belum terkonfirmasi: \ue0001\ue001"
+},
+"noRoomNamed": {
+"message": "nama kamar tidak dicantumkan"
+},
+"flexNote": {
+"message": "Pembatalan gratis tercantum di \ue0001\ue001: Anda bisa memesan, memeriksa kamar di konfirmasi pesanan, lalu membatalkan sebelum batas waktu jika bukan kamar yang Anda inginkan."
+},
+"flexSay": {
+"message": "Pembatalan gratis tercantum di \ue0001\ue001."
+},
+"memberOwn": {
+"message": "\ue0001\ue001 mencantumkan \ue0002\ue001 \ue0003\ue001 untuk anggota yang masuk ke akun. Angka \ue0004\ue001 di atas adalah harganya tanpa masuk ke akun."
+},
+"memberOther": {
+"message": "Harga khusus anggota tidak dihitung: \ue0001\ue001 mencantumkan \ue0002\ue001 \ue0003\ue001 untuk anggota yang masuk ke akun, \ue0004\ue001 tanpa masuk ke akun."
+},
+"ownRow": {
+"message": "Situs web hotel itu sendiri"
+},
+"ownIs": {
+"message": "\ue0001\ue001 adalah situs web hotel itu sendiri."
+},
+"ownNone": {
+"message": "Google tidak menampilkan harga dari situs web hotel itu sendiri untuk tanggal tersebut. Hotel mungkin tetap punya harga."
+},
+"trustSignIn": {
+"message": "Situs ini mungkin meminta Anda masuk ke akun untuk melihat harga ini."
+},
+"trustLegit": {
+"message": "Apakah \ue0001\ue001 tepercaya? (dalam bahasa Inggris)"
+},
+"notePricedFor": {
+"message": "Harga berlaku per kamar untuk \ue0001\ue001. Tidak ada situs yang mencantumkan harga untuk \ue0002\ue001 dalam satu kamar, jadi pesanlah per kamar."
+},
+"noteClamped": {
+"message": "Harga berlaku untuk 6 dewasa per kamar, jumlah terbanyak yang bisa dihitung dalam satu pencarian. Rombongan Anda berjumlah \ue0001\ue001 orang, jadi pesanlah per kamar."
+},
+"notePos": {
+"message": "Ini adalah harga yang dicantumkan situs untuk pengunjung di \ue0001\ue001, ditampilkan dalam \ue0002\ue001. Situs mungkin menampilkan harga yang berbeda untuk Anda."
+},
+"noteCur": {
+"message": "Halaman ini memakai mata uang \ue0001\ue001, yang belum bisa diperiksa Underbook, jadi harga ini dalam \ue0002\ue001."
+},
+"feesListed": {
+"message": "Harga tercantum. Biaya resor/properti mungkin belum termasuk, periksa saat pembayaran."
+},
+"allInDef": {
+"message": "\u201cTermasuk pajak & biaya\u201d = pajak dan biaya sebagaimana dicantumkan tiap situs; biaya resor atau biaya destinasi mungkin ditagih terpisah."
+},
+"listAllInDef": {
+"message": "\u201cTermasuk pajak & biaya\u201d = pajak dan biaya sebagaimana dicantumkan tiap situs; biaya resor atau biaya destinasi mungkin ditagih terpisah."
+},
+"feeResort": {
+"message": "biaya resor"
+},
+"feeDestination": {
+"message": "biaya destinasi"
+},
+"feeProperty": {
+"message": "biaya properti"
+},
+"feeIn": {
+"message": "Harga \ue0001\ue001 sudah termasuk \ue0003\ue001 sebesar \ue0002\ue001 yang ditampilkan di halaman ini."
+},
+"feeInStay": {
+"message": "Harga \ue0001\ue001 sudah termasuk \ue0003\ue001 sebesar \ue0002\ue001 untuk seluruh masa menginap, seperti yang ditampilkan di halaman ini."
+},
+"feeOther": {
+"message": "Harga \ue0001\ue001 mungkin belum mencakup biaya ini; jika demikian, hotel menagihnya di properti."
+},
+"feeOtherFlip": {
+"message": "Harga \ue0001\ue001 mungkin belum mencakup biaya ini; jika demikian, hotel menagihnya di properti dan harga \ue0001\ue001 belum tentu lebih rendah."
+},
+"feeFine": {
+"message": "Ketentuan di halaman ini menyebut biaya yang tidak tampak di harga kamarnya: \ue0001\ue001. Harga di atas mungkin belum mencakupnya."
+},
+"allFiguresIn": {
+"message": "Semua angka dalam \ue0001\ue001."
+},
+"affil": {
+"message": "Ini tautan milik masing-masing situs; Underbook tidak mendapat apa pun dari tautan ini, dan tidak pernah mengubah harga mana yang ditampilkan."
+},
+"youBook": {
+"message": "Anda memesan di situs yang Anda pilih."
+},
+"checkRoomCancel": {
+"message": "Periksa kamar & ketentuan pembatalan sebelum memesan."
+},
+"shareRow": {
+"message": "\ue0001\ue001: \ue0002\ue001."
+},
+"hostLowest": {
+"message": "\ue0001\ue001 sudah mencantumkan harga terendah yang kami temukan: \ue0002\ue001 \ue0003\ue001."
+},
+"hostLowestSay": {
+"message": "\ue0001\ue001 mencantumkan harga terendah yang ditemukan Underbook: \ue0002\ue001 \ue0003\ue001."
+},
+"parityRoomed": {
+"message": "Di antara situs yang menyebutkan nama kamar, tidak ada yang mencantumkan harga di bawah \ue0001\ue001."
+},
+"parityNoRooms": {
+"message": "Tidak ada situs yang mencantumkan harga di bawah \ue0001\ue001, meski tidak ada yang menampilkan detail kamar."
+},
+"parityCheckedSite": {
+"message": "Saat ini, tidak satu pun situs yang kami periksa mencantumkan harga 5% atau lebih di bawah \ue0001\ue001."
+},
+"parityForYouSite": {
+"message": "Saat ini, tidak satu pun situs yang harganya berlaku untuk Anda mencantumkan harga 5% atau lebih di bawah \ue0001\ue001."
+},
+"parityCheckedGoing": {
+"message": "Saat ini, tidak satu pun situs yang kami periksa mencantumkan harga 5% atau lebih di bawah harga pasaran."
+},
+"parityForYouGoing": {
+"message": "Saat ini, tidak satu pun situs yang harganya berlaku untuk Anda mencantumkan harga 5% atau lebih di bawah harga pasaran."
+},
+"openAt": {
+"message": "Buka \ue0001\ue001: \ue0002\ue001 \ue0003\ue001"
+},
+"parityLow": {
+"message": "Harga terendah yang kami temukan: \ue0001\ue001, \ue0002\ue001, dibandingkan \ue0004\ue001 di \ue0003\ue001."
+},
+"floorEst": {
+"message": "\ue0001\ue001 adalah harga yang tercantum, dan pajaknya tidak dilaporkan. Sekitar \ue0002\ue001 dengan perkiraan pajak."
+},
+"floorPre": {
+"message": "\ue0001\ue001 adalah harga sebelum pajak."
+},
+"floorListed": {
+"message": "Tercantum dengan pajak: sekitar \ue0001\ue001."
+},
+"floorAllIn": {
+"message": "Sekitar \ue0001\ue001 termasuk pajak & biaya."
+},
+"aboutPrice": {
+"message": "Sekitar \ue0001\ue001 \ue0002\ue001."
+},
+"hostAboveNote": {
+"message": "\ue0001\ue001 mencantumkan harga untuk tanggal Anda \ue0002\ue001% lebih rendah daripada harga terendah yang tercantum di \ue0003\ue001."
+},
+"hostAboveSay": {
+"message": "\ue0001\ue001 mencantumkan harga untuk tanggal ini \ue0002\ue001% lebih rendah daripada harga terendah yang tercantum di \ue0003\ue001."
+},
+"theirRoom": {
+"message": "Harga situs tersebut berlaku untuk: \ue0001\ue001."
+},
+"theirNoRoom": {
+"message": "Situs tersebut tidak menyebutkan kamar mana yang berlaku untuk harga ini, jadi periksa kamarnya sebelum memesan."
+},
+"fcListed": {
+"message": "Pembatalan gratis tercantum."
+},
+"watchLead": {
+"message": "Terima email jika harga untuk masa menginap ini turun"
+},
+"watchBack": {
+"message": "Melihat masa menginap ini lagi? Kami bisa memeriksanya setiap hari untuk Anda."
+},
+"watchRule": {
+"message": "Kami memeriksa harga pasaran sekali sehari dan mengirimi Anda email jika harganya setidaknya 5% lebih rendah pada dua pemeriksaan harian berturut-turut."
+},
+"bookingTip": {
+"message": "Mau memesan sekarang? Pilih harga dengan pembatalan gratis agar Anda bisa memesan ulang jika harga turun."
+},
+"notReady": {
+"message": "Belum siap memesan?"
+},
+"seenNote": {
+"message": "Terakhir diperiksa pada \ue0001\ue001: harga pasaran \ue0002\ue001 \ue0003\ue001. Sekarang \ue0004\ue001, \ue0005\ue001."
+},
+"moveSame": {
+"message": "kurang lebih sama"
+},
+"moveDown": {
+"message": "turun \ue0001\ue001"
+},
+"moveUp": {
+"message": "naik \ue0001\ue001"
+},
+"shareBtn": {
+"message": "Bagikan pemeriksaan ini"
+},
+"shareLinkLabel": {
+"message": "Tautan ke pemeriksaan ini"
+},
+"shareCopied": {
+"message": "Tautan ke pemeriksaan ini sudah disalin, beserta hasilnya."
+},
+"shareCopyHand": {
+"message": "Salin tautan ini untuk membagikan pemeriksaannya."
+},
+"shareIntro": {
+"message": "Pemeriksaan harga hotel pada \ue0001\ue001: \ue0002\ue001, \ue0003\ue001 (\ue0004\ue001)."
+},
+"sharePerRoom": {
+"message": "Harga berlaku per kamar untuk \ue0001\ue001."
+},
+"shareClamped": {
+"message": "Harga berlaku untuk 6 dewasa per kamar."
+},
+"shareFees": {
+"message": "Biaya resor/properti mungkin belum termasuk."
+},
+"shareAgain": {
+"message": "Tautan ini menjalankan pemeriksaan lagi dengan harga hari ini."
+},
+"tbResult": {
+"message": "Underbook: \ue0001\ue001 Klik untuk melihat kartunya."
+},
+"tbSite": {
+"message": "Underbook berfungsi di \ue0001\ue001. Buka hotel dengan tanggal Anda, dan Underbook otomatis memeriksa situs pemesanan lainnya. Klik untuk memeriksa halaman ini."
+},
+"tbChecking": {
+"message": "Underbook sedang memeriksa situs pemesanan lain untuk masa menginap ini."
+},
+"dropLabel": {
+"message": "Beri tanda di toolbar jika harga masa menginap ini turun"
+},
+"dropOn": {
+"message": "Aktif. Underbook akan memeriksa masa menginap ini sekali sehari selama maksimal 14 hari, dengan mengirim data yang sama seperti pemeriksaan ini, dan menandai ikonnya jika harga pasaran turun 5% atau lebih."
+},
+"dropOff": {
+"message": "Nonaktif. Underbook tidak akan memeriksa masa menginap Anda lagi secara otomatis."
+},
+"dropPin": {
+"message": "Sematkan Underbook dari menu kepingan puzzle (Ekstensi) untuk melihat tandanya."
+},
+"dropOpened": {
+"message": "Underbook menandai ikonnya untuk masa menginap ini karena harga pasarannya turun 5% atau lebih sejak Anda memeriksanya."
+},
+"dropStop": {
+"message": "Hentikan tanda ini"
+},
+"dropDone": {
+"message": "Selesai. Underbook tidak akan lagi memeriksa secara otomatis masa menginap yang Anda periksa, ataupun menandai ikonnya."
+},
+"reviewAskText": {
+"message": "Penilaian di \ue0001\ue001, baik maupun buruk, membantu wisatawan lain menemukan Underbook."
+},
+"rateAskWin": {
+"message": "Anda membuka harga lebih rendah yang ditemukan Underbook. Penilaian di \ue0001\ue001, baik maupun buruk, membantu wisatawan lain menemukannya."
+},
+"reviewAskLink": {
+"message": "Beri penilaian untuk Underbook"
+},
+"storeCws": {
+"message": "Chrome Web Store"
+},
+"storeEdge": {
+"message": "Edge Add-ons"
+},
+"storeAmo": {
+"message": "Firefox Add-ons"
+},
+"storeOpera": {
+"message": "Opera add-ons"
+},
+"notNow": {
+"message": "Nanti saja"
+},
+"tipList": {
+"message": "Underbook aktif. Underbook memeriksa hotel satu per satu, di halaman hotel itu sendiri. Buka hotel dari daftar ini, dan Underbook akan menunjukkan apakah ada situs pemesanan lain yang mencantumkan harga lebih rendah untuk tanggal Anda."
+},
+"tipSite": {
+"message": "Underbook berfungsi di \ue0001\ue001. Buka hotel dengan tanggal Anda, dan Underbook akan menunjukkan apakah ada situs pemesanan lain yang mencantumkan harga lebih rendah untuk masa menginap tersebut."
+},
+"tipCap": {
+"message": "Underbook menampilkan tips seperti ini paling banyak sekali setiap \ue0001\ue001 hari di \ue0002\ue001."
+},
+"tipPin": {
+"message": "Sematkan Underbook dari menu kepingan puzzle (Ekstensi), dan ikonnya akan bertuliskan ON di situs tempat Underbook berfungsi."
+},
+"tipOk": {
+"message": "Mengerti"
+},
+"tipOff": {
+"message": "Jangan tampilkan tips lagi"
+},
+"cfRegion": {
+"message": "Underbook: pantau pesanan ini"
+},
+"cfHead": {
+"message": "Pantau apakah ada harga lebih rendah untuk pesanan ini?"
+},
+"cfRule": {
+"message": "Underbook bisa memeriksa masa menginap ini sekali sehari sampai masa pembatalan gratis Anda berakhir. Jika ada harga tercantum yang setidaknya 5% lebih rendah pada dua pemeriksaan harian berturut-turut, kami mengirimi Anda satu email agar Anda bisa memesan ulang."
+},
+"cfRemind7": {
+"message": "Kami juga mengingatkan Anda seminggu sebelumnya dan sehari sebelum masa pembatalan gratis Anda berakhir."
+},
+"cfRemind1": {
+"message": "Kami juga mengingatkan Anda sehari sebelum masa pembatalan gratis Anda berakhir."
+},
+"cfHelpTotal": {
+"message": "Dari total \ue0001\ue001 di halaman ini, untuk \ue0002\ue001. Ubah jika total tersebut belum mencakup pajak atau biaya."
+},
+"cfHelpNightly": {
+"message": "Dari halaman ini. Ubah jika belum mencakup pajak atau biaya."
+},
+"cfHelpNone": {
+"message": "Masukkan jumlah yang Anda bayar per malam, termasuk pajak dan biaya."
+},
+"cfCancelHelp": {
+"message": "Dari halaman ini. Periksa waktu pastinya di konfirmasi pesanan Anda."
+},
+"adultsLabel": {
+"message": "Dewasa"
+},
+"cfEmailLabel": {
+"message": "Email Anda untuk peringatan pesanan ini"
+},
+"cfGo": {
+"message": "Pantau pesanan ini"
+},
+"noThanks": {
+"message": "Tidak, terima kasih"
+},
+"cfFine": {
+"message": "Tidak ada data dari halaman ini yang dikirim sampai Anda menekan tombol. Underbook tidak membaca nomor pesanan, nama, atau detail pembayaran Anda. Email hanya tentang pesanan ini. Berhenti berlangganan dengan satu klik."
+},
+"errAdults": {
+"message": "Masukkan jumlah orang dewasa."
+},
+"cfAlready": {
+"message": "Pesanan ini sudah dipantau. Konfirmasi Anda sebelumnya tetap berlaku."
+},
+"cfDone7": {
+"message": "Memantau pesanan Anda. Kami akan mengirimi Anda email jika muncul harga lebih rendah sebelum \ue0001\ue001, dan mengingatkan Anda seminggu sebelumnya dan sehari sebelum masa pembatalan gratis Anda berakhir."
+},
+"cfDone1": {
+"message": "Memantau pesanan Anda. Kami akan mengirimi Anda email jika muncul harga lebih rendah sebelum \ue0001\ue001, dan mengingatkan Anda sehari sebelum masa pembatalan gratis Anda berakhir."
+},
+"confirmNone": {
+"message": "Underbook tidak bisa membaca nama hotel, tanggal, dan tanggal pembatalan gratis pesanan ini di halaman ini, jadi tidak ada yang bisa dipantau di sini."
+},
+"noDates": {
+"message": "Pilih tanggal check-in dan check-out di halaman hotel. Underbook kemudian akan memeriksa situs pemesanan lain secara otomatis."
+},
+"ndWhy": {
+"message": "Tanggal menginap terakhir yang Anda periksa dengan Underbook."
+},
+"ndLead": {
+"message": "Atau cek hotel ini untuk tanggal Anda di sini:"
+},
+"ndIn": {
+"message": "Check-in"
+},
+"ndOut": {
+"message": "Check-out"
+},
+"ndGo": {
+"message": "Cek harga"
+},
+"ndErrName": {
+"message": "Underbook tidak bisa membaca nama hotel ini di sini. Pilih tanggal Anda di halaman hotel saja."
+},
+"ndErrDates": {
+"message": "Pilih tanggal check-in dan check-out."
+},
+"ndErrPast": {
+"message": "Pilih tanggal check-in mulai hari ini."
+},
+"ndErrOrder": {
+"message": "Pilih tanggal check-out setelah tanggal check-in."
+},
+"ndErrLong": {
+"message": "Underbook memeriksa masa menginap hingga \ue0001\ue001 malam."
+},
+"ndAuto": {
+"message": "Tanggal dari pengecekan terakhir Anda untuk hotel ini: \ue0001\ue001, \ue0002\ue001."
+},
+"ndAutoLast": {
+"message": "Tanggal dari pengecekan terakhir Anda: \ue0001\ue001, \ue0002\ue001."
+},
+"ndChange": {
+"message": "Ubah tanggal"
+},
+"noHotelSite": {
+"message": "Kami tidak menemukan hotel di halaman ini. Underbook berfungsi di halaman hotel \ue0001\ue001: buka hotel dengan tanggal Anda, dan Underbook otomatis memeriksa situs pemesanan lainnya."
+},
+"noHotelClick": {
+"message": "Kami tidak menemukan hotel di halaman ini. Buka halaman pemesanan hotel, lalu klik Underbook lagi."
+},
+"noHotelChoose": {
+"message": "Kami tidak menemukan hotel di halaman ini. Buka halaman pemesanan hotel, lalu pilih Underbook lagi."
+},
+"noHotelAndroid": {
+"message": "Kami tidak menemukan hotel di halaman ini. Buka halaman pemesanan hotel, lalu pilih Underbook lagi di menu Ekstensi Firefox."
+},
+"noStayClick": {
+"message": "Underbook memerlukan hotel serta tanggal check-in dan check-out Anda, tetapi tidak menemukan tanggal di halaman ini. Di halaman pemesanan hotel, pilih tanggal Anda, lalu klik Underbook lagi."
+},
+"noStayChoose": {
+"message": "Underbook memerlukan hotel serta tanggal check-in dan check-out Anda, tetapi tidak menemukan tanggal di halaman ini. Di halaman pemesanan hotel, pilih tanggal Anda, lalu pilih Underbook lagi."
+},
+"noStayAndroid": {
+"message": "Underbook memerlukan hotel serta tanggal check-in dan check-out Anda, tetapi tidak menemukan tanggal di halaman ini. Di halaman pemesanan hotel, pilih tanggal Anda, lalu pilih Underbook lagi di menu Ekstensi Firefox."
+},
+"tbxHead": {
+"message": "Di mana Anda akan menginap berikutnya?"
+},
+"tbxWhat": {
+"message": "Cari di sini, lalu buka hotel dari hasil pencarian, dan Underbook akan memeriksa harganya."
+},
+"tbxPlace": {
+"message": "Kota atau hotel"
+},
+"tbxPlaceHint": {
+"message": "mis. Lisbon, atau nama hotel"
+},
+"tbxBooking": {
+"message": "Cari di Booking.com"
+},
+"tbxExpedia": {
+"message": "Atau Expedia"
+},
+"tbxNote": {
+"message": "Terbuka di tab baru, untuk dua orang dewasa (ubah di sana). Tidak ada yang dipesan."
+},
+"tbxErrPlace": {
+"message": "Ketik kota atau hotel."
+},
+"usageNote": {
+"message": "Underbook mengirim statistik penggunaan anonim (tidak pernah berisi hotel, tanggal, atau halaman) agar kami bisa memperbaiki yang belum berfungsi."
+},
+"usageOn": {
+"message": "Statistik penggunaan anonim aktif."
+},
+"usageOff": {
+"message": "Statistik penggunaan anonim nonaktif."
+},
+"usageTurnOff": {
+"message": "Nonaktifkan"
+},
+"usageTurnOn": {
+"message": "Aktifkan"
+},
+"menuMore": {
+"message": "Menu Underbook"
+},
+"menuSiteOff": {
+"message": "Jangan tampilkan di \ue0001\ue001"
+},
+"menuSettings": {
+"message": "Setelan"
+},
+"undo": {
+"message": "Urungkan"
+},
+"gatePaused": {
+"message": "Underbook dijeda. Underbook tidak memeriksa hotel apa pun dan tidak menampilkan kartu sampai Anda mengaktifkannya lagi."
+},
+"gatePausedUntil": {
+"message": "Underbook dijeda sampai \ue0001\ue001. Sampai saat itu, Underbook tidak memeriksa hotel apa pun dan tidak menampilkan kartu."
+},
+"gateSiteOff": {
+"message": "Underbook nonaktif di \ue0001\ue001. Di sana Underbook tidak memeriksa hotel apa pun dan tidak menampilkan kartu."
+},
+"gateResume": {
+"message": "Aktifkan Underbook lagi"
+},
+"gateSiteOn": {
+"message": "Aktifkan di \ue0001\ue001"
+},
+"tbPaused": {
+"message": "Underbook dijeda. Klik untuk mengaktifkannya lagi."
+},
+"tbPausedUntil": {
+"message": "Underbook dijeda sampai \ue0001\ue001. Klik untuk mengaktifkannya lagi."
+},
+"tbSiteOff": {
+"message": "Underbook nonaktif di \ue0001\ue001. Klik untuk mengaktifkannya lagi di sana."
+},
+"optTitle": {
+"message": "Setelan Underbook"
+},
+"optPauseHead": {
+"message": "Jeda Underbook"
+},
+"optStateOn": {
+"message": "Underbook aktif."
+},
+"optStatePaused": {
+"message": "Underbook dijeda sampai Anda mengaktifkannya lagi."
+},
+"optStatePausedUntil": {
+"message": "Underbook dijeda sampai \ue0001\ue001."
+},
+"optPauseWhat": {
+"message": "Selama dijeda, Underbook tidak memeriksa hotel apa pun, tidak menampilkan kartu, dan tidak mengirim apa pun. Pemantauan harga Anda tetap berjalan: setiap emailnya memuat tautan yang menghentikan pemantauan dengan satu klik."
+},
+"optPause24": {
+"message": "Jeda selama 24 jam"
+},
+"optPauseOn": {
+"message": "Jeda sampai saya mengaktifkannya lagi"
+},
+"optSitesHead": {
+"message": "Situs tempat Underbook nonaktif"
+},
+"optSitesWhat": {
+"message": "Di situs ini, Underbook tidak memeriksa hotel apa pun dan tidak menampilkan kartu. Untuk menambahkan situs, buka menu \u22ef di kartu Underbook pada situs tersebut."
+},
+"optSitesNone": {
+"message": "Belum ada. Underbook berjalan di semua situs."
+},
+"optSiteOn": {
+"message": "Aktifkan"
+},
+"optWatchesHead": {
+"message": "Pemantauan harga Anda"
+},
+"optWatchesWhat": {
+"message": "Pemantauan harga yang dibuat dari browser ini. Menghentikannya di sini sama seperti tautan satu klik di bagian bawah emailnya."
+},
+"optWatchesNone": {
+"message": "Belum ada pemantauan harga yang dibuat dari browser ini."
+},
+"optWatchesOlder": {
+"message": "Tidak tercantum di sini: pemantauan yang dibuat dengan versi Underbook yang lebih lama, di browser lain, atau di underbook.co. Untuk menghentikannya, gunakan tautan satu klik di bagian bawah email mana pun tentang pemantauan tersebut."
+},
+"optWatchSince": {
+"message": "Dibuat \ue0001\ue001"
+},
+"optWatchStop": {
+"message": "Hentikan pemantauan ini"
+},
+"optWatchStopLabel": {
+"message": "Hentikan pemantauan harga untuk \ue0001\ue001"
+},
+"optWatchStopping": {
+"message": "Menghentikan\u2026"
+},
+"optWatchStopped": {
+"message": "Dihentikan. Tidak ada email lagi tentang masa menginap ini."
+},
+"optWatchStopFail": {
+"message": "Tidak dapat menghentikannya sekarang. Coba lagi dalam satu menit, atau gunakan tautan di emailnya."
+},
+"optWatchNoStop": {
+"message": "Untuk menghentikan yang ini, gunakan tautan satu klik di bagian bawah emailnya."
+},
+"optLangHead": {
+"message": "Bahasa"
+},
+"optLangLabel": {
+"message": "Bahasa kartu dan halaman ini"
+},
+"optLangAuto": {
+"message": "Bahasa browser Anda (\ue0001\ue001)"
+},
+"optLangFail": {
+"message": "Tidak dapat mengubah bahasa. Coba lagi."
+},
+"optPrivacy": {
+"message": "Setelan ini tetap ada di browser ini dan tidak dikirim ke Underbook. Hanya satu tombol yang mengirim sesuatu: \"Hentikan pemantauan ini\" mengirim kode pemantauan tersebut, sama dengan kode di tautan pada emailnya."
+}
+}

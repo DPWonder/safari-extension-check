@@ -1,0 +1,986 @@
+{
+"termsFree": {
+"message": "Anulare gratuit\u0103"
+},
+"termsNoFree": {
+"message": "Anulare gratuit\u0103 neindicat\u0103"
+},
+"termsCancelUnknown": {
+"message": "Condi\u021bii de anulare neindicate"
+},
+"termsRoom": {
+"message": "Camer\u0103: \ue0001\ue001"
+},
+"termsNoRoom": {
+"message": "Camer\u0103 nenumit\u0103"
+},
+"termsAdults": {
+"message": "Adul\u021bi: \ue0001\ue001"
+},
+"termsAdult": {
+"message": "Adul\u021bi: 1"
+},
+"cardLocale": {
+"message": "ro"
+},
+"perNight": {
+"message": "\ue0001\ue001/noapte"
+},
+"approx": {
+"message": "~\ue0001\ue001"
+},
+"basisAllIn": {
+"message": "cu taxe \u0219i comisioane"
+},
+"listAllIn": {
+"message": "cu taxe \u0219i comisioane"
+},
+"basisListed": {
+"message": "pre\u021b afi\u0219at"
+},
+"basisEst": {
+"message": "cu taxe estimate"
+},
+"basisPre": {
+"message": "f\u0103r\u0103 taxe"
+},
+"rowPrice": {
+"message": "\ue0001\ue001 \ue0002\ue001"
+},
+"na": {
+"message": "indisponibil"
+},
+"quoteRoom": {
+"message": "\u201e\ue0001\ue001\u201d"
+},
+"dateRange": {
+"message": "\ue0001\ue001 - \ue0002\ue001"
+},
+"sentence": {
+"message": "\ue0001\ue001."
+},
+"nNights_one": {
+"message": "\ue0001\ue001 noapte"
+},
+"nNights_few": {
+"message": "\ue0001\ue001 nop\u021bi"
+},
+"nNights_other": {
+"message": "\ue0001\ue001 de nop\u021bi"
+},
+"nAdults_one": {
+"message": "\ue0001\ue001 adult"
+},
+"nAdults_few": {
+"message": "\ue0001\ue001 adul\u021bi"
+},
+"nAdults_other": {
+"message": "\ue0001\ue001 de adul\u021bi"
+},
+"receipt_one": {
+"message": "Am verificat \ue0001\ue001 site de rezerv\u0103ri."
+},
+"receipt_few": {
+"message": "Am verificat \ue0001\ue001 site-uri de rezerv\u0103ri."
+},
+"receipt_other": {
+"message": "Am verificat \ue0001\ue001 de site-uri de rezerv\u0103ri."
+},
+"shareChecked_one": {
+"message": "Underbook a verificat \ue0001\ue001 site de rezerv\u0103ri."
+},
+"shareChecked_few": {
+"message": "Underbook a verificat \ue0001\ue001 site-uri de rezerv\u0103ri."
+},
+"shareChecked_other": {
+"message": "Underbook a verificat \ue0001\ue001 de site-uri de rezerv\u0103ri."
+},
+"introFirstRun": {
+"message": "Underbook este activ. C\u00e2nd deschide\u021bi pagina unui hotel cu datele dvs., verific\u0103 singur celelalte site-uri de rezerv\u0103ri."
+},
+"btnSmall": {
+"message": "Mic\u0219oreaz\u0103 panoul"
+},
+"btnWhole": {
+"message": "Arat\u0103 tot panoul"
+},
+"btnClose": {
+"message": "\u00cenchide"
+},
+"checking": {
+"message": "Verific\u0103m celelalte site-uri\u2026"
+},
+"stillChecking": {
+"message": "\u00cenc\u0103 verific\u0103m celelalte site-uri\u2026"
+},
+"stillCheckingNote": {
+"message": "Unele sejururi se verific\u0103 mai greu. Panoul se actualizeaz\u0103 c\u00e2nd sose\u0219te r\u0103spunsul."
+},
+"noAnswer": {
+"message": "Nu am putut ob\u021bine pre\u021burile acum."
+},
+"tryAgain": {
+"message": "\u00cencerca\u021bi din nou"
+},
+"emptyNotFound": {
+"message": "Nu am g\u0103sit aceast\u0103 proprietate pe Google Hotels, de unde provin pre\u021burile noastre."
+},
+"emptyParty": {
+"message": "Niciun site de rezerv\u0103ri pe care \u00eel compar\u0103m nu public\u0103 un tarif pentru aceste date, nici pentru \ue0001\ue001, nici pe camer\u0103 pentru 2."
+},
+"emptyZero": {
+"message": "Google Hotels, de unde provin pre\u021burile noastre, nu arat\u0103 acum pre\u021buri pentru acest hotel la aceste date."
+},
+"emptyFar": {
+"message": "Google Hotels, de unde provin pre\u021burile noastre, arat\u0103 pre\u021buri cu aproximativ 330 de zile \u00eenainte. Pentru acest sejur ar trebui s\u0103 apar\u0103 \u00een jurul datei de \ue0001\ue001."
+},
+"emptyGeneric": {
+"message": "Am verificat site-urile de rezerv\u0103ri pe care le compar\u0103m, dar nu am putut confirma acum tarifele pentru acest hotel."
+},
+"npWatchLead": {
+"message": "Vom verifica o dat\u0103 pe zi site-urile de rezerv\u0103ri pe care le compar\u0103m \u0219i v\u0103 trimitem un e-mail c\u00e2nd unul dintre ele afi\u0219eaz\u0103 un tarif pentru acest sejur."
+},
+"streakNotFound": {
+"message": "Nu am g\u0103sit acest hotel pe Google Hotels, de unde provin pre\u021burile noastre."
+},
+"streakParty": {
+"message": "\u00cenc\u0103 niciun tarif publicat aici pentru \ue0001\ue001 sau pe camer\u0103 pentru 2."
+},
+"streakGeneric": {
+"message": "\u00cenc\u0103 niciun tarif publicat aici. Continu\u0103m s\u0103 verific\u0103m fiecare pagin\u0103 de hotel."
+},
+"watchRateAppears": {
+"message": "Trimite\u021bi-mi un e-mail c\u00e2nd un site afi\u0219eaz\u0103 un tarif"
+},
+"npSearchLead": {
+"message": "C\u0103uta\u021bi-l pe alt site (\ue0001\ue001, \ue0002\ue001):"
+},
+"noneLinkLabel": {
+"message": "C\u0103uta\u021bi pe \ue0001\ue001: \ue0002\ue001 (se deschide \u00eentr-o fil\u0103 nou\u0103)"
+},
+"noneStay": {
+"message": "\ue0001\ue001, \ue0002\ue001, \ue0003\ue001"
+},
+"npSearchNote": {
+"message": "Nu avem niciun pre\u021b de la aceste site-uri \u0219i nu c\u00e2\u0219tig\u0103m nimic din aceste linkuri."
+},
+"stayLine": {
+"message": "\ue0001\ue001 \u00b7 \ue0002\ue001 (\ue0003\ue001) \u00b7 \ue0004\ue001"
+},
+"stayLineNoNights": {
+"message": "\ue0001\ue001 \u00b7 \ue0002\ue001 \u00b7 \ue0003\ue001"
+},
+"stayLineNoAdults": {
+"message": "\ue0001\ue001 \u00b7 \ue0002\ue001 (\ue0003\ue001)"
+},
+"watchIfPriceDrops": {
+"message": "Trimite\u021bi-mi un e-mail dac\u0103 pre\u021bul scade"
+},
+"watchIfDrops": {
+"message": "Trimite\u021bi-mi un e-mail dac\u0103 scade"
+},
+"watchSet": {
+"message": "Seta\u021bi alerta de sc\u0103dere a pre\u021bului"
+},
+"emailLabel": {
+"message": "E-mailul dvs. pentru alerta de sc\u0103dere a pre\u021bului"
+},
+"watchPrivacy": {
+"message": "E-mailuri doar despre acest sejur \u0219i cel mult o alert\u0103 de sc\u0103dere. F\u0103r\u0103 cont. Dezabonare cu un clic."
+},
+"npWatchPrivacy": {
+"message": "E-mailuri doar despre acest sejur. F\u0103r\u0103 cont. Dezabonare cu un clic."
+},
+"emailsEnglish": {
+"message": "E-mailurile sunt \u00een limba englez\u0103."
+},
+"watchAlready": {
+"message": "Urm\u0103rim deja acest sejur. Confirmarea dvs. anterioar\u0103 r\u0103m\u00e2ne valabil\u0103."
+},
+"watchSpamNew": {
+"message": "O confirmare este pe drum de la alerts@underbook.co. Dac\u0103 nu apare \u00een c\u0103su\u021ba de intrare \u00een c\u00e2teva minute, c\u0103uta\u021bi \u00een dosarul de spam sau mesaje nedorite \u0219i marca\u021bi-o ca nefiind spam, ca s\u0103 v\u0103 ajung\u0103 \u0219i alerta de pre\u021b."
+},
+"watchSpamAlready": {
+"message": "Confirmarea anterioar\u0103 a venit de la alerts@underbook.co. Dac\u0103 nu o g\u0103si\u021bi, c\u0103uta\u021bi \u00een dosarul de spam sau mesaje nedorite \u0219i marca\u021bi-o ca nefiind spam, ca s\u0103 v\u0103 ajung\u0103 \u0219i alerta de pre\u021b."
+},
+"settingUp": {
+"message": "Pornim urm\u0103rirea\u2026"
+},
+"watchFailed": {
+"message": "Nu am putut porni urm\u0103rirea. \u00cencerca\u021bi din nou."
+},
+"errEmail": {
+"message": "Introduce\u021bi o adres\u0103 de e-mail valid\u0103."
+},
+"priceWatchOn": {
+"message": "Urm\u0103rirea pre\u021bului e activ\u0103"
+},
+"watchOn": {
+"message": "Urm\u0103rire activ\u0103"
+},
+"onetapWatching": {
+"message": "Urm\u0103rirea pre\u021bului e activ\u0103. V\u0103 trimitem un e-mail dac\u0103 pre\u021bul curent e mai mic cu 5% sau mai mult la dou\u0103 verific\u0103ri zilnice."
+},
+"onetapPending": {
+"message": "Urm\u0103rirea e activ\u0103. V\u0103 trimitem un e-mail c\u00e2nd apare un tarif, apoi dac\u0103 e mai mic cu 5% sau mai mult la dou\u0103 verific\u0103ri zilnice."
+},
+"changeEmail": {
+"message": "nu sunte\u021bi dvs.? schimba\u021bi e-mailul"
+},
+"watchingAt": {
+"message": "Urm\u0103rim de la \ue0001\ue001 (pre\u021bul curent pentru aceste date, \ue0002\ue001). Vom scrie la \ue0003\ue001 dac\u0103 e mai mic cu cel pu\u021bin 5% la dou\u0103 verific\u0103ri zilnice la r\u00e2nd."
+},
+"watchingPending": {
+"message": "Urm\u0103rim. Verific\u0103m o dat\u0103 pe zi \u0219i vom scrie la \ue0001\ue001 c\u00e2nd apare un tarif pentru aceste date, iar dup\u0103 aceea dac\u0103 pre\u021bul curent e mai mic cu cel pu\u021bin 5% la dou\u0103 verific\u0103ri zilnice la r\u00e2nd."
+},
+"bookedCheck": {
+"message": "Am rezervat deja acest sejur"
+},
+"bookedHelp": {
+"message": "Verific\u0103m o dat\u0103 pe zi p\u00e2n\u0103 la \u00eencheierea anul\u0103rii gratuite. Dac\u0103 un tarif afi\u0219at e mai mic cu cel pu\u021bin 5% la dou\u0103 verific\u0103ri zilnice la r\u00e2nd, v\u0103 trimitem un e-mail ca s\u0103 pute\u021bi rezerva din nou. Verifica\u021bi camera \u00eenainte de a rezerva din nou."
+},
+"bookedPaidLabel": {
+"message": "Pre\u021bul pl\u0103tit pe noapte, cu taxe \u0219i comisioane (\ue0001\ue001)"
+},
+"bookedCancelLabel": {
+"message": "Anulare gratuit\u0103 p\u00e2n\u0103 la"
+},
+"optional": {
+"message": "(op\u021bional)"
+},
+"watchMyBooking": {
+"message": "Urm\u0103ri\u021bi rezervarea mea"
+},
+"bookingWatchOn": {
+"message": "Urm\u0103rirea rezerv\u0103rii e activ\u0103"
+},
+"errPaid": {
+"message": "Introduce\u021bi pre\u021bul pl\u0103tit pe noapte."
+},
+"errDate": {
+"message": "Introduce\u021bi o dat\u0103 complet\u0103 sau l\u0103sa\u021bi c\u00e2mpul gol."
+},
+"bookedEnded": {
+"message": "Anularea gratuit\u0103 s-a \u00eencheiat deja, deci nu mai e nimic de rezervat din nou."
+},
+"bookedAfterCi": {
+"message": "Data anul\u0103rii gratuite trebuie s\u0103 fie cel t\u00e2rziu \u00een ziua sosirii."
+},
+"bookedDone": {
+"message": "Urm\u0103rim rezervarea dvs. V\u0103 trimitem un e-mail dac\u0103 apare un tarif mai mic \u00eenainte de \ue0001\ue001."
+},
+"bookedDoneCheckin": {
+"message": "Urm\u0103rim rezervarea dvs. V\u0103 trimitem un e-mail dac\u0103 apare un tarif mai mic \u00eenainte de sosire."
+},
+"werrDates": {
+"message": "Introduce\u021bi datele sejurului."
+},
+"werrPaid": {
+"message": "Introduce\u021bi pre\u021bul pl\u0103tit pe noapte, cu taxe \u0219i comisioane."
+},
+"werrCurrency": {
+"message": "\u00cenc\u0103 nu putem verifica pre\u021buri \u00een aceast\u0103 moned\u0103."
+},
+"werrCancelDate": {
+"message": "Introduce\u021bi data anul\u0103rii gratuite ca dat\u0103."
+},
+"werrStarted": {
+"message": "Sejurul dvs. a \u00eenceput deja, deci nu mai e nimic de rezervat din nou."
+},
+"werrPast": {
+"message": "Data sosirii a trecut. Alege\u021bi un sejur de azi \u00eencolo."
+},
+"headLower": {
+"message": "Cu \ue0001\ue001 mai pu\u021bin pe \ue0002\ue001, \ue0003\ue001"
+},
+"headLowerStay": {
+"message": "Cu \ue0001\ue001 mai pu\u021bin pe \ue0002\ue001"
+},
+"headLowerNoAmt": {
+"message": "Un tarif mai mic e afi\u0219at pe \ue0001\ue001, \ue0002\ue001"
+},
+"headLowerStayNoAmt": {
+"message": "Un tarif mai mic e afi\u0219at pe \ue0001\ue001"
+},
+"stRoomNotConfirmed": {
+"message": "camer\u0103 neconfirmat\u0103"
+},
+"listStateMay": {
+"message": "poate fi pentru alt\u0103 camer\u0103"
+},
+"stDifferentRoom": {
+"message": "alt\u0103 camer\u0103"
+},
+"stSameRoomName": {
+"message": "acela\u0219i nume de camer\u0103"
+},
+"stSameRoomNameAs": {
+"message": "acela\u0219i nume de camer\u0103 ca pe \ue0001\ue001"
+},
+"goingRate": {
+"message": "Pre\u021bul curent"
+},
+"openGrab": {
+"message": "Deschide\u021bi pe \ue0001\ue001 pentru a rezerva"
+},
+"openCheckRoom": {
+"message": "Deschide\u021bi pe \ue0001\ue001 pentru a verifica camera"
+},
+"openOn": {
+"message": "Deschide\u021bi pe \ue0001\ue001"
+},
+"preEst": {
+"message": "\ue0001\ue001 afi\u0219eaz\u0103 \ue0002\ue001 \u0219i nu indic\u0103 taxe; \ue0003\ue001 adaug\u0103 taxele indicate de celelalte site-uri. Compara\u021bi totalul la plat\u0103."
+},
+"prePos": {
+"message": "F\u0103r\u0103 taxe, \ue0001\ue001 afi\u0219eaz\u0103 \ue0002\ue001."
+},
+"preStay": {
+"message": "\ue0001\ue001 f\u0103r\u0103 taxe: circa \ue0002\ue001, \ue0003\ue001 pentru \ue0004\ue001. Site-urile \u00eempart diferit taxele \u0219i comisioanele, deci compara\u021bi totalul la plat\u0103."
+},
+"preNight": {
+"message": "\ue0001\ue001 f\u0103r\u0103 taxe: circa \ue0002\ue001. Site-urile \u00eempart diferit taxele \u0219i comisioanele, deci compara\u021bi totalul la plat\u0103."
+},
+"preOwn": {
+"message": "Suma de pe \ue0001\ue001 e cel mai mic tarif afi\u0219at de acest site pentru aceste date, circa \ue0002\ue001 pentru \ue0003\ue001 f\u0103r\u0103 taxe. Aceast\u0103 pagin\u0103 poate ar\u0103ta \u00eent\u00e2i un tarif mai mare (cu mic-dejun, de exemplu)."
+},
+"allInUnavailable": {
+"message": "Totalurile cu taxe \u0219i comisioane nu sunt disponibile pentru acest sejur."
+},
+"allInUnavailableLine": {
+"message": "Totalurile cu taxe \u0219i comisioane nu sunt disponibile pentru acest sejur. Compara\u021bi totalurile la plat\u0103 \u00eenainte de a rezerva."
+},
+"roomNameMatches": {
+"message": "Numele camerei se potrive\u0219te: \ue0001\ue001"
+},
+"namedRoomMatched": {
+"message": "Camera numit\u0103 se potrive\u0219te"
+},
+"roomLinePrice": {
+"message": "Pre\u021bul de pe \ue0001\ue001 e pentru: \ue0002\ue001."
+},
+"roomLineGoing": {
+"message": "Pre\u021bul curent e pentru: \ue0001\ue001."
+},
+"diffRoomPossible": {
+"message": "Posibil alt tip de camer\u0103, verifica\u021bi \u00eenainte de a rezerva"
+},
+"listAnyRoom": {
+"message": "Poate fi pentru alt\u0103 camer\u0103"
+},
+"listAnyRoomNonref": {
+"message": "Poate fi pentru alt\u0103 camer\u0103 sau nerambursabil"
+},
+"listRoomOther": {
+"message": "poate fi diferit\u0103 de camera de pe aceast\u0103 pagin\u0103"
+},
+"listNonref": {
+"message": "Poate fi nerambursabil"
+},
+"listLowest": {
+"message": "Cel mai mic pre\u021b"
+},
+"listBaseLow": {
+"message": "Cel mai mic tarif al site-ului pentru aceste date"
+},
+"evSame": {
+"message": "Acela\u0219i nume de camer\u0103: \ue0001\ue001 \ue0002\ue001 \u0219i \ue0003\ue001 \ue0004\ue001."
+},
+"onSite": {
+"message": "pe \ue0001\ue001"
+},
+"here": {
+"message": "aici"
+},
+"evNotMatchedPage": {
+"message": "Nepotrivit cu o camer\u0103 de pe \ue0001\ue001, deci verifica\u021bi camera \u00eenainte de a rezerva."
+},
+"evNotCompared": {
+"message": "Necomparat cu camera de pe \ue0001\ue001."
+},
+"evSiteRoomNotCompared": {
+"message": "Camera de pe \ue0001\ue001 nu a fost comparat\u0103, deci verifica\u021bi-o \u00eenainte de a rezerva."
+},
+"evPageRoomNotCompared": {
+"message": "Camera de pe aceast\u0103 pagin\u0103 nu a fost comparat\u0103, deci verifica\u021bi-o \u00eenainte de a rezerva."
+},
+"evNoRoom": {
+"message": "\ue0001\ue001 nu nume\u0219te camera. Verifica\u021bi-o \u00eenainte de a rezerva."
+},
+"evNoGoing": {
+"message": "\ue0001\ue001 afi\u0219eaz\u0103 \ue0002\ue001; niciun site cu pre\u021bul curent nu \u00ee\u0219i nume\u0219te camera."
+},
+"evGoing": {
+"message": "\ue0001\ue001 afi\u0219eaz\u0103 \ue0002\ue001; pre\u021bul curent e pentru \ue0003\ue001."
+},
+"relDifferent": {
+"message": "Alt\u0103 camer\u0103."
+},
+"relSimilar": {
+"message": "Asem\u0103n\u0103toare, dar nu e o dovad\u0103."
+},
+"relUnclear": {
+"message": "Nu e clar dac\u0103 e aceea\u0219i camer\u0103."
+},
+"lowestLine": {
+"message": "Cel mai mic: \ue0001\ue001 \ue0002\ue001 pe \ue0003\ue001 (\ue0004\ue001)."
+},
+"roomNotConfirmedQ": {
+"message": "camer\u0103 neconfirmat\u0103: \ue0001\ue001"
+},
+"noRoomNamed": {
+"message": "nicio camer\u0103 numit\u0103"
+},
+"flexNote": {
+"message": "Anulare gratuit\u0103 afi\u0219at\u0103 pe \ue0001\ue001: pute\u021bi rezerva, verifica camera \u00een confirmare \u0219i anula \u00eenainte de termen dac\u0103 nu e cea dorit\u0103."
+},
+"flexSay": {
+"message": "Anulare gratuit\u0103 afi\u0219at\u0103 pe \ue0001\ue001."
+},
+"memberOwn": {
+"message": "\ue0001\ue001 afi\u0219eaz\u0103 \ue0002\ue001 \ue0003\ue001 pentru membrii care se conecteaz\u0103. Pre\u021bul de \ue0004\ue001 de mai sus e pre\u021bul s\u0103u f\u0103r\u0103 conectare."
+},
+"memberOther": {
+"message": "Pre\u021burile doar pentru membri nu sunt luate \u00een calcul: \ue0001\ue001 afi\u0219eaz\u0103 \ue0002\ue001 \ue0003\ue001 pentru membrii care se conecteaz\u0103 \u0219i \ue0004\ue001 f\u0103r\u0103 conectare."
+},
+"ownRow": {
+"message": "Site-ul propriu al hotelului"
+},
+"ownIs": {
+"message": "\ue0001\ue001 este site-ul propriu al hotelului."
+},
+"ownNone": {
+"message": "Google nu arat\u0103 niciun pre\u021b de pe site-ul propriu al hotelului la aceste date. Hotelul poate avea totu\u0219i unul."
+},
+"trustSignIn": {
+"message": "Acest site v\u0103 poate cere s\u0103 v\u0103 conecta\u021bi pentru a vedea acest pre\u021b."
+},
+"trustLegit": {
+"message": "Este \ue0001\ue001 de \u00eencredere?"
+},
+"notePricedFor": {
+"message": "Tarifele sunt pe camer\u0103 pentru \ue0001\ue001. Niciun site nu a publicat un tarif pentru \ue0002\ue001 \u00eentr-o singur\u0103 camer\u0103, deci rezerva\u021bi pe camere."
+},
+"noteClamped": {
+"message": "Tarifele sunt pentru 6 adul\u021bi pe camer\u0103, maximul pentru care o c\u0103utare poate afi\u0219a pre\u021buri. Persoane \u00een grupul dvs.: \ue0001\ue001, deci rezerva\u021bi pe camere."
+},
+"notePos": {
+"message": "Acestea sunt pre\u021burile pe care site-urile le afi\u0219eaz\u0103 pentru un vizitator din alt\u0103 \u021bar\u0103 (\ue0001\ue001), \u00een \ue0002\ue001. Un site v\u0103 poate ar\u0103ta alt pre\u021b."
+},
+"noteCur": {
+"message": "Aceast\u0103 pagin\u0103 afi\u0219eaz\u0103 pre\u021buri \u00een \ue0001\ue001, pe care Underbook nu o poate verifica \u00eenc\u0103, a\u0219a c\u0103 aceste pre\u021buri sunt \u00een \ue0002\ue001."
+},
+"feesListed": {
+"message": "Pre\u021b afi\u0219at. Taxele de sta\u021biune sau ale propriet\u0103\u021bii pot s\u0103 nu fie incluse, verifica\u021bi la plat\u0103."
+},
+"allInDef": {
+"message": "Cu taxe \u0219i comisioane = taxele \u0219i comisioanele a\u0219a cum le indic\u0103 fiecare site; o tax\u0103 de sta\u021biune sau de destina\u021bie se poate pl\u0103ti \u00een plus."
+},
+"listAllInDef": {
+"message": "Cu taxe \u0219i comisioane = taxele \u0219i comisioanele a\u0219a cum le indic\u0103 fiecare site; o tax\u0103 de sta\u021biune sau de destina\u021bie se poate pl\u0103ti \u00een plus."
+},
+"feeResort": {
+"message": "tax\u0103 de sta\u021biune"
+},
+"feeDestination": {
+"message": "tax\u0103 de destina\u021bie"
+},
+"feeProperty": {
+"message": "tax\u0103 a propriet\u0103\u021bii"
+},
+"feeIn": {
+"message": "Pre\u021bul de pe \ue0001\ue001 include o \ue0003\ue001 de \ue0002\ue001, pe care o arat\u0103 aceast\u0103 pagin\u0103."
+},
+"feeInStay": {
+"message": "Pre\u021bul de pe \ue0001\ue001 include o \ue0003\ue001 de \ue0002\ue001 pentru sejur, a\u0219a cum arat\u0103 aceast\u0103 pagin\u0103."
+},
+"feeOther": {
+"message": "Suma de pe \ue0001\ue001 poate s\u0103 nu includ\u0103 aceast\u0103 tax\u0103; \u00een acest caz, hotelul o \u00eencaseaz\u0103 la proprietate."
+},
+"feeOtherFlip": {
+"message": "Suma de pe \ue0001\ue001 poate s\u0103 nu includ\u0103 aceast\u0103 tax\u0103; \u00een acest caz, hotelul o \u00eencaseaz\u0103 la proprietate \u0219i \ue0001\ue001 poate s\u0103 nu fie mai mic."
+},
+"feeFine": {
+"message": "Textul cu litere mici de pe aceast\u0103 pagin\u0103 men\u021bioneaz\u0103 o tax\u0103 pe care pre\u021burile camerelor nu o arat\u0103: \ue0001\ue001. Pre\u021burile de mai sus pot s\u0103 nu o includ\u0103."
+},
+"allFiguresIn": {
+"message": "Toate sumele \u00een \ue0001\ue001."
+},
+"affil": {
+"message": "Acestea sunt linkurile proprii ale fiec\u0103rui site; Underbook nu c\u00e2\u0219tig\u0103 nimic din ele \u0219i nu schimb\u0103 niciodat\u0103 ce pre\u021buri afi\u0219eaz\u0103."
+},
+"youBook": {
+"message": "Rezerva\u021bi pe site-ul pe care \u00eel alege\u021bi."
+},
+"checkRoomCancel": {
+"message": "Verifica\u021bi camera \u0219i condi\u021biile de anulare \u00eenainte de a rezerva."
+},
+"shareRow": {
+"message": "\ue0001\ue001: \ue0002\ue001."
+},
+"hostLowest": {
+"message": "\ue0001\ue001 afi\u0219eaz\u0103 deja cel mai mic pre\u021b g\u0103sit de noi: \ue0002\ue001 \ue0003\ue001."
+},
+"hostLowestSay": {
+"message": "\ue0001\ue001 afi\u0219eaz\u0103 cel mai mic pre\u021b g\u0103sit de Underbook: \ue0002\ue001 \ue0003\ue001."
+},
+"parityRoomed": {
+"message": "Niciun site care nume\u0219te camera nu afi\u0219eaz\u0103 sub \ue0001\ue001."
+},
+"parityNoRooms": {
+"message": "Niciun site nu afi\u0219eaz\u0103 sub \ue0001\ue001, de\u0219i niciunul nu a ar\u0103tat detaliile camerei."
+},
+"parityCheckedSite": {
+"message": "Niciun site verificat de noi nu \u00eel afi\u0219eaz\u0103 acum cu 5% sau mai mult sub \ue0001\ue001."
+},
+"parityForYouSite": {
+"message": "Niciun site cu pre\u021buri pentru dvs. nu \u00eel afi\u0219eaz\u0103 acum cu 5% sau mai mult sub \ue0001\ue001."
+},
+"parityCheckedGoing": {
+"message": "Niciun site verificat de noi nu \u00eel afi\u0219eaz\u0103 acum cu 5% sau mai mult sub pre\u021bul curent."
+},
+"parityForYouGoing": {
+"message": "Niciun site cu pre\u021buri pentru dvs. nu \u00eel afi\u0219eaz\u0103 acum cu 5% sau mai mult sub pre\u021bul curent."
+},
+"openAt": {
+"message": "Deschide\u021bi \ue0001\ue001: \ue0002\ue001 \ue0003\ue001"
+},
+"parityLow": {
+"message": "Cel mai mic g\u0103sit de noi: \ue0001\ue001, \ue0002\ue001, fa\u021b\u0103 de \ue0004\ue001 pe \ue0003\ue001."
+},
+"floorEst": {
+"message": "\ue0001\ue001 e pre\u021bul afi\u0219at, f\u0103r\u0103 taxe indicate. Circa \ue0002\ue001 cu taxe estimate."
+},
+"floorPre": {
+"message": "\ue0001\ue001 e f\u0103r\u0103 taxe."
+},
+"floorListed": {
+"message": "Afi\u0219at cu taxe: circa \ue0001\ue001."
+},
+"floorAllIn": {
+"message": "Circa \ue0001\ue001 cu taxe \u0219i comisioane."
+},
+"aboutPrice": {
+"message": "Circa \ue0001\ue001 \ue0002\ue001."
+},
+"hostAboveNote": {
+"message": "\ue0001\ue001 afi\u0219eaz\u0103 pentru datele dvs. un pre\u021b cu \ue0002\ue001% mai mic dec\u00e2t cel mai mic tarif afi\u0219at de \ue0003\ue001."
+},
+"hostAboveSay": {
+"message": "\ue0001\ue001 afi\u0219eaz\u0103 pentru aceste date un pre\u021b cu \ue0002\ue001% mai mic dec\u00e2t cel mai mic tarif afi\u0219at de \ue0003\ue001."
+},
+"theirRoom": {
+"message": "Pre\u021bul lor e pentru: \ue0001\ue001."
+},
+"theirNoRoom": {
+"message": "Nu spun pentru ce camer\u0103 e acest pre\u021b, deci verifica\u021bi camera \u00eenainte de a rezerva."
+},
+"fcListed": {
+"message": "Anularea gratuit\u0103 e afi\u0219at\u0103."
+},
+"watchLead": {
+"message": "Primi\u021bi un e-mail dac\u0103 pre\u021bul acestui sejur scade"
+},
+"watchBack": {
+"message": "V-a\u021bi \u00eentors la acest sejur? \u00cel putem verifica zilnic pentru dvs."
+},
+"watchRule": {
+"message": "Verific\u0103m pre\u021bul curent o dat\u0103 pe zi \u0219i v\u0103 trimitem un e-mail dac\u0103 e mai mic cu cel pu\u021bin 5% la dou\u0103 verific\u0103ri zilnice la r\u00e2nd."
+},
+"bookingTip": {
+"message": "Rezerva\u021bi acum? Alege\u021bi un tarif cu anulare gratuit\u0103 ca s\u0103 pute\u021bi rezerva din nou dac\u0103 pre\u021bul scade."
+},
+"notReady": {
+"message": "Nu sunte\u021bi gata s\u0103 rezerva\u021bi?"
+},
+"seenNote": {
+"message": "Ultima verificare \ue0001\ue001: pre\u021bul curent \ue0002\ue001 \ue0003\ue001. Acum \ue0004\ue001, \ue0005\ue001."
+},
+"moveSame": {
+"message": "cam la fel"
+},
+"moveDown": {
+"message": "cu \ue0001\ue001 mai pu\u021bin"
+},
+"moveUp": {
+"message": "cu \ue0001\ue001 mai mult"
+},
+"shareBtn": {
+"message": "Distribui\u021bi aceast\u0103 verificare"
+},
+"shareLinkLabel": {
+"message": "Link c\u0103tre aceast\u0103 verificare"
+},
+"shareCopied": {
+"message": "Am copiat un link c\u0103tre aceast\u0103 verificare, cu ce a g\u0103sit."
+},
+"shareCopyHand": {
+"message": "Copia\u021bi acest link ca s\u0103 distribui\u021bi verificarea."
+},
+"shareIntro": {
+"message": "Verificare de pre\u021b la hotel, \ue0001\ue001: \ue0002\ue001, \ue0003\ue001 (\ue0004\ue001)."
+},
+"sharePerRoom": {
+"message": "Tarifele sunt pe camer\u0103 pentru \ue0001\ue001."
+},
+"shareClamped": {
+"message": "Tarifele sunt pentru 6 adul\u021bi pe camer\u0103."
+},
+"shareFees": {
+"message": "Taxele de sta\u021biune sau ale propriet\u0103\u021bii pot s\u0103 nu fie incluse."
+},
+"shareAgain": {
+"message": "Linkul repet\u0103 verificarea cu pre\u021burile de azi."
+},
+"tbResult": {
+"message": "Underbook: \ue0001\ue001 Face\u021bi clic pentru a vedea panoul."
+},
+"tbSite": {
+"message": "Underbook func\u021bioneaz\u0103 pe \ue0001\ue001. Deschide\u021bi un hotel cu datele dvs. \u0219i verific\u0103 singur celelalte site-uri de rezerv\u0103ri. Face\u021bi clic pentru a verifica aceast\u0103 pagin\u0103."
+},
+"tbChecking": {
+"message": "Underbook verific\u0103 celelalte site-uri de rezerv\u0103ri pentru acest sejur."
+},
+"dropLabel": {
+"message": "Marcheaz\u0103 pictograma din bara de instrumente dac\u0103 pre\u021bul acestui sejur scade"
+},
+"dropOn": {
+"message": "Activat. Underbook va verifica acest sejur o dat\u0103 pe zi timp de p\u00e2n\u0103 la 14 zile, trimi\u021b\u00e2nd ce a trimis aceast\u0103 verificare, \u0219i \u00ee\u0219i va marca pictograma dac\u0103 pre\u021bul curent scade cu 5% sau mai mult."
+},
+"dropOff": {
+"message": "Dezactivat. Underbook nu v\u0103 va mai verifica singur sejururile."
+},
+"dropPin": {
+"message": "Fixa\u021bi Underbook din meniul cu piesa de puzzle (Extensii) ca s\u0103 vede\u021bi marcajul."
+},
+"dropOpened": {
+"message": "Underbook \u0219i-a marcat pictograma pentru acest sejur deoarece pre\u021bul curent a sc\u0103zut cu 5% sau mai mult de c\u00e2nd l-a\u021bi verificat."
+},
+"dropStop": {
+"message": "Opri\u021bi aceste marcaje"
+},
+"dropDone": {
+"message": "Gata. Underbook nu se va mai uita singur la sejururile verificate de dvs. \u0219i nu \u00ee\u0219i va mai marca pictograma."
+},
+"reviewAskText": {
+"message": "O evaluare pe \ue0001\ue001, bun\u0103 sau rea, \u00eei ajut\u0103 pe al\u021bi c\u0103l\u0103tori s\u0103 g\u0103seasc\u0103 Underbook."
+},
+"rateAskWin": {
+"message": "A\u021bi deschis un tarif mai mic g\u0103sit de Underbook. O evaluare pe \ue0001\ue001, bun\u0103 sau rea, \u00eei ajut\u0103 pe al\u021bi c\u0103l\u0103tori s\u0103 g\u0103seasc\u0103 Underbook."
+},
+"reviewAskLink": {
+"message": "Evalua\u021bi Underbook"
+},
+"storeCws": {
+"message": "Chrome Web Store"
+},
+"storeEdge": {
+"message": "Edge Add-ons"
+},
+"storeAmo": {
+"message": "Firefox Add-ons"
+},
+"storeOpera": {
+"message": "Opera add-ons"
+},
+"notNow": {
+"message": "Nu acum"
+},
+"tipList": {
+"message": "Underbook este activ. Verific\u0103 c\u00e2te un hotel, pe pagina hotelului. Deschide\u021bi un hotel din aceast\u0103 list\u0103 \u0219i v\u0103 arat\u0103 dac\u0103 alt site de rezerv\u0103ri are un pre\u021b mai mic pentru datele dvs."
+},
+"tipSite": {
+"message": "Underbook func\u021bioneaz\u0103 pe \ue0001\ue001. Deschide\u021bi un hotel cu datele dvs. \u0219i v\u0103 arat\u0103 dac\u0103 alt site de rezerv\u0103ri are un pre\u021b mai mic pentru acel sejur."
+},
+"tipCap": {
+"message": "Underbook arat\u0103 un astfel de sfat cel mult o dat\u0103 la \ue0001\ue001 zile pe \ue0002\ue001."
+},
+"tipPin": {
+"message": "Fixa\u021bi Underbook din meniul cu piesa de puzzle (Extensii) \u0219i pictograma lui va ar\u0103ta ON pe site-urile unde func\u021bioneaz\u0103."
+},
+"tipOk": {
+"message": "Am \u00een\u021beles"
+},
+"tipOff": {
+"message": "Nu mai ar\u0103ta sfaturi"
+},
+"cfRegion": {
+"message": "Underbook: urm\u0103ri\u021bi aceast\u0103 rezervare"
+},
+"cfHead": {
+"message": "Urm\u0103ri\u021bi aceast\u0103 rezervare pentru un tarif mai mic?"
+},
+"cfRule": {
+"message": "Underbook poate verifica acest sejur o dat\u0103 pe zi p\u00e2n\u0103 la \u00eencheierea anul\u0103rii gratuite. Dac\u0103 un tarif afi\u0219at e mai mic cu cel pu\u021bin 5% la dou\u0103 verific\u0103ri zilnice la r\u00e2nd, v\u0103 trimitem un singur e-mail ca s\u0103 pute\u021bi rezerva din nou."
+},
+"cfRemind7": {
+"message": "V\u0103 amintim \u0219i cu o s\u0103pt\u0103m\u00e2n\u0103 \u00eenainte \u0219i cu o zi \u00eenainte de \u00eencheierea anul\u0103rii gratuite."
+},
+"cfRemind1": {
+"message": "V\u0103 amintim \u0219i cu o zi \u00eenainte de \u00eencheierea anul\u0103rii gratuite."
+},
+"cfHelpTotal": {
+"message": "Din totalul de \ue0001\ue001 de pe aceast\u0103 pagin\u0103, pentru \ue0002\ue001. Modifica\u021bi-l dac\u0103 acest total nu include taxe sau comisioane."
+},
+"cfHelpNightly": {
+"message": "De pe aceast\u0103 pagin\u0103. Modifica\u021bi-l dac\u0103 nu include taxe sau comisioane."
+},
+"cfHelpNone": {
+"message": "Introduce\u021bi c\u00e2t a\u021bi pl\u0103tit pe noapte, cu taxe \u0219i comisioane."
+},
+"cfCancelHelp": {
+"message": "De pe aceast\u0103 pagin\u0103. Verifica\u021bi ora exact\u0103 \u00een confirmare."
+},
+"adultsLabel": {
+"message": "Adul\u021bi"
+},
+"cfEmailLabel": {
+"message": "E-mailul dvs. pentru alertele acestei rezerv\u0103ri"
+},
+"cfGo": {
+"message": "Urm\u0103ri\u021bi aceast\u0103 rezervare"
+},
+"noThanks": {
+"message": "Nu, mul\u021bumesc"
+},
+"cfFine": {
+"message": "Nimic de pe aceast\u0103 pagin\u0103 nu se trimite p\u00e2n\u0103 nu ap\u0103sa\u021bi butonul. Underbook nu cite\u0219te num\u0103rul rezerv\u0103rii, numele sau datele de plat\u0103. E-mailuri doar despre aceast\u0103 rezervare. Dezabonare cu un clic."
+},
+"errAdults": {
+"message": "Introduce\u021bi num\u0103rul de adul\u021bi."
+},
+"cfAlready": {
+"message": "Urm\u0103rim deja aceast\u0103 rezervare. Confirmarea dvs. anterioar\u0103 r\u0103m\u00e2ne valabil\u0103."
+},
+"cfDone7": {
+"message": "Urm\u0103rim rezervarea dvs. V\u0103 trimitem un e-mail dac\u0103 apare un tarif mai mic \u00eenainte de \ue0001\ue001 \u0219i v\u0103 amintim cu o s\u0103pt\u0103m\u00e2n\u0103 \u0219i cu o zi \u00eenainte de \u00eencheierea anul\u0103rii gratuite."
+},
+"cfDone1": {
+"message": "Urm\u0103rim rezervarea dvs. V\u0103 trimitem un e-mail dac\u0103 apare un tarif mai mic \u00eenainte de \ue0001\ue001 \u0219i v\u0103 amintim cu o zi \u00eenainte de \u00eencheierea anul\u0103rii gratuite."
+},
+"confirmNone": {
+"message": "Underbook nu a putut citi pe aceast\u0103 pagin\u0103 hotelul, datele \u0219i data anul\u0103rii gratuite ale acestei rezerv\u0103ri, deci nu are ce urm\u0103ri aici."
+},
+"noDates": {
+"message": "Alege\u021bi datele de sosire \u0219i de plecare pe pagina hotelului. Underbook va verifica apoi automat celelalte site-uri de rezerv\u0103ri."
+},
+"ndWhy": {
+"message": "Datele ultimului sejur pe care l-a\u021bi verificat cu Underbook."
+},
+"ndLead": {
+"message": "Sau verifica\u021bi acest hotel pentru datele dvs. aici:"
+},
+"ndIn": {
+"message": "Sosire"
+},
+"ndOut": {
+"message": "Plecare"
+},
+"ndGo": {
+"message": "Verifica\u021bi pre\u021burile"
+},
+"ndErrName": {
+"message": "Underbook nu a putut citi aici numele acestui hotel. Alege\u021bi datele pe pagina hotelului."
+},
+"ndErrDates": {
+"message": "Alege\u021bi o dat\u0103 de sosire \u0219i o dat\u0103 de plecare."
+},
+"ndErrPast": {
+"message": "Alege\u021bi o dat\u0103 de sosire de azi \u00eencolo."
+},
+"ndErrOrder": {
+"message": "Alege\u021bi o dat\u0103 de plecare dup\u0103 data sosirii."
+},
+"ndErrLong": {
+"message": "Underbook verific\u0103 sejururi de p\u00e2n\u0103 la \ue0001\ue001 de nop\u021bi."
+},
+"ndAuto": {
+"message": "Date de la ultima verificare a acestui hotel: \ue0001\ue001, \ue0002\ue001."
+},
+"ndAutoLast": {
+"message": "Date de la ultima verificare: \ue0001\ue001, \ue0002\ue001."
+},
+"ndChange": {
+"message": "Schimba\u021bi datele"
+},
+"noHotelSite": {
+"message": "Nu am g\u0103sit un hotel pe aceast\u0103 pagin\u0103. Underbook func\u021bioneaz\u0103 pe paginile de hotel de pe \ue0001\ue001: deschide\u021bi un hotel cu datele dvs. \u0219i verific\u0103 singur celelalte site-uri de rezerv\u0103ri."
+},
+"noHotelClick": {
+"message": "Nu am g\u0103sit un hotel pe aceast\u0103 pagin\u0103. Deschide\u021bi pagina de rezervare a unui hotel \u0219i face\u021bi din nou clic pe Underbook."
+},
+"noHotelChoose": {
+"message": "Nu am g\u0103sit un hotel pe aceast\u0103 pagin\u0103. Deschide\u021bi pagina de rezervare a unui hotel \u0219i alege\u021bi din nou Underbook."
+},
+"noHotelAndroid": {
+"message": "Nu am g\u0103sit un hotel pe aceast\u0103 pagin\u0103. Deschide\u021bi pagina de rezervare a unui hotel \u0219i alege\u021bi din nou Underbook din meniul Extensii din Firefox."
+},
+"noStayClick": {
+"message": "Underbook are nevoie de un hotel \u0219i de datele de sosire \u0219i de plecare \u0219i nu a g\u0103sit date pe aceast\u0103 pagin\u0103. Pe pagina de rezervare a unui hotel, alege\u021bi datele, apoi face\u021bi din nou clic pe Underbook."
+},
+"noStayChoose": {
+"message": "Underbook are nevoie de un hotel \u0219i de datele de sosire \u0219i de plecare \u0219i nu a g\u0103sit date pe aceast\u0103 pagin\u0103. Pe pagina de rezervare a unui hotel, alege\u021bi datele, apoi alege\u021bi din nou Underbook."
+},
+"noStayAndroid": {
+"message": "Underbook are nevoie de un hotel \u0219i de datele de sosire \u0219i de plecare \u0219i nu a g\u0103sit date pe aceast\u0103 pagin\u0103. Pe pagina de rezervare a unui hotel, alege\u021bi datele, apoi alege\u021bi din nou Underbook din meniul Extensii din Firefox."
+},
+"tbxHead": {
+"message": "Unde v\u0103 caza\u021bi data viitoare?"
+},
+"tbxWhat": {
+"message": "C\u0103uta\u021bi aici, apoi deschide\u021bi un hotel din rezultate \u0219i Underbook \u00eei verific\u0103 pre\u021bul."
+},
+"tbxPlace": {
+"message": "Ora\u0219 sau hotel"
+},
+"tbxPlaceHint": {
+"message": "de ex. Lisabona sau numele unui hotel"
+},
+"tbxBooking": {
+"message": "C\u0103uta\u021bi pe Booking.com"
+},
+"tbxExpedia": {
+"message": "Sau pe Expedia"
+},
+"tbxNote": {
+"message": "Se deschide \u00eentr-o fil\u0103 nou\u0103, pentru doi adul\u021bi (pute\u021bi schimba acolo). Nu se rezerv\u0103 nimic."
+},
+"tbxErrPlace": {
+"message": "Scrie\u021bi un ora\u0219 sau un hotel."
+},
+"usageNote": {
+"message": "Underbook trimite statistici anonime de utilizare (niciodat\u0103 hoteluri, date sau pagini) ca s\u0103 putem repara ce nu func\u021bioneaz\u0103."
+},
+"usageOn": {
+"message": "Statisticile anonime de utilizare sunt activate."
+},
+"usageOff": {
+"message": "Statisticile anonime de utilizare sunt dezactivate."
+},
+"usageTurnOff": {
+"message": "Dezactiveaz\u0103"
+},
+"usageTurnOn": {
+"message": "Activeaz\u0103"
+},
+"menuMore": {
+"message": "Meniul Underbook"
+},
+"menuSiteOff": {
+"message": "Nu ar\u0103ta pe \ue0001\ue001"
+},
+"menuSettings": {
+"message": "Set\u0103ri"
+},
+"undo": {
+"message": "Anuleaz\u0103 ac\u021biunea"
+},
+"gatePaused": {
+"message": "Underbook e \u00een pauz\u0103. Nu verific\u0103 niciun hotel \u0219i nu arat\u0103 niciun panou p\u00e2n\u0103 nu \u00eel reporni\u021bi."
+},
+"gatePausedUntil": {
+"message": "Underbook e \u00een pauz\u0103 p\u00e2n\u0103 la \ue0001\ue001. P\u00e2n\u0103 atunci nu verific\u0103 niciun hotel \u0219i nu arat\u0103 niciun panou."
+},
+"gateSiteOff": {
+"message": "Underbook e dezactivat pe \ue0001\ue001. Acolo nu verific\u0103 niciun hotel \u0219i nu arat\u0103 niciun panou."
+},
+"gateResume": {
+"message": "Reporni\u021bi Underbook"
+},
+"gateSiteOn": {
+"message": "Activa\u021bi-l pentru \ue0001\ue001"
+},
+"tbPaused": {
+"message": "Underbook e \u00een pauz\u0103. Face\u021bi clic pentru a-l reporni."
+},
+"tbPausedUntil": {
+"message": "Underbook e \u00een pauz\u0103 p\u00e2n\u0103 la \ue0001\ue001. Face\u021bi clic pentru a-l reporni."
+},
+"tbSiteOff": {
+"message": "Underbook e dezactivat pe \ue0001\ue001. Face\u021bi clic pentru a-l reactiva acolo."
+},
+"optTitle": {
+"message": "Set\u0103ri Underbook"
+},
+"optPauseHead": {
+"message": "Pune\u021bi Underbook pe pauz\u0103"
+},
+"optStateOn": {
+"message": "Underbook este activ."
+},
+"optStatePaused": {
+"message": "Underbook e \u00een pauz\u0103 p\u00e2n\u0103 c\u00e2nd \u00eel reporni\u021bi."
+},
+"optStatePausedUntil": {
+"message": "Underbook e \u00een pauz\u0103 p\u00e2n\u0103 la \ue0001\ue001."
+},
+"optPauseWhat": {
+"message": "C\u00e2t timp e \u00een pauz\u0103, Underbook nu verific\u0103 niciun hotel, nu arat\u0103 niciun panou \u0219i nu trimite nimic. Urm\u0103ririle de pre\u021b continu\u0103: fiecare e-mail al lor are un link care opre\u0219te urm\u0103rirea cu un clic."
+},
+"optPause24": {
+"message": "Pauz\u0103 24 de ore"
+},
+"optPauseOn": {
+"message": "Pauz\u0103 p\u00e2n\u0103 c\u00e2nd \u00eel repornesc"
+},
+"optSitesHead": {
+"message": "Site-uri unde Underbook e dezactivat"
+},
+"optSitesWhat": {
+"message": "Pe aceste site-uri Underbook nu verific\u0103 niciun hotel \u0219i nu arat\u0103 niciun panou. Ca s\u0103 ad\u0103uga\u021bi unul, deschide\u021bi meniul \u22ef din panoul Underbook pe acel site."
+},
+"optSitesNone": {
+"message": "Niciunul \u00eenc\u0103. Underbook ruleaz\u0103 pe toate site-urile."
+},
+"optSiteOn": {
+"message": "Activeaz\u0103"
+},
+"optWatchesHead": {
+"message": "Urm\u0103ririle dvs. de pre\u021b"
+},
+"optWatchesWhat": {
+"message": "Urm\u0103ririle de pre\u021b setate din acest browser. Oprirea uneia aici func\u021bioneaz\u0103 ca linkul cu un clic din josul e-mailurilor ei."
+},
+"optWatchesNone": {
+"message": "\u00cenc\u0103 nu a fost setat\u0103 nicio urm\u0103rire de pre\u021b din acest browser."
+},
+"optWatchesOlder": {
+"message": "Nu apar aici: urm\u0103ririle setate cu o versiune mai veche de Underbook, \u00een alt browser sau pe underbook.co. Ca s\u0103 opri\u021bi una dintre ele, folosi\u021bi linkul cu un clic din josul oric\u0103rui e-mail despre ea."
+},
+"optWatchSince": {
+"message": "Setat\u0103 pe \ue0001\ue001"
+},
+"optWatchStop": {
+"message": "Opri\u021bi aceast\u0103 urm\u0103rire"
+},
+"optWatchStopLabel": {
+"message": "Opri\u021bi urm\u0103rirea pre\u021bului pentru \ue0001\ue001"
+},
+"optWatchStopping": {
+"message": "Se opre\u0219te\u2026"
+},
+"optWatchStopped": {
+"message": "Oprit\u0103. Nu mai primi\u021bi e-mailuri despre acest sejur."
+},
+"optWatchStopFail": {
+"message": "Nu am putut-o opri acum. \u00cencerca\u021bi din nou peste un minut sau folosi\u021bi linkul din e-mailurile ei."
+},
+"optWatchNoStop": {
+"message": "Ca s\u0103 o opri\u021bi, folosi\u021bi linkul cu un clic din josul e-mailurilor ei."
+},
+"optLangHead": {
+"message": "Limb\u0103"
+},
+"optLangLabel": {
+"message": "Limba panoului \u0219i a acestei pagini"
+},
+"optLangAuto": {
+"message": "Limba browserului (\ue0001\ue001)"
+},
+"optLangFail": {
+"message": "Nu am putut schimba limba. \u00cencerca\u021bi din nou."
+},
+"optPrivacy": {
+"message": "Aceste set\u0103ri r\u0103m\u00e2n \u00een acest browser \u0219i nu sunt trimise c\u0103tre Underbook. Doar un buton trimite ceva: \u201eOpri\u021bi aceast\u0103 urm\u0103rire\u201d trimite codul acelei urm\u0103riri, acela\u0219i pe care \u00eel poart\u0103 linkul din e-mailurile ei."
+}
+}

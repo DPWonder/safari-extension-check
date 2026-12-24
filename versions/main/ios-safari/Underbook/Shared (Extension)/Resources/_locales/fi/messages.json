@@ -1,0 +1,974 @@
+{
+"termsFree": {
+"message": "Maksuton peruutus"
+},
+"termsNoFree": {
+"message": "Maksutonta peruutusta ei mainita"
+},
+"termsCancelUnknown": {
+"message": "Peruutusehtoja ei mainita"
+},
+"termsRoom": {
+"message": "Huone: \ue0001\ue001"
+},
+"termsNoRoom": {
+"message": "Huonetta ei nimet\u00e4"
+},
+"termsAdults": {
+"message": "\ue0001\ue001 aikuista"
+},
+"termsAdult": {
+"message": "1 aikuinen"
+},
+"cardLocale": {
+"message": "fi"
+},
+"perNight": {
+"message": "\ue0001\ue001/y\u00f6"
+},
+"approx": {
+"message": "~\ue0001\ue001"
+},
+"basisAllIn": {
+"message": "sis. verot ja maksut"
+},
+"listAllIn": {
+"message": "sis. verot ja maksut"
+},
+"basisListed": {
+"message": "ilmoitettu hinta"
+},
+"basisEst": {
+"message": "arvioiduin veroin"
+},
+"basisPre": {
+"message": "ilman veroja"
+},
+"rowPrice": {
+"message": "\ue0001\ue001 \ue0002\ue001"
+},
+"na": {
+"message": "ei tietoa"
+},
+"quoteRoom": {
+"message": "\u201d\ue0001\ue001\u201d"
+},
+"dateRange": {
+"message": "\ue0001\ue001 - \ue0002\ue001"
+},
+"sentence": {
+"message": "\ue0001\ue001."
+},
+"nNights_one": {
+"message": "\ue0001\ue001 y\u00f6"
+},
+"nNights_other": {
+"message": "\ue0001\ue001 y\u00f6t\u00e4"
+},
+"nAdults_one": {
+"message": "\ue0001\ue001 aikuinen"
+},
+"nAdults_other": {
+"message": "\ue0001\ue001 aikuista"
+},
+"receipt_one": {
+"message": "Tarkistettiin \ue0001\ue001 varaussivusto."
+},
+"receipt_other": {
+"message": "Tarkistettiin \ue0001\ue001 varaussivustoa."
+},
+"shareChecked_one": {
+"message": "Underbook tarkisti \ue0001\ue001 varaussivuston."
+},
+"shareChecked_other": {
+"message": "Underbook tarkisti \ue0001\ue001 varaussivustoa."
+},
+"introFirstRun": {
+"message": "Underbook on p\u00e4\u00e4ll\u00e4. Kun avaat hotellin sivun omilla p\u00e4iv\u00e4m\u00e4\u00e4rill\u00e4si, se tarkistaa muut varaussivustot itse."
+},
+"btnSmall": {
+"message": "Pienenn\u00e4 kortti"
+},
+"btnWhole": {
+"message": "N\u00e4yt\u00e4 koko kortti"
+},
+"btnClose": {
+"message": "Sulje"
+},
+"checking": {
+"message": "Tarkistetaan muita sivustoja\u2026"
+},
+"stillChecking": {
+"message": "Muita sivustoja tarkistetaan yh\u00e4\u2026"
+},
+"stillCheckingNote": {
+"message": "Joidenkin majoitusten tarkistus kest\u00e4\u00e4 kauemmin. Kortti p\u00e4ivittyy, kun vastaus tulee."
+},
+"noAnswer": {
+"message": "Hintoja ei saatu juuri nyt."
+},
+"tryAgain": {
+"message": "Yrit\u00e4 uudelleen"
+},
+"emptyNotFound": {
+"message": "Emme l\u00f6yt\u00e4neet t\u00e4t\u00e4 majoituspaikkaa Google Hotelsista, josta hintamme tulevat."
+},
+"emptyParty": {
+"message": "Mik\u00e4\u00e4n vertailemamme varaussivusto ei ilmoita hintaa n\u00e4ille p\u00e4iville, ei seurueellesi (\ue0001\ue001) eik\u00e4 huonekohtaisesti 2 hengelle."
+},
+"emptyZero": {
+"message": "Google Hotels, josta hintamme tulevat, ei n\u00e4yt\u00e4 juuri nyt hintoja t\u00e4lle hotellille n\u00e4in\u00e4 p\u00e4ivin\u00e4."
+},
+"emptyFar": {
+"message": "Google Hotels, josta hintamme tulevat, n\u00e4ytt\u00e4\u00e4 hintoja noin 330 p\u00e4iv\u00e4\u00e4 eteenp\u00e4in. T\u00e4lle majoitukselle niiden pit\u00e4isi ilmesty\u00e4 noin \ue0001\ue001."
+},
+"emptyGeneric": {
+"message": "Tarkistimme vertailemamme varaussivustot, mutta emme voineet vahvistaa t\u00e4m\u00e4n hotellin hintoja juuri nyt."
+},
+"npWatchLead": {
+"message": "Tarkistamme vertailemamme varaussivustot kerran p\u00e4iv\u00e4ss\u00e4 ja l\u00e4het\u00e4mme sinulle s\u00e4hk\u00f6postia, kun jokin niist\u00e4 n\u00e4ytt\u00e4\u00e4 hinnan t\u00e4lle majoitukselle."
+},
+"streakNotFound": {
+"message": "Emme l\u00f6yt\u00e4neet t\u00e4t\u00e4 paikkaa Google Hotelsista, josta hintamme tulevat."
+},
+"streakParty": {
+"message": "T\u00e4\u00e4ll\u00e4 ei viel\u00e4k\u00e4\u00e4n ole hintaa seurueellesi (\ue0001\ue001) eik\u00e4 huonekohtaisesti 2 hengelle."
+},
+"streakGeneric": {
+"message": "T\u00e4\u00e4ll\u00e4 ei viel\u00e4k\u00e4\u00e4n ole hintaa. Tarkistamme jokaisen hotellisivun yh\u00e4."
+},
+"watchRateAppears": {
+"message": "L\u00e4het\u00e4 s\u00e4hk\u00f6postia, kun sivusto n\u00e4ytt\u00e4\u00e4 hinnan"
+},
+"npSearchLead": {
+"message": "Hae sit\u00e4 toiselta sivustolta (\ue0001\ue001, \ue0002\ue001):"
+},
+"noneLinkLabel": {
+"message": "Hae sivustolta \ue0001\ue001: \ue0002\ue001 (avautuu uuteen v\u00e4lilehteen)"
+},
+"noneStay": {
+"message": "\ue0001\ue001, \ue0002\ue001, \ue0003\ue001"
+},
+"npSearchNote": {
+"message": "Meill\u00e4 ei ole hintaa n\u00e4ilt\u00e4 sivustoilta, emmek\u00e4 ansaitse mit\u00e4\u00e4n n\u00e4ist\u00e4 linkeist\u00e4."
+},
+"stayLine": {
+"message": "\ue0001\ue001 \u00b7 \ue0002\ue001 (\ue0003\ue001) \u00b7 \ue0004\ue001"
+},
+"stayLineNoNights": {
+"message": "\ue0001\ue001 \u00b7 \ue0002\ue001 \u00b7 \ue0003\ue001"
+},
+"stayLineNoAdults": {
+"message": "\ue0001\ue001 \u00b7 \ue0002\ue001 (\ue0003\ue001)"
+},
+"watchIfPriceDrops": {
+"message": "L\u00e4het\u00e4 s\u00e4hk\u00f6postia, jos hinta laskee"
+},
+"watchIfDrops": {
+"message": "L\u00e4het\u00e4 s\u00e4hk\u00f6postia, jos se laskee"
+},
+"watchSet": {
+"message": "Ota hintah\u00e4lytys k\u00e4ytt\u00f6\u00f6n"
+},
+"emailLabel": {
+"message": "S\u00e4hk\u00f6postiosoitteesi hintah\u00e4lytyst\u00e4 varten"
+},
+"watchPrivacy": {
+"message": "S\u00e4hk\u00f6postia vain t\u00e4st\u00e4 majoituksesta ja enint\u00e4\u00e4n yksi hintah\u00e4lytys. Ei tili\u00e4. Peru tilaus yhdell\u00e4 napsautuksella."
+},
+"npWatchPrivacy": {
+"message": "S\u00e4hk\u00f6postia vain t\u00e4st\u00e4 majoituksesta. Ei tili\u00e4. Peru tilaus yhdell\u00e4 napsautuksella."
+},
+"emailsEnglish": {
+"message": "S\u00e4hk\u00f6postit ovat englanniksi."
+},
+"watchAlready": {
+"message": "Seuraat jo t\u00e4t\u00e4 majoitusta. Aiempi vahvistuksesi on yh\u00e4 voimassa."
+},
+"watchSpamNew": {
+"message": "Vahvistus on tulossa osoitteesta alerts@underbook.co. Jos se ei ole saapuneissa muutaman minuutin kuluttua, katso roskapostikansiosta ja merkitse se ei-roskapostiksi, jotta my\u00f6s hintah\u00e4lytys tavoittaa sinut."
+},
+"watchSpamAlready": {
+"message": "Aiempi vahvistuksesi tuli osoitteesta alerts@underbook.co. Jos et l\u00f6yd\u00e4 sit\u00e4, katso roskapostikansiosta ja merkitse se ei-roskapostiksi, jotta my\u00f6s hintah\u00e4lytys tavoittaa sinut."
+},
+"settingUp": {
+"message": "Seurantaa otetaan k\u00e4ytt\u00f6\u00f6n\u2026"
+},
+"watchFailed": {
+"message": "Seurannan k\u00e4ytt\u00f6\u00f6notto ep\u00e4onnistui. Yrit\u00e4 uudelleen."
+},
+"errEmail": {
+"message": "Anna kelvollinen s\u00e4hk\u00f6postiosoite."
+},
+"priceWatchOn": {
+"message": "Hintaseuranta p\u00e4\u00e4ll\u00e4"
+},
+"watchOn": {
+"message": "Seuranta p\u00e4\u00e4ll\u00e4"
+},
+"onetapWatching": {
+"message": "Hintaseuranta p\u00e4\u00e4ll\u00e4. L\u00e4het\u00e4mme s\u00e4hk\u00f6postia, jos markkinahinta on v\u00e4hint\u00e4\u00e4n 5 % alempi kahdessa p\u00e4ivitt\u00e4isess\u00e4 tarkistuksessa."
+},
+"onetapPending": {
+"message": "Seuranta p\u00e4\u00e4ll\u00e4. L\u00e4het\u00e4mme s\u00e4hk\u00f6postia, kun hinta ilmestyy, ja sen j\u00e4lkeen, jos se on v\u00e4hint\u00e4\u00e4n 5 % alempi kahdessa p\u00e4ivitt\u00e4isess\u00e4 tarkistuksessa."
+},
+"changeEmail": {
+"message": "Eik\u00f6 t\u00e4m\u00e4 ole sinun? Vaihda s\u00e4hk\u00f6posti"
+},
+"watchingAt": {
+"message": "Seurannan l\u00e4ht\u00f6hinta \ue0001\ue001 (n\u00e4iden p\u00e4ivien markkinahinta, \ue0002\ue001). L\u00e4het\u00e4mme viestin osoitteeseen \ue0003\ue001, jos hinta on v\u00e4hint\u00e4\u00e4n 5 % alempi kahdessa per\u00e4kk\u00e4isess\u00e4 p\u00e4ivitt\u00e4isess\u00e4 tarkistuksessa."
+},
+"watchingPending": {
+"message": "Seurataan. Tarkistamme kerran p\u00e4iv\u00e4ss\u00e4 ja l\u00e4het\u00e4mme viestin osoitteeseen \ue0001\ue001, kun n\u00e4ille p\u00e4iville ilmestyy hinta, ja sen j\u00e4lkeen, jos markkinahinta on v\u00e4hint\u00e4\u00e4n 5 % alempi kahdessa per\u00e4kk\u00e4isess\u00e4 p\u00e4ivitt\u00e4isess\u00e4 tarkistuksessa."
+},
+"bookedCheck": {
+"message": "Olen jo varannut t\u00e4m\u00e4n majoituksen"
+},
+"bookedHelp": {
+"message": "Tarkistamme kerran p\u00e4iv\u00e4ss\u00e4, kunnes maksuton peruutusaika p\u00e4\u00e4ttyy. Jos ilmoitettu hinta on v\u00e4hint\u00e4\u00e4n 5 % alempi kahdessa per\u00e4kk\u00e4isess\u00e4 p\u00e4ivitt\u00e4isess\u00e4 tarkistuksessa, l\u00e4het\u00e4mme sinulle s\u00e4hk\u00f6postia, jotta voit varata uudelleen. Tarkista huone ennen uutta varausta."
+},
+"bookedPaidLabel": {
+"message": "Maksamasi hinta per y\u00f6, sis. verot ja maksut (\ue0001\ue001)"
+},
+"bookedCancelLabel": {
+"message": "Maksuton peruutus p\u00e4\u00e4ttyy"
+},
+"optional": {
+"message": "(valinnainen)"
+},
+"watchMyBooking": {
+"message": "Seuraa varaustani"
+},
+"bookingWatchOn": {
+"message": "Varauksen seuranta p\u00e4\u00e4ll\u00e4"
+},
+"errPaid": {
+"message": "Anna maksamasi hinta per y\u00f6."
+},
+"errDate": {
+"message": "Anna koko p\u00e4iv\u00e4m\u00e4\u00e4r\u00e4 tai j\u00e4t\u00e4 kentt\u00e4 tyhj\u00e4ksi."
+},
+"bookedEnded": {
+"message": "Maksuton peruutusaika on jo p\u00e4\u00e4ttynyt, joten uudelleenvaraukselle ei ole mahdollisuutta."
+},
+"bookedAfterCi": {
+"message": "Maksuttoman peruutuksen p\u00e4iv\u00e4n on oltava tulop\u00e4iv\u00e4 tai sit\u00e4 aiempi."
+},
+"bookedDone": {
+"message": "Seuraamme varaustasi. L\u00e4het\u00e4mme s\u00e4hk\u00f6postia, jos alempi hinta ilmestyy ennen p\u00e4iv\u00e4\u00e4 \ue0001\ue001."
+},
+"bookedDoneCheckin": {
+"message": "Seuraamme varaustasi. L\u00e4het\u00e4mme s\u00e4hk\u00f6postia, jos alempi hinta ilmestyy ennen tulop\u00e4iv\u00e4\u00e4."
+},
+"werrDates": {
+"message": "Anna majoituksesi p\u00e4iv\u00e4m\u00e4\u00e4r\u00e4t."
+},
+"werrPaid": {
+"message": "Anna maksamasi hinta per y\u00f6 veroineen ja maksuineen."
+},
+"werrCurrency": {
+"message": "Emme voi viel\u00e4 tarkistaa hintoja t\u00e4ss\u00e4 valuutassa."
+},
+"werrCancelDate": {
+"message": "Anna maksuttoman peruutuksen p\u00e4iv\u00e4 p\u00e4iv\u00e4m\u00e4\u00e4r\u00e4n\u00e4."
+},
+"werrStarted": {
+"message": "Majoituksesi on jo alkanut, joten uudelleenvaraukselle ei ole mahdollisuutta."
+},
+"werrPast": {
+"message": "Tulop\u00e4iv\u00e4 on mennyt. Valitse majoitus t\u00e4st\u00e4 p\u00e4iv\u00e4st\u00e4 alkaen."
+},
+"headLower": {
+"message": "\ue0001\ue001 alempi hinta sivustolla \ue0002\ue001, \ue0003\ue001"
+},
+"headLowerStay": {
+"message": "\ue0001\ue001 alempi hinta sivustolla \ue0002\ue001"
+},
+"headLowerNoAmt": {
+"message": "Alempi hinta sivustolla \ue0001\ue001, \ue0002\ue001"
+},
+"headLowerStayNoAmt": {
+"message": "Alempi hinta sivustolla \ue0001\ue001"
+},
+"stRoomNotConfirmed": {
+"message": "huonetta ei vahvistettu"
+},
+"listStateMay": {
+"message": "voi koskea eri huonetta"
+},
+"stDifferentRoom": {
+"message": "eri huone"
+},
+"stSameRoomName": {
+"message": "sama huoneen nimi"
+},
+"stSameRoomNameAs": {
+"message": "sama huoneen nimi kuin sivustolla \ue0001\ue001"
+},
+"goingRate": {
+"message": "Markkinahinta"
+},
+"openGrab": {
+"message": "Avaa sivustolla \ue0001\ue001 ja varaa"
+},
+"openCheckRoom": {
+"message": "Avaa sivustolla \ue0001\ue001 ja tarkista huone"
+},
+"openOn": {
+"message": "Avaa sivustolla \ue0001\ue001"
+},
+"preEst": {
+"message": "\ue0001\ue001 ilmoittaa \ue0002\ue001 eik\u00e4 ilmoita veroja; \ue0003\ue001 sis\u00e4lt\u00e4\u00e4 verot, jotka muut sivustot ilmoittavat. Vertaa loppusummaa maksuvaiheessa."
+},
+"prePos": {
+"message": "Ilman veroja \ue0001\ue001 ilmoittaa \ue0002\ue001."
+},
+"preStay": {
+"message": "\ue0001\ue001 ilman veroja: noin \ue0002\ue001, yhteens\u00e4 \ue0003\ue001 (\ue0004\ue001). Sivustot jakavat verot ja maksut eri tavoin, joten vertaa loppusummaa maksuvaiheessa."
+},
+"preNight": {
+"message": "\ue0001\ue001 ilman veroja: noin \ue0002\ue001. Sivustot jakavat verot ja maksut eri tavoin, joten vertaa loppusummaa maksuvaiheessa."
+},
+"preOwn": {
+"message": "Sivuston \ue0001\ue001 luku on alin hinta, jonka se ilmoittaa n\u00e4ille p\u00e4iville, yhteens\u00e4 noin \ue0002\ue001 (\ue0003\ue001) ilman veroja. T\u00e4m\u00e4 sivu voi n\u00e4ytt\u00e4\u00e4 ensin kalliimman hinnan (esimerkiksi aamiaisen kanssa)."
+},
+"allInUnavailable": {
+"message": "Kokonaishintoja veroineen ja maksuineen ei ole saatavilla t\u00e4lle majoitukselle."
+},
+"allInUnavailableLine": {
+"message": "Kokonaishintoja veroineen ja maksuineen ei ole saatavilla t\u00e4lle majoitukselle. Vertaa loppusummia maksuvaiheessa ennen varaamista."
+},
+"roomNameMatches": {
+"message": "Huoneen nimi t\u00e4sm\u00e4\u00e4: \ue0001\ue001"
+},
+"namedRoomMatched": {
+"message": "Nimetty huone t\u00e4sm\u00e4\u00e4"
+},
+"roomLinePrice": {
+"message": "Sivuston \ue0001\ue001 hinta koskee huonetta: \ue0002\ue001."
+},
+"roomLineGoing": {
+"message": "Markkinahinta koskee huonetta: \ue0001\ue001."
+},
+"diffRoomPossible": {
+"message": "Huonetyyppi voi olla eri, tarkista ennen varaamista"
+},
+"listAnyRoom": {
+"message": "Voi koskea eri huonetta"
+},
+"listAnyRoomNonref": {
+"message": "Voi koskea eri huonetta tai olla ilman maksunpalautusta"
+},
+"listRoomOther": {
+"message": "voi olla eri kuin t\u00e4m\u00e4n sivun huone"
+},
+"listNonref": {
+"message": "Voi olla ilman maksunpalautusta"
+},
+"listLowest": {
+"message": "Alin hinta"
+},
+"listBaseLow": {
+"message": "Sivuston alin hinta n\u00e4ille p\u00e4iville"
+},
+"evSame": {
+"message": "Sama huoneen nimi: \ue0001\ue001 \ue0002\ue001 ja \ue0003\ue001 \ue0004\ue001."
+},
+"onSite": {
+"message": "sivustolla \ue0001\ue001"
+},
+"here": {
+"message": "t\u00e4\u00e4ll\u00e4"
+},
+"evNotMatchedPage": {
+"message": "Ei yhdistetty huoneeseen sivustolla \ue0001\ue001, joten tarkista huone ennen varaamista."
+},
+"evNotCompared": {
+"message": "Ei verrattu sivuston \ue0001\ue001 huoneeseen."
+},
+"evSiteRoomNotCompared": {
+"message": "Sivuston \ue0001\ue001 huonetta ei verrattu, joten tarkista se ennen varaamista."
+},
+"evPageRoomNotCompared": {
+"message": "T\u00e4m\u00e4n sivun huonetta ei verrattu, joten tarkista se ennen varaamista."
+},
+"evNoRoom": {
+"message": "\ue0001\ue001 ei nime\u00e4 huonetta. Tarkista se ennen varaamista."
+},
+"evNoGoing": {
+"message": "\ue0001\ue001 ilmoittaa huoneen \ue0002\ue001; mik\u00e4\u00e4n markkinahinnalla oleva sivusto ei nime\u00e4 huonettaan."
+},
+"evGoing": {
+"message": "\ue0001\ue001 ilmoittaa huoneen \ue0002\ue001; markkinahinta koskee huonetta \ue0003\ue001."
+},
+"relDifferent": {
+"message": "Eri huone."
+},
+"relSimilar": {
+"message": "Samankaltainen, mutta ei varma."
+},
+"relUnclear": {
+"message": "Ei ole varmaa, ett\u00e4 huone on sama."
+},
+"lowestLine": {
+"message": "Alin: \ue0001\ue001 \ue0002\ue001 sivustolla \ue0003\ue001 (\ue0004\ue001)."
+},
+"roomNotConfirmedQ": {
+"message": "huonetta ei vahvistettu: \ue0001\ue001"
+},
+"noRoomNamed": {
+"message": "huonetta ei nimetty"
+},
+"flexNote": {
+"message": "Maksuton peruutus mainitaan sivustolla \ue0001\ue001: voit varata, tarkistaa huoneen vahvistuksesta ja perua ennen m\u00e4\u00e4r\u00e4aikaa, jos huone ei ole haluamasi."
+},
+"flexSay": {
+"message": "Maksuton peruutus mainitaan sivustolla \ue0001\ue001."
+},
+"memberOwn": {
+"message": "\ue0001\ue001 ilmoittaa sis\u00e4\u00e4nkirjautuneille j\u00e4senille hinnan \ue0002\ue001 \ue0003\ue001. Yll\u00e4 oleva \ue0004\ue001 on sen hinta ilman kirjautumista."
+},
+"memberOther": {
+"message": "Vain j\u00e4senille tarkoitettuja hintoja ei lasketa: \ue0001\ue001 ilmoittaa sis\u00e4\u00e4nkirjautuneille j\u00e4senille \ue0002\ue001 \ue0003\ue001, ilman kirjautumista \ue0004\ue001."
+},
+"ownRow": {
+"message": "Hotellin oma sivusto"
+},
+"ownIs": {
+"message": "\ue0001\ue001 on hotellin oma sivusto."
+},
+"ownNone": {
+"message": "Google ei n\u00e4yt\u00e4 hintaa hotellin omalta sivustolta n\u00e4ille p\u00e4iville. Hotellilla itsell\u00e4\u00e4n voi silti olla hinta."
+},
+"trustSignIn": {
+"message": "T\u00e4m\u00e4 sivusto voi pyyt\u00e4\u00e4 kirjautumaan, jotta n\u00e4et hinnan."
+},
+"trustLegit": {
+"message": "Onko \ue0001\ue001 luotettava?"
+},
+"notePricedFor": {
+"message": "Hinnat ovat huonekohtaisia, \ue0001\ue001 huonetta kohti. Mik\u00e4\u00e4n sivusto ei ilmoittanut hintaa seurueellesi (\ue0002\ue001) yhteen huoneeseen, joten varaa huoneittain."
+},
+"noteClamped": {
+"message": "Hinnat ovat 6 aikuiselle huonetta kohti, mik\u00e4 on haun enimm\u00e4ism\u00e4\u00e4r\u00e4. Seurueessasi on \ue0001\ue001 henke\u00e4, joten varaa huoneittain."
+},
+"notePos": {
+"message": "N\u00e4m\u00e4 ovat hinnat, jotka sivustot n\u00e4ytt\u00e4v\u00e4t vierailijalle maassa \ue0001\ue001, valuuttana \ue0002\ue001. Sivusto voi n\u00e4ytt\u00e4\u00e4 sinulle eri hinnan."
+},
+"noteCur": {
+"message": "T\u00e4m\u00e4 sivu hinnoittelee valuutassa \ue0001\ue001, jota Underbook ei viel\u00e4 pysty tarkistamaan, joten n\u00e4m\u00e4 hinnat ovat valuutassa \ue0002\ue001."
+},
+"feesListed": {
+"message": "Ilmoitettu hinta. Lomakeskus- tai majoituspaikan maksut eiv\u00e4t v\u00e4ltt\u00e4m\u00e4tt\u00e4 sis\u00e4lly, tarkista maksuvaiheessa."
+},
+"allInDef": {
+"message": "Sis. verot ja maksut = verot ja maksut sellaisina kuin kukin sivusto ne ilmoittaa; lomakeskus- tai kohdemaksu voi tulla lis\u00e4ksi."
+},
+"listAllInDef": {
+"message": "Sis. verot ja maksut = verot ja maksut sellaisina kuin kukin sivusto ne ilmoittaa; lomakeskus- tai kohdemaksu voi tulla lis\u00e4ksi."
+},
+"feeResort": {
+"message": "lomakeskusmaksu"
+},
+"feeDestination": {
+"message": "kohdemaksu"
+},
+"feeProperty": {
+"message": "majoituspaikan maksu"
+},
+"feeIn": {
+"message": "Sivuston \ue0001\ue001 hinta sis\u00e4lt\u00e4\u00e4 t\u00e4ll\u00e4 sivulla n\u00e4kyv\u00e4n maksun (\ue0003\ue001, \ue0002\ue001)."
+},
+"feeInStay": {
+"message": "Sivuston \ue0001\ue001 hinta sis\u00e4lt\u00e4\u00e4 koko majoituksen maksun (\ue0003\ue001, \ue0002\ue001), kuten t\u00e4m\u00e4 sivu n\u00e4ytt\u00e4\u00e4."
+},
+"feeOther": {
+"message": "Sivuston \ue0001\ue001 luvusta voi puuttua t\u00e4m\u00e4 maksu; siin\u00e4 tapauksessa hotelli perii sen paikan p\u00e4\u00e4ll\u00e4."
+},
+"feeOtherFlip": {
+"message": "Sivuston \ue0001\ue001 luvusta voi puuttua t\u00e4m\u00e4 maksu; siin\u00e4 tapauksessa hotelli perii sen paikan p\u00e4\u00e4ll\u00e4, eik\u00e4 \ue0001\ue001 ehk\u00e4 olekaan alempi."
+},
+"feeFine": {
+"message": "T\u00e4m\u00e4n sivun pieness\u00e4 pr\u00e4ntiss\u00e4 mainitaan maksu, jota huonehinnat eiv\u00e4t n\u00e4yt\u00e4: \ue0001\ue001. Yll\u00e4 olevista hinnoista se voi puuttua."
+},
+"allFiguresIn": {
+"message": "Kaikki summat valuutassa \ue0001\ue001."
+},
+"affil": {
+"message": "N\u00e4m\u00e4 ovat kunkin sivuston omia linkkej\u00e4; Underbook ei ansaitse niist\u00e4 mit\u00e4\u00e4n eik\u00e4 koskaan muuta sit\u00e4, mit\u00e4 hintoja Underbook n\u00e4ytt\u00e4\u00e4."
+},
+"youBook": {
+"message": "Varaat valitsemallasi sivustolla."
+},
+"checkRoomCancel": {
+"message": "Tarkista huone ja peruutusehdot ennen varaamista."
+},
+"shareRow": {
+"message": "\ue0001\ue001: \ue0002\ue001."
+},
+"hostLowest": {
+"message": "\ue0001\ue001 ilmoittaa jo alimman l\u00f6yt\u00e4m\u00e4mme hinnan: \ue0002\ue001 \ue0003\ue001."
+},
+"hostLowestSay": {
+"message": "\ue0001\ue001 ilmoittaa alimman hinnan, jonka Underbook l\u00f6ysi: \ue0002\ue001 \ue0003\ue001."
+},
+"parityRoomed": {
+"message": "Mik\u00e4\u00e4n huoneen nime\u00e4v\u00e4 sivusto ei ilmoita hintaa alle \ue0001\ue001."
+},
+"parityNoRooms": {
+"message": "Mik\u00e4\u00e4n sivusto ei ilmoita hintaa alle \ue0001\ue001, tosin mik\u00e4\u00e4n ei n\u00e4ytt\u00e4nyt huoneen tietoja."
+},
+"parityCheckedSite": {
+"message": "Mik\u00e4\u00e4n tarkistamamme sivusto ei ilmoita juuri nyt hintaa, joka olisi v\u00e4hint\u00e4\u00e4n 5 % alle sivuston \ue0001\ue001 hinnan."
+},
+"parityForYouSite": {
+"message": "Mik\u00e4\u00e4n sinulle hintoja n\u00e4ytt\u00e4v\u00e4 sivusto ei ilmoita juuri nyt hintaa, joka olisi v\u00e4hint\u00e4\u00e4n 5 % alle sivuston \ue0001\ue001 hinnan."
+},
+"parityCheckedGoing": {
+"message": "Mik\u00e4\u00e4n tarkistamamme sivusto ei ilmoita juuri nyt hintaa, joka olisi v\u00e4hint\u00e4\u00e4n 5 % alle markkinahinnan."
+},
+"parityForYouGoing": {
+"message": "Mik\u00e4\u00e4n sinulle hintoja n\u00e4ytt\u00e4v\u00e4 sivusto ei ilmoita juuri nyt hintaa, joka olisi v\u00e4hint\u00e4\u00e4n 5 % alle markkinahinnan."
+},
+"openAt": {
+"message": "Avaa \ue0001\ue001: \ue0002\ue001 \ue0003\ue001"
+},
+"parityLow": {
+"message": "Alin l\u00f6yt\u00e4m\u00e4mme hinta: \ue0001\ue001, \ue0002\ue001, vertailuna \ue0003\ue001 \ue0004\ue001."
+},
+"floorEst": {
+"message": "\ue0001\ue001 on ilmoitettu hinta, eik\u00e4 veroja ole ilmoitettu. Noin \ue0002\ue001 arvioiduin veroin."
+},
+"floorPre": {
+"message": "\ue0001\ue001 on ilman veroja."
+},
+"floorListed": {
+"message": "Ilmoitettu veroineen: noin \ue0001\ue001."
+},
+"floorAllIn": {
+"message": "Noin \ue0001\ue001 sis. verot ja maksut."
+},
+"aboutPrice": {
+"message": "Noin \ue0001\ue001 \ue0002\ue001."
+},
+"hostAboveNote": {
+"message": "\ue0001\ue001 ilmoittaa p\u00e4ivillesi \ue0002\ue001 % alemman hinnan kuin sivuston \ue0003\ue001 alin ilmoitettu hinta."
+},
+"hostAboveSay": {
+"message": "\ue0001\ue001 ilmoittaa n\u00e4ille p\u00e4iville \ue0002\ue001 % alemman hinnan kuin sivuston \ue0003\ue001 alin ilmoitettu hinta."
+},
+"theirRoom": {
+"message": "Sivuston hinta koskee huonetta: \ue0001\ue001."
+},
+"theirNoRoom": {
+"message": "Sivusto ei kerro, mit\u00e4 huonetta hinta koskee, joten tarkista huone ennen varaamista."
+},
+"fcListed": {
+"message": "Maksuton peruutus mainitaan."
+},
+"watchLead": {
+"message": "Saat s\u00e4hk\u00f6postia, jos t\u00e4m\u00e4n majoituksen hinta laskee"
+},
+"watchBack": {
+"message": "Palasitko t\u00e4h\u00e4n majoitukseen? Voimme tarkistaa sen puolestasi joka p\u00e4iv\u00e4."
+},
+"watchRule": {
+"message": "Tarkistamme markkinahinnan kerran p\u00e4iv\u00e4ss\u00e4 ja l\u00e4het\u00e4mme s\u00e4hk\u00f6postia, jos se on v\u00e4hint\u00e4\u00e4n 5 % alempi kahdessa per\u00e4kk\u00e4isess\u00e4 p\u00e4ivitt\u00e4isess\u00e4 tarkistuksessa."
+},
+"bookingTip": {
+"message": "Varaatko nyt? Valitse hinta, jossa on maksuton peruutus, niin voit varata uudelleen, jos hinta laskee."
+},
+"notReady": {
+"message": "Etk\u00f6 ole viel\u00e4 valmis varaamaan?"
+},
+"seenNote": {
+"message": "Viimeksi tarkistettu \ue0001\ue001: markkinahinta \ue0002\ue001 \ue0003\ue001. Nyt \ue0004\ue001, \ue0005\ue001."
+},
+"moveSame": {
+"message": "suunnilleen sama"
+},
+"moveDown": {
+"message": "\ue0001\ue001 alempi"
+},
+"moveUp": {
+"message": "\ue0001\ue001 korkeampi"
+},
+"shareBtn": {
+"message": "Jaa t\u00e4m\u00e4 tarkistus"
+},
+"shareLinkLabel": {
+"message": "Linkki t\u00e4h\u00e4n tarkistukseen"
+},
+"shareCopied": {
+"message": "Kopioitiin linkki t\u00e4h\u00e4n tarkistukseen ja sen tuloksiin."
+},
+"shareCopyHand": {
+"message": "Kopioi t\u00e4m\u00e4 linkki jakaaksesi tarkistuksen."
+},
+"shareIntro": {
+"message": "Hotellin hintatarkistus \ue0001\ue001: \ue0002\ue001, \ue0003\ue001 (\ue0004\ue001)."
+},
+"sharePerRoom": {
+"message": "Hinnat ovat huonekohtaisia, \ue0001\ue001 huonetta kohti."
+},
+"shareClamped": {
+"message": "Hinnat ovat 6 aikuiselle huonetta kohti."
+},
+"shareFees": {
+"message": "Lomakeskus- tai majoituspaikan maksut eiv\u00e4t v\u00e4ltt\u00e4m\u00e4tt\u00e4 sis\u00e4lly."
+},
+"shareAgain": {
+"message": "Linkki tekee tarkistuksen uudelleen t\u00e4m\u00e4n p\u00e4iv\u00e4n hinnoilla."
+},
+"tbResult": {
+"message": "Underbook: \ue0001\ue001 Napsauta n\u00e4hd\u00e4ksesi kortin."
+},
+"tbSite": {
+"message": "Underbook toimii sivustolla \ue0001\ue001. Avaa hotelli omilla p\u00e4iv\u00e4m\u00e4\u00e4rill\u00e4si, niin se tarkistaa muut varaussivustot itse. Napsauta tarkistaaksesi t\u00e4m\u00e4n sivun."
+},
+"tbChecking": {
+"message": "Underbook tarkistaa muita varaussivustoja t\u00e4lle majoitukselle."
+},
+"dropLabel": {
+"message": "Merkitse ty\u00f6kalurivi, jos t\u00e4m\u00e4n majoituksen hinta laskee"
+},
+"dropOn": {
+"message": "P\u00e4\u00e4ll\u00e4. Underbook tarkistaa t\u00e4m\u00e4n majoituksen kerran p\u00e4iv\u00e4ss\u00e4 enint\u00e4\u00e4n 14 p\u00e4iv\u00e4n ajan, l\u00e4hett\u00e4\u00e4 samat tiedot kuin t\u00e4m\u00e4 tarkistus ja merkitsee kuvakkeensa, jos markkinahinta laskee v\u00e4hint\u00e4\u00e4n 5 %."
+},
+"dropOff": {
+"message": "Pois p\u00e4\u00e4lt\u00e4. Underbook ei tarkista majoituksiasi uudelleen itsest\u00e4\u00e4n."
+},
+"dropPin": {
+"message": "Kiinnit\u00e4 Underbook Laajennukset-valikosta (palapelin pala -kuvake), niin n\u00e4et merkinn\u00e4n."
+},
+"dropOpened": {
+"message": "Underbook merkitsi kuvakkeensa t\u00e4lle majoitukselle, koska sen markkinahinta on laskenut v\u00e4hint\u00e4\u00e4n 5 % tarkistuksesi j\u00e4lkeen."
+},
+"dropStop": {
+"message": "Lopeta n\u00e4m\u00e4 merkinn\u00e4t"
+},
+"dropDone": {
+"message": "Valmis. Underbook ei katso tarkistamiasi majoituksia uudelleen itsest\u00e4\u00e4n eik\u00e4 merkitse kuvakettaan."
+},
+"reviewAskText": {
+"message": "Arvio kaupassa \ue0001\ue001, hyv\u00e4 tai huono, auttaa muita matkailijoita l\u00f6yt\u00e4m\u00e4\u00e4n Underbookin."
+},
+"rateAskWin": {
+"message": "Avasit alemman hinnan, jonka Underbook l\u00f6ysi. Arvio kaupassa \ue0001\ue001, hyv\u00e4 tai huono, auttaa muita matkailijoita l\u00f6yt\u00e4m\u00e4\u00e4n sen."
+},
+"reviewAskLink": {
+"message": "Arvioi Underbook"
+},
+"storeCws": {
+"message": "Chrome Web Store"
+},
+"storeEdge": {
+"message": "Edge Add-ons"
+},
+"storeAmo": {
+"message": "Firefox Add-ons"
+},
+"storeOpera": {
+"message": "Opera add-ons"
+},
+"notNow": {
+"message": "Ei nyt"
+},
+"tipList": {
+"message": "Underbook on p\u00e4\u00e4ll\u00e4. Se tarkistaa yhden hotellin kerrallaan, hotellin omalla sivulla. Avaa hotelli t\u00e4st\u00e4 luettelosta, niin se n\u00e4ytt\u00e4\u00e4, onko toisella varaussivustolla alempi hinta p\u00e4ivillesi."
+},
+"tipSite": {
+"message": "Underbook toimii sivustolla \ue0001\ue001. Avaa hotelli omilla p\u00e4iv\u00e4m\u00e4\u00e4rill\u00e4si, niin se n\u00e4ytt\u00e4\u00e4, onko toisella varaussivustolla alempi hinta t\u00e4lle majoitukselle."
+},
+"tipCap": {
+"message": "Underbook n\u00e4ytt\u00e4\u00e4 t\u00e4llaisen vinkin sivustolla \ue0002\ue001 enint\u00e4\u00e4n kerran \ue0001\ue001 p\u00e4iv\u00e4ss\u00e4."
+},
+"tipPin": {
+"message": "Kiinnit\u00e4 Underbook Laajennukset-valikosta (palapelin pala -kuvake), niin sen kuvakkeessa lukee ON sivustoilla, joilla se toimii."
+},
+"tipOk": {
+"message": "Selv\u00e4"
+},
+"tipOff": {
+"message": "\u00c4l\u00e4 n\u00e4yt\u00e4 vinkkej\u00e4 en\u00e4\u00e4"
+},
+"cfRegion": {
+"message": "Underbook: seuraa t\u00e4t\u00e4 varausta"
+},
+"cfHead": {
+"message": "Seurataanko t\u00e4t\u00e4 varausta alemman hinnan varalta?"
+},
+"cfRule": {
+"message": "Underbook voi tarkistaa t\u00e4m\u00e4n majoituksen kerran p\u00e4iv\u00e4ss\u00e4, kunnes maksuton peruutusaika p\u00e4\u00e4ttyy. Jos ilmoitettu hinta on v\u00e4hint\u00e4\u00e4n 5 % alempi kahdessa per\u00e4kk\u00e4isess\u00e4 p\u00e4ivitt\u00e4isess\u00e4 tarkistuksessa, l\u00e4het\u00e4mme sinulle yhden s\u00e4hk\u00f6postin, jotta voit varata uudelleen."
+},
+"cfRemind7": {
+"message": "Muistutamme my\u00f6s viikkoa ja p\u00e4iv\u00e4\u00e4 ennen kuin maksuton peruutusaika p\u00e4\u00e4ttyy."
+},
+"cfRemind1": {
+"message": "Muistutamme my\u00f6s p\u00e4iv\u00e4\u00e4 ennen kuin maksuton peruutusaika p\u00e4\u00e4ttyy."
+},
+"cfHelpTotal": {
+"message": "T\u00e4m\u00e4n sivun loppusummasta \ue0001\ue001 (\ue0002\ue001). Muuta sit\u00e4, jos summasta puuttuu veroja tai maksuja."
+},
+"cfHelpNightly": {
+"message": "T\u00e4lt\u00e4 sivulta. Muuta sit\u00e4, jos siit\u00e4 puuttuu veroja tai maksuja."
+},
+"cfHelpNone": {
+"message": "Anna, mit\u00e4 maksoit per y\u00f6 veroineen ja maksuineen."
+},
+"cfCancelHelp": {
+"message": "T\u00e4lt\u00e4 sivulta. Tarkista tarkka kellonaika vahvistuksestasi."
+},
+"adultsLabel": {
+"message": "Aikuiset"
+},
+"cfEmailLabel": {
+"message": "S\u00e4hk\u00f6postiosoitteesi t\u00e4m\u00e4n varauksen h\u00e4lytyksi\u00e4 varten"
+},
+"cfGo": {
+"message": "Seuraa t\u00e4t\u00e4 varausta"
+},
+"noThanks": {
+"message": "Ei kiitos"
+},
+"cfFine": {
+"message": "T\u00e4lt\u00e4 sivulta ei l\u00e4hetet\u00e4 mit\u00e4\u00e4n ennen kuin painat painiketta. Underbook ei lue varausnumeroasi, nime\u00e4si tai maksutietojasi. S\u00e4hk\u00f6postia vain t\u00e4st\u00e4 varauksesta. Peru tilaus yhdell\u00e4 napsautuksella."
+},
+"errAdults": {
+"message": "Anna aikuisten m\u00e4\u00e4r\u00e4."
+},
+"cfAlready": {
+"message": "Seuraat jo t\u00e4t\u00e4 varausta. Aiempi vahvistuksesi on yh\u00e4 voimassa."
+},
+"cfDone7": {
+"message": "Seuraamme varaustasi. L\u00e4het\u00e4mme s\u00e4hk\u00f6postia, jos alempi hinta ilmestyy ennen p\u00e4iv\u00e4\u00e4 \ue0001\ue001, ja muistutamme viikkoa ja p\u00e4iv\u00e4\u00e4 ennen kuin maksuton peruutusaika p\u00e4\u00e4ttyy."
+},
+"cfDone1": {
+"message": "Seuraamme varaustasi. L\u00e4het\u00e4mme s\u00e4hk\u00f6postia, jos alempi hinta ilmestyy ennen p\u00e4iv\u00e4\u00e4 \ue0001\ue001, ja muistutamme p\u00e4iv\u00e4\u00e4 ennen kuin maksuton peruutusaika p\u00e4\u00e4ttyy."
+},
+"confirmNone": {
+"message": "Underbook ei pystynyt lukemaan t\u00e4lt\u00e4 sivulta t\u00e4m\u00e4n varauksen hotellia, p\u00e4iv\u00e4m\u00e4\u00e4ri\u00e4 ja maksuttoman peruutuksen p\u00e4iv\u00e4\u00e4, joten t\u00e4\u00e4ll\u00e4 ei ole mit\u00e4\u00e4n seurattavaa."
+},
+"noDates": {
+"message": "Valitse tulo- ja l\u00e4ht\u00f6p\u00e4iv\u00e4 hotellin sivulla. Underbook tarkistaa sitten muut varaussivustot automaattisesti."
+},
+"ndWhy": {
+"message": "Viimeisimm\u00e4n Underbookilla tarkistamasi majoituksen p\u00e4iv\u00e4m\u00e4\u00e4r\u00e4t."
+},
+"ndLead": {
+"message": "Tai tarkista t\u00e4m\u00e4 hotelli p\u00e4ivillesi t\u00e4ss\u00e4:"
+},
+"ndIn": {
+"message": "Tulop\u00e4iv\u00e4"
+},
+"ndOut": {
+"message": "L\u00e4ht\u00f6p\u00e4iv\u00e4"
+},
+"ndGo": {
+"message": "Tarkista hinnat"
+},
+"ndErrName": {
+"message": "Underbook ei pystynyt lukemaan hotellin nime\u00e4 t\u00e4\u00e4lt\u00e4. Valitse p\u00e4iv\u00e4m\u00e4\u00e4r\u00e4t hotellin sivulla."
+},
+"ndErrDates": {
+"message": "Valitse tulop\u00e4iv\u00e4 ja l\u00e4ht\u00f6p\u00e4iv\u00e4."
+},
+"ndErrPast": {
+"message": "Valitse tulop\u00e4iv\u00e4 t\u00e4st\u00e4 p\u00e4iv\u00e4st\u00e4 alkaen."
+},
+"ndErrOrder": {
+"message": "Valitse l\u00e4ht\u00f6p\u00e4iv\u00e4, joka on tulop\u00e4iv\u00e4n j\u00e4lkeen."
+},
+"ndErrLong": {
+"message": "Underbook tarkistaa enint\u00e4\u00e4n \ue0001\ue001 y\u00f6n majoituksia."
+},
+"ndAuto": {
+"message": "P\u00e4iv\u00e4m\u00e4\u00e4r\u00e4t viimeisimm\u00e4st\u00e4 t\u00e4m\u00e4n hotellin tarkistuksestasi: \ue0001\ue001, \ue0002\ue001."
+},
+"ndAutoLast": {
+"message": "P\u00e4iv\u00e4m\u00e4\u00e4r\u00e4t viimeisimm\u00e4st\u00e4 tarkistuksestasi: \ue0001\ue001, \ue0002\ue001."
+},
+"ndChange": {
+"message": "Vaihda p\u00e4iv\u00e4m\u00e4\u00e4r\u00e4t"
+},
+"noHotelSite": {
+"message": "Emme l\u00f6yt\u00e4neet t\u00e4lt\u00e4 sivulta hotellia. Underbook toimii sivuston \ue0001\ue001 hotellisivuilla: avaa hotelli omilla p\u00e4iv\u00e4m\u00e4\u00e4rill\u00e4si, niin se tarkistaa muut varaussivustot itse."
+},
+"noHotelClick": {
+"message": "Emme l\u00f6yt\u00e4neet t\u00e4lt\u00e4 sivulta hotellia. Avaa hotellin varaussivu ja napsauta Underbookia uudelleen."
+},
+"noHotelChoose": {
+"message": "Emme l\u00f6yt\u00e4neet t\u00e4lt\u00e4 sivulta hotellia. Avaa hotellin varaussivu ja valitse Underbook uudelleen."
+},
+"noHotelAndroid": {
+"message": "Emme l\u00f6yt\u00e4neet t\u00e4lt\u00e4 sivulta hotellia. Avaa hotellin varaussivu ja valitse Underbook uudelleen Firefoxin Laajennukset-valikosta."
+},
+"noStayClick": {
+"message": "Underbook tarvitsee hotellin sek\u00e4 tulo- ja l\u00e4ht\u00f6p\u00e4iv\u00e4n, eik\u00e4 t\u00e4lt\u00e4 sivulta l\u00f6ytynyt p\u00e4iv\u00e4m\u00e4\u00e4ri\u00e4. Valitse p\u00e4iv\u00e4m\u00e4\u00e4r\u00e4t hotellin varaussivulla ja napsauta sitten Underbookia uudelleen."
+},
+"noStayChoose": {
+"message": "Underbook tarvitsee hotellin sek\u00e4 tulo- ja l\u00e4ht\u00f6p\u00e4iv\u00e4n, eik\u00e4 t\u00e4lt\u00e4 sivulta l\u00f6ytynyt p\u00e4iv\u00e4m\u00e4\u00e4ri\u00e4. Valitse p\u00e4iv\u00e4m\u00e4\u00e4r\u00e4t hotellin varaussivulla ja valitse sitten Underbook uudelleen."
+},
+"noStayAndroid": {
+"message": "Underbook tarvitsee hotellin sek\u00e4 tulo- ja l\u00e4ht\u00f6p\u00e4iv\u00e4n, eik\u00e4 t\u00e4lt\u00e4 sivulta l\u00f6ytynyt p\u00e4iv\u00e4m\u00e4\u00e4ri\u00e4. Valitse p\u00e4iv\u00e4m\u00e4\u00e4r\u00e4t hotellin varaussivulla ja valitse sitten Underbook uudelleen Firefoxin Laajennukset-valikosta."
+},
+"tbxHead": {
+"message": "Miss\u00e4 y\u00f6vyt seuraavaksi?"
+},
+"tbxWhat": {
+"message": "Hae t\u00e4st\u00e4, avaa sitten hotelli tuloksista, niin Underbook tarkistaa sen hinnan."
+},
+"tbxPlace": {
+"message": "Kaupunki tai hotelli"
+},
+"tbxPlaceHint": {
+"message": "esim. Lissabon tai hotellin nimi"
+},
+"tbxBooking": {
+"message": "Hae Booking.comista"
+},
+"tbxExpedia": {
+"message": "Tai Expediasta"
+},
+"tbxNote": {
+"message": "Avautuu uuteen v\u00e4lilehteen, kahdelle aikuiselle (muuta se siell\u00e4). Mit\u00e4\u00e4n ei varata."
+},
+"tbxErrPlace": {
+"message": "Kirjoita kaupunki tai hotelli."
+},
+"usageNote": {
+"message": "Underbook l\u00e4hett\u00e4\u00e4 nimett\u00f6mi\u00e4 k\u00e4ytt\u00f6tilastoja (ei koskaan hotelleja, p\u00e4iv\u00e4m\u00e4\u00e4ri\u00e4 tai sivuja), jotta voimme korjata sen, mik\u00e4 ei toimi."
+},
+"usageOn": {
+"message": "Nimett\u00f6m\u00e4t k\u00e4ytt\u00f6tilastot ovat p\u00e4\u00e4ll\u00e4."
+},
+"usageOff": {
+"message": "Nimett\u00f6m\u00e4t k\u00e4ytt\u00f6tilastot ovat pois p\u00e4\u00e4lt\u00e4."
+},
+"usageTurnOff": {
+"message": "Poista k\u00e4yt\u00f6st\u00e4"
+},
+"usageTurnOn": {
+"message": "Ota k\u00e4ytt\u00f6\u00f6n"
+},
+"menuMore": {
+"message": "Underbook-valikko"
+},
+"menuSiteOff": {
+"message": "\u00c4l\u00e4 n\u00e4yt\u00e4 sivustolla \ue0001\ue001"
+},
+"menuSettings": {
+"message": "Asetukset"
+},
+"undo": {
+"message": "Kumoa"
+},
+"gatePaused": {
+"message": "Underbook on tauolla. Se ei tarkista hotelleja eik\u00e4 n\u00e4yt\u00e4 korttia, ennen kuin otat sen taas k\u00e4ytt\u00f6\u00f6n."
+},
+"gatePausedUntil": {
+"message": "Underbook on tauolla \ue0001\ue001 asti. Siihen asti se ei tarkista hotelleja eik\u00e4 n\u00e4yt\u00e4 korttia."
+},
+"gateSiteOff": {
+"message": "Underbook on pois p\u00e4\u00e4lt\u00e4 sivustolla \ue0001\ue001. Siell\u00e4 se ei tarkista hotelleja eik\u00e4 n\u00e4yt\u00e4 korttia."
+},
+"gateResume": {
+"message": "Ota Underbook taas k\u00e4ytt\u00f6\u00f6n"
+},
+"gateSiteOn": {
+"message": "Ota se k\u00e4ytt\u00f6\u00f6n sivustolla \ue0001\ue001"
+},
+"tbPaused": {
+"message": "Underbook on tauolla. Ota se taas k\u00e4ytt\u00f6\u00f6n napsauttamalla."
+},
+"tbPausedUntil": {
+"message": "Underbook on tauolla \ue0001\ue001 asti. Ota se taas k\u00e4ytt\u00f6\u00f6n napsauttamalla."
+},
+"tbSiteOff": {
+"message": "Underbook on pois p\u00e4\u00e4lt\u00e4 sivustolla \ue0001\ue001. Ota se siell\u00e4 taas k\u00e4ytt\u00f6\u00f6n napsauttamalla."
+},
+"optTitle": {
+"message": "Underbookin asetukset"
+},
+"optPauseHead": {
+"message": "Keskeyt\u00e4 Underbook"
+},
+"optStateOn": {
+"message": "Underbook on p\u00e4\u00e4ll\u00e4."
+},
+"optStatePaused": {
+"message": "Underbook on tauolla, kunnes otat sen taas k\u00e4ytt\u00f6\u00f6n."
+},
+"optStatePausedUntil": {
+"message": "Underbook on tauolla \ue0001\ue001 asti."
+},
+"optPauseWhat": {
+"message": "Tauon aikana Underbook ei tarkista hotelleja, ei n\u00e4yt\u00e4 korttia eik\u00e4 l\u00e4het\u00e4 mit\u00e4\u00e4n. Hintaseurantasi jatkuvat: jokaisessa niiden s\u00e4hk\u00f6postissa on linkki, joka lopettaa seurannan yhdell\u00e4 napsautuksella."
+},
+"optPause24": {
+"message": "Tauko 24 tunniksi"
+},
+"optPauseOn": {
+"message": "Tauko, kunnes otan sen taas k\u00e4ytt\u00f6\u00f6n"
+},
+"optSitesHead": {
+"message": "Sivustot, joilla Underbook on pois p\u00e4\u00e4lt\u00e4"
+},
+"optSitesWhat": {
+"message": "N\u00e4ill\u00e4 sivustoilla Underbook ei tarkista hotelleja eik\u00e4 n\u00e4yt\u00e4 korttia. Lis\u00e4\u00e4 sivusto avaamalla \u22ef-valikko Underbookin kortissa kyseisell\u00e4 sivustolla."
+},
+"optSitesNone": {
+"message": "Ei viel\u00e4 yht\u00e4\u00e4n. Underbook toimii kaikilla sivustoilla."
+},
+"optSiteOn": {
+"message": "Ota k\u00e4ytt\u00f6\u00f6n"
+},
+"optWatchesHead": {
+"message": "Hintaseurantasi"
+},
+"optWatchesWhat": {
+"message": "T\u00e4st\u00e4 selaimesta asetetut hintaseurannat. Seurannan lopettaminen t\u00e4\u00e4ll\u00e4 toimii kuten sen s\u00e4hk\u00f6postien alareunan yhden napsautuksen linkki."
+},
+"optWatchesNone": {
+"message": "T\u00e4st\u00e4 selaimesta ei ole viel\u00e4 asetettu hintaseurantaa."
+},
+"optWatchesOlder": {
+"message": "Ei n\u00e4y t\u00e4ss\u00e4: seurannat, jotka on asetettu Underbookin vanhemmalla versiolla, toisessa selaimessa tai sivustolla underbook.co. Lopeta sellainen yhden napsautuksen linkill\u00e4 mink\u00e4 tahansa sit\u00e4 koskevan s\u00e4hk\u00f6postin alareunassa."
+},
+"optWatchSince": {
+"message": "Asetettu \ue0001\ue001"
+},
+"optWatchStop": {
+"message": "Lopeta t\u00e4m\u00e4 seuranta"
+},
+"optWatchStopLabel": {
+"message": "Lopeta hotellin \ue0001\ue001 hintaseuranta"
+},
+"optWatchStopping": {
+"message": "Lopetetaan\u2026"
+},
+"optWatchStopped": {
+"message": "Lopetettu. T\u00e4st\u00e4 majoituksesta ei tule en\u00e4\u00e4 s\u00e4hk\u00f6postia."
+},
+"optWatchStopFail": {
+"message": "Lopettaminen ei onnistunut juuri nyt. Yrit\u00e4 minuutin p\u00e4\u00e4st\u00e4 uudelleen tai k\u00e4yt\u00e4 sen s\u00e4hk\u00f6postien linkki\u00e4."
+},
+"optWatchNoStop": {
+"message": "Lopeta t\u00e4m\u00e4 seuranta sen s\u00e4hk\u00f6postien alareunan yhden napsautuksen linkill\u00e4."
+},
+"optLangHead": {
+"message": "Kieli"
+},
+"optLangLabel": {
+"message": "Kortin ja t\u00e4m\u00e4n sivun kieli"
+},
+"optLangAuto": {
+"message": "Selaimesi kieli (\ue0001\ue001)"
+},
+"optLangFail": {
+"message": "Kielen vaihtaminen ei onnistunut. Yrit\u00e4 uudelleen."
+},
+"optPrivacy": {
+"message": "N\u00e4m\u00e4 asetukset pysyv\u00e4t t\u00e4ss\u00e4 selaimessa, eik\u00e4 niit\u00e4 l\u00e4hetet\u00e4 Underbookille. Vain yksi painallus l\u00e4hett\u00e4\u00e4 jotain: \u201dLopeta t\u00e4m\u00e4 seuranta\u201d l\u00e4hett\u00e4\u00e4 kyseisen seurannan koodin, saman, joka on sen s\u00e4hk\u00f6postien linkiss\u00e4."
+}
+}
