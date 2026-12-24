@@ -1,0 +1,10 @@
+47	Window Server	"StatusIndicator"	layer 2147483630	1753,3 10x18
+23	Spotlight	"Item-0"	layer 25	1701,0 31x24
+12	Control Center	"Clock"	layer 25	1766,0 154x24
+22	Control Center	"BentoBox"	layer 25	1732,0 34x24
+20	Window Server	"Menubar"	layer 24	0,0 1920x24
+8	Dock	"Dock"	layer 20	0,0 1920x1080
+49	Safari	"Untitled"	layer 0	948,410 260x304
+42	Safari	"Developer"	layer 0	660,330 836x406
+45	Underbook	"Underbook"	layer 0	720,289 480x498
+30	Safari	"Hotel Marigold Quay, Port Ellery"	layer 0	298,40 1324x940
