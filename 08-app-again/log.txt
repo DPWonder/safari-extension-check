@@ -1,0 +1,20 @@
+04:41:23 0-before: welcome asked for 3 times, welcome tabs 0, all tabs 0, pings 4, first-card lines 4
+registered 2026-12-24 04:38:55 
+04:41:23 starting the app
+04:41:36 1-app-open: welcome asked for 4 times, welcome tabs 1, all tabs 2, pings 5, first-card lines 4
+registered 2026-12-24 04:41:23 
+04:41:49 2-after-a-new-hotel-page: welcome asked for 4 times, welcome tabs 1, all tabs 3, pings 5, first-card lines 5
+{"t":"04:39:09.161","method":"GET","path":"/welcome","query":{"src":"dev","mark":"1","utm_source":"fleet-check"}}
+{"t":"04:39:19.858","method":"POST","path":"/event","query":{},"body":{"ev":"ping","dsi":0,"dc":0}}
+{"t":"04:39:19.940","method":"POST","path":"/event","query":{},"body":{"ev":"onb_shown","dsi":0}}
+{"t":"04:39:43.158","method":"GET","path":"/welcome","query":{"src":"dev","mark":"1","utm_source":"fleet-check"}}
+{"t":"04:39:43.351","method":"POST","path":"/event","query":{},"body":{"ev":"ping","dsi":0,"dc":0}}
+{"t":"04:39:58.150","method":"POST","path":"/event","query":{},"body":{"ev":"onb_shown","dsi":0}}
+{"t":"04:40:23.921","method":"GET","path":"/welcome","query":{"src":"dev","mark":"1","utm_source":"fleet-check"}}
+{"t":"04:40:24.054","method":"POST","path":"/event","query":{},"body":{"ev":"ping","dsi":0,"dc":0}}
+{"t":"04:40:38.047","method":"POST","path":"/event","query":{},"body":{"ev":"onb_shown","dsi":0}}
+{"t":"04:41:05.554","method":"POST","path":"/event","query":{},"body":{"ev":"ping","dsi":0,"dc":0}}
+{"t":"04:41:05.574","method":"POST","path":"/event","query":{},"body":{"ev":"onb_shown","dsi":0}}
+{"t":"04:41:25.554","method":"GET","path":"/welcome","query":{"src":"dev","mark":"1","utm_source":"fleet-check"}}
+{"t":"04:41:27.006","method":"POST","path":"/event","query":{},"body":{"ev":"ping","dsi":0,"dc":0}}
+{"t":"04:41:41.231","method":"POST","path":"/event","query":{},"body":{"ev":"onb_shown","dsi":0}}

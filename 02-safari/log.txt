@@ -1,0 +1,6 @@
+Identifier=co.underbook.safari
+Signature=adhoc
+TeamIdentifier=not set
+version 0.5.93 (11), 15.8.3
+/Applications/Underbook.app
+{"browserName": "Safari", "browserVersion": "27.2", "platformName": "macOS"}

@@ -1,0 +1,19 @@
+04:40:51 0-before: welcome asked for 3 times, welcome tabs 3, all tabs 6, pings 3, first-card lines 3
+04:40:51 quitting Safari
+Safari left: 
+~/Library/Containers/com.apple.Safari/Data/Library/WebKit/ContentExtensions/ContentRuleList-com.apple.WebPrivacy.TrackingResourceRequestContentBlocker
+~/Library/Containers/com.apple.Safari/Data/Library/WebKit/ContentExtensions/ContentRuleListHXuI6L
+~/Library/Containers/com.apple.Safari/Data/Library/Preferences/com.apple.ExtensionsPreferences.ShareMenu.plist
+~/Library/Containers/com.apple.Safari/Data/Library/Safari/WebExtensions/Extensions.plist
+~/Library/Containers/com.apple.Safari/Data/Library/Safari/AppExtensions/Extensions.plist
+04:40:56 starting Safari
+04:41:13 1-after-restart: welcome asked for 3 times, welcome tabs 0, all tabs 0, pings 4, first-card lines 4
+menu ok AXMenuItem title="Settings…" id="Preferences" [0,108
+press ok AXButton title="Extensions" [1274,358 69x52]
+      AXGroup id="No Extensions Box" [895,430 581x447]
+                AXCheckBox value="1" id="co.underbook.safari.Extension (UNSIGNED)-checkbox" [691,523 16x16]
+~/Library/Containers/com.apple.Safari/Data/Library/WebKit/ContentExtensions/ContentRuleList-com.apple.WebPrivacy.TrackingResourceRequestContentBlocker
+~/Library/Containers/com.apple.Safari/Data/Library/WebKit/ContentExtensions/ContentRuleListHXuI6L
+~/Library/Containers/com.apple.Safari/Data/Library/Preferences/com.apple.ExtensionsPreferences.ShareMenu.plist
+~/Library/Containers/com.apple.Safari/Data/Library/Safari/WebExtensions/Extensions.plist
+~/Library/Containers/com.apple.Safari/Data/Library/Safari/AppExtensions/Extensions.plist

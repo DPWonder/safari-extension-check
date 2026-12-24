@@ -1,0 +1,21 @@
+app is not open
+61	Safari	""	layer 103	744,523 200x17
+42	Safari	"Extensions"	layer 0	660,330 836x592
+04:39:34 0-before: welcome asked for 1 times, welcome tabs 1, all tabs 2, pings 1, first-card lines 1
+04:39:34 unticking
+click AXCheckBox value="0" id="co.underbook.safari.Extension (UNSIGNED)-checkbox" [691,523 16x16]
+04:39:40 1-off: welcome asked for 1 times, welcome tabs 1, all tabs 2, pings 1, first-card lines 1
+~/Library/Containers/com.apple.Safari/Data/Library/WebKit/ContentExtensions/ContentRuleList-com.apple.WebPrivacy.TrackingResourceRequestContentBlocker
+~/Library/Containers/com.apple.Safari/Data/Library/WebKit/ContentExtensions/ContentRuleListHXuI6L
+~/Library/Containers/com.apple.Safari/Data/Library/Preferences/com.apple.ExtensionsPreferences.ShareMenu.plist
+~/Library/Containers/com.apple.Safari/Data/Library/Safari/WebExtensions/Extensions.plist
+~/Library/Containers/com.apple.Safari/Data/Library/Safari/AppExtensions/Extensions.plist
+04:39:41 ticking
+click AXCheckBox value="1" id="co.underbook.safari.Extension (UNSIGNED)-checkbox" [691,523 16x16]
+04:39:54 2-on-again: welcome asked for 2 times, welcome tabs 2, all tabs 3, pings 2, first-card lines 1
+04:40:07 3-after-a-new-hotel-page: welcome asked for 2 times, welcome tabs 2, all tabs 4, pings 2, first-card lines 2
+~/Library/Containers/com.apple.Safari/Data/Library/WebKit/ContentExtensions/ContentRuleList-com.apple.WebPrivacy.TrackingResourceRequestContentBlocker
+~/Library/Containers/com.apple.Safari/Data/Library/WebKit/ContentExtensions/ContentRuleListHXuI6L
+~/Library/Containers/com.apple.Safari/Data/Library/Preferences/com.apple.ExtensionsPreferences.ShareMenu.plist
+~/Library/Containers/com.apple.Safari/Data/Library/Safari/WebExtensions/Extensions.plist
+~/Library/Containers/com.apple.Safari/Data/Library/Safari/AppExtensions/Extensions.plist

@@ -1,0 +1,4 @@
+# 3. Safari quit and opened again. A plain start no longer lists an unsigned copy, so it is started in the same mode as before
+count 0-before; echo "$(date -u +%H:%M:%S) quitting Safari"; osascript -e 'with timeout of 15 seconds' -e 'tell application "Safari" to quit' -e 'end timeout' 2>&1 | head -1; sleep 4; echo "Safari left: $(pgrep -x Safari | tr '\n' ' ')"; memory 8
+echo "$(date -u +%H:%M:%S) starting Safari"; open -a Safari --args --automation; sleep 6; open -a Safari "$(hotel lower)"; sleep 10; count 1-after-restart; shot 1-after-restart
+"$AX" menu Safari Safari "Settings" | cut -c1-60; sleep 2; "$AX" press Safari AXButton "=Extensions" | cut -c1-80; sleep 2; shot 2-list; "$AX" tree Safari > "$STEP/2-list.txt" 2>&1; grep -E "checkbox|No Extensions|AXSheet" "$STEP/2-list.txt" | cut -c1-200; memory 8

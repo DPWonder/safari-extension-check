@@ -1,0 +1,19 @@
+menu ok AXMenuItem title="Settings…" id="Preferences" [0,108
+press ok AXButton title="Extensions" [1274,358 69x52]
+04:40:15 0-before: welcome asked for 2 times, welcome tabs 2, all tabs 4, pings 2, first-card lines 2
+04:40:15 unticking
+click AXCheckBox value="0" id="co.underbook.safari.Extension (UNSIGNED)-checkbox" [691,523 16x16]
+04:40:22 1-off: welcome asked for 2 times, welcome tabs 2, all tabs 4, pings 2, first-card lines 2
+04:40:22 ticking
+click AXCheckBox value="1" id="co.underbook.safari.Extension (UNSIGNED)-checkbox" [691,523 16x16]
+04:40:35 2-on-again: welcome asked for 3 times, welcome tabs 3, all tabs 5, pings 3, first-card lines 2
+04:40:48 3-after-a-new-hotel-page: welcome asked for 3 times, welcome tabs 3, all tabs 6, pings 3, first-card lines 3
+{"t":"04:39:09.161","method":"GET","path":"/welcome","query":{"src":"dev","mark":"1","utm_source":"fleet-check"}}
+{"t":"04:39:19.858","method":"POST","path":"/event","query":{},"body":{"ev":"ping","dsi":0,"dc":0}}
+{"t":"04:39:19.940","method":"POST","path":"/event","query":{},"body":{"ev":"onb_shown","dsi":0}}
+{"t":"04:39:43.158","method":"GET","path":"/welcome","query":{"src":"dev","mark":"1","utm_source":"fleet-check"}}
+{"t":"04:39:43.351","method":"POST","path":"/event","query":{},"body":{"ev":"ping","dsi":0,"dc":0}}
+{"t":"04:39:58.150","method":"POST","path":"/event","query":{},"body":{"ev":"onb_shown","dsi":0}}
+{"t":"04:40:23.921","method":"GET","path":"/welcome","query":{"src":"dev","mark":"1","utm_source":"fleet-check"}}
+{"t":"04:40:24.054","method":"POST","path":"/event","query":{},"body":{"ev":"ping","dsi":0,"dc":0}}
+{"t":"04:40:38.047","method":"POST","path":"/event","query":{},"body":{"ev":"onb_shown","dsi":0}}

@@ -1,0 +1,20 @@
+04:38:55 0-start: welcome asked for 0 times, welcome tabs 0, all tabs 0, pings 0, first-card lines 0
+press ok AXButton title="Quit and Open Safari Settings…" [849,654 221x32]
+app has quit
+04:39:06 ticking
+click AXCheckBox value="1" id="co.underbook.safari.Extension (UNSIGNED)-checkbox" [691,523 16x16]
+04:39:14 1-ticked: welcome asked for 1 times, welcome tabs 1, all tabs 2, pings 0, first-card lines 0
+click AXStaticText value="Underbook: Hotel Price Checker" id="_NS:9" [745,522 129x18]
+press ok AXButton title="Always Allow on Every Website…" [1038,704 217x32]
+04:39:19 allowing
+press ok AXButton title="Always Allow on Every Website" id="action-button-1" [963,717 230x30]
+04:39:30 2-allowed: welcome asked for 1 times, welcome tabs 1, all tabs 2, pings 1, first-card lines 1
+61	Safari	""	layer 103	744,523 200x17
+42	Safari	"Extensions"	layer 0	660,330 836x592
+48	Safari	"Welcome"	layer 0	298,25 1324x970
+38	Safari	"Untitled"	layer 0	520,140 760x520
+~/Library/Containers/com.apple.Safari/Data/Library/WebKit/ContentExtensions/ContentRuleList-com.apple.WebPrivacy.TrackingResourceRequestContentBlocker
+~/Library/Containers/com.apple.Safari/Data/Library/WebKit/ContentExtensions/ContentRuleListHXuI6L
+~/Library/Containers/com.apple.Safari/Data/Library/Preferences/com.apple.ExtensionsPreferences.ShareMenu.plist
+~/Library/Containers/com.apple.Safari/Data/Library/Safari/WebExtensions/Extensions.plist
+~/Library/Containers/com.apple.Safari/Data/Library/Safari/AppExtensions/Extensions.plist
