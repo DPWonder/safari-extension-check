@@ -1,0 +1,21 @@
+press ok AXRadioButton/AXTabButton title="Hotel Marigold Quay, Port Ellery" value="0" id="TabBarTab?isActive=false&isNarrow=false&isPinned=false" [297,77 266x28]
+AXWindow/AXStandardWindow title="Hotel Marigold Quay, Port Ellery" id="SafariWindow?IsSecure=false&UUID=E4522541-81E4-4D08-9EEB-9132C56CDA66" [60,40 1180x700]
+        AXButton/AXSegment desc="Go back" help="Show the previous page" id="BackButton" disabled [667,146 40x40]
+        AXButton/AXSegment desc="Go forward" help="Show the next page" id="ForwardButton" disabled [707,146 39x40]
+    AXButton desc="Underbook: check this hotel for a cheaper rate" help="Underbook: check this hotel for a cheaper rate" id="WebExtension-co.underbook.safari.Extension (UNSIGNED)" [753,140 37x52]
+      AXButton desc="Underbook: check this hotel for a cheaper rate" id="WebExtension-co.underbook.safari.Extension (UNSIGNED)" [756,151 31x30]
+        AXButton desc="Underbook: check this hotel for a cheaper rate" id="WebExtension-co.underbook.safari.Extension (UNSIGNED)" [756,151 31x30]
+      AXButton title="Show Search Menu" desc="Show Search Menu" id="UnifiedField._magnifyingGlassButton" [845,154 24x24]
+    AXButton desc="Share" id="ShareButton" disabled [1159,140 37x52]
+    AXButton desc="New Tab" id="NewTabButton" [1196,140 36x52]
+      AXButton desc="new tab" help="New Tab" id="NewTabButton" [1199,151 30x30]
+        AXButton desc="add" help="New Tab" [1199,151 30x30]
+    AXButton desc="Tab Overview" id="TabOverviewButton" [1232,140 40x52]
+  AXButton/AXCloseButton [538,158 16x16]
+  AXButton/AXFullScreenButton help="this button also has an action to zoom the window" [578,158 16x16]
+  AXButton/AXMinimizeButton [558,158 16x16]
+AXWindow/AXStandardWindow title="Hotel Marigold Quay, Port Ellery" id="SafariWindow?IsSecure=false&UUID=E4522541-81E4-4D08-9EEB-9132C56CDA66" [298,25 1324x969]
+click AXButton desc="Underbook: check this hotel for a cheaper rate, ↓" id="WebExtension-co.underbook.safari.Extension (UNSIGNED)" [655,36 31x30]
+{"t":"04:28:12.555","answered":"lower for version 143"}
+{"t":"04:28:46.380","answered":"match for version 143"}
+{"t":"04:28:57.569","answered":"none for version 143"}

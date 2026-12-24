@@ -1,0 +1,9 @@
+press ok AXRadioButton/AXTabButton title="Hotel Marigold Quay, Port Ellery" value="0" id="TabBarTab?isActive=false&isNarrow=false&isPinned=false" [297,77 663x28]
+click AXLink title="Open on Super.com $579 → May be for a different room, or nonrefundable" [1244,488 326x60]
+{"t":"04:28:39.902","method":"GET","path":"/go","query":{"u":"https://www.google.com/travel/lodging/clk?pc=STAND-IN-lower-1","s":"Super.com","ch":"ext"}}
+    AXRadioButton/AXTabButton title="Hotel Marigold Quay, Port Ellery" value="0" id="TabBarTab?isActive=false&isNarrow=false&isPinned=false" [297,77 4
+    AXRadioButton/AXTabButton title="Underbook is installed" value="0" id="TabBarTab?isActive=false&isNarrow=false&isPinned=false" [1180,77 443x28]
+    AXRadioButton/AXTabButton title="Pressed" value="1" id="TabBarTab?isActive=true&isNarrow=false&isPinned=false" [738,77 443x28]
+{"t":"04:28:12.555","answered":"lower for version 143"}
+{"t":"04:28:46.380","answered":"match for version 143"}
+{"t":"04:28:57.569","answered":"none for version 143"}

@@ -1,0 +1,13 @@
+front: Safari
+menu ok AXMenuItem title="Settings…" id="Preferences" [0,1080 0x0]
+press ok AXButton title="Extensions" [1274,358 69x52]
+click AXStaticText value="Underbook: Hotel Price Checker" id="_NS:9" [745,522 129x18]
+press ok AXButton title="Settings" id="_NS:58" [1047,512 66x22]
+    AXRadioButton/AXTabButton title="Hotel Marigold Quay, Port Ellery" value="0" id="TabBarTab?isActive=false&isNarrow=false&isPinned=false" [297,77 1
+    AXRadioButton/AXTabButton title="Pressed" value="0" id="TabBarTab?isActive=false&isNarrow=false&isPinned=false" [463,77 167x28]
+    AXRadioButton/AXTabButton title="Underbook is installed" value="0" id="TabBarTab?isActive=false&isNarrow=false&isPinned=false" [629,77 167x28]
+    AXRadioButton/AXTabButton title="Juniper Tide Hotel, Port Ellery" value="0" id="TabBarTab?isActive=false&isNarrow=false&isPinned=false" [795,77 16
+    AXRadioButton/AXTabButton title="Saltmarsh Compass Inn, Port Ellery" value="0" id="TabBarTab?isActive=false&isNarrow=false&isPinned=false" [961,77
+    AXRadioButton/AXTabButton title="Underbook is installed" value="0" id="TabBarTab?isActive=false&isNarrow=false&isPinned=false" [1127,77 166x28]
+    AXRadioButton/AXTabButton title="Underbook is installed" value="0" id="TabBarTab?isActive=false&isNarrow=false&isPinned=false" [1292,77 166x28]
+    AXRadioButton/AXTabButton title="Underbook settings" value="1" id="TabBarTab?isActive=true&isNarrow=false&isPinned=false" [1457,77 166x28]

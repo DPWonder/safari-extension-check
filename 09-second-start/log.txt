@@ -1,0 +1,20 @@
+addresses found: 4
+pf enabled
+our site answers with 000
+1-before: welcome tabs 1, all tabs 5, pings 1, registered 2026-12-24 04:27:09 
+ls: /Users/runner/Library/Containers/com.apple.Safari/Data/Library/WebKit/WebExtensions/*: No such file or directory
+/Users/runner/Library/Containers/com.apple.Safari/Data/Library/Safari/WebExtensions/Extensions.plist
+            AXStaticText value="Underbook" [902,451 116x27]
+            AXStaticText value="Looking at a hotel in Safari? Underbook checks the other booking sites for the same stay and shows you, right on the page, whether one of them lists it for less." [761,489 398x51]
+            AXStaticText value="Underbook is on." [750,560 110x17]
+            AXStaticText value="In Safari, open a hotel page with your dates (Booking.com, Expedia, Hotels.com and others)." [750,584 408x34]
+            AXStaticText value="No price card there? Open Safari Settings again and click “Always Allow on Every Website…” in the Extensions section." [750,626 396x34]
+          AXButton title="Quit and Open Safari Settings…" [849,675 221x32]
+            AXStaticText value="To check prices, Underbook sends the hotel’s name and town, your dates, the number of adults, and the booking site’s country and currency. It sends nothing about the other pages you visit. No account. " [752,721 416x39]
+              AXStaticText value="Privacy" [988,747 36x13]
+            AXStaticText value=" · " [1023,747 10x13]
+              AXStaticText value="underbook.co" [1032,747 68x13]
+  AXStaticText value="Underbook" [922,294 76x16]
+3-after-second-start: welcome tabs 2, all tabs 6, pings 2, registered 2026-12-24 04:29:32 
+5-after-third-start: welcome tabs 3, all tabs 7, pings 3, registered 2026-12-24 04:29:46 
+7-end: welcome tabs 3, all tabs 7, pings 3, registered 2026-12-24 04:29:46 

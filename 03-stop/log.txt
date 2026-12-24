@@ -1,0 +1,20 @@
+{"value":{"y":140,"x":520,"width":760,"height":520}}
+menu ok AXMenuItem title="Settings…" id="Preferences" [0,1080 0x0]
+press ok AXButton title="Stop Session" id="action-button-2" [845,447 230x30]
+41	Safari	"General"	layer 0	660,330 836x466
+38	Safari	"Untitled"	layer 0	520,140 760x520
+front: Safari
+48	Safari	"Hotel Marigold Quay, Port Ellery"	layer 0	298,25 1324x970
+38	Safari	"Untitled"	layer 0	520,140 760x520
+2 windows
+AXWindow/AXStandardWindow title="Hotel Marigold Quay, Port Ellery" id="SafariWindow?IsSecure=false&UUID=E4522541-81E4-4D08-9EEB-9132C56CDA66" [298,25 1324x970]
+  AXSplitGroup [298,25 1324x970]
+    AXSplitter value="-1" disabled [297,77 1x918]
+    AXTabGroup [298,25 1324x970]
+      AXGroup id="BrowserView?IsPageLoaded=true&WebViewProcessID=3720" [298,25 1324x970]
+        AXGroup [298,25 1324x970]
+          AXScrollArea [298,77 1324x918]
+            AXWebArea desc="Hotel Marigold Quay, Port Ellery" [298,77 1309x943]
+            AXScrollBar value="0" [1607,129 15x918]
+  AXToolbar [298,25 1324x52]
+    AXGroup [385,25 62x52]

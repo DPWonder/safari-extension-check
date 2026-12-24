@@ -1,0 +1,22 @@
+click AXCheckBox value="0" id="co.underbook.safari.Extension (UNSIGNED)-checkbox" [691,523 16x16]
+0 ms: windows, front first: Extensions | Hotel Marigold Quay, Port Ellery | Untitled
+925 ms: windows, front first: Extensions | Untitled | Untitled
+1924 ms: windows, front first: Extensions | Underbook is installed | Untitled
+1924 ms: Underbook is installed has loaded
+AXWindow/AXStandardWindow title="Extensions" id="_NS:111" [660,330 836x592]
+                AXCheckBox value="1" id="co.underbook.safari.Extension (UNSIGNED)-checkbox" [691,523 16x16]
+AXWindow/AXStandardWindow title="Underbook is installed" id="SafariWindow?IsSecure=true&UUID=E4522541-81E4-4D08-9EEB-9132C56CDA66" [298,25 1324x970]
+AXWindow/AXStandardWindow title="Untitled" id="SafariWindow?IsSecure=false&UUID=638C856D-1BB5-4A4F-9F15-6806A0CDF4B5" [520,140 760x520]
+front: Safari
+front window before closing: "Extensions"
+after closing the settings window:
+48	Safari	"Underbook is installed"	layer 0	298,25 1324x970
+38	Safari	"Untitled"	layer 0	520,140 760x520
+                AXHeading title="One more setting, then Underbook checks hotel prices for you." value="1" [592,229 721x154]
+                  AXHeading title="Allow it on hotel sites" value="2" [626,416 653x32]
+                  AXHeading title="Where are you staying next?" value="2" [614,696 677x32]
+                AXHeading title="Or type a hotel you are considering" value="2" [625,1920 655x32]
+                AXHeading title="What it tells you" value="2" [592,2329 721x32]
+                AXHeading title="Good to know" value="2" [592,2669 721x32]
+    AXRadioButton/AXTabButton title="Hotel Marigold Quay, Port Ellery" value="0" id="TabBarTab?isActive=false&isNarrow=false&isPinned=false" [297,77 663x28]
+    AXRadioButton/AXTabButton title="Underbook is installed" value="1" id="TabBarTab?isActive=true&isNarrow=false&isPinned=false" [959,77 664x28]

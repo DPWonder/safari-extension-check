@@ -1,0 +1,26 @@
+menu ok AXMenuItem title="Settings…" id="Preferences" [0,1080 0x0]
+press ok AXButton title="Extensions" [1274,358 69x52]
+click AXStaticText value="Underbook: Hotel Price Checker" id="_NS:9" [745,522 129x18]
+press ok AXButton title="Always Allow on Every Website…" [1038,704 217x32]
+  AXSheet desc="alert" id="_NS:91" [948,456 260x340]
+    AXImage desc="critical alert" id="_NS:35" [1045,475 66x66]
+    AXStaticText value="Are you sure you want to allow “Underbook: Hotel Price Checker” on every website?" id="_NS:78" [967,559 222x50]
+    AXStaticText value="This extension would be able to read and alter every webpage you visit, and see all your browsing history. /  / You can change this later in the Websites section of Safari Settings." id="_NS:58" [967,617 222x86]
+    AXButton title="Always Allow on Every Website" id="action-button-1" [963,717 230x30]
+    AXButton title="Cancel" id="action-button-2" [963,751 230x30]
+AXWindow/AXStandardWindow title="Hotel Marigold Quay, Port Ellery" id="SafariWindow?IsSecure=false&UUID=E4522541-81E4-4D08-9EEB-9132C56CDA66" [298,25 1324x970]
+  AXSplitGroup [298,25 1324x970]
+    AXSplitter value="-1" disabled [297,105 1x890]
+press ok AXButton title="Always Allow on Every Website" id="action-button-1" [963,717 230x30]
+allowed at 04:28:11
+              AXWebArea desc="Extension Permissions" [896,544 564x381]
+front: Safari
+                AXStaticText value="~$147 USD lower on Super.com" [1244,399 239x20]
+              AXLink title="Open on Super.com $579 → May be for a different room, or nonrefundable" [1244,488 326x60]
+                AXStaticText value="Super.com" [1326,500 84x20]
+              AXLink title="Expedia.com $641 → May be for a different room · Free cancellation" [1244,556 326x60]
+                AXStaticText value="Expedia.com" [1258,568 100x20]
+                AXLink title="Is Super.com legit?" [1244,615 120x43]
+                  AXStaticText value="Is Super.com legit?" [1244,628 121x17]
+    AXButton desc="Underbook: ~$147 USD lower on Super.com, may be for a different room. Click to see the card." help="Underbook: ~$147 USD lower on Super.com, may be for a different room. Click to see the card." id="WebExtension-co.underbook.safari.
+{"t":"04:28:12.555","answered":"lower for version 143"}

@@ -1,0 +1,8 @@
+press ok AXRadioButton/AXTabButton title="Hotel Marigold Quay, Port Ellery" value="0" id="TabBarTab?isActive=false&isNarrow=false&isPinned=false" [297,77 663x28]
+questions to the price server so far: 0
+click AXButton desc="Underbook: check this hotel for a cheaper rate" help="The extension “Underbook: Hotel Price Checker” would like access to additional websites." id="WebExtension-co.underbook.safari.Extension (UNSIGNED)" [652,25 37x52]
+    AXPopover [512,65 316x340]
+      AXButton title="Allow for One Day" id="_NS:123" [539,276 262x30]
+      AXButton title="Always Allow on This Website" id="_NS:130" [539,312 262x30]
+      AXButton title="Always Allow on Every Website…" id="_NS:136" [539,348 262x30]
+ax: nothing in Safari with role AXButton and text =Cancel

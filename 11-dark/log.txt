@@ -1,0 +1,2 @@
+press ok AXButton title="Quit and Open Safari Settings…" [849,675 221x32]
+app has quit
