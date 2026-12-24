@@ -1,0 +1,8 @@
+116	Window Server	"StatusIndicator"	layer 2147483630	1743,1 28x28
+115	Window Server	"StatusIndicator"	layer 2147483630	1743,1 28x28
+25	Control Center	"BentoBox-0"	layer 25	1724,0 42x30
+24	Control Center	"Clock"	layer 25	1766,0 154x30
+15	Window Server	"Menubar"	layer 24	0,0 1920x30
+7	Dock	"Dock"	layer 20	0,0 1920x1080
+114	Safari	""	layer 0	1359,625 256x314
+113	Safari	"Start Page"	layer 0	298,41 1324x940

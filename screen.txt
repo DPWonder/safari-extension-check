@@ -1,0 +1,4 @@
+now 1920x1080 pixels 1920x1080
+1920x1080@1
+now 1920x1080 pixels 1920x1080
+ax: no such mode
