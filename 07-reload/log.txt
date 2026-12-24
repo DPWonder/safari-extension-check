@@ -1,0 +1,23 @@
+System Integrity Protection status: disabled.
+	active count = 0
+	path = /System/Library/LaunchAgents/com.apple.iconservices.iconservicesagent.plist
+	state = spawn scheduled
+	program = /System/Library/CoreServices/iconservicesagent
+	runs = 17
+	last terminating signal = Terminated: 15
+		state = active
+		active count = 1
+		state = active
+		active count = 1
+	spawn type = adaptive (6)
+	exponential throttling grace limit = 10
+Timestamp               Ty Process[PID:TID]
+2026-12-24 04:42:16.026 Df launchd[1:c12e] [gui/501 [100001]:] service inactive: com.apple.iconservices.iconservicesagent
+file /System/Library/LaunchAgents/com.apple.iconservices.iconservicesagent.plist
+	state = xpcproxy
+	runs = 2
+	pid = 19489
+		state = active
+		state = active
+  938 root               12:32 /System/Library/CoreServices/iconservicesagent runAsRoot
+19489 root               00:02 xpcproxy com.apple.iconservices.iconservicesagent

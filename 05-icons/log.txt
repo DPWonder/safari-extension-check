@@ -1,0 +1,3 @@
+  120 _iconservices      10:24 /System/Library/CoreServices/iconservicesd
+  938 root               08:43 /System/Library/CoreServices/iconservicesagent runAsRoot
+stopped after 2 minutes

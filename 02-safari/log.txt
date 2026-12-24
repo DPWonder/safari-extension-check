@@ -1,0 +1,6 @@
+Identifier=co.underbook.safari
+Signature=adhoc
+TeamIdentifier=not set
+version 0.5.85 (10), 26.7.3
+/Applications/Underbook.app
+78	Safari	"Hotel Marigold Quay, Port Ellery"	layer 0	298,41 1324x940

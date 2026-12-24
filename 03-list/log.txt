@@ -1,0 +1,3 @@
+  (no matches)
+menu ok  [0,0 0x0]
+ax: nothing in Safari with role AXButton and text =Extensions

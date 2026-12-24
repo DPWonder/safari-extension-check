@@ -1,0 +1,4 @@
+04:38:27 Safari 7385
+Call graph:
+    621 Thread_26410   DispatchQueue_1: com.apple.main-thread  (serial)
+78	Safari	"Hotel Marigold Quay, Port Ellery"	layer 0	298,41 1324x940

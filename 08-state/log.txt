@@ -1,0 +1,22 @@
+	state = not running
+	runs = 4
+	last terminating signal = Abort trap: 6
+		state = active
+		state = active
+  938 root               12:50 /System/Library/CoreServices/iconservicesagent runAsRoot
+2026-12-24 04:44:10.759 E  kernel[0:dfba] [com.apple.sandbox.reporting:violation] 1 duplicate report for Sandbox: iconservicesagent(19624) deny(1) mach-lookup com.apple.windowserver.active
+2026-12-24 04:44:12.431 Df launchd[1:c870] [gui/501/com.apple.iconservices.iconservicesagent [19749]:] Successfully spawned iconservicesagent[19749] because ipc (mach)
+2026-12-24 04:44:12.446 Df iconservicesagent[19749:dfce] iconservicesagent launched.
+2026-12-24 04:44:12.522 Df iconservicesagent[19749:dfce] [com.apple.xpc:connection] [0x7fe5a170a500] activating connection: mach=true listener=false peer=false name=com.apple.iconservices.store
+2026-12-24 04:44:12.523 Df iconservicesagent[19749:dfce] [com.apple.xpc:connection] [0x7fe5a2211f50] activating connection: mach=true listener=true peer=false name=com.apple.iconservices
+2026-12-24 04:44:12.524 Df iconservicesagent[19749:dfcf] [com.apple.xpc:connection] [0x7fe5a2005eb0] activating connection: mach=false listener=false peer=true name=com.apple.iconservices.peer[19718].0x7fe5a2005eb0
+2026-12-24 04:44:12.638 E  kernel[0:d5e7] [com.apple.sandbox.reporting:violation] Sandbox: iconservicesagent(19749) deny(1) mach-lookup com.apple.tccd.system
+2026-12-24 04:44:12.638 Df launchd[1:d5e7] [system:] denied lookup: name = com.apple.tccd.system, flags = 0x8, requestor = iconservicesage[19749], error = 159: Sandbox restriction
+2026-12-24 04:44:12.645 E  kernel[0:2308] [com.apple.sandbox.reporting:violation] 1 duplicate report for Sandbox: iconservicesagent(19749) deny(1) mach-lookup com.apple.tccd.system
+2026-12-24 04:44:12.648 E  kernel[0:c870] [com.apple.sandbox.reporting:violation] Sandbox: iconservicesagent(19749) deny(1) mach-lookup com.apple.windowserver.active
+2026-12-24 04:44:12.648 Df launchd[1:c870] [gui/501 [100001]:] denied lookup: name = com.apple.windowserver.active, flags = 0x9, requestor = iconservicesage[19749], error = 159: Sandbox restriction
+2026-12-24 04:44:12.887 E  kernel[0:d5e7] [com.apple.sandbox.reporting:violation] 1 duplicate report for Sandbox: iconservicesagent(19749) deny(1) mach-lookup com.apple.windowserver.active
+2026-12-24 04:44:13.028 Df kernel[0:dfd1] iconservicesagent[19749] Corpse failure, too many 6
+2026-12-24 04:44:13.028 Df kernel[0:dfd1] Process[19749] crashed: iconservicesagen. Too many corpses being created.
+2026-12-24 04:44:13.032 Df launchd[1:d9d9] [gui/501/com.apple.iconservices.iconservicesagent [19749]:] exited due to SIGABRT | sent by iconservicesagent[19749], ran for 616ms
+2026-12-24 04:44:13.032 Df launchd[1:d9d9] [gui/501 [100001]:] service inactive: com.apple.iconservices.iconservicesagent

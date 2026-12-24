@@ -1,0 +1,17 @@
+  120 _iconservices      13:07 /System/Library/CoreServices/iconservicesd
+  169 root               13:05 /System/Library/CoreServices/coreservicesd
+  174 root               13:04 /usr/libexec/lsd runAsRoot
+  426 runner             12:45 /usr/libexec/lsd
+  938 root               11:26 /System/Library/CoreServices/iconservicesagent runAsRoot
+12941 runner             02:43 launchctl kickstart -k gui/501/com.apple.iconservices.iconservicesagent
+		       0    -15 	com.apple.iconservices.iconservicesagent
+		 0xd8e57    M   A   com.apple.intelligenceflow.uiContext
+		 0x55303    M   D   com.apple.iconservices
+agent 938
+Call graph:
+    893 Thread_6387: Main Thread   DispatchQueue_<multiple>
+      893 _dispatch_sig_thread  (in libdispatch.dylib) + 49  [0x7ff81b853bdf]
+        893 _dispatch_sigsuspend  (in libdispatch.dylib) + 36  [0x7ff81b853c03]
+          893 __sigsuspend_nocancel  (in libsystem_kernel.dylib) + 10  [0x7ff81b9be8c6]
+
+Total number in stack (recursive counted multiple, when >=5):
