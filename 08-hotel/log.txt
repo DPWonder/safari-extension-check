@@ -1,0 +1,50 @@
+press ok AXButton title="Always Allow on Every Website" id="action-button-1" [963,717 230x30]
+35:              AXWebArea desc="Extension Permissions" [896,544 564x381]
+36-                AXStaticText value="Private Browsing:" [911,559 98x15]
+37-                AXGroup [925,581 506x16]
+38-                  AXGroup [925,581 161x15]
+39-                    AXCheckBox title="Allow in Private Browsing" value="0" [925,580 161x16]
+40-                    AXStaticText value="Allow in Private Browsing" [944,581 142x15]
+41-                AXStaticText value="Permissions:" [911,611 72x15]
+42-                AXHeading title="This extension can read and alter webpages you visit and see your browsing history on all websites." value="1" [971,656 444x33]
+43-                  AXStaticText value="This extension can read and alter webpages you visit and see your browsing history on all websites." [971,656 426x33]
+44-                AXStaticText value="This includes sensitive information from webpages, including passwords, phone numbers, and credit cards." [971,691 412x30]
+45-                AXStaticText value="You can change this in the Websites section of Safari Settings." [911,751 354x15]
+46-                AXButton title="Edit Websites…" [903,769 126x32]
+47-                AXGroup [925,810 506x24]
+48-                  AXStaticText value="• " [913,810 12x21]
+49-                  AXStaticText value="Shortcuts" [924,814 61x15]
+50-                AXGroup [925,833 506x16]
+51-                  AXStaticText value="Offers keyboard shortcuts:" [925,833 152x15]
+52-                AXGroup [927,850 265x22]
+53-                  AXStaticText value="Underbook: check this hotel for a cheaper rate" [928,853 264x15]
+54-                AXGroup [1194,850 58x22]
+55-                  AXTextField [1195,851 56x20]
+56-                AXGroup [1253,850 15x22]
+57-                  AXImage [1254,854 13x13]
+58-                    AXImage [1254,854 12x12]
+59-                AXButton title="Restore Default Shortcuts" disabled [917,876 181x32]
+60-              AXScrollBar value="0" [1460,544 15x332]
+61-      AXButton desc="Help" id="_NS:283" [1455,886 22x22]
+62-  AXToolbar [660,358 836x52]
+63-    AXButton title="General" [749,358 55x52]
+64-    AXButton title="Tabs" [805,358 55x52]
+65-    AXButton title="AutoFill" [861,358 55x52]
+56	Window Server	"StatusIndicator"	layer 2147483630	1753,3 10x18
+24	Spotlight	"Item-0"	layer 25	1701,0 31x24
+16	Control Center	"BentoBox"	layer 25	1732,0 34x24
+11	Control Center	"Clock"	layer 25	1766,0 154x24
+22	Window Server	"Menubar"	layer 24	0,0 1920x24
+8	Dock	"Dock"	layer 20	0,0 1920x1080
+39	Safari	"Extensions"	layer 0	660,330 836x592
+47	Underbook	"Underbook"	layer 0	720,289 480x498
+30	Safari	"Welcome"	layer 0	60,40 1320x940
+front: Safari
+{"t":"03:46:24.740","method":"POST","path":"/event","query":{},"body":{"ev":"card_list_day","dsi":0}}
+{"t":"03:46:32.721","method":"GET","path":"/hotel/lower","query":{"checkin":"2027-01-29","checkout":"2027-01-31","group_adults":"2","no_rooms":"1"}}
+{"t":"03:46:32.937","method":"GET","path":"/compare","query":{"hotel":"Hotel Marigold Quay","checkIn":"2027-01-29","checkOut":"2027-01-31","adults":"2","gl":"us","currency":"USD","xv":"143","rm":"2","nr":"1","rs":"1","lb":"1","sn":"1","pp":"1","ow":"1","cl":"1","loc":"Port Ellery"}}
+{"t":"03:46:33.873","method":"POST","path":"/event","query":{},"body":{"ev":"banner_shown","dsi":0,"verdict":"UNVERIFIED_LOWER"}}
+{"t":"03:46:33.966","method":"POST","path":"/event","query":{},"body":{"ev":"card_shown:unconf","dsi":0}}
+{"t":"03:46:33.969","method":"POST","path":"/event","query":{},"body":{"ev":"card_site:other","dsi":0}}
+{"t":"03:46:33.971","method":"POST","path":"/event","query":{},"body":{"ev":"card_list:unconf","dsi":0}}
+{"t":"03:46:33.973","method":"POST","path":"/event","query":{},"body":{"ev":"card_list_row:known","dsi":0}}

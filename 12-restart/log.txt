@@ -1,0 +1,4 @@
+Safari has quit
+16945 /System/Volumes/Preboot/Cryptexes/App/System/Applications/Safari.app/Contents/MacOS/Safari
+menu ok AXMenuItem title="Settings…" id="Preferences" [0,1080 0x0]
+press ok AXButton title="Extensions" [1274,358 69x52]

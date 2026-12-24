@@ -1,0 +1,17 @@
+57	Safari	"Saltmarsh Compass Inn, Port Ellery"	layer 0	298,25 1324x970
+39	Safari	"Extensions"	layer 0	660,330 836x592
+30	Safari	"Welcome"	layer 0	60,40 1320x940
+{"t":"03:46:33.971","method":"POST","path":"/event","query":{},"body":{"ev":"card_list:unconf","dsi":0}}
+{"t":"03:46:33.973","method":"POST","path":"/event","query":{},"body":{"ev":"card_list_row:known","dsi":0}}
+{"t":"03:47:10.740","method":"GET","path":"/hotel/match","query":{"checkin":"2027-01-29","checkout":"2027-01-31","group_adults":"2","no_rooms":"1"}}
+{"t":"03:47:11.940","method":"GET","path":"/compare","query":{"hotel":"Juniper Tide Hotel","checkIn":"2027-01-29","checkOut":"2027-01-31","adults":"2","gl":"us","currency":"USD","xv":"143","rm":"2","nr":"1","rs":"1","lb":"1","sn":"1","pp":"1","ow":"1","cl":"1","loc":"Port Ellery"}}
+{"t":"03:47:12.879","method":"POST","path":"/event","query":{},"body":{"ev":"banner_shown","dsi":0,"verdict":"UNVERIFIED_LOWER"}}
+{"t":"03:47:12.987","method":"POST","path":"/event","query":{},"body":{"ev":"card_shown:unconf","dsi":0}}
+{"t":"03:47:12.993","method":"POST","path":"/event","query":{},"body":{"ev":"card_site:other","dsi":0}}
+{"t":"03:47:12.994","method":"POST","path":"/event","query":{},"body":{"ev":"card_list:unconf","dsi":0}}
+{"t":"03:47:12.998","method":"POST","path":"/event","query":{},"body":{"ev":"card_list_row:known","dsi":0}}
+{"t":"03:47:18.737","method":"GET","path":"/hotel/none","query":{"checkin":"2027-01-29","checkout":"2027-01-31","group_adults":"2","no_rooms":"1"}}
+{"t":"03:47:18.970","method":"GET","path":"/compare","query":{"hotel":"Saltmarsh Compass Inn","checkIn":"2027-01-29","checkOut":"2027-01-31","adults":"2","gl":"us","currency":"USD","xv":"143","rm":"2","nr":"1","rs":"1","lb":"1","sn":"1","pp":"1","ow":"1","cl":"1","loc":"Port Ellery"}}
+{"t":"03:47:19.911","method":"POST","path":"/event","query":{},"body":{"ev":"banner_shown","dsi":0,"verdict":"PARITY"}}
+{"t":"03:47:19.971","method":"POST","path":"/event","query":{},"body":{"ev":"card_shown:parity","dsi":0}}
+{"t":"03:47:19.973","method":"POST","path":"/event","query":{},"body":{"ev":"card_site:other","dsi":0}}

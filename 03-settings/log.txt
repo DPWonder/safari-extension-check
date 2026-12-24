@@ -1,0 +1,4 @@
+press ok AXButton title="Continue Session" id="action-button-1" [845,413 230x30]
+menu ok AXMenuItem title="Settings…" id="Preferences" [0,1080 0x0]
+ax: nothing in Safari with role AXButton and text =Extensions
+03:44:27  tree 2-extensions: 49 lines

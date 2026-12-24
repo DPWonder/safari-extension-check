@@ -1,0 +1,10 @@
+held keys, whole session: 537919488 hardware: 537919488 command bit: 1048576
+1
+compiled
+    AXRadioButton/AXTabButton title="Hotel Marigold Quay, Port Ellery" value="0" id="TabBarTab?isActive=false&isNarrow=false&isPinned=false" [297,77 266x28]
+    AXRadioButton/AXTabButton title="Pressed" id="TabBarTab?isActive=false&isNarrow=false&isPinned=false" [562,77 266x28]
+    AXRadioButton/AXTabButton title="Saltmarsh Compass Inn, Port Ellery" value="0" id="TabBarTab?isActive=false&isNarrow=false&isPinned=false" [1357,77 266x28]
+    AXRadioButton/AXTabButton title="Juniper Tide Hotel, Port Ellery" value="0" id="TabBarTab?isActive=false&isNarrow=false&isPinned=false" [1092,77 266x28]
+    AXRadioButton/AXTabButton title="Pressed" value="1" id="TabBarTab?isActive=true&isNarrow=false&isPinned=false" [827,77 266x28]
+{"t":"03:48:04.595","method":"GET","path":"/go","query":{"u":"https://www.google.com/travel/lodging/clk?pc=STAND-IN-lower-1","s":"Super.com","ch":"ext"}}
+{"t":"03:49:18.993","method":"GET","path":"/go","query":{"u":"https://www.google.com/travel/lodging/clk?pc=STAND-IN-lower-1","s":"Super.com","ch":"ext"}}

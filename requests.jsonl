@@ -1,0 +1,51 @@
+{"t":"03:43:27.433","method":"GET","path":"/welcome","query":{"src":"dev","mark":"1","utm_source":"fleet-check"}}
+{"t":"03:43:29.757","method":"GET","path":"/hotel/lower","query":{"checkin":"2027-01-29","checkout":"2027-01-31","group_adults":"2","no_rooms":"1"}}
+{"t":"03:45:24.219","method":"GET","path":"/welcome","query":{"src":"dev","mark":"1","utm_source":"fleet-check"}}
+{"t":"03:46:23.414","method":"POST","path":"/event","query":{},"body":{"ev":"ping","dsi":0,"dc":0}}
+{"t":"03:46:23.418","method":"GET","path":"/compare","query":{"hotel":"Hotel Marigold Quay","checkIn":"2027-01-29","checkOut":"2027-01-31","adults":"2","gl":"us","currency":"USD","xv":"143","rm":"2","nr":"1","rs":"1","lb":"1","sn":"1","pp":"1","ow":"1","cl":"1","loc":"Port Ellery"}}
+{"t":"03:46:23.419","method":"POST","path":"/event","query":{},"body":{"ev":"onb_shown","dsi":0}}
+{"t":"03:46:24.553","method":"POST","path":"/event","query":{},"body":{"ev":"banner_shown","dsi":0,"verdict":"UNVERIFIED_LOWER"}}
+{"t":"03:46:24.645","method":"POST","path":"/event","query":{},"body":{"ev":"card_shown:unconf","dsi":0}}
+{"t":"03:46:24.664","method":"POST","path":"/event","query":{},"body":{"ev":"card_site:other","dsi":0}}
+{"t":"03:46:24.693","method":"POST","path":"/event","query":{},"body":{"ev":"card_list:unconf","dsi":0}}
+{"t":"03:46:24.704","method":"POST","path":"/event","query":{},"body":{"ev":"cmp_day","dsi":0}}
+{"t":"03:46:24.705","method":"POST","path":"/event","query":{},"body":{"ev":"card_list_row:known","dsi":0}}
+{"t":"03:46:24.735","method":"POST","path":"/event","query":{},"body":{"ev":"first_card:unconf","dsi":0}}
+{"t":"03:46:24.738","method":"POST","path":"/event","query":{},"body":{"ev":"cmp_wk","dsi":0}}
+{"t":"03:46:24.740","method":"POST","path":"/event","query":{},"body":{"ev":"card_list_day","dsi":0}}
+{"t":"03:46:32.721","method":"GET","path":"/hotel/lower","query":{"checkin":"2027-01-29","checkout":"2027-01-31","group_adults":"2","no_rooms":"1"}}
+{"t":"03:46:32.937","method":"GET","path":"/compare","query":{"hotel":"Hotel Marigold Quay","checkIn":"2027-01-29","checkOut":"2027-01-31","adults":"2","gl":"us","currency":"USD","xv":"143","rm":"2","nr":"1","rs":"1","lb":"1","sn":"1","pp":"1","ow":"1","cl":"1","loc":"Port Ellery"}}
+{"t":"03:46:33.873","method":"POST","path":"/event","query":{},"body":{"ev":"banner_shown","dsi":0,"verdict":"UNVERIFIED_LOWER"}}
+{"t":"03:46:33.966","method":"POST","path":"/event","query":{},"body":{"ev":"card_shown:unconf","dsi":0}}
+{"t":"03:46:33.969","method":"POST","path":"/event","query":{},"body":{"ev":"card_site:other","dsi":0}}
+{"t":"03:46:33.971","method":"POST","path":"/event","query":{},"body":{"ev":"card_list:unconf","dsi":0}}
+{"t":"03:46:33.973","method":"POST","path":"/event","query":{},"body":{"ev":"card_list_row:known","dsi":0}}
+{"t":"03:47:10.740","method":"GET","path":"/hotel/match","query":{"checkin":"2027-01-29","checkout":"2027-01-31","group_adults":"2","no_rooms":"1"}}
+{"t":"03:47:11.940","method":"GET","path":"/compare","query":{"hotel":"Juniper Tide Hotel","checkIn":"2027-01-29","checkOut":"2027-01-31","adults":"2","gl":"us","currency":"USD","xv":"143","rm":"2","nr":"1","rs":"1","lb":"1","sn":"1","pp":"1","ow":"1","cl":"1","loc":"Port Ellery"}}
+{"t":"03:47:12.879","method":"POST","path":"/event","query":{},"body":{"ev":"banner_shown","dsi":0,"verdict":"UNVERIFIED_LOWER"}}
+{"t":"03:47:12.987","method":"POST","path":"/event","query":{},"body":{"ev":"card_shown:unconf","dsi":0}}
+{"t":"03:47:12.993","method":"POST","path":"/event","query":{},"body":{"ev":"card_site:other","dsi":0}}
+{"t":"03:47:12.994","method":"POST","path":"/event","query":{},"body":{"ev":"card_list:unconf","dsi":0}}
+{"t":"03:47:12.998","method":"POST","path":"/event","query":{},"body":{"ev":"card_list_row:known","dsi":0}}
+{"t":"03:47:18.737","method":"GET","path":"/hotel/none","query":{"checkin":"2027-01-29","checkout":"2027-01-31","group_adults":"2","no_rooms":"1"}}
+{"t":"03:47:18.970","method":"GET","path":"/compare","query":{"hotel":"Saltmarsh Compass Inn","checkIn":"2027-01-29","checkOut":"2027-01-31","adults":"2","gl":"us","currency":"USD","xv":"143","rm":"2","nr":"1","rs":"1","lb":"1","sn":"1","pp":"1","ow":"1","cl":"1","loc":"Port Ellery"}}
+{"t":"03:47:19.911","method":"POST","path":"/event","query":{},"body":{"ev":"banner_shown","dsi":0,"verdict":"PARITY"}}
+{"t":"03:47:19.971","method":"POST","path":"/event","query":{},"body":{"ev":"card_shown:parity","dsi":0}}
+{"t":"03:47:19.973","method":"POST","path":"/event","query":{},"body":{"ev":"card_site:other","dsi":0}}
+{"t":"03:47:54.532","method":"GET","path":"/hotel/lower","query":{"checkin":"2027-01-29","checkout":"2027-01-31","group_adults":"2","no_rooms":"1"}}
+{"t":"03:47:54.681","method":"GET","path":"/compare","query":{"hotel":"Hotel Marigold Quay","checkIn":"2027-01-29","checkOut":"2027-01-31","adults":"2","gl":"us","currency":"USD","xv":"143","rm":"2","nr":"1","rs":"1","lb":"1","sn":"1","pp":"1","ow":"1","cl":"1","loc":"Port Ellery"}}
+{"t":"03:47:55.606","method":"POST","path":"/event","query":{},"body":{"ev":"banner_shown","dsi":0,"verdict":"UNVERIFIED_LOWER"}}
+{"t":"03:47:55.680","method":"POST","path":"/event","query":{},"body":{"ev":"ext_list_shown","dsi":0}}
+{"t":"03:47:55.682","method":"POST","path":"/event","query":{},"body":{"ev":"card_shown:unconf","dsi":0}}
+{"t":"03:47:55.684","method":"POST","path":"/event","query":{},"body":{"ev":"card_site:other","dsi":0}}
+{"t":"03:47:55.685","method":"POST","path":"/event","query":{},"body":{"ev":"card_list:unconf","dsi":0}}
+{"t":"03:47:55.687","method":"POST","path":"/event","query":{},"body":{"ev":"card_list_row:known","dsi":0}}
+{"t":"03:48:04.595","method":"GET","path":"/go","query":{"u":"https://www.google.com/travel/lodging/clk?pc=STAND-IN-lower-1","s":"Super.com","ch":"ext"}}
+{"t":"03:48:04.625","method":"POST","path":"/event","query":{},"body":{"ev":"cta_click","dsi":0}}
+{"t":"03:48:04.637","method":"POST","path":"/event","query":{},"body":{"ev":"card_go:unconf","dsi":0}}
+{"t":"03:48:04.647","method":"POST","path":"/event","query":{},"body":{"ev":"card_go_site:other","dsi":0}}
+{"t":"03:48:04.648","method":"POST","path":"/event","query":{},"body":{"ev":"card_list_go:lead","dsi":0}}
+{"t":"03:48:04.650","method":"POST","path":"/event","query":{},"body":{"ev":"card_list_go_day","dsi":0}}
+{"t":"03:49:18.993","method":"GET","path":"/go","query":{"u":"https://www.google.com/travel/lodging/clk?pc=STAND-IN-lower-1","s":"Super.com","ch":"ext"}}
+{"t":"03:49:19.034","method":"POST","path":"/event","query":{},"body":{"ev":"cta_click","dsi":0}}
+{"t":"03:50:02.506","method":"GET","path":"/hotel/lower","query":{"checkin":"2027-01-29","checkout":"2027-01-31","group_adults":"2","no_rooms":"1"}}

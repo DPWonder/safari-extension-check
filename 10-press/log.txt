@@ -1,0 +1,22 @@
+AXLink title="Open on Super.com $579 → May be for a different room, or nonrefundable" [1244,444 326x60]
+106:                AXStaticText value="~$147 USD lower on Super.com" [1244,355 239x20]
+111:              AXLink title="Open on Super.com $579 → May be for a different room, or nonrefundable" [1244,444 326x60]
+113:                AXStaticText value="Super.com" [1326,456 84x20]
+127:                AXLink title="Is Super.com legit?" [1244,615 120x43]
+128:                  AXStaticText value="Is Super.com legit?" [1244,628 121x17]
+140:    AXButton desc="Underbook: ~$147 USD lower on Super.com, may be for a different room. Click to see the card." help="Underbook: ~$147 USD lower on Super.com, may be for a different room. Click to see the card." id="WebExtension-co.underbook.safari.Extension (UNSIGNED)" [652,25 37x52]
+26:      AXTextField desc="smart search field" value="127.0.0.1:47391/hotel/lower?checkin=2027-01-29&checkout=2027-01-31&group_adults=2&no_rooms=1" id="WEB_BROWSER_ADDRESS_AND_SEARCH_FIELD" [715,43 483x28]
+34:    AXRadioButton/AXTabButton title="Saltmarsh Compass Inn, Port Ellery" value="0" id="TabBarTab?isActive=false&isNarrow=false&isPinned=false" [1291,77 332x28]
+37:    AXRadioButton/AXTabButton title="Juniper Tide Hotel, Port Ellery" value="0" id="TabBarTab?isActive=false&isNarrow=false&isPinned=false" [959,77 333x28]
+40:    AXRadioButton/AXTabButton title="Pressed" id="TabBarTab?isActive=false&isNarrow=false&isPinned=false" [628,77 332x28]
+43:    AXRadioButton/AXTabButton title="Hotel Marigold Quay, Port Ellery" value="1" id="TabBarTab?isActive=true&isNarrow=false&isPinned=false" [297,77 332x28]
+127:      AXTextField desc="smart search field" value="127.0.0.1:47391/welcome?src=dev&mark=1&utm_source=fleet-check" id="WEB_BROWSER_ADDRESS_AND_SEARCH_FIELD" [475,58 482x28]
+135:    AXRadioButton/AXTabButton title="Hotel Marigold Quay, Port Ellery" value="0" id="TabBarTab?isActive=false&isNarrow=false&isPinned=false" [59,92 441x28]
+138:    AXRadioButton/AXTabButton title="Welcome" value="0" id="TabBarTab?isActive=false&isNarrow=false&isPinned=false" [499,92 441x28]
+141:    AXRadioButton/AXTabButton title="Welcome" value="1" id="TabBarTab?isActive=true&isNarrow=false&isPinned=false" [939,92 442x28]
+{"t":"03:48:04.595","method":"GET","path":"/go","query":{"u":"https://www.google.com/travel/lodging/clk?pc=STAND-IN-lower-1","s":"Super.com","ch":"ext"}}
+{"t":"03:48:04.625","method":"POST","path":"/event","query":{},"body":{"ev":"cta_click","dsi":0}}
+{"t":"03:48:04.637","method":"POST","path":"/event","query":{},"body":{"ev":"card_go:unconf","dsi":0}}
+{"t":"03:48:04.647","method":"POST","path":"/event","query":{},"body":{"ev":"card_go_site:other","dsi":0}}
+{"t":"03:48:04.648","method":"POST","path":"/event","query":{},"body":{"ev":"card_list_go:lead","dsi":0}}
+{"t":"03:48:04.650","method":"POST","path":"/event","query":{},"body":{"ev":"card_list_go_day","dsi":0}}

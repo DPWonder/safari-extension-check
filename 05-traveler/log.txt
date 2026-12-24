@@ -1,0 +1,6 @@
+0
+03:45:17  tree 1-app: 28 lines
+press ok AXButton title="Quit and Open Safari Settings…" [849,654 221x32]
+app still open
+click AXCheckBox value="0" id="co.underbook.safari.Extension (UNSIGNED)-checkbox" [691,523 16x16]
+03:45:26  tree 3-ticked: 93 lines

@@ -1,0 +1,9 @@
+{"browserName": "Safari", "browserVersion": "27.2", "platformName": "macOS"}
+{'y': 40, 'x': 60, 'width': 1320, 'height': 940}
+{'extension': 'com.apple.Safari.UnpackedExtensions.CBA687CFFE180B52B4ABE858500FD21B865D061A375A9616929BC5C20DCD0AA4%20(UNSIGNED)'}
+page-D2060094-9812-4682-9C21-3EF92F604B2E
+page-652FA20F-FD3E-4F4A-931B-1855BFE3388E
+at http://127.0.0.1:47391/hotel/lower?checkin=2027-01-29&checkout=2027-01-31&group_adults=2&no_rooms=1
+"no card"
+{"t":"03:43:27.433","method":"GET","path":"/welcome","query":{"src":"dev","mark":"1","utm_source":"fleet-check"}}
+{"t":"03:43:29.757","method":"GET","path":"/hotel/lower","query":{"checkin":"2027-01-29","checkout":"2027-01-31","group_adults":"2","no_rooms":"1"}}

@@ -1,0 +1,6 @@
+ 2526 /System/Volumes/Preboot/Cryptexes/App/System/Applications/Safari.app/Contents/MacOS/Safari -ApplePersistenceIgnoreStateQuietly YES --automation
+press ok AXButton title="Stop Session" id="action-button-2" [845,447 230x30]
+ 2526 /System/Volumes/Preboot/Cryptexes/App/System/Applications/Safari.app/Contents/MacOS/Safari -ApplePersistenceIgnoreStateQuietly YES --automation
+menu ok AXMenuItem title="Settings…" id="Preferences" [0,1080 0x0]
+press ok AXButton title="Extensions" [1274,358 69x52]
+03:44:49  tree 3-extensions: 81 lines

@@ -1,0 +1,14 @@
+front: Safari
+ax: nothing in Safari with role AXButton and text =Extensions
+03:44:03  tree 1-list: 49 lines
+36	Window Server	"StatusIndicator"	layer 2147483630	1753,3 10x18
+24	Spotlight	"Item-0"	layer 25	1701,0 31x24
+16	Control Center	"BentoBox"	layer 25	1732,0 34x24
+11	Control Center	"Clock"	layer 25	1766,0 154x24
+22	Window Server	"Menubar"	layer 24	0,0 1920x24
+8	Dock	"Dock"	layer 20	0,0 1920x1080
+34	Safari	""	layer 8	830,182 260x344
+30	Safari	"Welcome"	layer 0	60,40 1320x940
+25:    AXButton desc="Underbook: check this hotel for a cheaper rate" help="The extension “Underbook: Hotel Price Checker” would like access to additional websites." id="WebExtension-com.apple.Safari.UnpackedExtensions.CBA687CFFE180B52B4ABE858500FD21B865D061A375A9616929BC5C20DCD0AA4 (UNSIGNED)" [412,40 37x52]
+26:      AXButton desc="Underbook: check this hotel for a cheaper rate" id="WebExtension-com.apple.Safari.UnpackedExtensions.CBA687CFFE180B52B4ABE858500FD21B865D061A375A9616929BC5C20DCD0AA4 (UNSIGNED)" [415,51 31x30]
+27:        AXButton desc="Underbook: check this hotel for a cheaper rate" id="WebExtension-com.apple.Safari.UnpackedExtensions.CBA687CFFE180B52B4ABE858500FD21B865D061A375A9616929BC5C20DCD0AA4 (UNSIGNED)" [415,51 31x30]
