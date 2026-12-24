@@ -1,0 +1,8 @@
+2	Window Server	"Cursor"	layer 2147483630	5,5 28x40
+79	Window Server	"StatusIndicator"	layer 2147483630	1000,1 28x28
+78	Window Server	"StatusIndicator"	layer 2147483630	1000,1 28x28
+5	Window Server	"Menubar"	layer 24	0,0 1024x30
+17	Dock	"Dock"	layer 20	0,0 1024x768
+68	Safari	"Untitled"	layer 0	476,255 260x301
+42	Safari	"Developer"	layer 0	188,167 836x418
+34	Safari	"Hotel Marigold Quay, Port Ellery"	layer 0	0,31 1024x674
