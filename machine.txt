@@ -1,0 +1,10 @@
+ProductName:		macOS
+ProductVersion:		27.0.1
+BuildVersion:		26A434
+Safari 27.0.1
+Xcode 27.1
+Build version 27A9275
+arm64
+3
+7516192768
+app is built with Xcode 27.1

@@ -1,0 +1,5 @@
+# the second step, Safari's question, and the card in the hotel tab that was already open (read as text: these images draw no web pages)
+"$AX" menu Safari Safari "Settings" | cut -c1-100; sleep 3; "$AX" press Safari AXButton "=Extensions" | cut -c1-100; sleep 2; "$AX" clickon Safari AXStaticText "Underbook: Hotel Price Checker" | cut -c1-140; sleep 1; shot 1-details
+"$AX" press Safari AXButton "=Always Allow on Every Website…" | cut -c1-140; sleep 2; "$AX" move 5 540; shot 2-question; "$AX" tree Safari > "$STEP/2-question.txt" 2>&1; grep -A8 AXSheet "$STEP/2-question.txt" | cut -c1-300 | head -9
+echo "$(date -u +%H:%M:%S) allowing"; "$AX" press Safari AXButton "=Always Allow on Every Website" | cut -c1-140; sleep 4; shot 3-allowed
+"$AX" front Safari; "$AX" key w cmd; sleep 4; shot 4-hotel; "$AX" tree Safari --web > "$STEP/4-card.txt" 2>&1; sed -n '/value="Underbook"/,$p' "$STEP/4-card.txt" | grep -E "AXStaticText|AXLink|AXButton" | head -40 | cut -c1-230; grep -E "answered|compare" "$STUB_LOG" | cut -c1-330

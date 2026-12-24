@@ -1,0 +1,12 @@
+now 1024x768 pixels 1024x768
+set: true
+Identifier=co.underbook.safari
+Signature=adhoc
+TeamIdentifier=not set
+version 0.5.85 (10), macOS 27.0.1, Safari 27.0.1
+/Applications/Underbook.app
+35	Safari	"Untitled"	layer 0	298,47 1324x940
+AXWindow/AXStandardWindow title="Underbook" id="_NS:8" [748,360 425x357]
+  AXStaticText value="Underbook" [830,368 76x16]
+press ok AXButton title="Quit and Open Safari Settings…" [848,667 207x21]
+app has quit

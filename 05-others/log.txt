@@ -1,0 +1,47 @@
+click AXLink title="Open on Super.com to check the room →" [1242,633 326x45]
+{"t":"04:48:32.252","method":"GET","path":"/go","query":{"u":"https://www.google.com/travel/lodging/clk?pc=STAND-IN-lower-1","s":"Super.com","ch":"ext"}}
+35	Safari	"Pressed"	layer 0	298,47 1324x940
+== match
+              AXStaticText value="Underbook" [1272,206 76x18]
+                AXStaticText value="~$31 USD/night lower on Priceline, same room name as on Expedia.com" [1242,253 276x41]
+              AXStaticText value="Going rate" [1242,309 69x17]
+              AXStaticText value="~$219 USD/night all-in" [1422,309 146x17]
+              AXStaticText value="Priceline" [1242,341 57x18]
+              AXStaticText value="$188/night all-in" [1422,338 146x22]
+              AXStaticText value="Free cancellation not listed · Room: Deluxe Room, 1 Queen Bed · 2 adults" [1242,367 241x32]
+                AXStaticText value="Priceline before taxes: about $162/night, $324 for 2 nights. Sites split taxes & fees differently, so compare the total at checkout." [1242,404 264x49]
+              AXStaticText value="Same room name: 'Deluxe Room, 1 Queen Bed' on Priceline and 'Deluxe Room, 1 Queen Bed' on Expedia.com. This page's room was not compared, so check it before you book." [1254,475 277x71]
+              AXStaticText value="Lowest: $184/night all-in on Super.com (no room named)." [1242,567 260x35]
+              AXStaticText value="Cancellation terms not listed · Room not named · 2 adults" [1242,606 324x15]
+              AXLink title="Open on Priceline to check the room →" [1242,633 326x45]
+                AXStaticText value="Open on Priceline to check the room →" [1274,647 262x17]
+                AXStaticText value="All-in = taxes and fees as each site reports them; a resort or destination fee may be extra. You book on the site you choose. All figures in USD. Checked 27 booking sites. Underbook ma
+      AXStaticText value="Hotel Marigold Quay, Port Ellery" id="UnifiedTabBarButton._titleTextField" [384,106 195x18]
+      AXStaticText value="Pressed" id="UnifiedTabBarButton._titleTextField" [783,106 51x18]
+      AXStaticText value="Welcome" id="UnifiedTabBarButton._titleTextField" [1106,106 58x18]
+      AXStaticText value="Juniper Tide Hotel, Port Ellery" id="UnifiedTabBarButton._titleTextField" [1370,106 183x18]
+== none
+              AXStaticText value="Underbook" [1272,366 76x17]
+              AXStaticText value="✓" [1242,412 15x20]
+              AXStaticText value="No site that names a room lists below $120 USD/night. No site we checked lists it 5% or more below the going rate right now." [1264,412 234x85]
+                AXStaticText value="$120 is before taxes. About $132/night all-in." [1242,506 254x16]
+              AXStaticText value="Skyscanner" [1242,540 77x17]
+              AXStaticText value="$116/night before taxes" [1417,540 151x17]
+              AXStaticText value="Free cancellation not listed · Room not named · 2 adults" [1242,564 314x15]
+              AXStaticText value="Super.com" [1242,589 71x17]
+              AXStaticText value="$118/night before taxes" [1417,589 151x17]
+              AXStaticText value="Expedia.com" [1242,617 85x18]
+              AXStaticText value="$120/night before taxes" [1415,617 153x18]
+              AXStaticText value="Saltmarsh Compass Inn" [1242,646 156x17]
+              AXStaticText value="$120/night before taxes" [1415,646 153x17]
+              AXLink title="Open Skyscanner: $116/night before taxes →" [1242,668 326x45]
+                AXStaticText value="Open Skyscanner: $116/night before taxes →" [1254,682 302x17]
+                AXStaticText value="All-in = taxes and fees as each site reports them; a resort or destination fee may be extra. All figures in USD. Underbook may earn a commission if you book through these links; it nev
+      AXStaticText value="Hotel Marigold Quay, Port Ellery" id="UnifiedTabBarButton._titleTextField" [355,106 195x18]
+      AXStaticText value="Pressed" id="UnifiedTabBarButton._titleTextField" [684,106 51x18]
+      AXStaticText value="Welcome" id="UnifiedTabBarButton._titleTextField" [943,106 58x18]
+      AXStaticText value="Juniper Tide Hotel, Port Ellery" id="UnifiedTabBarButton._titleTextField" [1142,106 183x18]
+      AXStaticText value="Saltmarsh Compass Inn, Port Ellery" id="UnifiedTabBarButton._titleTextField" [1401,106 206x18]
+{"t":"04:48:19.632","answered":"lower for version 135"}
+{"t":"04:48:36.562","answered":"match for version 135"}
+{"t":"04:48:46.237","answered":"none for version 135"}

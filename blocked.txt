@@ -1,0 +1,5 @@
+underbook-backend.underbook.workers.dev ['127.0.0.1', '::1']
+firestore.googleapis.com ['127.0.0.1', '::1']
+underbook.co ['127.0.0.1', '::1']
+www.underbook.co ['127.0.0.1', '::1']
+shut off: 23 addresses
