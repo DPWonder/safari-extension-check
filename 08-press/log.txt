@@ -1,0 +1,4 @@
+ax: nothing in Safari with role AXRadioButton and text Hotel Marigold Quay
+ax: nothing in Safari with role AXLink and text Open on Super.com
+grep: /Users/runner/work/_temp/out/requests.jsonl: No such file or directory
+grep: /Users/runner/work/_temp/out/requests.jsonl: No such file or directory

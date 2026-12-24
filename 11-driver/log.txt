@@ -1,0 +1,17 @@
+  779   12:57 /System/Volumes/Preboot/Cryptexes/App/System/Applications/Safari.app/Contents/Extensions/SafariLinkExtension.appex/Contents/MacOS/SafariLinkExtension -LaunchArguments eyJ0eXBlI
+ 1190   11:44 /System/Cryptexes/App/usr/libexec/SafariBookmarksSyncAgent
+ 1944   10:49 node /Users/runner/work/safari-extension-check/safari-extension-check/stub/server.mjs
+ 2505   10:12 /System/Volumes/Preboot/Cryptexes/App/System/Library/StagedFrameworks/Safari/SafariFoundation.framework/Versions/A/XPCServices/SafariConfigurationSubscriber.xpc/Contents/MacOS/
+ 2639   10:06 /System/Library/PrivateFrameworks/SafariSafeBrowsing.framework/com.apple.Safari.SafeBrowsing.Service
+ 7418   06:50 /System/Cryptexes/App/usr/libexec/com.apple.Safari.History
+ 7472   06:46 /System/Cryptexes/App/usr/libexec/SafariNotificationAgent
+ 7521   06:39 /System/Cryptexes/App/usr/libexec/SafariLaunchAgent
+ 7768   06:35 safaridriver -p 4477
+ 7794   06:35 /System/Volumes/Preboot/Cryptexes/App/System/Library/StagedFrameworks/Safari/WebDriver.framework/Versions/A/XPCServices/com.apple.WebDriver.HTTPService.xpc/Contents/MacOS/com.a
+ 7799   06:34 /System/Cryptexes/App/usr/libexec/webinspectord
+17427   01:41 /System/Volumes/Preboot/Cryptexes/App/System/Applications/Safari.app/Contents/MacOS/Safari
+17537   01:39 /System/Volumes/Preboot/Cryptexes/App/System/Library/StagedFrameworks/Safari/WebPrivacy.framework/Versions/A/XPCServices/com.apple.WebPrivacy.Service.xpc/Contents/MacOS/com.app
+17648   01:33 /System/Volumes/Preboot/Cryptexes/App/System/Library/StagedFrameworks/Safari/SafariShared.framework/Versions/A/XPCServices/com.apple.Safari.SearchHelper.xpc/Contents/MacOS/com.
+29:33: execution error: Safari got an error: AppleEvent timed out. (-1712)
+safari left: 17427 
+stopped after 2 minutes

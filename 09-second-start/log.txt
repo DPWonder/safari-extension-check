@@ -1,0 +1,14 @@
+1-before: welcome tabs 0, pings 0, registered 2026-12-24 04:13:35 
+            AXStaticText value="Underbook" [902,475 116x27]
+            AXStaticText value="Looking at a hotel in Safari? Underbook checks the other booking sites for the same stay and shows you, right on the page, whether one of them lists it for less." [761,513 398x51]
+            AXStaticText value="Turn it on in Safari" [750,584 118x17]
+            AXStaticText value="Tick the box next to Underbook in the Extensions section of Safari Settings, then click “Always Allow on Every Website…” there." [750,608 399x34]
+          AXButton title="Quit and Open Safari Settings…" [856,662 207x22]
+            AXStaticText value="To check prices, Underbook sends the hotel’s name and town, your dates, the number of adults, and the booking site’s country and currency. It sends nothing about the other pages you visit. No account. " [752,703 416x39]
+              AXStaticText value="Privacy" [988,729 36x13]
+            AXStaticText value=" · " [1023,729 10x13]
+              AXStaticText value="underbook.co" [1032,729 68x13]
+  AXStaticText value="Underbook" [802,296 76x16]
+3-after-second-start: welcome tabs 0, pings 0, registered 2026-12-24 04:16:26 
+5-after-third-start: welcome tabs 0, pings 0, registered 2026-12-24 04:16:26 
+7-end: welcome tabs 0, pings 0, registered 2026-12-24 04:16:26 

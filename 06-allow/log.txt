@@ -1,0 +1,7 @@
+ax: no menu bar
+ax: nothing in Safari with role AXButton and text =Extensions
+ax: nothing in Safari with role AXStaticText and text Underbook: Hotel Price Checker
+ax: nothing in Safari with role AXButton and text =Always Allow on Every Website…
+ax: nothing in Safari with role AXButton and text =Always Allow on Every Website
+front: Safari
+grep: /Users/runner/work/_temp/out/requests.jsonl: No such file or directory

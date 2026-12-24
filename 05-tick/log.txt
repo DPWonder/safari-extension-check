@@ -1,0 +1,6 @@
+ax: nothing in Safari with role AXCheckBox and text co.underbook.safari.Extension
+front: Safari
+after closing the settings window:
+ax: nothing in Safari with role AXRadioButton and text Hotel Marigold Quay
+grep: /Users/runner/work/_temp/out/requests.jsonl: No such file or directory
+questions to the price server so far: 

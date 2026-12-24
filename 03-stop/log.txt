@@ -1,0 +1,4 @@
+driver says 500 {"value":{"error":"session not created","message":"Could not create a session: The session timed out while connecting to a Safari instance. The following asynchronous operation timed out: Finding or launching a compatible local Safari and waiting for its RWIApplication to appear and become ready.","stacktrace":""}}
+menu ok  [0,0 0x0]
+ax: nothing in Safari with role AXButton and text Stop Session
+front: Safari

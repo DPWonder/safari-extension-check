@@ -1,0 +1,6 @@
+Safari 25357
+  PID ELAPSED STAT COMMAND
+25357   00:52 S    /System/Volumes/Preboot/Cryptexes/App/System/Applications/Safari.app/Contents/MacOS/Safari -ApplePersistenceIgnoreStateQuietly YES --automation
+175	Safari	"Hotel Marigold Quay, Port Ellery"	layer 0	298,41 1324x940
+safaridriver.25236.gebqhi.txt
+    DidMigrateWebDriverAllowRemoteAutomation = 1;

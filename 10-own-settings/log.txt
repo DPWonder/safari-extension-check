@@ -1,0 +1,5 @@
+front: Safari
+menu ok  [0,0 0x0]
+ax: nothing in Safari with role AXButton and text =Extensions
+ax: nothing in Safari with role AXStaticText and text Underbook: Hotel Price Checker
+ax: nothing in Safari with role AXButton and text =Settings

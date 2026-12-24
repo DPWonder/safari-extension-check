@@ -1,0 +1,6 @@
+  779   18:30 /System/Volumes/Preboot/Cryptexes/App/System/Applications/Safari.app/Contents/Extensions/SafariLinkExtension.appex/Contents/MacOS/SafariLinkExtension -LaunchArguments eyJ0eXBlI
+ 2505   15:45 /System/Volumes/Preboot/Cryptexes/App/System/Library/StagedFrameworks/Safari/SafariFoundation.framework/Versions/A/XPCServices/SafariConfigurationSubscriber.xpc/Contents/MacOS/
+31731   00:07 /System/Volumes/Preboot/Cryptexes/App/System/Applications/Safari.app/Contents/MacOS/Safari --automation
+186	Safari	"Hotel Marigold Quay, Port Ellery"	layer 0	298,41 1324x940
+menu ok  [0,0 0x0]
+ax: nothing in Safari with role AXButton and text =Extensions

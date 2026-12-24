@@ -1,0 +1,9 @@
+2026/12/24 04:19:58:740  HTTPServer: POST http://127.0.0.1:4477/session
+2026/12/24 04:19:58:740  HTTPServer: {"capabilities": {"alwaysMatch": {"browserName": "safari"}}}
+2026/12/24 04:20:28:765  HTTPServer: --> HTTP 500
+2026/12/24 04:20:28:766  HTTPServer: --> {"value":{"error":"session not created","message":"Could not create a session: The session timed out while connecting to a Safari instance. The following asynchronous operation timed out: Finding or launching a compatible local Safari and waiting for its RWIApplication to appear and become ready.","stacktrace":""}}
+-rw-------@   1 runner  _analyticsusers  286986 Dec 24 04:06 Spotlight-2026-12-24-040609.ips
+-rw-------@   1 runner  _analyticsusers  283104 Dec 24 04:06 Spotlight-2026-12-24-040655.ips
+-rw-------@   1 runner  _analyticsusers  286685 Dec 24 04:08 Spotlight-2026-12-24-040820.ips
+-rw-------@   1 runner  _analyticsusers  292685 Dec 24 04:10 Spotlight-2026-12-24-041055.ips
+-rw-------@   1 runner  _analyticsusers  250765 Dec 24 04:16 Spotlight-2026-12-24-041645.ips
