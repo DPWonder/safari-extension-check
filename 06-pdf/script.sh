@@ -1,0 +1,3 @@
+# a picture of the page by another way: Safari's own "Export as PDF"
+"$AX" press Safari AXRadioButton "Hotel Marigold Quay" | cut -c1-140; sleep 2; "$AX" menu Safari File "Export as PDF" | cut -c1-140; sleep 4; shot 1-sheet; "$AX" tree Safari > "$STEP/1-sheet.txt" 2>&1; grep -E "AXSheet|AXButton title=\"(Save|Cancel)|AXTextField" "$STEP/1-sheet.txt" | head -8 | cut -c1-200
+"$AX" press Safari AXButton "=Save" | cut -c1-140; sleep 6; F=$(find ~/Documents ~/Downloads ~/Desktop -name '*.pdf' -newer "$TOOLS/ready" 2>/dev/null | head -1); echo "file: $F" | sed "s#$HOME#~#"; [ -n "$F" ] && cp "$F" "$STEP/page.pdf" && sips -s format png --resampleWidth 1600 "$F" --out "$STEP/page.png" 2>&1 | tail -1 | sed "s#$HOME#~#g"

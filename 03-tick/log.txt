@@ -1,0 +1,17 @@
+click AXCheckBox value="0" id="co.underbook.safari.Extension (UNSIGNED)-checkbox" [691,529 18x18]
+0 ms: windows, front first: Extensions | Hotel Marigold Quay, Port Ellery
+402 ms: windows, front first: Extensions | Untitled
+899 ms: windows, front first: Extensions | ‎127.0.0.1:47391/welcome?src=dev&utm_source=fleet-check
+1024 ms: windows, front first: Extensions | Welcome
+1024 ms: Welcome has loaded
+                AXCheckBox value="1" id="co.underbook.safari.Extension (UNSIGNED)-checkbox" [691,529 18x18]
+front: Safari
+front window: "Extensions"
+35	Safari	"Welcome"	layer 0	298,47 1324x940
+press ok AXRadioButton/AXTabButton title="Hotel Marigold Quay, Port Ellery" desc="Hotel Marigold Quay, Port Ellery" value="0" id="TabBarTab?isPinned=f
+questions to the price server so far: 0
+click AXButton desc="Underbook: check this hotel for a cheaper rate" help="The extension “Underbook: Hotel Price Checker” would like access to additional websites." id="WebExtension-co.underbook.safari.Extension (UNSIGNED)" [645,47 44x52]
+      AXPopover [509,91 316x340]
+        AXButton title="Allow for One Day" id="_NS:123" [536,302 262x30]
+        AXButton title="Always Allow on This Website" id="_NS:130" [536,338 262x30]
+        AXButton title="Always Allow on Every Website…" id="_NS:136" [536,374 262x30]

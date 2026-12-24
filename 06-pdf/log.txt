@@ -1,0 +1,11 @@
+press ok AXRadioButton/AXTabButton title="Hotel Marigold Quay, Port Ellery" desc="Hotel Marigold Quay, Port Ellery" value="0" id="TabBarTab?
+menu ok AXMenuItem title="Export as PDF…" id="ExportAsPDF" [0,1080 0x0]
+      AXTextField desc="smart search field" value="127.0.0.1:47391/hotel/lower?checkin=2027-01-29&checkout=2027-01-31&group_adults=2&no_rooms=1" id="WEB_BROWSER_ADDRESS_AND_SEARCH_FIELD" [720,65 473x3
+  AXSheet id="save-panel" [775,426 370x182]
+      AXTextField value="Hotel Marigold Quay, Port Ellery" id="saveAsNameTextField" [874,445 232x26]
+      AXTextField desc="tag editor" id="_NS:8" [874,481 232x27]
+      AXButton title="Cancel" id="CancelButton" [968,563 76x26]
+      AXButton title="Save" id="OKButton" [1050,563 76x26]
+press ok AXButton title="Save" id="OKButton" [1050,563 76x26]
+file: ~/Documents/Hotel Marigold Quay, Port Ellery.pdf
+  ~/work/_temp/out/06-pdf/page.png

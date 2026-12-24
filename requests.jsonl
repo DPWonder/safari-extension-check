@@ -1,0 +1,27 @@
+{"t":"04:46:29.050","method":"GET","path":"/hotel/lower","query":{"checkin":"2027-01-29","checkout":"2027-01-31","group_adults":"2","no_rooms":"1"}}
+{"t":"04:46:50.188","method":"GET","path":"/welcome","query":{"src":"dev","utm_source":"fleet-check"}}
+{"t":"04:47:14.998","method":"POST","path":"/event","query":{},"body":{"ev":"ping","dsi":0,"dc":0}}
+{"t":"04:47:15.005","method":"GET","path":"/compare","query":{"hotel":"Hotel Marigold Quay","checkIn":"2027-01-29","checkOut":"2027-01-31","adults":"2","gl":"us","currency":"USD","xv":"135","rm":"2","nr":"1","rs":"1","lb":"1","sn":"1","pp":"1","loc":"Port Ellery"}}
+{"t":"04:47:15.017","answered":"lower for version 135"}
+{"t":"04:47:15.017","method":"POST","path":"/event","query":{},"body":{"ev":"onb_shown","dsi":0}}
+{"t":"04:47:15.949","method":"POST","path":"/event","query":{},"body":{"ev":"banner_shown","dsi":0,"verdict":"UNVERIFIED_LOWER"}}
+{"t":"04:47:15.977","method":"POST","path":"/event","query":{},"body":{"ev":"card_shown:unconf","dsi":0}}
+{"t":"04:47:15.989","method":"POST","path":"/event","query":{},"body":{"ev":"card_site:other","dsi":0}}
+{"t":"04:47:16.002","method":"POST","path":"/event","query":{},"body":{"ev":"cmp_day","dsi":0}}
+{"t":"04:47:16.009","method":"POST","path":"/event","query":{},"body":{"ev":"cmp_wk","dsi":0}}
+{"t":"04:47:26.503","method":"GET","path":"/go","query":{"u":"https://www.google.com/travel/lodging/clk?pc=STAND-IN-lower-1","s":"Super.com","ch":"ext"}}
+{"t":"04:47:26.739","method":"POST","path":"/event","query":{},"body":{"ev":"cta_click","dsi":0}}
+{"t":"04:47:26.752","method":"POST","path":"/event","query":{},"body":{"ev":"card_go:unconf","dsi":0}}
+{"t":"04:47:26.753","method":"POST","path":"/event","query":{},"body":{"ev":"card_go_site:other","dsi":0}}
+{"t":"04:47:30.827","method":"GET","path":"/hotel/match","query":{"checkin":"2027-01-29","checkout":"2027-01-31","group_adults":"2","no_rooms":"1"}}
+{"t":"04:47:31.473","method":"GET","path":"/compare","query":{"hotel":"Juniper Tide Hotel","checkIn":"2027-01-29","checkOut":"2027-01-31","adults":"2","gl":"us","currency":"USD","xv":"135","rm":"2","nr":"1","rs":"1","lb":"1","sn":"1","pp":"1","loc":"Port Ellery"}}
+{"t":"04:47:31.473","answered":"match for version 135"}
+{"t":"04:47:32.537","method":"POST","path":"/event","query":{},"body":{"ev":"banner_shown","dsi":0,"verdict":"REAL_LOWER_MATCHED"}}
+{"t":"04:47:32.539","method":"POST","path":"/event","query":{},"body":{"ev":"card_shown:same","dsi":0}}
+{"t":"04:47:32.539","method":"POST","path":"/event","query":{},"body":{"ev":"card_site:other","dsi":0}}
+{"t":"04:47:40.068","method":"GET","path":"/hotel/none","query":{"checkin":"2027-01-29","checkout":"2027-01-31","group_adults":"2","no_rooms":"1"}}
+{"t":"04:47:40.352","method":"GET","path":"/compare","query":{"hotel":"Saltmarsh Compass Inn","checkIn":"2027-01-29","checkOut":"2027-01-31","adults":"2","gl":"us","currency":"USD","xv":"135","rm":"2","nr":"1","rs":"1","lb":"1","sn":"1","pp":"1","loc":"Port Ellery"}}
+{"t":"04:47:40.357","answered":"none for version 135"}
+{"t":"04:47:41.285","method":"POST","path":"/event","query":{},"body":{"ev":"banner_shown","dsi":0,"verdict":"PARITY"}}
+{"t":"04:47:41.301","method":"POST","path":"/event","query":{},"body":{"ev":"card_shown:parity","dsi":0}}
+{"t":"04:47:41.312","method":"POST","path":"/event","query":{},"body":{"ev":"card_site:other","dsi":0}}

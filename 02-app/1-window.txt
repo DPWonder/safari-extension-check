@@ -1,0 +1,8 @@
+1 windows
+AXWindow/AXStandardWindow title="Underbook" id="_NS:8" [748,360 425x357]
+  AXGroup id="_NS:9" [748,392 425x325]
+  AXButton/AXCloseButton [756,368 16x16]
+  AXButton/AXZoomButton disabled [802,368 16x16]
+    AXGroup [803,369 14x14]
+  AXButton/AXMinimizeButton disabled [779,368 16x16]
+  AXStaticText value="Underbook" [830,368 76x16]

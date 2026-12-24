@@ -1,0 +1,15 @@
+now 1024x768 pixels 1024x768
+set: true
+Identifier=co.underbook.safari
+Signature=adhoc
+TeamIdentifier=not set
+version 0.5.85 (10), macOS 26.7.3, Safari 27.2
+/Applications/Underbook.app
+35	Safari	"Hotel Marigold Quay, Port Ellery"	layer 0	298,47 1324x940
+AXWindow/AXStandardWindow title="Underbook" id="_NS:8" [748,360 425x357]
+  AXStaticText value="Underbook" [830,368 76x16]
+press ok AXButton title="Quit and Open Safari Settings…" [848,667 207x21]
+app has quit
+AXWindow/AXStandardWindow title="Extensions" id="_NS:111" [660,329 836x600]
+                AXCheckBox value="0" id="co.underbook.safari.Extension (UNSIGNED)-checkbox" [691,529 18x18]
+AXWindow/AXStandardWindow title="Hotel Marigold Quay, Port Ellery" id="SafariWindow?IsSecure=false&UUID=6DD92B5A-DAC9-4F51-B87C-970E04AD5AAA" [298,47 1324x940]
