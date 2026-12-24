@@ -120,6 +120,18 @@ case "press":
 case "clickon":
     let e = find(arg(1), arg(2), arg(3), nth(4)); let r = frame(e); click(CGPoint(x: r.midX, y: r.midY)); print("click", line(e))
 case "click": click(CGPoint(x: Double(arg(1))!, y: Double(arg(2))!))
+case "tickwatch": // clicks, then says when the app's window titles change and when the page named TITLE has loaded
+    let e = find(arg(1), arg(2), arg(3), 0), r = frame(e), what = line(e)
+    click(CGPoint(x: r.midX, y: r.midY)); let start = Date(); print("click", what)
+    var last = ""
+    while Date().timeIntervalSince(start) < 40 {
+        let ms = Int(Date().timeIntervalSince(start) * 1000)
+        let names = windowList().filter { ($0["kCGWindowOwnerName"] as? String) == arg(1) && ($0["kCGWindowLayer"] as? Int) == 0 }.map { ($0["kCGWindowName"] as? String) ?? "" }.joined(separator: " | ")
+        if names != last { last = names; print("\(ms) ms: windows, front first: \(names)") }
+        if names.contains(arg(4)), wins(arg(1)).contains(where: { w in s(w, "AXTitle").contains(arg(4)) && all(w, false).contains { s($0, "AXIdentifier").hasPrefix("BrowserView?IsPageLoaded=true") } }) { print("\(ms) ms: \(arg(4)) has loaded"); exit(0) }
+        Thread.sleep(forTimeInterval: 0.05)
+    }
+    fail("no page named \(arg(4)) within 40 seconds")
 case "held": print(CGEventSource.flagsState(.combinedSessionState).rawValue)
 case "move": mouse(.mouseMoved, CGPoint(x: Double(arg(1))!, y: Double(arg(2))!))
 case "scroll":
