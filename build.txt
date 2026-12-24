@@ -1,0 +1,814 @@
+Command line invocation:
+    /Applications/Xcode_26.3.app/Contents/Developer/usr/bin/xcodebuild -project Underbook.xcodeproj -scheme "Underbook (macOS)" -configuration Release -destination platform=macOS -derivedDataPath /Users/runner/work/_temp/tools/dd MARKETING_VERSION=0.5.93 CODE_SIGN_IDENTITY=- CODE_SIGN_STYLE=Manual DEVELOPMENT_TEAM= PROVISIONING_PROFILE_SPECIFIER= build
+
+Build settings from command line:
+    CODE_SIGN_IDENTITY = -
+    CODE_SIGN_STYLE = Manual
+    DEVELOPMENT_TEAM = 
+    MARKETING_VERSION = 0.5.93
+    PROVISIONING_PROFILE_SPECIFIER = 
+
+2026-12-24 03:38:18.987 xcodebuild[1234:6412] [MT] IDERunDestination: Supported platforms for the buildables in the current scheme is empty.
+--- xcodebuild: WARNING: Using the first of multiple matching destinations:
+{ platform:macOS, arch:arm64, id:a1947c2a51bb9eae03f1ad46dfcb1357cdb4ca35, name:My Mac }
+{ platform:macOS, arch:x86_64, id:a1947c2a51bb9eae03f1ad46dfcb1357cdb4ca35, name:My Mac }
+note: Using codesigning identity override: -
+ComputePackagePrebuildTargetDependencyGraph
+
+Prepare packages
+
+CreateBuildRequest
+
+SendProjectDescription
+
+CreateBuildOperation
+
+ComputeTargetDependencyGraph
+note: Building targets in dependency order
+note: Target dependency graph (2 targets)
+    Target 'Underbook (macOS)' in project 'Underbook'
+        ➜ Explicit dependency on target 'Underbook Extension (macOS)' in project 'Underbook'
+    Target 'Underbook Extension (macOS)' in project 'Underbook' (no dependencies)
+
+GatherProvisioningInputs
+
+CreateBuildDescription
+
+ExecuteExternalTool /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -v -E -dM -isysroot /Applications/Xcode_26.3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.2.sdk -x c -c /dev/null
+
+ExecuteExternalTool /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc --version
+
+ExecuteExternalTool /Applications/Xcode_26.3.app/Contents/Developer/usr/bin/actool --version --output-format xml1
+
+ExecuteExternalTool /Applications/Xcode_26.3.app/Contents/Developer/usr/bin/ibtool --version --output-format xml1
+
+ExecuteExternalTool /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/ld -version_details
+
+Build description signature: 5f374d558e0e8f90394fe2bb483ecb3e
+Build description path: /Users/runner/work/_temp/tools/dd/Build/Intermediates.noindex/XCBuildData/5f374d558e0e8f90394fe2bb483ecb3e.xcbuilddata
+ClangStatCache /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang-stat-cache /Applications/Xcode_26.3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.2.sdk /Users/runner/work/_temp/tools/dd/SDKStatCaches.noindex/macosx26.2-25C58-dc75598d0054f22ec865fa860f139d723a7ae8a47380b252078bfe6190e59ef2.sdkstatcache
+    cd /Users/runner/work/safari-extension-check/safari-extension-check/versions/main/ios-safari/Underbook/Underbook.xcodeproj
+    /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang-stat-cache /Applications/Xcode_26.3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.2.sdk -o /Users/runner/work/_temp/tools/dd/SDKStatCaches.noindex/macosx26.2-25C58-dc75598d0054f22ec865fa860f139d723a7ae8a47380b252078bfe6190e59ef2.sdkstatcache
+
+CreateBuildDirectory /Users/runner/work/_temp/tools/dd/Build/Products
+    cd /Users/runner/work/safari-extension-check/safari-extension-check/versions/main/ios-safari/Underbook/Underbook.xcodeproj
+    builtin-create-build-directory /Users/runner/work/_temp/tools/dd/Build/Products
+
+CreateBuildDirectory /Users/runner/work/_temp/tools/dd/Build/Intermediates.noindex
+    cd /Users/runner/work/safari-extension-check/safari-extension-check/versions/main/ios-safari/Underbook/Underbook.xcodeproj
+    builtin-create-build-directory /Users/runner/work/_temp/tools/dd/Build/Intermediates.noindex
+
+CreateBuildDirectory /Users/runner/work/_temp/tools/dd/Build/Products/Release
+    cd /Users/runner/work/safari-extension-check/safari-extension-check/versions/main/ios-safari/Underbook/Underbook.xcodeproj
+    builtin-create-build-directory /Users/runner/work/_temp/tools/dd/Build/Products/Release
+
+WriteAuxiliaryFile /Users/runner/work/_temp/tools/dd/Build/Intermediates.noindex/Underbook.build/Release/Underbook-5a2ba78ae3206921a887c5cc1e613d39-VFS/all-product-headers.yaml
+    cd /Users/runner/work/safari-extension-check/safari-extension-check/versions/main/ios-safari/Underbook/Underbook.xcodeproj
+    write-file /Users/runner/work/_temp/tools/dd/Build/Intermediates.noindex/Underbook.build/Release/Underbook-5a2ba78ae3206921a887c5cc1e613d39-VFS/all-product-headers.yaml
+
+CreateBuildDirectory /Users/runner/work/_temp/tools/dd/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules
+    cd /Users/runner/work/safari-extension-check/safari-extension-check/versions/main/ios-safari/Underbook/Underbook.xcodeproj
+    builtin-create-build-directory /Users/runner/work/_temp/tools/dd/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules
+
+CreateBuildDirectory /Users/runner/work/_temp/tools/dd/Build/Intermediates.noindex/ExplicitPrecompiledModules
+    cd /Users/runner/work/safari-extension-check/safari-extension-check/versions/main/ios-safari/Underbook/Underbook.xcodeproj
+    builtin-create-build-directory /Users/runner/work/_temp/tools/dd/Build/Intermediates.noindex/ExplicitPrecompiledModules
+
+CreateBuildDirectory /Users/runner/work/_temp/tools/dd/Build/Intermediates.noindex/EagerLinkingTBDs/Release
+    cd /Users/runner/work/safari-extension-check/safari-extension-check/versions/main/ios-safari/Underbook/Underbook.xcodeproj
+    builtin-create-build-directory /Users/runner/work/_temp/tools/dd/Build/Intermediates.noindex/EagerLinkingTBDs/Release
+
+WriteAuxiliaryFile /Users/runner/work/_temp/tools/dd/Build/Intermediates.noindex/Underbook.build/Release/Underbook\ Extension\ (macOS).build/Underbook\ Extension.hmap (in target 'Underbook Extension (macOS)' from project 'Underbook')
+    cd /Users/runner/work/safari-extension-check/safari-extension-check/versions/main/ios-safari/Underbook
+    write-file /Users/runner/work/_temp/tools/dd/Build/Intermediates.noindex/Underbook.build/Release/Underbook\ Extension\ \(macOS\).build/Underbook\ Extension.hmap
+
+WriteAuxiliaryFile /Users/runner/work/_temp/tools/dd/Build/Intermediates.noindex/Underbook.build/Release/Underbook\ Extension\ (macOS).build/Underbook\ Extension.DependencyStaticMetadataFileList (in target 'Underbook Extension (macOS)' from project 'Underbook')
+    cd /Users/runner/work/safari-extension-check/safari-extension-check/versions/main/ios-safari/Underbook
+    write-file /Users/runner/work/_temp/tools/dd/Build/Intermediates.noindex/Underbook.build/Release/Underbook\ Extension\ \(macOS\).build/Underbook\ Extension.DependencyStaticMetadataFileList
+
+WriteAuxiliaryFile /Users/runner/work/_temp/tools/dd/Build/Intermediates.noindex/Underbook.build/Release/Underbook\ Extension\ (macOS).build/Underbook\ Extension.DependencyMetadataFileList (in target 'Underbook Extension (macOS)' from project 'Underbook')
+    cd /Users/runner/work/safari-extension-check/safari-extension-check/versions/main/ios-safari/Underbook
+    write-file /Users/runner/work/_temp/tools/dd/Build/Intermediates.noindex/Underbook.build/Release/Underbook\ Extension\ \(macOS\).build/Underbook\ Extension.DependencyMetadataFileList
+
+WriteAuxiliaryFile /Users/runner/work/_temp/tools/dd/Build/Intermediates.noindex/Underbook.build/Release/Underbook\ Extension\ (macOS).build/Underbook\ Extension-project-headers.hmap (in target 'Underbook Extension (macOS)' from project 'Underbook')
+    cd /Users/runner/work/safari-extension-check/safari-extension-check/versions/main/ios-safari/Underbook
+    write-file /Users/runner/work/_temp/tools/dd/Build/Intermediates.noindex/Underbook.build/Release/Underbook\ Extension\ \(macOS\).build/Underbook\ Extension-project-headers.hmap
+
+WriteAuxiliaryFile /Users/runner/work/_temp/tools/dd/Build/Intermediates.noindex/Underbook.build/Release/Underbook\ Extension\ (macOS).build/Underbook\ Extension-own-target-headers.hmap (in target 'Underbook Extension (macOS)' from project 'Underbook')
+    cd /Users/runner/work/safari-extension-check/safari-extension-check/versions/main/ios-safari/Underbook
+    write-file /Users/runner/work/_temp/tools/dd/Build/Intermediates.noindex/Underbook.build/Release/Underbook\ Extension\ \(macOS\).build/Underbook\ Extension-own-target-headers.hmap
+
+WriteAuxiliaryFile /Users/runner/work/_temp/tools/dd/Build/Intermediates.noindex/Underbook.build/Release/Underbook\ Extension\ (macOS).build/Underbook\ Extension-generated-files.hmap (in target 'Underbook Extension (macOS)' from project 'Underbook')
+    cd /Users/runner/work/safari-extension-check/safari-extension-check/versions/main/ios-safari/Underbook
+    write-file /Users/runner/work/_temp/tools/dd/Build/Intermediates.noindex/Underbook.build/Release/Underbook\ Extension\ \(macOS\).build/Underbook\ Extension-generated-files.hmap
+
+WriteAuxiliaryFile /Users/runner/work/_temp/tools/dd/Build/Intermediates.noindex/Underbook.build/Release/Underbook\ Extension\ (macOS).build/Underbook\ Extension-all-target-headers.hmap (in target 'Underbook Extension (macOS)' from project 'Underbook')
+    cd /Users/runner/work/safari-extension-check/safari-extension-check/versions/main/ios-safari/Underbook
+    write-file /Users/runner/work/_temp/tools/dd/Build/Intermediates.noindex/Underbook.build/Release/Underbook\ Extension\ \(macOS\).build/Underbook\ Extension-all-target-headers.hmap
+
+WriteAuxiliaryFile /Users/runner/work/_temp/tools/dd/Build/Intermediates.noindex/Underbook.build/Release/Underbook\ Extension\ (macOS).build/Underbook\ Extension-all-non-framework-target-headers.hmap (in target 'Underbook Extension (macOS)' from project 'Underbook')
+    cd /Users/runner/work/safari-extension-check/safari-extension-check/versions/main/ios-safari/Underbook
+    write-file /Users/runner/work/_temp/tools/dd/Build/Intermediates.noindex/Underbook.build/Release/Underbook\ Extension\ \(macOS\).build/Underbook\ Extension-all-non-framework-target-headers.hmap
+
+WriteAuxiliaryFile /Users/runner/work/_temp/tools/dd/Build/Intermediates.noindex/Underbook.build/Release/Underbook\ Extension\ (macOS).build/Script-A11CE5AFA11CE5AF00000001.sh (in target 'Underbook Extension (macOS)' from project 'Underbook')
+    cd /Users/runner/work/safari-extension-check/safari-extension-check/versions/main/ios-safari/Underbook
+    write-file /Users/runner/work/_temp/tools/dd/Build/Intermediates.noindex/Underbook.build/Release/Underbook\ Extension\ \(macOS\).build/Script-A11CE5AFA11CE5AF00000001.sh
+
+WriteAuxiliaryFile /Users/runner/work/_temp/tools/dd/Build/Intermediates.noindex/Underbook.build/Release/Underbook\ Extension\ (macOS).build/Objects-normal/arm64/Underbook\ Extension.SwiftFileList (in target 'Underbook Extension (macOS)' from project 'Underbook')
+    cd /Users/runner/work/safari-extension-check/safari-extension-check/versions/main/ios-safari/Underbook
+    write-file /Users/runner/work/_temp/tools/dd/Build/Intermediates.noindex/Underbook.build/Release/Underbook\ Extension\ \(macOS\).build/Objects-normal/arm64/Underbook\ Extension.SwiftFileList
+
+WriteAuxiliaryFile /Users/runner/work/_temp/tools/dd/Build/Intermediates.noindex/Underbook.build/Release/Underbook\ Extension\ (macOS).build/Objects-normal/arm64/Underbook\ Extension.SwiftConstValuesFileList (in target 'Underbook Extension (macOS)' from project 'Underbook')
+    cd /Users/runner/work/safari-extension-check/safari-extension-check/versions/main/ios-safari/Underbook
+    write-file /Users/runner/work/_temp/tools/dd/Build/Intermediates.noindex/Underbook.build/Release/Underbook\ Extension\ \(macOS\).build/Objects-normal/arm64/Underbook\ Extension.SwiftConstValuesFileList
+
+WriteAuxiliaryFile /Users/runner/work/_temp/tools/dd/Build/Intermediates.noindex/Underbook.build/Release/Underbook\ Extension\ (macOS).build/Objects-normal/arm64/Underbook\ Extension.LinkFileList (in target 'Underbook Extension (macOS)' from project 'Underbook')
+    cd /Users/runner/work/safari-extension-check/safari-extension-check/versions/main/ios-safari/Underbook
+    write-file /Users/runner/work/_temp/tools/dd/Build/Intermediates.noindex/Underbook.build/Release/Underbook\ Extension\ \(macOS\).build/Objects-normal/arm64/Underbook\ Extension.LinkFileList
+
+WriteAuxiliaryFile /Users/runner/work/_temp/tools/dd/Build/Intermediates.noindex/Underbook.build/Release/Underbook\ Extension\ (macOS).build/Objects-normal/arm64/Underbook\ Extension\ (macOS)_const_extract_protocols.json (in target 'Underbook Extension (macOS)' from project 'Underbook')
+    cd /Users/runner/work/safari-extension-check/safari-extension-check/versions/main/ios-safari/Underbook
+    write-file /Users/runner/work/_temp/tools/dd/Build/Intermediates.noindex/Underbook.build/Release/Underbook\ Extension\ \(macOS\).build/Objects-normal/arm64/Underbook\ Extension\ \(macOS\)_const_extract_protocols.json
+
+WriteAuxiliaryFile /Users/runner/work/_temp/tools/dd/Build/Intermediates.noindex/Underbook.build/Release/Underbook\ Extension\ (macOS).build/Objects-normal/arm64/Underbook\ Extension\ (macOS)-OutputFileMap.json (in target 'Underbook Extension (macOS)' from project 'Underbook')
+    cd /Users/runner/work/safari-extension-check/safari-extension-check/versions/main/ios-safari/Underbook
+    write-file /Users/runner/work/_temp/tools/dd/Build/Intermediates.noindex/Underbook.build/Release/Underbook\ Extension\ \(macOS\).build/Objects-normal/arm64/Underbook\ Extension\ \(macOS\)-OutputFileMap.json
+
+WriteAuxiliaryFile /Users/runner/work/_temp/tools/dd/Build/Intermediates.noindex/Underbook.build/Release/Underbook\ Extension\ (macOS).build/DerivedSources/Entitlements.plist (in target 'Underbook Extension (macOS)' from project 'Underbook')
+    cd /Users/runner/work/safari-extension-check/safari-extension-check/versions/main/ios-safari/Underbook
+    write-file /Users/runner/work/_temp/tools/dd/Build/Intermediates.noindex/Underbook.build/Release/Underbook\ Extension\ \(macOS\).build/DerivedSources/Entitlements.plist
+
+WriteAuxiliaryFile /Users/runner/work/_temp/tools/dd/Build/Intermediates.noindex/Underbook.build/Release/Underbook\ (macOS).build/Underbook.hmap (in target 'Underbook (macOS)' from project 'Underbook')
+    cd /Users/runner/work/safari-extension-check/safari-extension-check/versions/main/ios-safari/Underbook
+    write-file /Users/runner/work/_temp/tools/dd/Build/Intermediates.noindex/Underbook.build/Release/Underbook\ \(macOS\).build/Underbook.hmap
+
+WriteAuxiliaryFile /Users/runner/work/_temp/tools/dd/Build/Intermediates.noindex/Underbook.build/Release/Underbook\ (macOS).build/Underbook.DependencyStaticMetadataFileList (in target 'Underbook (macOS)' from project 'Underbook')
+    cd /Users/runner/work/safari-extension-check/safari-extension-check/versions/main/ios-safari/Underbook
+    write-file /Users/runner/work/_temp/tools/dd/Build/Intermediates.noindex/Underbook.build/Release/Underbook\ \(macOS\).build/Underbook.DependencyStaticMetadataFileList
+
+WriteAuxiliaryFile /Users/runner/work/_temp/tools/dd/Build/Intermediates.noindex/Underbook.build/Release/Underbook\ (macOS).build/Underbook.DependencyMetadataFileList (in target 'Underbook (macOS)' from project 'Underbook')
+    cd /Users/runner/work/safari-extension-check/safari-extension-check/versions/main/ios-safari/Underbook
+    write-file /Users/runner/work/_temp/tools/dd/Build/Intermediates.noindex/Underbook.build/Release/Underbook\ \(macOS\).build/Underbook.DependencyMetadataFileList
+
+WriteAuxiliaryFile /Users/runner/work/_temp/tools/dd/Build/Intermediates.noindex/Underbook.build/Release/Underbook\ (macOS).build/Underbook-project-headers.hmap (in target 'Underbook (macOS)' from project 'Underbook')
+    cd /Users/runner/work/safari-extension-check/safari-extension-check/versions/main/ios-safari/Underbook
+    write-file /Users/runner/work/_temp/tools/dd/Build/Intermediates.noindex/Underbook.build/Release/Underbook\ \(macOS\).build/Underbook-project-headers.hmap
+
+WriteAuxiliaryFile /Users/runner/work/_temp/tools/dd/Build/Intermediates.noindex/Underbook.build/Release/Underbook\ (macOS).build/Underbook-own-target-headers.hmap (in target 'Underbook (macOS)' from project 'Underbook')
+    cd /Users/runner/work/safari-extension-check/safari-extension-check/versions/main/ios-safari/Underbook
+    write-file /Users/runner/work/_temp/tools/dd/Build/Intermediates.noindex/Underbook.build/Release/Underbook\ \(macOS\).build/Underbook-own-target-headers.hmap
+
+WriteAuxiliaryFile /Users/runner/work/_temp/tools/dd/Build/Intermediates.noindex/Underbook.build/Release/Underbook\ (macOS).build/Underbook-generated-files.hmap (in target 'Underbook (macOS)' from project 'Underbook')
+    cd /Users/runner/work/safari-extension-check/safari-extension-check/versions/main/ios-safari/Underbook
+    write-file /Users/runner/work/_temp/tools/dd/Build/Intermediates.noindex/Underbook.build/Release/Underbook\ \(macOS\).build/Underbook-generated-files.hmap
+
+WriteAuxiliaryFile /Users/runner/work/_temp/tools/dd/Build/Intermediates.noindex/Underbook.build/Release/Underbook\ (macOS).build/Underbook-all-target-headers.hmap (in target 'Underbook (macOS)' from project 'Underbook')
+    cd /Users/runner/work/safari-extension-check/safari-extension-check/versions/main/ios-safari/Underbook
+    write-file /Users/runner/work/_temp/tools/dd/Build/Intermediates.noindex/Underbook.build/Release/Underbook\ \(macOS\).build/Underbook-all-target-headers.hmap
+
+WriteAuxiliaryFile /Users/runner/work/_temp/tools/dd/Build/Intermediates.noindex/Underbook.build/Release/Underbook\ (macOS).build/Underbook-all-non-framework-target-headers.hmap (in target 'Underbook (macOS)' from project 'Underbook')
+    cd /Users/runner/work/safari-extension-check/safari-extension-check/versions/main/ios-safari/Underbook
+    write-file /Users/runner/work/_temp/tools/dd/Build/Intermediates.noindex/Underbook.build/Release/Underbook\ \(macOS\).build/Underbook-all-non-framework-target-headers.hmap
+
+WriteAuxiliaryFile /Users/runner/work/_temp/tools/dd/Build/Intermediates.noindex/Underbook.build/Release/Underbook\ (macOS).build/Script-A11CE5AFA11CE5AF00000005.sh (in target 'Underbook (macOS)' from project 'Underbook')
+    cd /Users/runner/work/safari-extension-check/safari-extension-check/versions/main/ios-safari/Underbook
+    write-file /Users/runner/work/_temp/tools/dd/Build/Intermediates.noindex/Underbook.build/Release/Underbook\ \(macOS\).build/Script-A11CE5AFA11CE5AF00000005.sh
+
+WriteAuxiliaryFile /Users/runner/work/_temp/tools/dd/Build/Intermediates.noindex/Underbook.build/Release/Underbook\ (macOS).build/Objects-normal/arm64/Underbook.SwiftFileList (in target 'Underbook (macOS)' from project 'Underbook')
+    cd /Users/runner/work/safari-extension-check/safari-extension-check/versions/main/ios-safari/Underbook
+    write-file /Users/runner/work/_temp/tools/dd/Build/Intermediates.noindex/Underbook.build/Release/Underbook\ \(macOS\).build/Objects-normal/arm64/Underbook.SwiftFileList
+
+WriteAuxiliaryFile /Users/runner/work/_temp/tools/dd/Build/Intermediates.noindex/Underbook.build/Release/Underbook\ (macOS).build/Objects-normal/arm64/Underbook.SwiftConstValuesFileList (in target 'Underbook (macOS)' from project 'Underbook')
+    cd /Users/runner/work/safari-extension-check/safari-extension-check/versions/main/ios-safari/Underbook
+    write-file /Users/runner/work/_temp/tools/dd/Build/Intermediates.noindex/Underbook.build/Release/Underbook\ \(macOS\).build/Objects-normal/arm64/Underbook.SwiftConstValuesFileList
+
+WriteAuxiliaryFile /Users/runner/work/_temp/tools/dd/Build/Intermediates.noindex/Underbook.build/Release/Underbook\ (macOS).build/Objects-normal/arm64/Underbook.LinkFileList (in target 'Underbook (macOS)' from project 'Underbook')
+    cd /Users/runner/work/safari-extension-check/safari-extension-check/versions/main/ios-safari/Underbook
+    write-file /Users/runner/work/_temp/tools/dd/Build/Intermediates.noindex/Underbook.build/Release/Underbook\ \(macOS\).build/Objects-normal/arm64/Underbook.LinkFileList
+
+WriteAuxiliaryFile /Users/runner/work/_temp/tools/dd/Build/Intermediates.noindex/Underbook.build/Release/Underbook\ (macOS).build/Objects-normal/arm64/Underbook\ (macOS)_const_extract_protocols.json (in target 'Underbook (macOS)' from project 'Underbook')
+    cd /Users/runner/work/safari-extension-check/safari-extension-check/versions/main/ios-safari/Underbook
+    write-file /Users/runner/work/_temp/tools/dd/Build/Intermediates.noindex/Underbook.build/Release/Underbook\ \(macOS\).build/Objects-normal/arm64/Underbook\ \(macOS\)_const_extract_protocols.json
+
+WriteAuxiliaryFile /Users/runner/work/_temp/tools/dd/Build/Intermediates.noindex/Underbook.build/Release/Underbook\ (macOS).build/Objects-normal/arm64/Underbook\ (macOS)-OutputFileMap.json (in target 'Underbook (macOS)' from project 'Underbook')
+    cd /Users/runner/work/safari-extension-check/safari-extension-check/versions/main/ios-safari/Underbook
+    write-file /Users/runner/work/_temp/tools/dd/Build/Intermediates.noindex/Underbook.build/Release/Underbook\ \(macOS\).build/Objects-normal/arm64/Underbook\ \(macOS\)-OutputFileMap.json
+
+WriteAuxiliaryFile /Users/runner/work/_temp/tools/dd/Build/Intermediates.noindex/Underbook.build/Release/Underbook\ (macOS).build/DerivedSources/Entitlements.plist (in target 'Underbook (macOS)' from project 'Underbook')
+    cd /Users/runner/work/safari-extension-check/safari-extension-check/versions/main/ios-safari/Underbook
+    write-file /Users/runner/work/_temp/tools/dd/Build/Intermediates.noindex/Underbook.build/Release/Underbook\ \(macOS\).build/DerivedSources/Entitlements.plist
+
+MkDir /Users/runner/work/_temp/tools/dd/Build/Products/Release/Underbook\ Extension.appex/Contents/Resources (in target 'Underbook Extension (macOS)' from project 'Underbook')
+    cd /Users/runner/work/safari-extension-check/safari-extension-check/versions/main/ios-safari/Underbook
+    /bin/mkdir -p /Users/runner/work/_temp/tools/dd/Build/Products/Release/Underbook\ Extension.appex/Contents/Resources
+
+MkDir /Users/runner/work/_temp/tools/dd/Build/Products/Release/Underbook\ Extension.appex/Contents/MacOS (in target 'Underbook Extension (macOS)' from project 'Underbook')
+    cd /Users/runner/work/safari-extension-check/safari-extension-check/versions/main/ios-safari/Underbook
+    /bin/mkdir -p /Users/runner/work/_temp/tools/dd/Build/Products/Release/Underbook\ Extension.appex/Contents/MacOS
+
+MkDir /Users/runner/work/_temp/tools/dd/Build/Products/Release/Underbook\ Extension.appex/Contents (in target 'Underbook Extension (macOS)' from project 'Underbook')
+    cd /Users/runner/work/safari-extension-check/safari-extension-check/versions/main/ios-safari/Underbook
+    /bin/mkdir -p /Users/runner/work/_temp/tools/dd/Build/Products/Release/Underbook\ Extension.appex/Contents
+
+MkDir /Users/runner/work/_temp/tools/dd/Build/Products/Release/Underbook\ Extension.appex (in target 'Underbook Extension (macOS)' from project 'Underbook')
+    cd /Users/runner/work/safari-extension-check/safari-extension-check/versions/main/ios-safari/Underbook
+    /bin/mkdir -p /Users/runner/work/_temp/tools/dd/Build/Products/Release/Underbook\ Extension.appex
+
+MkDir /Users/runner/work/_temp/tools/dd/Build/Products/Release/Underbook.app/Contents/Resources (in target 'Underbook (macOS)' from project 'Underbook')
+    cd /Users/runner/work/safari-extension-check/safari-extension-check/versions/main/ios-safari/Underbook
+    /bin/mkdir -p /Users/runner/work/_temp/tools/dd/Build/Products/Release/Underbook.app/Contents/Resources
+
+MkDir /Users/runner/work/_temp/tools/dd/Build/Products/Release/Underbook.app/Contents/PlugIns (in target 'Underbook (macOS)' from project 'Underbook')
+    cd /Users/runner/work/safari-extension-check/safari-extension-check/versions/main/ios-safari/Underbook
+    /bin/mkdir -p /Users/runner/work/_temp/tools/dd/Build/Products/Release/Underbook.app/Contents/PlugIns
+
+MkDir /Users/runner/work/_temp/tools/dd/Build/Products/Release/Underbook.app/Contents/MacOS (in target 'Underbook (macOS)' from project 'Underbook')
+    cd /Users/runner/work/safari-extension-check/safari-extension-check/versions/main/ios-safari/Underbook
+    /bin/mkdir -p /Users/runner/work/_temp/tools/dd/Build/Products/Release/Underbook.app/Contents/MacOS
+
+MkDir /Users/runner/work/_temp/tools/dd/Build/Products/Release/Underbook.app/Contents (in target 'Underbook (macOS)' from project 'Underbook')
+    cd /Users/runner/work/safari-extension-check/safari-extension-check/versions/main/ios-safari/Underbook
+    /bin/mkdir -p /Users/runner/work/_temp/tools/dd/Build/Products/Release/Underbook.app/Contents
+
+MkDir /Users/runner/work/_temp/tools/dd/Build/Products/Release/Underbook.app (in target 'Underbook (macOS)' from project 'Underbook')
+    cd /Users/runner/work/safari-extension-check/safari-extension-check/versions/main/ios-safari/Underbook
+    /bin/mkdir -p /Users/runner/work/_temp/tools/dd/Build/Products/Release/Underbook.app
+
+ProcessProductPackaging "" /Users/runner/work/_temp/tools/dd/Build/Intermediates.noindex/Underbook.build/Release/Underbook\ Extension\ (macOS).build/Underbook\ Extension.appex.xcent (in target 'Underbook Extension (macOS)' from project 'Underbook')
+    cd /Users/runner/work/safari-extension-check/safari-extension-check/versions/main/ios-safari/Underbook
+    
+    Entitlements:
+    
+    {
+    "com.apple.security.app-sandbox" = 1;
+    "com.apple.security.files.user-selected.read-only" = 1;
+    "com.apple.security.get-task-allow" = 1;
+}
+    
+    builtin-productPackagingUtility -entitlements -format xml -o /Users/runner/work/_temp/tools/dd/Build/Intermediates.noindex/Underbook.build/Release/Underbook\ Extension\ \(macOS\).build/Underbook\ Extension.appex.xcent
+
+ProcessProductPackagingDER /Users/runner/work/_temp/tools/dd/Build/Intermediates.noindex/Underbook.build/Release/Underbook\ Extension\ (macOS).build/Underbook\ Extension.appex.xcent /Users/runner/work/_temp/tools/dd/Build/Intermediates.noindex/Underbook.build/Release/Underbook\ Extension\ (macOS).build/Underbook\ Extension.appex.xcent.der (in target 'Underbook Extension (macOS)' from project 'Underbook')
+    cd /Users/runner/work/safari-extension-check/safari-extension-check/versions/main/ios-safari/Underbook
+    /usr/bin/derq query -f xml -i /Users/runner/work/_temp/tools/dd/Build/Intermediates.noindex/Underbook.build/Release/Underbook\ Extension\ \(macOS\).build/Underbook\ Extension.appex.xcent -o /Users/runner/work/_temp/tools/dd/Build/Intermediates.noindex/Underbook.build/Release/Underbook\ Extension\ \(macOS\).build/Underbook\ Extension.appex.xcent.der --raw
+
+ProcessInfoPlistFile /Users/runner/work/_temp/tools/dd/Build/Products/Release/Underbook\ Extension.appex/Contents/Info.plist /Users/runner/work/safari-extension-check/safari-extension-check/versions/main/ios-safari/Underbook/macOS\ (Extension)/Info.plist (in target 'Underbook Extension (macOS)' from project 'Underbook')
+    cd /Users/runner/work/safari-extension-check/safari-extension-check/versions/main/ios-safari/Underbook
+    builtin-infoPlistUtility /Users/runner/work/safari-extension-check/safari-extension-check/versions/main/ios-safari/Underbook/macOS\ \(Extension\)/Info.plist -producttype com.apple.product-type.app-extension -expandbuildsettings -platform macosx -o /Users/runner/work/_temp/tools/dd/Build/Products/Release/Underbook\ Extension.appex/Contents/Info.plist
+
+PhaseScriptExecution Stage\ Underbook\ extension /Users/runner/work/_temp/tools/dd/Build/Intermediates.noindex/Underbook.build/Release/Underbook\ Extension\ (macOS).build/Script-A11CE5AFA11CE5AF00000001.sh (in target 'Underbook Extension (macOS)' from project 'Underbook')
+    cd /Users/runner/work/safari-extension-check/safari-extension-check/versions/main/ios-safari/Underbook
+    /bin/sh -c /Users/runner/work/_temp/tools/dd/Build/Intermediates.noindex/Underbook.build/Release/Underbook\\\ Extension\\\ \\\(macOS\\\).build/Script-A11CE5AFA11CE5AF00000001.sh
+
+CpResource /Users/runner/work/_temp/tools/dd/Build/Products/Release/Underbook\ Extension.appex/Contents/Resources/manifest.json /Users/runner/work/safari-extension-check/safari-extension-check/versions/main/ios-safari/Underbook/Shared\ (Extension)/Resources/manifest.json (in target 'Underbook Extension (macOS)' from project 'Underbook')
+    cd /Users/runner/work/safari-extension-check/safari-extension-check/versions/main/ios-safari/Underbook
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks /Users/runner/work/safari-extension-check/safari-extension-check/versions/main/ios-safari/Underbook/Shared\ \(Extension\)/Resources/manifest.json /Users/runner/work/_temp/tools/dd/Build/Products/Release/Underbook\ Extension.appex/Contents/Resources
+
+CpResource /Users/runner/work/_temp/tools/dd/Build/Products/Release/Underbook\ Extension.appex/Contents/Resources/src /Users/runner/work/safari-extension-check/safari-extension-check/versions/main/ios-safari/Underbook/Shared\ (Extension)/Resources/src (in target 'Underbook Extension (macOS)' from project 'Underbook')
+    cd /Users/runner/work/safari-extension-check/safari-extension-check/versions/main/ios-safari/Underbook
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks /Users/runner/work/safari-extension-check/safari-extension-check/versions/main/ios-safari/Underbook/Shared\ \(Extension\)/Resources/src /Users/runner/work/_temp/tools/dd/Build/Products/Release/Underbook\ Extension.appex/Contents/Resources
+
+CpResource /Users/runner/work/_temp/tools/dd/Build/Products/Release/Underbook\ Extension.appex/Contents/Resources/icons /Users/runner/work/safari-extension-check/safari-extension-check/versions/main/ios-safari/Underbook/Shared\ (Extension)/Resources/icons (in target 'Underbook Extension (macOS)' from project 'Underbook')
+    cd /Users/runner/work/safari-extension-check/safari-extension-check/versions/main/ios-safari/Underbook
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks /Users/runner/work/safari-extension-check/safari-extension-check/versions/main/ios-safari/Underbook/Shared\ \(Extension\)/Resources/icons /Users/runner/work/_temp/tools/dd/Build/Products/Release/Underbook\ Extension.appex/Contents/Resources
+
+CpResource /Users/runner/work/_temp/tools/dd/Build/Products/Release/Underbook\ Extension.appex/Contents/Resources/_locales /Users/runner/work/safari-extension-check/safari-extension-check/versions/main/ios-safari/Underbook/Shared\ (Extension)/Resources/_locales (in target 'Underbook Extension (macOS)' from project 'Underbook')
+    cd /Users/runner/work/safari-extension-check/safari-extension-check/versions/main/ios-safari/Underbook
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks /Users/runner/work/safari-extension-check/safari-extension-check/versions/main/ios-safari/Underbook/Shared\ \(Extension\)/Resources/_locales /Users/runner/work/_temp/tools/dd/Build/Products/Release/Underbook\ Extension.appex/Contents/Resources
+
+SwiftDriver Underbook\ Extension\ (macOS) normal arm64 com.apple.xcode.tools.swift.compiler (in target 'Underbook Extension (macOS)' from project 'Underbook')
+    cd /Users/runner/work/safari-extension-check/safari-extension-check/versions/main/ios-safari/Underbook
+    builtin-SwiftDriver -- /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name Underbook_Extension -O -whole-module-optimization -enforce-exclusivity\=checked @/Users/runner/work/_temp/tools/dd/Build/Intermediates.noindex/Underbook.build/Release/Underbook\ Extension\ \(macOS\).build/Objects-normal/arm64/Underbook\ Extension.SwiftFileList -enable-bare-slash-regex -enable-upcoming-feature DisableOutwardActorInference -enable-upcoming-feature InferSendableFromCaptures -enable-upcoming-feature GlobalActorIsolatedTypesUsability -enable-upcoming-feature MemberImportVisibility -enable-upcoming-feature InferIsolatedConformances -enable-upcoming-feature NonisolatedNonsendingByDefault -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode_26.3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.2.sdk -target arm64-apple-macos12.0 -g -module-cache-path /Users/runner/work/_temp/tools/dd/ModuleCache.noindex -Xfrontend -serialize-debugging-options -application-extension -swift-version 5 -I /Users/runner/work/_temp/tools/dd/Build/Products/Release -F /Users/runner/work/_temp/tools/dd/Build/Products/Release -parse-as-library -emit-localized-strings -emit-localized-strings-path /Users/runner/work/_temp/tools/dd/Build/Intermediates.noindex/Underbook.build/Release/Underbook\ Extension\ \(macOS\).build/Objects-normal/arm64 -c -num-threads 3 -Xcc -ivfsstatcache -Xcc /Users/runner/work/_temp/tools/dd/SDKStatCaches.noindex/macosx26.2-25C58-dc75598d0054f22ec865fa860f139d723a7ae8a47380b252078bfe6190e59ef2.sdkstatcache -output-file-map /Users/runner/work/_temp/tools/dd/Build/Intermediates.noindex/Underbook.build/Release/Underbook\ Extension\ \(macOS\).build/Objects-normal/arm64/Underbook\ Extension\ \(macOS\)-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /Users/runner/work/_temp/tools/dd/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /Users/runner/work/_temp/tools/dd/ModuleCache.noindex -sdk-module-cache-path /Users/runner/work/_temp/tools/dd/ModuleCache.noindex -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /Users/runner/work/_temp/tools/dd/Build/Intermediates.noindex/Underbook.build/Release/Underbook\ Extension\ \(macOS\).build/Objects-normal/arm64/Underbook_Extension.swiftmodule -validate-clang-modules-once -clang-build-session-file /Users/runner/work/_temp/tools/dd/ModuleCache.noindex/Session.modulevalidation -Xcc -I/Users/runner/work/_temp/tools/dd/Build/Intermediates.noindex/Underbook.build/Release/Underbook\ Extension\ \(macOS\).build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /Users/runner/work/_temp/tools/dd/Build/Intermediates.noindex/Underbook.build/Release/Underbook\ Extension\ \(macOS\).build/Objects-normal/arm64/Underbook\ Extension\ \(macOS\)_const_extract_protocols.json -Xcc -iquote -Xcc /Users/runner/work/_temp/tools/dd/Build/Intermediates.noindex/Underbook.build/Release/Underbook\ Extension\ \(macOS\).build/Underbook\ Extension-generated-files.hmap -Xcc -I/Users/runner/work/_temp/tools/dd/Build/Intermediates.noindex/Underbook.build/Release/Underbook\ Extension\ \(macOS\).build/Underbook\ Extension-own-target-headers.hmap -Xcc -I/Users/runner/work/_temp/tools/dd/Build/Intermediates.noindex/Underbook.build/Release/Underbook\ Extension\ \(macOS\).build/Underbook\ Extension-all-target-headers.hmap -Xcc -iquote -Xcc /Users/runner/work/_temp/tools/dd/Build/Intermediates.noindex/Underbook.build/Release/Underbook\ Extension\ \(macOS\).build/Underbook\ Extension-project-headers.hmap -Xcc -I/Users/runner/work/_temp/tools/dd/Build/Products/Release/include -Xcc -I/Users/runner/work/_temp/tools/dd/Build/Intermediates.noindex/Underbook.build/Release/Underbook\ Extension\ \(macOS\).build/DerivedSources-normal/arm64 -Xcc -I/Users/runner/work/_temp/tools/dd/Build/Intermediates.noindex/Underbook.build/Release/Underbook\ Extension\ \(macOS\).build/DerivedSources/arm64 -Xcc -I/Users/runner/work/_temp/tools/dd/Build/Intermediates.noindex/Underbook.build/Release/Underbook\ Extension\ \(macOS\).build/DerivedSources -emit-objc-header -emit-objc-header-path /Users/runner/work/_temp/tools/dd/Build/Intermediates.noindex/Underbook.build/Release/Underbook\ Extension\ \(macOS\).build/Objects-normal/arm64/Underbook_Extension-Swift.h -working-directory /Users/runner/work/safari-extension-check/safari-extension-check/versions/main/ios-safari/Underbook -no-emit-module-separately-wmo
+
+SwiftDriver\ Compilation Underbook\ Extension\ (macOS) normal arm64 com.apple.xcode.tools.swift.compiler (in target 'Underbook Extension (macOS)' from project 'Underbook')
+    cd /Users/runner/work/safari-extension-check/safari-extension-check/versions/main/ios-safari/Underbook
+    builtin-Swift-Compilation -- /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name Underbook_Extension -O -whole-module-optimization -enforce-exclusivity\=checked @/Users/runner/work/_temp/tools/dd/Build/Intermediates.noindex/Underbook.build/Release/Underbook\ Extension\ \(macOS\).build/Objects-normal/arm64/Underbook\ Extension.SwiftFileList -enable-bare-slash-regex -enable-upcoming-feature DisableOutwardActorInference -enable-upcoming-feature InferSendableFromCaptures -enable-upcoming-feature GlobalActorIsolatedTypesUsability -enable-upcoming-feature MemberImportVisibility -enable-upcoming-feature InferIsolatedConformances -enable-upcoming-feature NonisolatedNonsendingByDefault -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode_26.3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.2.sdk -target arm64-apple-macos12.0 -g -module-cache-path /Users/runner/work/_temp/tools/dd/ModuleCache.noindex -Xfrontend -serialize-debugging-options -application-extension -swift-version 5 -I /Users/runner/work/_temp/tools/dd/Build/Products/Release -F /Users/runner/work/_temp/tools/dd/Build/Products/Release -parse-as-library -emit-localized-strings -emit-localized-strings-path /Users/runner/work/_temp/tools/dd/Build/Intermediates.noindex/Underbook.build/Release/Underbook\ Extension\ \(macOS\).build/Objects-normal/arm64 -c -num-threads 3 -Xcc -ivfsstatcache -Xcc /Users/runner/work/_temp/tools/dd/SDKStatCaches.noindex/macosx26.2-25C58-dc75598d0054f22ec865fa860f139d723a7ae8a47380b252078bfe6190e59ef2.sdkstatcache -output-file-map /Users/runner/work/_temp/tools/dd/Build/Intermediates.noindex/Underbook.build/Release/Underbook\ Extension\ \(macOS\).build/Objects-normal/arm64/Underbook\ Extension\ \(macOS\)-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /Users/runner/work/_temp/tools/dd/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /Users/runner/work/_temp/tools/dd/ModuleCache.noindex -sdk-module-cache-path /Users/runner/work/_temp/tools/dd/ModuleCache.noindex -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /Users/runner/work/_temp/tools/dd/Build/Intermediates.noindex/Underbook.build/Release/Underbook\ Extension\ \(macOS\).build/Objects-normal/arm64/Underbook_Extension.swiftmodule -validate-clang-modules-once -clang-build-session-file /Users/runner/work/_temp/tools/dd/ModuleCache.noindex/Session.modulevalidation -Xcc -I/Users/runner/work/_temp/tools/dd/Build/Intermediates.noindex/Underbook.build/Release/Underbook\ Extension\ \(macOS\).build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /Users/runner/work/_temp/tools/dd/Build/Intermediates.noindex/Underbook.build/Release/Underbook\ Extension\ \(macOS\).build/Objects-normal/arm64/Underbook\ Extension\ \(macOS\)_const_extract_protocols.json -Xcc -iquote -Xcc /Users/runner/work/_temp/tools/dd/Build/Intermediates.noindex/Underbook.build/Release/Underbook\ Extension\ \(macOS\).build/Underbook\ Extension-generated-files.hmap -Xcc -I/Users/runner/work/_temp/tools/dd/Build/Intermediates.noindex/Underbook.build/Release/Underbook\ Extension\ \(macOS\).build/Underbook\ Extension-own-target-headers.hmap -Xcc -I/Users/runner/work/_temp/tools/dd/Build/Intermediates.noindex/Underbook.build/Release/Underbook\ Extension\ \(macOS\).build/Underbook\ Extension-all-target-headers.hmap -Xcc -iquote -Xcc /Users/runner/work/_temp/tools/dd/Build/Intermediates.noindex/Underbook.build/Release/Underbook\ Extension\ \(macOS\).build/Underbook\ Extension-project-headers.hmap -Xcc -I/Users/runner/work/_temp/tools/dd/Build/Products/Release/include -Xcc -I/Users/runner/work/_temp/tools/dd/Build/Intermediates.noindex/Underbook.build/Release/Underbook\ Extension\ \(macOS\).build/DerivedSources-normal/arm64 -Xcc -I/Users/runner/work/_temp/tools/dd/Build/Intermediates.noindex/Underbook.build/Release/Underbook\ Extension\ \(macOS\).build/DerivedSources/arm64 -Xcc -I/Users/runner/work/_temp/tools/dd/Build/Intermediates.noindex/Underbook.build/Release/Underbook\ Extension\ \(macOS\).build/DerivedSources -emit-objc-header -emit-objc-header-path /Users/runner/work/_temp/tools/dd/Build/Intermediates.noindex/Underbook.build/Release/Underbook\ Extension\ \(macOS\).build/Objects-normal/arm64/Underbook_Extension-Swift.h -working-directory /Users/runner/work/safari-extension-check/safari-extension-check/versions/main/ios-safari/Underbook -no-emit-module-separately-wmo
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/tools/dd/ModuleCache.noindex/_Builtin_float-5FN7WWXOPMM1S6MXL88CIAJOZ.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/tools/dd/ModuleCache.noindex/_Builtin_stdbool-6TSNLV08VP3WPQWA7OACGHJY2.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/tools/dd/ModuleCache.noindex/_AvailabilityInternal-3LXG7E3X9IO7IZ7JGJCYRU9JA.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/tools/dd/ModuleCache.noindex/_Builtin_stdarg-2V7C5OJUXIY6VKSX9EXN0KWT7.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/tools/dd/ModuleCache.noindex/_Builtin_stddef-ANSIK3MJRR5R854MVZC10B4AR.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/tools/dd/ModuleCache.noindex/DeveloperToolsSupport-8N3YLVWVB5KJXMX2HMXM0J23A.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/tools/dd/ModuleCache.noindex/SwiftShims-CJE2D8IG8CLUF9YTADK8WXK2K.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/tools/dd/ModuleCache.noindex/_SwiftConcurrencyShims-DVID9G1LGCIWAIGTEBL6045HG.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/tools/dd/ModuleCache.noindex/ptrauth-A5CDCBQ23T41V5F5IEZB6BYK9.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/tools/dd/ModuleCache.noindex/ptrcheck-D5JEWP1DG3TJI7G64UCR3IM0U.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/tools/dd/ModuleCache.noindex/_DarwinFoundation1-E8OJV2LGUW5WH280XKIH3QEPM.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/tools/dd/ModuleCache.noindex/_DarwinFoundation2-AQEDUZMUMG2QGN0JH5RYUUZ8B.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/tools/dd/ModuleCache.noindex/_Builtin_limits-DKTB5XI0N3H5RVNW2J3C9Z3GY.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/tools/dd/ModuleCache.noindex/_Builtin_stdint-CXLMLIGIZQTT0V6HALNBLGYE2.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/tools/dd/ModuleCache.noindex/_Builtin_tgmath-1BN2GF8XMTXIHCLHUVVFKHDUC.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/tools/dd/ModuleCache.noindex/sys_types-9QMFMLNBBL57URQ31PQ7J4GOP.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/tools/dd/ModuleCache.noindex/OpenGL-E42DZE36CLCAM7CYH36ZDLTGQ.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/tools/dd/ModuleCache.noindex/_Builtin_stdatomic-EZE007EHV7N4OOK0ZG2K6BG71.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/tools/dd/ModuleCache.noindex/_DarwinFoundation3-QLKP04J7Q214U5B27GNG0Q5S.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/tools/dd/ModuleCache.noindex/_Builtin_intrinsics-EH82F2RNOMMC622WJY5NBFO46.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/tools/dd/ModuleCache.noindex/libDER-PC390DNXM8D7XG7ADM9E85ER.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/tools/dd/ModuleCache.noindex/_Builtin_inttypes-F3RL2O7SLJATZF7IRZ3XN0VL0.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/tools/dd/ModuleCache.noindex/simd-AGKVUER4BZK23SL9MSX9JC6ID.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/tools/dd/ModuleCache.noindex/Darwin-39XYJ1VTHK0I5AOJVQKBPDHE4.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/tools/dd/ModuleCache.noindex/libkern-B9VYOHRWGMC72MDGRKOU7WQW7.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/tools/dd/ModuleCache.noindex/launch-E4D3LN7S5BIOOEK7GXAZFQX6W.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/tools/dd/ModuleCache.noindex/MachO-BM8VZUQTB359OIUSE1OO78T5D.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/tools/dd/ModuleCache.noindex/CUPS-DW20379721COL7JYSFAIXQ7TQ.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/tools/dd/ModuleCache.noindex/ObjectiveC-7T944XSIZL1UKPXGJ3JP0SL7.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/tools/dd/ModuleCache.noindex/os_object-87E3IOASL21WCACXJ7YFAOFA9.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/tools/dd/ModuleCache.noindex/os_workgroup-4A9CTYKMFMRSDGVP5LCFPRGCY.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/tools/dd/ModuleCache.noindex/Dispatch-7TRO13V1MAH2E8EJXNMZNNUFB.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/tools/dd/ModuleCache.noindex/XPC-CEVYL4W6QOJ14D8AUKV1QVZKL.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/tools/dd/ModuleCache.noindex/CoreFoundation-13ZC3W0ZQ0G9ILZ4VL89535H6.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/tools/dd/ModuleCache.noindex/os-80JH0NZMROYHC03122JV4K6RU.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/tools/dd/ModuleCache.noindex/Security-CNQLBG28IJEIDGD1YMR340OD2.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/tools/dd/ModuleCache.noindex/ColorSync-BGNLQCIRC62RUMUQTTQB5NS6P.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/tools/dd/ModuleCache.noindex/CFNetwork-1OBXKYCK6P6L5N8EAJT83XZIZ.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/tools/dd/ModuleCache.noindex/IOKit-DHWHGJ1QGCIGAGE6P67J8WGLY.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/tools/dd/ModuleCache.noindex/DiskArbitration-3X9F5XQRU42XQGKY0ZJQ4U6RW.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/tools/dd/ModuleCache.noindex/CoreGraphics-BNOP5KQE3JCL3QVMCDBAJRSTS.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/tools/dd/ModuleCache.noindex/CoreServices-CLQMLVFOL06R03TTNLD2X1G3P.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/tools/dd/ModuleCache.noindex/CoreText-3A1EJ7CV0ZLKB1NVL4UL5JW6R.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/tools/dd/ModuleCache.noindex/ImageIO-3LEUJ6N0EED7OKHXQ9GF6NBM6.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/tools/dd/ModuleCache.noindex/Foundation-6DD4VYFNJAXW56JIYNX2MURUB.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/tools/dd/ModuleCache.noindex/CoreTransferable-B3VPBIR8PP4APKYK9KXZV44HX.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/tools/dd/ModuleCache.noindex/OSLog-QPJ8PMGN89XV0P986NQMODIZ.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/tools/dd/ModuleCache.noindex/CoreData-7RBHGH8SOURLGDNJZTNSJNOUM.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/tools/dd/ModuleCache.noindex/ApplicationServices-763KC4C4TN7MB7LXMWE3VZ8VN.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/tools/dd/ModuleCache.noindex/Accessibility-BUEJQLEDY93VW1BH97QUBPAJ.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/tools/dd/ModuleCache.noindex/DataDetection-EY38OQII855C8SQQZSIPDK82P.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/tools/dd/ModuleCache.noindex/Symbols-2RCT8ZYUNHVN3FPEMUJP7AEQ1.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/tools/dd/ModuleCache.noindex/IOSurface-22WKDIC863RCPIZE1ZWBI1Z69.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/tools/dd/ModuleCache.noindex/UniformTypeIdentifiers-60LYMPDDPBLD2J392XLB37VES.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/tools/dd/ModuleCache.noindex/Metal-28KJKIMS92SFCUGZZSY679UFV.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/tools/dd/ModuleCache.noindex/CoreVideo-EERNU43Z5E904YOYTDRQ2YRJ0.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/tools/dd/ModuleCache.noindex/CoreImage-EOMA5GNR0KBK8BIXPEWBGRJT4.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/tools/dd/ModuleCache.noindex/QuartzCore-5G9UTYQCH4WGKSAA50LA11YJW.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/tools/dd/ModuleCache.noindex/SwiftUICore-6JA9ST1WBTW6LGQB6Z508UHR4.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/tools/dd/ModuleCache.noindex/AppKit-ATSXPJIXLUM0Y8R9Z43L5T36R.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/tools/dd/ModuleCache.noindex/SafariServices-97SWCG24DRQBLVSPJ0A871ZI5.pcm
+
+SwiftCompile normal arm64 Compiling\ SafariWebExtensionHandler.swift /Users/runner/work/safari-extension-check/safari-extension-check/versions/main/ios-safari/Underbook/Shared\ (Extension)/SafariWebExtensionHandler.swift /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/macosx/prebuilt-modules/26.2/Observation.swiftmodule/arm64e-apple-macos.swiftmodule /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/macosx/prebuilt-modules/26.2/_DarwinFoundation3.swiftmodule/arm64e-apple-macos.swiftmodule /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/macosx/prebuilt-modules/26.2/DataDetection.swiftmodule/arm64e-apple-macos.swiftmodule /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/macosx/prebuilt-modules/26.2/os.swiftmodule/arm64e-apple-macos.swiftmodule /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/macosx/prebuilt-modules/26.2/_Builtin_float.swiftmodule/arm64e-apple-macos.swiftmodule /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/macosx/prebuilt-modules/26.2/_Concurrency.swiftmodule/arm64e-apple-macos.swiftmodule /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/macosx/prebuilt-modules/26.2/AppKit.swiftmodule/arm64e-apple-macos.swiftmodule /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/macosx/prebuilt-modules/26.2/CoreData.swiftmodule/arm64e-apple-macos.swiftmodule /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/macosx/prebuilt-modules/26.2/Dispatch.swiftmodule/arm64e-apple-macos.swiftmodule /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/macosx/prebuilt-modules/26.2/QuartzCore.swiftmodule/arm64e-apple-macos.swiftmodule /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/macosx/prebuilt-modules/26.2/CoreTransferable.swiftmodule/arm64e-apple-macos.swiftmodule /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/macosx/prebuilt-modules/26.2/System.swiftmodule/arm64e-apple-macos.swiftmodule /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/macosx/prebuilt-modules/26.2/CoreGraphics.swiftmodule/arm64e-apple-macos.swiftmodule /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/macosx/prebuilt-modules/26.2/CoreFoundation.swiftmodule/arm64e-apple-macos.swiftmodule /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/macosx/prebuilt-modules/26.2/simd.swiftmodule/arm64e-apple-macos.swiftmodule /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/macosx/prebuilt-modules/26.2/SafariServices.swiftmodule/arm64e-apple-macos.swiftmodule /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/macosx/prebuilt-modules/26.2/DeveloperToolsSupport.swiftmodule/arm64e-apple-macos.swiftmodule /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/macosx/prebuilt-modules/26.2/Darwin.swiftmodule/arm64e-apple-macos.swiftmodule /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/macosx/prebuilt-modules/26.2/ObjectiveC.swiftmodule/arm64e-apple-macos.swiftmodule /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/macosx/prebuilt-modules/26.2/_StringProcessing.swiftmodule/arm64e-apple-macos.swiftmodule /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/macosx/prebuilt-modules/26.2/CoreText.swiftmodule/arm64e-apple-macos.swiftmodule /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/macosx/prebuilt-modules/26.2/UniformTypeIdentifiers.swiftmodule/arm64e-apple-macos.swiftmodule /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/macosx/prebuilt-modules/26.2/Metal.swiftmodule/arm64e-apple-macos.swiftmodule /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/macosx/prebuilt-modules/26.2/CoreImage.swiftmodule/arm64e-apple-macos.swiftmodule /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/macosx/prebuilt-modules/26.2/OSLog.swiftmodule/arm64e-apple-macos.swiftmodule /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/macosx/prebuilt-modules/26.2/Combine.swiftmodule/arm64e-apple-macos.swiftmodule /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/macosx/prebuilt-modules/26.2/SwiftUICore.swiftmodule/arm64e-apple-macos.swiftmodule /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/macosx/prebuilt-modules/26.2/XPC.swiftmodule/arm64e-apple-macos.swiftmodule /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/macosx/prebuilt-modules/26.2/_DarwinFoundation2.swiftmodule/arm64e-apple-macos.swiftmodule /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/macosx/prebuilt-modules/26.2/Foundation.swiftmodule/arm64e-apple-macos.swiftmodule /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/macosx/prebuilt-modules/26.2/Accessibility.swiftmodule/arm64e-apple-macos.swiftmodule /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/macosx/prebuilt-modules/26.2/Swift.swiftmodule/arm64e-apple-macos.swiftmodule /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/macosx/prebuilt-modules/26.2/CoreVideo.swiftmodule/arm64e-apple-macos.swiftmodule /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/macosx/prebuilt-modules/26.2/IOKit.swiftmodule/arm64e-apple-macos.swiftmodule /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/macosx/prebuilt-modules/26.2/_DarwinFoundation1.swiftmodule/arm64e-apple-macos.swiftmodule /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/macosx/prebuilt-modules/26.2/Symbols.swiftmodule/arm64e-apple-macos.swiftmodule /Users/runner/work/_temp/tools/dd/ModuleCache.noindex/Metal-28KJKIMS92SFCUGZZSY679UFV.pcm /Users/runner/work/_temp/tools/dd/ModuleCache.noindex/DeveloperToolsSupport-8N3YLVWVB5KJXMX2HMXM0J23A.pcm /Users/runner/work/_temp/tools/dd/ModuleCache.noindex/CoreServices-CLQMLVFOL06R03TTNLD2X1G3P.pcm /Users/runner/work/_temp/tools/dd/ModuleCache.noindex/CUPS-DW20379721COL7JYSFAIXQ7TQ.pcm /Users/runner/work/_temp/tools/dd/ModuleCache.noindex/Symbols-2RCT8ZYUNHVN3FPEMUJP7AEQ1.pcm /Users/runner/work/_temp/tools/dd/ModuleCache.noindex/libkern-B9VYOHRWGMC72MDGRKOU7WQW7.pcm /Users/runner/work/_temp/tools/dd/ModuleCache.noindex/Dispatch-7TRO13V1MAH2E8EJXNMZNNUFB.pcm /Users/runner/work/_temp/tools/dd/ModuleCache.noindex/_Builtin_tgmath-1BN2GF8XMTXIHCLHUVVFKHDUC.pcm /Users/runner/work/_temp/tools/dd/ModuleCache.noindex/OSLog-QPJ8PMGN89XV0P986NQMODIZ.pcm /Users/runner/work/_temp/tools/dd/ModuleCache.noindex/SwiftUICore-6JA9ST1WBTW6LGQB6Z508UHR4.pcm /Users/runner/work/_temp/tools/dd/ModuleCache.noindex/_Builtin_inttypes-F3RL2O7SLJATZF7IRZ3XN0VL0.pcm /Users/runner/work/_temp/tools/dd/ModuleCache.noindex/Accessibility-BUEJQLEDY93VW1BH97QUBPAJ.pcm /Users/runner/work/_temp/tools/dd/ModuleCache.noindex/os_workgroup-4A9CTYKMFMRSDGVP5LCFPRGCY.pcm /Users/runner/work/_temp/tools/dd/ModuleCache.noindex/IOKit-DHWHGJ1QGCIGAGE6P67J8WGLY.pcm /Users/runner/work/_temp/tools/dd/ModuleCache.noindex/_Builtin_stdatomic-EZE007EHV7N4OOK0ZG2K6BG71.pcm /Users/runner/work/_temp/tools/dd/ModuleCache.noindex/os-80JH0NZMROYHC03122JV4K6RU.pcm /Users/runner/work/_temp/tools/dd/ModuleCache.noindex/CoreFoundation-13ZC3W0ZQ0G9ILZ4VL89535H6.pcm /Users/runner/work/_temp/tools/dd/ModuleCache.noindex/_Builtin_limits-DKTB5XI0N3H5RVNW2J3C9Z3GY.pcm /Users/runner/work/_temp/tools/dd/ModuleCache.noindex/IOSurface-22WKDIC863RCPIZE1ZWBI1Z69.pcm /Users/runner/work/_temp/tools/dd/ModuleCache.noindex/ptrcheck-D5JEWP1DG3TJI7G64UCR3IM0U.pcm /Users/runner/work/_temp/tools/dd/ModuleCache.noindex/OpenGL-E42DZE36CLCAM7CYH36ZDLTGQ.pcm /Users/runner/work/_temp/tools/dd/ModuleCache.noindex/Security-CNQLBG28IJEIDGD1YMR340OD2.pcm /Users/runner/work/_temp/tools/dd/ModuleCache.noindex/ColorSync-BGNLQCIRC62RUMUQTTQB5NS6P.pcm /Users/runner/work/_temp/tools/dd/ModuleCache.noindex/QuartzCore-5G9UTYQCH4WGKSAA50LA11YJW.pcm /Users/runner/work/_temp/tools/dd/ModuleCache.noindex/CoreImage-EOMA5GNR0KBK8BIXPEWBGRJT4.pcm /Users/runner/work/_temp/tools/dd/ModuleCache.noindex/XPC-CEVYL4W6QOJ14D8AUKV1QVZKL.pcm /Users/runner/work/_temp/tools/dd/ModuleCache.noindex/simd-AGKVUER4BZK23SL9MSX9JC6ID.pcm /Users/runner/work/_temp/tools/dd/ModuleCache.noindex/_SwiftConcurrencyShims-DVID9G1LGCIWAIGTEBL6045HG.pcm /Users/runner/work/_temp/tools/dd/ModuleCache.noindex/_DarwinFoundation1-E8OJV2LGUW5WH280XKIH3QEPM.pcm /Users/runner/work/_temp/tools/dd/ModuleCache.noindex/launch-E4D3LN7S5BIOOEK7GXAZFQX6W.pcm /Users/runner/work/_temp/tools/dd/ModuleCache.noindex/SafariServices-97SWCG24DRQBLVSPJ0A871ZI5.pcm /Users/runner/work/_temp/tools/dd/ModuleCache.noindex/ObjectiveC-7T944XSIZL1UKPXGJ3JP0SL7.pcm /Users/runner/work/_temp/tools/dd/ModuleCache.noindex/_DarwinFoundation3-QLKP04J7Q214U5B27GNG0Q5S.pcm /Users/runner/work/_temp/tools/dd/ModuleCache.noindex/SwiftShims-CJE2D8IG8CLUF9YTADK8WXK2K.pcm /Users/runner/work/_temp/tools/dd/ModuleCache.noindex/MachO-BM8VZUQTB359OIUSE1OO78T5D.pcm /Users/runner/work/_temp/tools/dd/ModuleCache.noindex/ImageIO-3LEUJ6N0EED7OKHXQ9GF6NBM6.pcm /Users/runner/work/_temp/tools/dd/ModuleCache.noindex/_Builtin_stdbool-6TSNLV08VP3WPQWA7OACGHJY2.pcm /Users/runner/work/_temp/tools/dd/ModuleCache.noindex/_Builtin_float-5FN7WWXOPMM1S6MXL88CIAJOZ.pcm /Users/runner/work/_temp/tools/dd/ModuleCache.noindex/CoreText-3A1EJ7CV0ZLKB1NVL4UL5JW6R.pcm /Users/runner/work/_temp/tools/dd/ModuleCache.noindex/UniformTypeIdentifiers-60LYMPDDPBLD2J392XLB37VES.pcm /Users/runner/work/_temp/tools/dd/ModuleCache.noindex/_AvailabilityInternal-3LXG7E3X9IO7IZ7JGJCYRU9JA.pcm /Users/runner/work/_temp/tools/dd/ModuleCache.noindex/CoreData-7RBHGH8SOURLGDNJZTNSJNOUM.pcm /Users/runner/work/_temp/tools/dd/ModuleCache.noindex/ApplicationServices-763KC4C4TN7MB7LXMWE3VZ8VN.pcm /Users/runner/work/_temp/tools/dd/ModuleCache.noindex/sys_types-9QMFMLNBBL57URQ31PQ7J4GOP.pcm /Users/runner/work/_temp/tools/dd/ModuleCache.noindex/CoreTransferable-B3VPBIR8PP4APKYK9KXZV44HX.pcm /Users/runner/work/_temp/tools/dd/ModuleCache.noindex/CFNetwork-1OBXKYCK6P6L5N8EAJT83XZIZ.pcm /Users/runner/work/_temp/tools/dd/ModuleCache.noindex/AppKit-ATSXPJIXLUM0Y8R9Z43L5T36R.pcm /Users/runner/work/_temp/tools/dd/ModuleCache.noindex/_DarwinFoundation2-AQEDUZMUMG2QGN0JH5RYUUZ8B.pcm /Users/runner/work/_temp/tools/dd/ModuleCache.noindex/CoreGraphics-BNOP5KQE3JCL3QVMCDBAJRSTS.pcm /Users/runner/work/_temp/tools/dd/ModuleCache.noindex/Darwin-39XYJ1VTHK0I5AOJVQKBPDHE4.pcm /Users/runner/work/_temp/tools/dd/ModuleCache.noindex/os_object-87E3IOASL21WCACXJ7YFAOFA9.pcm /Users/runner/work/_temp/tools/dd/ModuleCache.noindex/DiskArbitration-3X9F5XQRU42XQGKY0ZJQ4U6RW.pcm /Users/runner/work/_temp/tools/dd/ModuleCache.noindex/_Builtin_stdarg-2V7C5OJUXIY6VKSX9EXN0KWT7.pcm /Users/runner/work/_temp/tools/dd/ModuleCache.noindex/libDER-PC390DNXM8D7XG7ADM9E85ER.pcm /Users/runner/work/_temp/tools/dd/ModuleCache.noindex/_Builtin_stdint-CXLMLIGIZQTT0V6HALNBLGYE2.pcm /Users/runner/work/_temp/tools/dd/ModuleCache.noindex/_Builtin_stddef-ANSIK3MJRR5R854MVZC10B4AR.pcm /Users/runner/work/_temp/tools/dd/ModuleCache.noindex/ptrauth-A5CDCBQ23T41V5F5IEZB6BYK9.pcm /Users/runner/work/_temp/tools/dd/ModuleCache.noindex/CoreVideo-EERNU43Z5E904YOYTDRQ2YRJ0.pcm /Users/runner/work/_temp/tools/dd/ModuleCache.noindex/Foundation-6DD4VYFNJAXW56JIYNX2MURUB.pcm /Users/runner/work/_temp/tools/dd/ModuleCache.noindex/_Builtin_intrinsics-EH82F2RNOMMC622WJY5NBFO46.pcm /Users/runner/work/_temp/tools/dd/ModuleCache.noindex/DataDetection-EY38OQII855C8SQQZSIPDK82P.pcm /Users/runner/work/_temp/tools/dd/Build/Intermediates.noindex/Underbook.build/Release/Underbook\ Extension\ (macOS).build/Objects-normal/arm64/Underbook_Extension-dependencies-1.json (in target 'Underbook Extension (macOS)' from project 'Underbook')
+
+SwiftCompile normal arm64 /Users/runner/work/safari-extension-check/safari-extension-check/versions/main/ios-safari/Underbook/Shared\ (Extension)/SafariWebExtensionHandler.swift (in target 'Underbook Extension (macOS)' from project 'Underbook')
+    cd /Users/runner/work/safari-extension-check/safari-extension-check/versions/main/ios-safari/Underbook
+    
+
+SwiftDriverJobDiscovery normal arm64 Compiling SafariWebExtensionHandler.swift (in target 'Underbook Extension (macOS)' from project 'Underbook')
+
+SwiftDriver\ Compilation\ Requirements Underbook\ Extension\ (macOS) normal arm64 com.apple.xcode.tools.swift.compiler (in target 'Underbook Extension (macOS)' from project 'Underbook')
+    cd /Users/runner/work/safari-extension-check/safari-extension-check/versions/main/ios-safari/Underbook
+    builtin-Swift-Compilation-Requirements -- /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name Underbook_Extension -O -whole-module-optimization -enforce-exclusivity\=checked @/Users/runner/work/_temp/tools/dd/Build/Intermediates.noindex/Underbook.build/Release/Underbook\ Extension\ \(macOS\).build/Objects-normal/arm64/Underbook\ Extension.SwiftFileList -enable-bare-slash-regex -enable-upcoming-feature DisableOutwardActorInference -enable-upcoming-feature InferSendableFromCaptures -enable-upcoming-feature GlobalActorIsolatedTypesUsability -enable-upcoming-feature MemberImportVisibility -enable-upcoming-feature InferIsolatedConformances -enable-upcoming-feature NonisolatedNonsendingByDefault -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode_26.3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.2.sdk -target arm64-apple-macos12.0 -g -module-cache-path /Users/runner/work/_temp/tools/dd/ModuleCache.noindex -Xfrontend -serialize-debugging-options -application-extension -swift-version 5 -I /Users/runner/work/_temp/tools/dd/Build/Products/Release -F /Users/runner/work/_temp/tools/dd/Build/Products/Release -parse-as-library -emit-localized-strings -emit-localized-strings-path /Users/runner/work/_temp/tools/dd/Build/Intermediates.noindex/Underbook.build/Release/Underbook\ Extension\ \(macOS\).build/Objects-normal/arm64 -c -num-threads 3 -Xcc -ivfsstatcache -Xcc /Users/runner/work/_temp/tools/dd/SDKStatCaches.noindex/macosx26.2-25C58-dc75598d0054f22ec865fa860f139d723a7ae8a47380b252078bfe6190e59ef2.sdkstatcache -output-file-map /Users/runner/work/_temp/tools/dd/Build/Intermediates.noindex/Underbook.build/Release/Underbook\ Extension\ \(macOS\).build/Objects-normal/arm64/Underbook\ Extension\ \(macOS\)-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /Users/runner/work/_temp/tools/dd/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /Users/runner/work/_temp/tools/dd/ModuleCache.noindex -sdk-module-cache-path /Users/runner/work/_temp/tools/dd/ModuleCache.noindex -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /Users/runner/work/_temp/tools/dd/Build/Intermediates.noindex/Underbook.build/Release/Underbook\ Extension\ \(macOS\).build/Objects-normal/arm64/Underbook_Extension.swiftmodule -validate-clang-modules-once -clang-build-session-file /Users/runner/work/_temp/tools/dd/ModuleCache.noindex/Session.modulevalidation -Xcc -I/Users/runner/work/_temp/tools/dd/Build/Intermediates.noindex/Underbook.build/Release/Underbook\ Extension\ \(macOS\).build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /Users/runner/work/_temp/tools/dd/Build/Intermediates.noindex/Underbook.build/Release/Underbook\ Extension\ \(macOS\).build/Objects-normal/arm64/Underbook\ Extension\ \(macOS\)_const_extract_protocols.json -Xcc -iquote -Xcc /Users/runner/work/_temp/tools/dd/Build/Intermediates.noindex/Underbook.build/Release/Underbook\ Extension\ \(macOS\).build/Underbook\ Extension-generated-files.hmap -Xcc -I/Users/runner/work/_temp/tools/dd/Build/Intermediates.noindex/Underbook.build/Release/Underbook\ Extension\ \(macOS\).build/Underbook\ Extension-own-target-headers.hmap -Xcc -I/Users/runner/work/_temp/tools/dd/Build/Intermediates.noindex/Underbook.build/Release/Underbook\ Extension\ \(macOS\).build/Underbook\ Extension-all-target-headers.hmap -Xcc -iquote -Xcc /Users/runner/work/_temp/tools/dd/Build/Intermediates.noindex/Underbook.build/Release/Underbook\ Extension\ \(macOS\).build/Underbook\ Extension-project-headers.hmap -Xcc -I/Users/runner/work/_temp/tools/dd/Build/Products/Release/include -Xcc -I/Users/runner/work/_temp/tools/dd/Build/Intermediates.noindex/Underbook.build/Release/Underbook\ Extension\ \(macOS\).build/DerivedSources-normal/arm64 -Xcc -I/Users/runner/work/_temp/tools/dd/Build/Intermediates.noindex/Underbook.build/Release/Underbook\ Extension\ \(macOS\).build/DerivedSources/arm64 -Xcc -I/Users/runner/work/_temp/tools/dd/Build/Intermediates.noindex/Underbook.build/Release/Underbook\ Extension\ \(macOS\).build/DerivedSources -emit-objc-header -emit-objc-header-path /Users/runner/work/_temp/tools/dd/Build/Intermediates.noindex/Underbook.build/Release/Underbook\ Extension\ \(macOS\).build/Objects-normal/arm64/Underbook_Extension-Swift.h -working-directory /Users/runner/work/safari-extension-check/safari-extension-check/versions/main/ios-safari/Underbook -no-emit-module-separately-wmo
+
+SwiftMergeGeneratedHeaders /Users/runner/work/_temp/tools/dd/Build/Intermediates.noindex/Underbook.build/Release/Underbook\ Extension\ (macOS).build/DerivedSources/Underbook_Extension-Swift.h /Users/runner/work/_temp/tools/dd/Build/Intermediates.noindex/Underbook.build/Release/Underbook\ Extension\ (macOS).build/Objects-normal/arm64/Underbook_Extension-Swift.h (in target 'Underbook Extension (macOS)' from project 'Underbook')
+    cd /Users/runner/work/safari-extension-check/safari-extension-check/versions/main/ios-safari/Underbook
+    builtin-swiftHeaderTool -arch arm64 /Users/runner/work/_temp/tools/dd/Build/Intermediates.noindex/Underbook.build/Release/Underbook\ Extension\ \(macOS\).build/Objects-normal/arm64/Underbook_Extension-Swift.h -o /Users/runner/work/_temp/tools/dd/Build/Intermediates.noindex/Underbook.build/Release/Underbook\ Extension\ \(macOS\).build/DerivedSources/Underbook_Extension-Swift.h
+
+Copy /Users/runner/work/_temp/tools/dd/Build/Products/Release/Underbook_Extension.swiftmodule/arm64-apple-macos.swiftmodule /Users/runner/work/_temp/tools/dd/Build/Intermediates.noindex/Underbook.build/Release/Underbook\ Extension\ (macOS).build/Objects-normal/arm64/Underbook_Extension.swiftmodule (in target 'Underbook Extension (macOS)' from project 'Underbook')
+    cd /Users/runner/work/safari-extension-check/safari-extension-check/versions/main/ios-safari/Underbook
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/runner/work/_temp/tools/dd/Build/Intermediates.noindex/Underbook.build/Release/Underbook\ Extension\ \(macOS\).build/Objects-normal/arm64/Underbook_Extension.swiftmodule /Users/runner/work/_temp/tools/dd/Build/Products/Release/Underbook_Extension.swiftmodule/arm64-apple-macos.swiftmodule
+
+Copy /Users/runner/work/_temp/tools/dd/Build/Products/Release/Underbook_Extension.swiftmodule/arm64-apple-macos.swiftdoc /Users/runner/work/_temp/tools/dd/Build/Intermediates.noindex/Underbook.build/Release/Underbook\ Extension\ (macOS).build/Objects-normal/arm64/Underbook_Extension.swiftdoc (in target 'Underbook Extension (macOS)' from project 'Underbook')
+    cd /Users/runner/work/safari-extension-check/safari-extension-check/versions/main/ios-safari/Underbook
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/runner/work/_temp/tools/dd/Build/Intermediates.noindex/Underbook.build/Release/Underbook\ Extension\ \(macOS\).build/Objects-normal/arm64/Underbook_Extension.swiftdoc /Users/runner/work/_temp/tools/dd/Build/Products/Release/Underbook_Extension.swiftmodule/arm64-apple-macos.swiftdoc
+
+Copy /Users/runner/work/_temp/tools/dd/Build/Products/Release/Underbook_Extension.swiftmodule/arm64-apple-macos.abi.json /Users/runner/work/_temp/tools/dd/Build/Intermediates.noindex/Underbook.build/Release/Underbook\ Extension\ (macOS).build/Objects-normal/arm64/Underbook_Extension.abi.json (in target 'Underbook Extension (macOS)' from project 'Underbook')
+    cd /Users/runner/work/safari-extension-check/safari-extension-check/versions/main/ios-safari/Underbook
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/runner/work/_temp/tools/dd/Build/Intermediates.noindex/Underbook.build/Release/Underbook\ Extension\ \(macOS\).build/Objects-normal/arm64/Underbook_Extension.abi.json /Users/runner/work/_temp/tools/dd/Build/Products/Release/Underbook_Extension.swiftmodule/arm64-apple-macos.abi.json
+
+Copy /Users/runner/work/_temp/tools/dd/Build/Products/Release/Underbook_Extension.swiftmodule/Project/arm64-apple-macos.swiftsourceinfo /Users/runner/work/_temp/tools/dd/Build/Intermediates.noindex/Underbook.build/Release/Underbook\ Extension\ (macOS).build/Objects-normal/arm64/Underbook_Extension.swiftsourceinfo (in target 'Underbook Extension (macOS)' from project 'Underbook')
+    cd /Users/runner/work/safari-extension-check/safari-extension-check/versions/main/ios-safari/Underbook
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/runner/work/_temp/tools/dd/Build/Intermediates.noindex/Underbook.build/Release/Underbook\ Extension\ \(macOS\).build/Objects-normal/arm64/Underbook_Extension.swiftsourceinfo /Users/runner/work/_temp/tools/dd/Build/Products/Release/Underbook_Extension.swiftmodule/Project/arm64-apple-macos.swiftsourceinfo
+
+Ld /Users/runner/work/_temp/tools/dd/Build/Products/Release/Underbook\ Extension.appex/Contents/MacOS/Underbook\ Extension normal (in target 'Underbook Extension (macOS)' from project 'Underbook')
+    cd /Users/runner/work/safari-extension-check/safari-extension-check/versions/main/ios-safari/Underbook
+    /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -Xlinker -reproducible -target arm64-apple-macos12.0 -isysroot /Applications/Xcode_26.3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.2.sdk -Os -L/Users/runner/work/_temp/tools/dd/Build/Intermediates.noindex/EagerLinkingTBDs/Release -L/Users/runner/work/_temp/tools/dd/Build/Products/Release -F/Users/runner/work/_temp/tools/dd/Build/Intermediates.noindex/EagerLinkingTBDs/Release -F/Users/runner/work/_temp/tools/dd/Build/Products/Release -filelist /Users/runner/work/_temp/tools/dd/Build/Intermediates.noindex/Underbook.build/Release/Underbook\ Extension\ \(macOS\).build/Objects-normal/arm64/Underbook\ Extension.LinkFileList -Xlinker -rpath -Xlinker /usr/lib/swift -Xlinker -rpath -Xlinker @executable_path/../Frameworks -Xlinker -rpath -Xlinker @executable_path/../../../../Frameworks -Xlinker -object_path_lto -Xlinker /Users/runner/work/_temp/tools/dd/Build/Intermediates.noindex/Underbook.build/Release/Underbook\ Extension\ \(macOS\).build/Objects-normal/arm64/Underbook\ Extension_lto.o -Xlinker -dependency_info -Xlinker /Users/runner/work/_temp/tools/dd/Build/Intermediates.noindex/Underbook.build/Release/Underbook\ Extension\ \(macOS\).build/Objects-normal/arm64/Underbook\ Extension_dependency_info.dat -e _NSExtensionMain -fapplication-extension -fobjc-link-runtime -L/Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/macosx -L/usr/lib/swift -Xlinker -add_ast_path -Xlinker /Users/runner/work/_temp/tools/dd/Build/Intermediates.noindex/Underbook.build/Release/Underbook\ Extension\ \(macOS\).build/Objects-normal/arm64/Underbook_Extension.swiftmodule @/Users/runner/work/_temp/tools/dd/Build/Intermediates.noindex/Underbook.build/Release/Underbook\ Extension\ \(macOS\).build/Objects-normal/arm64/Underbook_Extension-linker-args.resp -framework SafariServices -Xlinker -no_adhoc_codesign -o /Users/runner/work/_temp/tools/dd/Build/Products/Release/Underbook\ Extension.appex/Contents/MacOS/Underbook\ Extension
+
+ProcessProductPackaging "" /Users/runner/work/_temp/tools/dd/Build/Intermediates.noindex/Underbook.build/Release/Underbook\ (macOS).build/Underbook.app.xcent (in target 'Underbook (macOS)' from project 'Underbook')
+    cd /Users/runner/work/safari-extension-check/safari-extension-check/versions/main/ios-safari/Underbook
+    
+    Entitlements:
+    
+    {
+    "com.apple.security.app-sandbox" = 1;
+    "com.apple.security.files.user-selected.read-only" = 1;
+    "com.apple.security.get-task-allow" = 1;
+    "com.apple.security.network.client" = 1;
+}
+    
+    builtin-productPackagingUtility -entitlements -format xml -o /Users/runner/work/_temp/tools/dd/Build/Intermediates.noindex/Underbook.build/Release/Underbook\ \(macOS\).build/Underbook.app.xcent
+
+ProcessProductPackagingDER /Users/runner/work/_temp/tools/dd/Build/Intermediates.noindex/Underbook.build/Release/Underbook\ (macOS).build/Underbook.app.xcent /Users/runner/work/_temp/tools/dd/Build/Intermediates.noindex/Underbook.build/Release/Underbook\ (macOS).build/Underbook.app.xcent.der (in target 'Underbook (macOS)' from project 'Underbook')
+    cd /Users/runner/work/safari-extension-check/safari-extension-check/versions/main/ios-safari/Underbook
+    /usr/bin/derq query -f xml -i /Users/runner/work/_temp/tools/dd/Build/Intermediates.noindex/Underbook.build/Release/Underbook\ \(macOS\).build/Underbook.app.xcent -o /Users/runner/work/_temp/tools/dd/Build/Intermediates.noindex/Underbook.build/Release/Underbook\ \(macOS\).build/Underbook.app.xcent.der --raw
+
+MkDir /Users/runner/work/_temp/tools/dd/Build/Intermediates.noindex/Underbook.build/Release/Underbook\ (macOS).build/assetcatalog_output/unthinned (in target 'Underbook (macOS)' from project 'Underbook')
+    cd /Users/runner/work/safari-extension-check/safari-extension-check/versions/main/ios-safari/Underbook
+    /bin/mkdir -p /Users/runner/work/_temp/tools/dd/Build/Intermediates.noindex/Underbook.build/Release/Underbook\ \(macOS\).build/assetcatalog_output/unthinned
+
+MkDir /Users/runner/work/_temp/tools/dd/Build/Intermediates.noindex/Underbook.build/Release/Underbook\ (macOS).build/assetcatalog_output/thinned (in target 'Underbook (macOS)' from project 'Underbook')
+    cd /Users/runner/work/safari-extension-check/safari-extension-check/versions/main/ios-safari/Underbook
+    /bin/mkdir -p /Users/runner/work/_temp/tools/dd/Build/Intermediates.noindex/Underbook.build/Release/Underbook\ \(macOS\).build/assetcatalog_output/thinned
+
+GenerateAssetSymbols /Users/runner/work/safari-extension-check/safari-extension-check/versions/main/ios-safari/Underbook/Shared\ (App)/Assets.xcassets (in target 'Underbook (macOS)' from project 'Underbook')
+    cd /Users/runner/work/safari-extension-check/safari-extension-check/versions/main/ios-safari/Underbook
+    /Applications/Xcode_26.3.app/Contents/Developer/usr/bin/actool /Users/runner/work/safari-extension-check/safari-extension-check/versions/main/ios-safari/Underbook/Shared\ \(App\)/Assets.xcassets --compile /Users/runner/work/_temp/tools/dd/Build/Products/Release/Underbook.app/Contents/Resources --output-format human-readable-text --notices --warnings --export-dependency-info /Users/runner/work/_temp/tools/dd/Build/Intermediates.noindex/Underbook.build/Release/Underbook\ \(macOS\).build/assetcatalog_dependencies --output-partial-info-plist /Users/runner/work/_temp/tools/dd/Build/Intermediates.noindex/Underbook.build/Release/Underbook\ \(macOS\).build/assetcatalog_generated_info.plist --app-icon AppIcon --accent-color AccentColor --enable-on-demand-resources NO --development-region en --target-device mac --minimum-deployment-target 12.0 --platform macosx --bundle-identifier co.underbook.safari --generate-swift-asset-symbols /Users/runner/work/_temp/tools/dd/Build/Intermediates.noindex/Underbook.build/Release/Underbook\ \(macOS\).build/DerivedSources/GeneratedAssetSymbols.swift --generate-objc-asset-symbols /Users/runner/work/_temp/tools/dd/Build/Intermediates.noindex/Underbook.build/Release/Underbook\ \(macOS\).build/DerivedSources/GeneratedAssetSymbols.h --generate-asset-symbol-index /Users/runner/work/_temp/tools/dd/Build/Intermediates.noindex/Underbook.build/Release/Underbook\ \(macOS\).build/DerivedSources/GeneratedAssetSymbols-Index.plist
+/* com.apple.actool.compilation-results */
+/Users/runner/work/_temp/tools/dd/Build/Intermediates.noindex/Underbook.build/Release/Underbook (macOS).build/DerivedSources/GeneratedAssetSymbols-Index.plist
+/Users/runner/work/_temp/tools/dd/Build/Intermediates.noindex/Underbook.build/Release/Underbook (macOS).build/DerivedSources/GeneratedAssetSymbols.h
+/Users/runner/work/_temp/tools/dd/Build/Intermediates.noindex/Underbook.build/Release/Underbook (macOS).build/DerivedSources/GeneratedAssetSymbols.swift
+
+
+CompileAssetCatalogVariant thinned /Users/runner/work/_temp/tools/dd/Build/Products/Release/Underbook.app/Contents/Resources /Users/runner/work/safari-extension-check/safari-extension-check/versions/main/ios-safari/Underbook/Shared\ (App)/Assets.xcassets (in target 'Underbook (macOS)' from project 'Underbook')
+    cd /Users/runner/work/safari-extension-check/safari-extension-check/versions/main/ios-safari/Underbook
+    /Applications/Xcode_26.3.app/Contents/Developer/usr/bin/actool /Users/runner/work/safari-extension-check/safari-extension-check/versions/main/ios-safari/Underbook/Shared\ \(App\)/Assets.xcassets --compile /Users/runner/work/_temp/tools/dd/Build/Intermediates.noindex/Underbook.build/Release/Underbook\ \(macOS\).build/assetcatalog_output/thinned --output-format human-readable-text --notices --warnings --export-dependency-info /Users/runner/work/_temp/tools/dd/Build/Intermediates.noindex/Underbook.build/Release/Underbook\ \(macOS\).build/assetcatalog_dependencies_thinned --output-partial-info-plist /Users/runner/work/_temp/tools/dd/Build/Intermediates.noindex/Underbook.build/Release/Underbook\ \(macOS\).build/assetcatalog_generated_info.plist_thinned --app-icon AppIcon --accent-color AccentColor --enable-on-demand-resources NO --development-region en --target-device mac --minimum-deployment-target 12.0 --platform macosx
+dyld[2400]: symbol '_kFigCaptionRegionDisplayAlign_Before' missing from root that overrides /System/Library/Frameworks/CoreMedia.framework/Versions/A/CoreMedia. Use of that symbol in /System/Library/PrivateFrameworks/AVFCore.framework/Versions/A/AVFCore is being set to 0xBAD4007.
+dyld[2400]: symbol '_kFigCaptionRegionDisplayAlign_After' missing from root that overrides /System/Library/Frameworks/CoreMedia.framework/Versions/A/CoreMedia. Use of that symbol in /System/Library/PrivateFrameworks/AVFCore.framework/Versions/A/AVFCore is being set to 0xBAD4007.
+dyld[2400]: symbol '_kFigCaptionRegionDisplayAlign_Center' missing from root that overrides /System/Library/Frameworks/CoreMedia.framework/Versions/A/CoreMedia. Use of that symbol in /System/Library/PrivateFrameworks/AVFCore.framework/Versions/A/AVFCore is being set to 0xBAD4007.
+dyld[2400]: symbol '_kFigCaptionTextAlign_Start' missing from root that overrides /System/Library/Frameworks/CoreMedia.framework/Versions/A/CoreMedia. Use of that symbol in /System/Library/PrivateFrameworks/AVFCore.framework/Versions/A/AVFCore is being set to 0xBAD4007.
+dyld[2400]: symbol '_kFigCaptionTextAlign_End' missing from root that overrides /System/Library/Frameworks/CoreMedia.framework/Versions/A/CoreMedia. Use of that symbol in /System/Library/PrivateFrameworks/AVFCore.framework/Versions/A/AVFCore is being set to 0xBAD4007.
+dyld[2400]: symbol '_kFigCaptionTextAlign_Center' missing from root that overrides /System/Library/Frameworks/CoreMedia.framework/Versions/A/CoreMedia. Use of that symbol in /System/Library/PrivateFrameworks/AVFCore.framework/Versions/A/AVFCore is being set to 0xBAD4007.
+dyld[2400]: symbol '_kFigCaptionTextAlign_Left' missing from root that overrides /System/Library/Frameworks/CoreMedia.framework/Versions/A/CoreMedia. Use of that symbol in /System/Library/PrivateFrameworks/AVFCore.framework/Versions/A/AVFCore is being set to 0xBAD4007.
+dyld[2400]: symbol '_kFigCaptionTextAlign_Right' missing from root that overrides /System/Library/Frameworks/CoreMedia.framework/Versions/A/CoreMedia. Use of that symbol in /System/Library/PrivateFrameworks/AVFCore.framework/Versions/A/AVFCore is being set to 0xBAD4007.
+dyld[2400]: symbol '_kFigEndpointNotification_AuthenticationSucceeded' missing from root that overrides /System/Library/Frameworks/CoreMedia.framework/Versions/A/CoreMedia. Use of that symbol in /System/Library/PrivateFrameworks/AVFCore.framework/Versions/A/AVFCore is being set to 0xBAD4007.
+dyld[2400]: symbol '_kFigEndpointNotification_iOSUIRequested' missing from root that overrides /System/Library/Frameworks/CoreMedia.framework/Versions/A/CoreMedia. Use of that symbol in /System/Library/PrivateFrameworks/AVFCore.framework/Versions/A/AVFCore is being set to 0xBAD4007.
+dyld[2400]: symbol '_kFigEndpointNotification_SiriRequested' missing from root that overrides /System/Library/Frameworks/CoreMedia.framework/Versions/A/CoreMedia. Use of that symbol in /System/Library/PrivateFrameworks/AVFCore.framework/Versions/A/AVFCore is being set to 0xBAD4007.
+dyld[2400]: symbol '_kFigEndPointNotification_EnhancedSiriParametersChanged' missing from root that overrides /System/Library/Frameworks/CoreMedia.framework/Versions/A/CoreMedia. Use of that symbol in /System/Library/PrivateFrameworks/AVFCore.framework/Versions/A/AVFCore is being set to 0xBAD4007.
+dyld[2400]: symbol '_kFigEndpointNotification_NightModeChanged' missing from root that overrides /System/Library/Frameworks/CoreMedia.framework/Versions/A/CoreMedia. Use of that symbol in /System/Library/PrivateFrameworks/AVFCore.framework/Versions/A/AVFCore is being set to 0xBAD4007.
+dyld[2400]: symbol '_kFigEndpointNotification_LimitedUIChanged' missing from root that overrides /System/Library/Frameworks/CoreMedia.framework/Versions/A/CoreMedia. Use of that symbol in /System/Library/PrivateFrameworks/AVFCore.framework/Versions/A/AVFCore is being set to 0xBAD4007.
+dyld[2400]: symbol '_kFigEndpointNotification_PerformanceReportPosted' missing from root that overrides /System/Library/Frameworks/CoreMedia.framework/Versions/A/CoreMedia. Use of that symbol in /System/Library/PrivateFrameworks/AVFCore.framework/Versions/A/AVFCore is being set to 0xBAD4007.
+dyld[2400]: symbol '_kFigEndpointNotification_UnhandledRemoteEvent' missing from root that overrides /System/Library/Frameworks/CoreMedia.framework/Versions/A/CoreMedia. Use of that symbol in /System/Library/PrivateFrameworks/AVFCore.framework/Versions/A/AVFCore is being set to 0xBAD4007.
+dyld[2400]: symbol '_kFigEndpointNotification_CarPlayTest' missing from root that overrides /System/Library/Frameworks/CoreMedia.framework/Versions/A/CoreMedia. Use of that symbol in /System/Library/PrivateFrameworks/AVFCore.framework/Versions/A/AVFCore is being set to 0xBAD4007.
+dyld[2400]: symbol '_kFigVideoQueueNotification_NowBelowLowWaterLevel' missing from root that overrides /System/Library/Frameworks/MediaToolbox.framework/Versions/A/MediaToolbox. Use of that symbol in /System/Library/PrivateFrameworks/AVFCore.framework/Versions/A/AVFCore is being set to 0xBAD4007.
+dyld[2400]: symbol '_kFigVideoQueueNotification_DecodeError' missing from root that overrides /System/Library/Frameworks/MediaToolbox.framework/Versions/A/MediaToolbox. Use of that symbol in /System/Library/PrivateFrameworks/AVFCore.framework/Versions/A/AVFCore is being set to 0xBAD4007.
+dyld[2400]: symbol '_kFigVideoQueueNotification_Failed' missing from root that overrides /System/Library/Frameworks/MediaToolbox.framework/Versions/A/MediaToolbox. Use of that symbol in /System/Library/PrivateFrameworks/AVFCore.framework/Versions/A/AVFCore is being set to 0xBAD4007.
+dyld[2400]: symbol '_kFigVideoQueueNotification_ExternalProtectionStatusChanged' missing from root that overrides /System/Library/Frameworks/MediaToolbox.framework/Versions/A/MediaToolbox. Use of that symbol in /System/Library/PrivateFrameworks/AVFCore.framework/Versions/A/AVFCore is being set to 0xBAD4007.
+dyld[2400]: symbol '_kFigVideoQueueNotification_FlushComplete' missing from root that overrides /System/Library/Frameworks/MediaToolbox.framework/Versions/A/MediaToolbox. Use of that symbol in /System/Library/PrivateFrameworks/AVFCore.framework/Versions/A/AVFCore is being set to 0xBAD4007.
+dyld[2400]: symbol '_kFigVideoQueueNotification_CompletedDecodeForPreroll' missing from root that overrides /System/Library/Frameworks/MediaToolbox.framework/Versions/A/MediaToolbox. Use of that symbol in /System/Library/PrivateFrameworks/AVFCore.framework/Versions/A/AVFCore is being set to 0xBAD4007.
+dyld[2400]: symbol '_kFigVideoQueueNotification_FirstVideoFrameEnqueued' missing from root that overrides /System/Library/Frameworks/MediaToolbox.framework/Versions/A/MediaToolbox. Use of that symbol in /System/Library/PrivateFrameworks/AVFCore.framework/Versions/A/AVFCore is being set to 0xBAD4007.
+dyld[2400]: symbol '_kFigVideoQueueNotification_LostDecoderState' missing from root that overrides /System/Library/Frameworks/MediaToolbox.framework/Versions/A/MediaToolbox. Use of that symbol in /System/Library/PrivateFrameworks/AVFCore.framework/Versions/A/AVFCore is being set to 0xBAD4007.
+dyld[2400]: symbol '_OBJC_CLASS_$_FigBaseCALayer' missing from root that overrides /System/Library/Frameworks/MediaToolbox.framework/Versions/A/MediaToolbox. Use of that symbol in /System/Library/PrivateFrameworks/AVFCore.framework/Versions/A/AVFCore is being set to 0xBAD4007.
+dyld[2400]: symbol '_OBJC_METACLASS_$_FigBaseCALayer' missing from root that overrides /System/Library/Frameworks/MediaToolbox.framework/Versions/A/MediaToolbox. Use of that symbol in /System/Library/PrivateFrameworks/AVFCore.framework/Versions/A/AVFCore is being set to 0xBAD4007.
+/* com.apple.actool.compilation-results */
+/Users/runner/work/_temp/tools/dd/Build/Intermediates.noindex/Underbook.build/Release/Underbook (macOS).build/assetcatalog_generated_info.plist_thinned
+/Users/runner/work/_temp/tools/dd/Build/Intermediates.noindex/Underbook.build/Release/Underbook (macOS).build/assetcatalog_output/thinned/AppIcon.icns
+/Users/runner/work/_temp/tools/dd/Build/Intermediates.noindex/Underbook.build/Release/Underbook (macOS).build/assetcatalog_output/thinned/Assets.car
+
+
+SwiftDriver Underbook\ (macOS) normal arm64 com.apple.xcode.tools.swift.compiler (in target 'Underbook (macOS)' from project 'Underbook')
+    cd /Users/runner/work/safari-extension-check/safari-extension-check/versions/main/ios-safari/Underbook
+    builtin-SwiftDriver -- /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name Underbook -O -whole-module-optimization -enforce-exclusivity\=checked @/Users/runner/work/_temp/tools/dd/Build/Intermediates.noindex/Underbook.build/Release/Underbook\ \(macOS\).build/Objects-normal/arm64/Underbook.SwiftFileList -default-isolation\=MainActor -enable-bare-slash-regex -enable-upcoming-feature DisableOutwardActorInference -enable-upcoming-feature InferSendableFromCaptures -enable-upcoming-feature GlobalActorIsolatedTypesUsability -enable-upcoming-feature MemberImportVisibility -enable-upcoming-feature InferIsolatedConformances -enable-upcoming-feature NonisolatedNonsendingByDefault -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode_26.3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.2.sdk -target arm64-apple-macos12.0 -g -module-cache-path /Users/runner/work/_temp/tools/dd/ModuleCache.noindex -Xfrontend -serialize-debugging-options -swift-version 5 -I /Users/runner/work/_temp/tools/dd/Build/Products/Release -F /Users/runner/work/_temp/tools/dd/Build/Products/Release -emit-localized-strings -emit-localized-strings-path /Users/runner/work/_temp/tools/dd/Build/Intermediates.noindex/Underbook.build/Release/Underbook\ \(macOS\).build/Objects-normal/arm64 -c -num-threads 3 -Xcc -ivfsstatcache -Xcc /Users/runner/work/_temp/tools/dd/SDKStatCaches.noindex/macosx26.2-25C58-dc75598d0054f22ec865fa860f139d723a7ae8a47380b252078bfe6190e59ef2.sdkstatcache -output-file-map /Users/runner/work/_temp/tools/dd/Build/Intermediates.noindex/Underbook.build/Release/Underbook\ \(macOS\).build/Objects-normal/arm64/Underbook\ \(macOS\)-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /Users/runner/work/_temp/tools/dd/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /Users/runner/work/_temp/tools/dd/ModuleCache.noindex -sdk-module-cache-path /Users/runner/work/_temp/tools/dd/ModuleCache.noindex -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /Users/runner/work/_temp/tools/dd/Build/Intermediates.noindex/Underbook.build/Release/Underbook\ \(macOS\).build/Objects-normal/arm64/Underbook.swiftmodule -validate-clang-modules-once -clang-build-session-file /Users/runner/work/_temp/tools/dd/ModuleCache.noindex/Session.modulevalidation -Xcc -I/Users/runner/work/_temp/tools/dd/Build/Intermediates.noindex/Underbook.build/Release/Underbook\ \(macOS\).build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /Users/runner/work/_temp/tools/dd/Build/Intermediates.noindex/Underbook.build/Release/Underbook\ \(macOS\).build/Objects-normal/arm64/Underbook\ \(macOS\)_const_extract_protocols.json -Xcc -iquote -Xcc /Users/runner/work/_temp/tools/dd/Build/Intermediates.noindex/Underbook.build/Release/Underbook\ \(macOS\).build/Underbook-generated-files.hmap -Xcc -I/Users/runner/work/_temp/tools/dd/Build/Intermediates.noindex/Underbook.build/Release/Underbook\ \(macOS\).build/Underbook-own-target-headers.hmap -Xcc -I/Users/runner/work/_temp/tools/dd/Build/Intermediates.noindex/Underbook.build/Release/Underbook\ \(macOS\).build/Underbook-all-target-headers.hmap -Xcc -iquote -Xcc /Users/runner/work/_temp/tools/dd/Build/Intermediates.noindex/Underbook.build/Release/Underbook\ \(macOS\).build/Underbook-project-headers.hmap -Xcc -I/Users/runner/work/_temp/tools/dd/Build/Products/Release/include -Xcc -I/Users/runner/work/_temp/tools/dd/Build/Intermediates.noindex/Underbook.build/Release/Underbook\ \(macOS\).build/DerivedSources-normal/arm64 -Xcc -I/Users/runner/work/_temp/tools/dd/Build/Intermediates.noindex/Underbook.build/Release/Underbook\ \(macOS\).build/DerivedSources/arm64 -Xcc -I/Users/runner/work/_temp/tools/dd/Build/Intermediates.noindex/Underbook.build/Release/Underbook\ \(macOS\).build/DerivedSources -emit-objc-header -emit-objc-header-path /Users/runner/work/_temp/tools/dd/Build/Intermediates.noindex/Underbook.build/Release/Underbook\ \(macOS\).build/Objects-normal/arm64/Underbook-Swift.h -working-directory /Users/runner/work/safari-extension-check/safari-extension-check/versions/main/ios-safari/Underbook -no-emit-module-separately-wmo
+
+GenerateDSYMFile /Users/runner/work/_temp/tools/dd/Build/Products/Release/Underbook\ Extension.appex.dSYM /Users/runner/work/_temp/tools/dd/Build/Products/Release/Underbook\ Extension.appex/Contents/MacOS/Underbook\ Extension (in target 'Underbook Extension (macOS)' from project 'Underbook')
+    cd /Users/runner/work/safari-extension-check/safari-extension-check/versions/main/ios-safari/Underbook
+    /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/dsymutil /Users/runner/work/_temp/tools/dd/Build/Products/Release/Underbook\ Extension.appex/Contents/MacOS/Underbook\ Extension -o /Users/runner/work/_temp/tools/dd/Build/Products/Release/Underbook\ Extension.appex.dSYM
+
+ExtractAppIntentsMetadata (in target 'Underbook Extension (macOS)' from project 'Underbook')
+    cd /Users/runner/work/safari-extension-check/safari-extension-check/versions/main/ios-safari/Underbook
+    /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/appintentsmetadataprocessor --toolchain-dir /var/run/com.apple.security.cryptexd/mnt/com.apple.MobileAsset.MetalToolchain-v17.3.7003.10.rLuLJe/Metal.xctoolchain --module-name Underbook_Extension --sdk-root /Applications/Xcode_26.3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.2.sdk --xcode-version 17C529 --platform-family macOS --deployment-target 12.0 --bundle-identifier co.underbook.safari.Extension --output /Users/runner/work/_temp/tools/dd/Build/Products/Release/Underbook\ Extension.appex/Contents/Resources --target-triple arm64-apple-macos12.0 --binary-file /Users/runner/work/_temp/tools/dd/Build/Products/Release/Underbook\ Extension.appex/Contents/MacOS/Underbook\ Extension --dependency-file /Users/runner/work/_temp/tools/dd/Build/Intermediates.noindex/Underbook.build/Release/Underbook\ Extension\ \(macOS\).build/Objects-normal/arm64/Underbook\ Extension_dependency_info.dat --stringsdata-file /Users/runner/work/_temp/tools/dd/Build/Intermediates.noindex/Underbook.build/Release/Underbook\ Extension\ \(macOS\).build/Objects-normal/arm64/ExtractedAppShortcutsMetadata.stringsdata --source-file-list /Users/runner/work/_temp/tools/dd/Build/Intermediates.noindex/Underbook.build/Release/Underbook\ Extension\ \(macOS\).build/Objects-normal/arm64/Underbook\ Extension.SwiftFileList --metadata-file-list /Users/runner/work/_temp/tools/dd/Build/Intermediates.noindex/Underbook.build/Release/Underbook\ Extension\ \(macOS\).build/Underbook\ Extension.DependencyMetadataFileList --static-metadata-file-list /Users/runner/work/_temp/tools/dd/Build/Intermediates.noindex/Underbook.build/Release/Underbook\ Extension\ \(macOS\).build/Underbook\ Extension.DependencyStaticMetadataFileList --swift-const-vals-list /Users/runner/work/_temp/tools/dd/Build/Intermediates.noindex/Underbook.build/Release/Underbook\ Extension\ \(macOS\).build/Objects-normal/arm64/Underbook\ Extension.SwiftConstValuesFileList --compile-time-extraction --deployment-aware-processing --validate-assistant-intents --no-app-shortcuts-localization
+2026-12-24 03:38:56.389 appintentsmetadataprocessor[2488:10985] Starting appintentsmetadataprocessor export
+2026-12-24 03:38:56.392 appintentsmetadataprocessor[2488:10985] warning: Metadata extraction skipped. No AppIntents.framework dependency found.
+
+CodeSign /Users/runner/work/_temp/tools/dd/Build/Products/Release/Underbook\ Extension.appex (in target 'Underbook Extension (macOS)' from project 'Underbook')
+    cd /Users/runner/work/safari-extension-check/safari-extension-check/versions/main/ios-safari/Underbook
+    
+    Signing Identity:     "Sign to Run Locally"
+    
+    /usr/bin/codesign --force --sign - -o runtime --entitlements /Users/runner/work/_temp/tools/dd/Build/Intermediates.noindex/Underbook.build/Release/Underbook\ Extension\ \(macOS\).build/Underbook\ Extension.appex.xcent --timestamp\=none --generate-entitlement-der /Users/runner/work/_temp/tools/dd/Build/Products/Release/Underbook\ Extension.appex
+
+RegisterExecutionPolicyException /Users/runner/work/_temp/tools/dd/Build/Products/Release/Underbook\ Extension.appex (in target 'Underbook Extension (macOS)' from project 'Underbook')
+    cd /Users/runner/work/safari-extension-check/safari-extension-check/versions/main/ios-safari/Underbook
+    builtin-RegisterExecutionPolicyException /Users/runner/work/_temp/tools/dd/Build/Products/Release/Underbook\ Extension.appex
+
+Touch /Users/runner/work/_temp/tools/dd/Build/Products/Release/Underbook\ Extension.appex (in target 'Underbook Extension (macOS)' from project 'Underbook')
+    cd /Users/runner/work/safari-extension-check/safari-extension-check/versions/main/ios-safari/Underbook
+    /usr/bin/touch -c /Users/runner/work/_temp/tools/dd/Build/Products/Release/Underbook\ Extension.appex
+
+CpResource /Users/runner/work/_temp/tools/dd/Build/Products/Release/Underbook.app/Contents/Resources/Style.css /Users/runner/work/safari-extension-check/safari-extension-check/versions/main/ios-safari/Underbook/Shared\ (App)/Resources/Style.css (in target 'Underbook (macOS)' from project 'Underbook')
+    cd /Users/runner/work/safari-extension-check/safari-extension-check/versions/main/ios-safari/Underbook
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks /Users/runner/work/safari-extension-check/safari-extension-check/versions/main/ios-safari/Underbook/Shared\ \(App\)/Resources/Style.css /Users/runner/work/_temp/tools/dd/Build/Products/Release/Underbook.app/Contents/Resources
+
+CpResource /Users/runner/work/_temp/tools/dd/Build/Products/Release/Underbook.app/Contents/Resources/Script.js /Users/runner/work/safari-extension-check/safari-extension-check/versions/main/ios-safari/Underbook/Shared\ (App)/Resources/Script.js (in target 'Underbook (macOS)' from project 'Underbook')
+    cd /Users/runner/work/safari-extension-check/safari-extension-check/versions/main/ios-safari/Underbook
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks /Users/runner/work/safari-extension-check/safari-extension-check/versions/main/ios-safari/Underbook/Shared\ \(App\)/Resources/Script.js /Users/runner/work/_temp/tools/dd/Build/Products/Release/Underbook.app/Contents/Resources
+
+CpResource /Users/runner/work/_temp/tools/dd/Build/Products/Release/Underbook.app/Contents/Resources/Base.lproj/Main.html /Users/runner/work/safari-extension-check/safari-extension-check/versions/main/ios-safari/Underbook/Shared\ (App)/Resources/Base.lproj/Main.html (in target 'Underbook (macOS)' from project 'Underbook')
+    cd /Users/runner/work/safari-extension-check/safari-extension-check/versions/main/ios-safari/Underbook
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks /Users/runner/work/safari-extension-check/safari-extension-check/versions/main/ios-safari/Underbook/Shared\ \(App\)/Resources/Base.lproj/Main.html /Users/runner/work/_temp/tools/dd/Build/Products/Release/Underbook.app/Contents/Resources/Base.lproj
+
+CopyPNGFile /Users/runner/work/_temp/tools/dd/Build/Products/Release/Underbook.app/Contents/Resources/Icon.png /Users/runner/work/safari-extension-check/safari-extension-check/versions/main/ios-safari/Underbook/Shared\ (App)/Resources/Icon.png (in target 'Underbook (macOS)' from project 'Underbook')
+    cd /Users/runner/work/safari-extension-check/safari-extension-check/versions/main/ios-safari/Underbook
+    /Applications/Xcode_26.3.app/Contents/Developer/usr/bin/copypng /Users/runner/work/safari-extension-check/safari-extension-check/versions/main/ios-safari/Underbook/Shared\ \(App\)/Resources/Icon.png /Users/runner/work/_temp/tools/dd/Build/Products/Release/Underbook.app/Contents/Resources/Icon.png
+
+CompileStoryboard /Users/runner/work/safari-extension-check/safari-extension-check/versions/main/ios-safari/Underbook/macOS\ (App)/Base.lproj/Main.storyboard (in target 'Underbook (macOS)' from project 'Underbook')
+    cd /Users/runner/work/safari-extension-check/safari-extension-check/versions/main/ios-safari/Underbook
+    /Applications/Xcode_26.3.app/Contents/Developer/usr/bin/ibtool --errors --warnings --notices --module Underbook --output-partial-info-plist /Users/runner/work/_temp/tools/dd/Build/Intermediates.noindex/Underbook.build/Release/Underbook\ \(macOS\).build/Base.lproj/Main-SBPartialInfo.plist --auto-activate-custom-fonts --target-device mac --minimum-deployment-target 12.0 --output-format human-readable-text /Users/runner/work/safari-extension-check/safari-extension-check/versions/main/ios-safari/Underbook/macOS\ \(App\)/Base.lproj/Main.storyboard --compilation-directory /Users/runner/work/_temp/tools/dd/Build/Intermediates.noindex/Underbook.build/Release/Underbook\ \(macOS\).build/Base.lproj
+
+LinkAssetCatalog /Users/runner/work/safari-extension-check/safari-extension-check/versions/main/ios-safari/Underbook/Shared\ (App)/Assets.xcassets (in target 'Underbook (macOS)' from project 'Underbook')
+    cd /Users/runner/work/safari-extension-check/safari-extension-check/versions/main/ios-safari/Underbook
+    builtin-linkAssetCatalog --thinned /Users/runner/work/_temp/tools/dd/Build/Intermediates.noindex/Underbook.build/Release/Underbook\ \(macOS\).build/assetcatalog_output/thinned --thinned-dependencies /Users/runner/work/_temp/tools/dd/Build/Intermediates.noindex/Underbook.build/Release/Underbook\ \(macOS\).build/assetcatalog_dependencies_thinned --thinned-info-plist-content /Users/runner/work/_temp/tools/dd/Build/Intermediates.noindex/Underbook.build/Release/Underbook\ \(macOS\).build/assetcatalog_generated_info.plist_thinned --unthinned /Users/runner/work/_temp/tools/dd/Build/Intermediates.noindex/Underbook.build/Release/Underbook\ \(macOS\).build/assetcatalog_output/unthinned --unthinned-dependencies /Users/runner/work/_temp/tools/dd/Build/Intermediates.noindex/Underbook.build/Release/Underbook\ \(macOS\).build/assetcatalog_dependencies_unthinned --unthinned-info-plist-content /Users/runner/work/_temp/tools/dd/Build/Intermediates.noindex/Underbook.build/Release/Underbook\ \(macOS\).build/assetcatalog_generated_info.plist_unthinned --output /Users/runner/work/_temp/tools/dd/Build/Products/Release/Underbook.app/Contents/Resources --plist-output /Users/runner/work/_temp/tools/dd/Build/Intermediates.noindex/Underbook.build/Release/Underbook\ \(macOS\).build/assetcatalog_generated_info.plist
+note: Emplaced /Users/runner/work/_temp/tools/dd/Build/Products/Release/Underbook.app/Contents/Resources/AppIcon.icns (in target 'Underbook (macOS)' from project 'Underbook')
+note: Emplaced /Users/runner/work/_temp/tools/dd/Build/Products/Release/Underbook.app/Contents/Resources/Assets.car (in target 'Underbook (macOS)' from project 'Underbook')
+
+SwiftDriver\ Compilation Underbook\ (macOS) normal arm64 com.apple.xcode.tools.swift.compiler (in target 'Underbook (macOS)' from project 'Underbook')
+    cd /Users/runner/work/safari-extension-check/safari-extension-check/versions/main/ios-safari/Underbook
+    builtin-Swift-Compilation -- /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name Underbook -O -whole-module-optimization -enforce-exclusivity\=checked @/Users/runner/work/_temp/tools/dd/Build/Intermediates.noindex/Underbook.build/Release/Underbook\ \(macOS\).build/Objects-normal/arm64/Underbook.SwiftFileList -default-isolation\=MainActor -enable-bare-slash-regex -enable-upcoming-feature DisableOutwardActorInference -enable-upcoming-feature InferSendableFromCaptures -enable-upcoming-feature GlobalActorIsolatedTypesUsability -enable-upcoming-feature MemberImportVisibility -enable-upcoming-feature InferIsolatedConformances -enable-upcoming-feature NonisolatedNonsendingByDefault -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode_26.3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.2.sdk -target arm64-apple-macos12.0 -g -module-cache-path /Users/runner/work/_temp/tools/dd/ModuleCache.noindex -Xfrontend -serialize-debugging-options -swift-version 5 -I /Users/runner/work/_temp/tools/dd/Build/Products/Release -F /Users/runner/work/_temp/tools/dd/Build/Products/Release -emit-localized-strings -emit-localized-strings-path /Users/runner/work/_temp/tools/dd/Build/Intermediates.noindex/Underbook.build/Release/Underbook\ \(macOS\).build/Objects-normal/arm64 -c -num-threads 3 -Xcc -ivfsstatcache -Xcc /Users/runner/work/_temp/tools/dd/SDKStatCaches.noindex/macosx26.2-25C58-dc75598d0054f22ec865fa860f139d723a7ae8a47380b252078bfe6190e59ef2.sdkstatcache -output-file-map /Users/runner/work/_temp/tools/dd/Build/Intermediates.noindex/Underbook.build/Release/Underbook\ \(macOS\).build/Objects-normal/arm64/Underbook\ \(macOS\)-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /Users/runner/work/_temp/tools/dd/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /Users/runner/work/_temp/tools/dd/ModuleCache.noindex -sdk-module-cache-path /Users/runner/work/_temp/tools/dd/ModuleCache.noindex -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /Users/runner/work/_temp/tools/dd/Build/Intermediates.noindex/Underbook.build/Release/Underbook\ \(macOS\).build/Objects-normal/arm64/Underbook.swiftmodule -validate-clang-modules-once -clang-build-session-file /Users/runner/work/_temp/tools/dd/ModuleCache.noindex/Session.modulevalidation -Xcc -I/Users/runner/work/_temp/tools/dd/Build/Intermediates.noindex/Underbook.build/Release/Underbook\ \(macOS\).build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /Users/runner/work/_temp/tools/dd/Build/Intermediates.noindex/Underbook.build/Release/Underbook\ \(macOS\).build/Objects-normal/arm64/Underbook\ \(macOS\)_const_extract_protocols.json -Xcc -iquote -Xcc /Users/runner/work/_temp/tools/dd/Build/Intermediates.noindex/Underbook.build/Release/Underbook\ \(macOS\).build/Underbook-generated-files.hmap -Xcc -I/Users/runner/work/_temp/tools/dd/Build/Intermediates.noindex/Underbook.build/Release/Underbook\ \(macOS\).build/Underbook-own-target-headers.hmap -Xcc -I/Users/runner/work/_temp/tools/dd/Build/Intermediates.noindex/Underbook.build/Release/Underbook\ \(macOS\).build/Underbook-all-target-headers.hmap -Xcc -iquote -Xcc /Users/runner/work/_temp/tools/dd/Build/Intermediates.noindex/Underbook.build/Release/Underbook\ \(macOS\).build/Underbook-project-headers.hmap -Xcc -I/Users/runner/work/_temp/tools/dd/Build/Products/Release/include -Xcc -I/Users/runner/work/_temp/tools/dd/Build/Intermediates.noindex/Underbook.build/Release/Underbook\ \(macOS\).build/DerivedSources-normal/arm64 -Xcc -I/Users/runner/work/_temp/tools/dd/Build/Intermediates.noindex/Underbook.build/Release/Underbook\ \(macOS\).build/DerivedSources/arm64 -Xcc -I/Users/runner/work/_temp/tools/dd/Build/Intermediates.noindex/Underbook.build/Release/Underbook\ \(macOS\).build/DerivedSources -emit-objc-header -emit-objc-header-path /Users/runner/work/_temp/tools/dd/Build/Intermediates.noindex/Underbook.build/Release/Underbook\ \(macOS\).build/Objects-normal/arm64/Underbook-Swift.h -working-directory /Users/runner/work/safari-extension-check/safari-extension-check/versions/main/ios-safari/Underbook -no-emit-module-separately-wmo
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/tools/dd/ModuleCache.noindex/_SwiftConcurrencyShims-8USM13GBPLZ8STHEOQPKRY94C.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/tools/dd/ModuleCache.noindex/_AvailabilityInternal-BOBZBCZSD3HLQGJCBBH5A3U21.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/tools/dd/ModuleCache.noindex/_Builtin_stdbool-A878GLLZGZX6OWIULAM476SNW.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/tools/dd/ModuleCache.noindex/DeveloperToolsSupport-CMKY51EB9C96KDY2UWQCO7KQ6.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/tools/dd/ModuleCache.noindex/ptrauth-ACITMQHKGUCBX3C8PUF6PNXWN.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/tools/dd/ModuleCache.noindex/ptrcheck-2GAJU2945P4DR7V12CV4U4H4M.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/tools/dd/ModuleCache.noindex/_Builtin_stddef-62KJMZMEMHWH9S0XIB6E4SY0F.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/tools/dd/ModuleCache.noindex/_Builtin_float-7AH3DVTD9IEA8QYIEKB11HRCH.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/tools/dd/ModuleCache.noindex/_DarwinFoundation1-CKGHNMHZ60QOXZ1LPGF5UV8TQ.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/tools/dd/ModuleCache.noindex/_Builtin_stdarg-6WTHU6KNLGNO9YPNU3EQB8B8D.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/tools/dd/ModuleCache.noindex/SwiftShims-9VXIC1JUXCEM0LWRIQKTJK4P6.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/tools/dd/ModuleCache.noindex/_Builtin_limits-ARUJ29O9O4D8IOLNMFYUJN3L9.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/tools/dd/ModuleCache.noindex/_DarwinFoundation2-73PO3E3WN4CBDFHH5CBYG5L87.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/tools/dd/ModuleCache.noindex/ExtensionFoundation-2WCPZDTA9P2I2RX3SLBEOIK19.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/tools/dd/ModuleCache.noindex/_Builtin_tgmath-BA5FZKLAEGYXVWC7GMI7IEJX0.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/tools/dd/ModuleCache.noindex/_Builtin_stdint-AHI1QIURXFRG5688OE6KFHNRP.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/tools/dd/ModuleCache.noindex/sys_types-56YTDHNGZ8TKA2XI51EFD81QP.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/tools/dd/ModuleCache.noindex/libDER-3MTRG718STQV4H0PECMVEETPL.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/tools/dd/ModuleCache.noindex/_Builtin_stdatomic-1A27YQK3NSGZR3OI2V0RNE0N9.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/tools/dd/ModuleCache.noindex/_Builtin_intrinsics-DIJTFVSXKJQ8E9E8EGZP2EM3K.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/tools/dd/ModuleCache.noindex/_DarwinFoundation3-35GKRX7Z9KYE3ENSB17S9GH6S.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/tools/dd/ModuleCache.noindex/OpenGL-5NM4DU7WK8TOC8U2DCF8S42MV.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/tools/dd/ModuleCache.noindex/_Builtin_inttypes-BPFKP4M22Y65S2T2ZAFJZ0PVF.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/tools/dd/ModuleCache.noindex/simd-11SBWHBYCLCL2JFCMNS11VH17.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/tools/dd/ModuleCache.noindex/Darwin-2NA1I43GZ6ABC950L4MH64MCK.pcm
+
+LinkStoryboards (in target 'Underbook (macOS)' from project 'Underbook')
+    cd /Users/runner/work/safari-extension-check/safari-extension-check/versions/main/ios-safari/Underbook
+    /Applications/Xcode_26.3.app/Contents/Developer/usr/bin/ibtool --errors --warnings --notices --module Underbook --target-device mac --minimum-deployment-target 12.0 --output-format human-readable-text --link /Users/runner/work/_temp/tools/dd/Build/Products/Release/Underbook.app/Contents/Resources /Users/runner/work/_temp/tools/dd/Build/Intermediates.noindex/Underbook.build/Release/Underbook\ \(macOS\).build/Base.lproj/Main.storyboardc
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/tools/dd/ModuleCache.noindex/Spatial-6XKENJK18AMHRGH1CPNXEI13H.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/tools/dd/ModuleCache.noindex/launch-56DGDTEBO91Y6XTH8PYG6JO0O.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/tools/dd/ModuleCache.noindex/libkern-1T0ASWY0Z98411OAKAJEKEFT4.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/tools/dd/ModuleCache.noindex/CUPS-DKGQ657X4HHZKJH782G4CAEGS.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/tools/dd/ModuleCache.noindex/MachO-DAV2VSMNBLEMQMRD2XRGWJDYR.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/tools/dd/ModuleCache.noindex/ObjectiveC-DB62HUJ1IAM4EY8OJFK12QS48.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/tools/dd/ModuleCache.noindex/os_object-7789CT02SFEW60RDDU79D28N9.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/tools/dd/ModuleCache.noindex/os_workgroup-EWRHPV7H2VOA08KBJXTJJTFJ5.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/tools/dd/ModuleCache.noindex/Dispatch-4TRQFH7P6G0GTKD2SBS5FET5J.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/tools/dd/ModuleCache.noindex/CoreFoundation-8N01SA2O38J978UDN39KNZJG7.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/tools/dd/ModuleCache.noindex/XPC-437DIBZ7XAE95ZA7LX6KJGWV6.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/tools/dd/ModuleCache.noindex/dnssd-DVLF9CVEB8E8RVITH92I7Z0WL.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/tools/dd/ModuleCache.noindex/os-6RD37H1OHAECJ9DU498KXI4JJ.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/tools/dd/ModuleCache.noindex/Security-891LEPRT6SIW95X3IV48SUWY6.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/tools/dd/ModuleCache.noindex/CFNetwork-5U25T3PD0N4D9W4Q9XLG84RRI.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/tools/dd/ModuleCache.noindex/IOKit-EDBUEW5CE4MD06MQZ92FGQIDA.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/tools/dd/ModuleCache.noindex/ColorSync-BZJIZ15I2KC0XFN5R4LJIVJG6.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/tools/dd/ModuleCache.noindex/CoreGraphics-15SPPEWG84WE4J1UMJK8SPF61.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/tools/dd/ModuleCache.noindex/DiskArbitration-3AD3AFGAKQMRG4LLQNSV8D0QU.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/tools/dd/ModuleCache.noindex/CoreServices-BGU3MKI0PLBMU4QYI1QG09VK8.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/tools/dd/ModuleCache.noindex/CoreText-5BWAHGBOGDRKSBEE6CN0OB1ZG.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/tools/dd/ModuleCache.noindex/ImageIO-D17TFNRZ26WMZLZP5N7BEP32G.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/tools/dd/ModuleCache.noindex/Foundation-E9ZKRJC38RP6SY6XK5NKRPZ9H.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/tools/dd/ModuleCache.noindex/UniformTypeIdentifiers-8WES7S0LTXVXBAWQQL151P4QU.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/tools/dd/ModuleCache.noindex/IOSurface-28F24X7OFU1DHVZ9N4E87CWJ1.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/tools/dd/ModuleCache.noindex/CoreTransferable-866V7PB5O8J6A7EGTFQ6F6LZX.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/tools/dd/ModuleCache.noindex/JavaScriptCore-4H9IOCMNYTLAIF0F74XRZNCMR.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/tools/dd/ModuleCache.noindex/Network-15L0ENWPISWOT2J2Y9TXPVWZZ.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/tools/dd/ModuleCache.noindex/Accessibility-CXIHJSTZZ4C5XSKJ1PC7Z242X.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/tools/dd/ModuleCache.noindex/Metal-BZCU63S9O4ZUKV8I2TASNELBK.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/tools/dd/ModuleCache.noindex/Symbols-92WD3KH73QK7VZRONWJTFK635.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/tools/dd/ModuleCache.noindex/ApplicationServices-8S4FFD8E7GPQ0LRSDDLC70C3L.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/tools/dd/ModuleCache.noindex/CoreData-3RBHWP1BMY0158C7JKD07AI79.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/tools/dd/ModuleCache.noindex/BackgroundAssets-7J3CINE6L9CIZN4BFTSXH9P0W.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/tools/dd/ModuleCache.noindex/DataDetection-E104KMCCD2ZOU7F9HD5LO439Y.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/tools/dd/ModuleCache.noindex/OSLog-Y9KTXZJOG51HGVECP3F08X24.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/tools/dd/ModuleCache.noindex/LocalAuthentication-C50IH756YU7K744TOQXVRW4K5.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/tools/dd/ModuleCache.noindex/CoreVideo-EKWY15HWH28YUA2SDEGUMIG9D.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/tools/dd/ModuleCache.noindex/QuartzCore-32O536NK3ZU3RKD2C292OW4BW.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/tools/dd/ModuleCache.noindex/CoreImage-G8WFE7U9BN5VO2Z7L89EXEA8.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/tools/dd/ModuleCache.noindex/SwiftUICore-736G20XJZO553K3SO4AN3MRD8.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/tools/dd/ModuleCache.noindex/AppKit-3Y3KT9DCC6K00HIDON5TF17BQ.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/tools/dd/ModuleCache.noindex/Cocoa-7U9YS5AGVQ3VHZXSJ3AIFZ0NM.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/tools/dd/ModuleCache.noindex/SafariServices-47GY4UJLETTV2G68OUOOEDSPG.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/tools/dd/ModuleCache.noindex/StoreKit-8G6TRFQUVXPPGIDQ78HL4BNT0.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/tools/dd/ModuleCache.noindex/SwiftUI-9BC62PHUFV6XS13FUZMTOFHWT.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/tools/dd/ModuleCache.noindex/WebKit-AXL4CV94LANFIW3U0ZW7BGS4Y.pcm
+
+SwiftCompile normal arm64 Compiling\ ViewController.swift,\ AppDelegate.swift,\ GeneratedAssetSymbols.swift /Users/runner/work/safari-extension-check/safari-extension-check/versions/main/ios-safari/Underbook/Shared\ (App)/ViewController.swift /Users/runner/work/safari-extension-check/safari-extension-check/versions/main/ios-safari/Underbook/macOS\ (App)/AppDelegate.swift /Users/runner/work/_temp/tools/dd/Build/Intermediates.noindex/Underbook.build/Release/Underbook\ (macOS).build/DerivedSources/GeneratedAssetSymbols.swift /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/macosx/prebuilt-modules/26.2/XPC.swiftmodule/arm64e-apple-macos.swiftmodule /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/macosx/prebuilt-modules/26.2/_DarwinFoundation2.swiftmodule/arm64e-apple-macos.swiftmodule /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/macosx/prebuilt-modules/26.2/CryptoKit.swiftmodule/arm64e-apple-macos.swiftmodule /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/macosx/prebuilt-modules/26.2/Combine.swiftmodule/arm64e-apple-macos.swiftmodule /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/macosx/prebuilt-modules/26.2/BackgroundAssets.swiftmodule/arm64e-apple-macos.swiftmodule /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/macosx/prebuilt-modules/26.2/Distributed.swiftmodule/arm64e-apple-macos.swiftmodule /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/macosx/prebuilt-modules/26.2/DataDetection.swiftmodule/arm64e-apple-macos.swiftmodule /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/macosx/prebuilt-modules/26.2/Dispatch.swiftmodule/arm64e-apple-macos.swiftmodule /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/macosx/prebuilt-modules/26.2/_DarwinFoundation1.swiftmodule/arm64e-apple-macos.swiftmodule /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/macosx/prebuilt-modules/26.2/SafariServices.swiftmodule/arm64e-apple-macos.swiftmodule /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/macosx/prebuilt-modules/26.2/SwiftUI.swiftmodule/arm64e-apple-macos.swiftmodule /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/macosx/prebuilt-modules/26.2/SwiftUICore.swiftmodule/arm64e-apple-macos.swiftmodule /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/macosx/prebuilt-modules/26.2/StoreKit.swiftmodule/arm64e-apple-macos.swiftmodule /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/macosx/prebuilt-modules/26.2/Network.swiftmodule/arm64e-apple-macos.swiftmodule /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/macosx/prebuilt-modules/26.2/Spatial.swiftmodule/arm64e-apple-macos.swiftmodule /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/macosx/prebuilt-modules/26.2/_StringProcessing.swiftmodule/arm64e-apple-macos.swiftmodule /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/macosx/prebuilt-modules/26.2/System.swiftmodule/arm64e-apple-macos.swiftmodule /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/macosx/prebuilt-modules/26.2/IOKit.swiftmodule/arm64e-apple-macos.swiftmodule /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/macosx/prebuilt-modules/26.2/CoreData.swiftmodule/arm64e-apple-macos.swiftmodule /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/macosx/prebuilt-modules/26.2/Darwin.swiftmodule/arm64e-apple-macos.swiftmodule /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/macosx/prebuilt-modules/26.2/Foundation.swiftmodule/arm64e-apple-macos.swiftmodule /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/macosx/prebuilt-modules/26.2/CoreFoundation.swiftmodule/arm64e-apple-macos.swiftmodule /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/macosx/prebuilt-modules/26.2/simd.swiftmodule/arm64e-apple-macos.swiftmodule /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/macosx/prebuilt-modules/26.2/AppKit.swiftmodule/arm64e-apple-macos.swiftmodule /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/macosx/prebuilt-modules/26.2/Accessibility.swiftmodule/arm64e-apple-macos.swiftmodule /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/macosx/prebuilt-modules/26.2/DeveloperToolsSupport.swiftmodule/arm64e-apple-macos.swiftmodule /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/macosx/prebuilt-modules/26.2/CoreText.swiftmodule/arm64e-apple-macos.swiftmodule /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/macosx/prebuilt-modules/26.2/UniformTypeIdentifiers.swiftmodule/arm64e-apple-macos.swiftmodule /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/macosx/prebuilt-modules/26.2/ExtensionFoundation.swiftmodule/arm64e-apple-macos.swiftmodule /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/macosx/prebuilt-modules/26.2/CoreImage.swiftmodule/arm64e-apple-macos.swiftmodule /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/macosx/prebuilt-modules/26.2/WebKit.swiftmodule/arm64e-apple-macos.swiftmodule /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/macosx/prebuilt-modules/26.2/_DarwinFoundation3.swiftmodule/arm64e-apple-macos.swiftmodule /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/macosx/prebuilt-modules/26.2/Observation.swiftmodule/arm64e-apple-macos.swiftmodule /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/macosx/prebuilt-modules/26.2/OSLog.swiftmodule/arm64e-apple-macos.swiftmodule /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/macosx/prebuilt-modules/26.2/CoreTransferable.swiftmodule/arm64e-apple-macos.swiftmodule /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/macosx/prebuilt-modules/26.2/CoreGraphics.swiftmodule/arm64e-apple-macos.swiftmodule /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/macosx/prebuilt-modules/26.2/ObjectiveC.swiftmodule/arm64e-apple-macos.swiftmodule /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/macosx/prebuilt-modules/26.2/Metal.swiftmodule/arm64e-apple-macos.swiftmodule /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/macosx/prebuilt-modules/26.2/os.swiftmodule/arm64e-apple-macos.swiftmodule /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/macosx/prebuilt-modules/26.2/QuartzCore.swiftmodule/arm64e-apple-macos.swiftmodule /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/macosx/prebuilt-modules/26.2/_Builtin_float.swiftmodule/arm64e-apple-macos.swiftmodule /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/macosx/prebuilt-modules/26.2/_Concurrency.swiftmodule/arm64e-apple-macos.swiftmodule /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/macosx/prebuilt-modules/26.2/LocalAuthentication.swiftmodule/arm64e-apple-macos.swiftmodule /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/macosx/prebuilt-modules/26.2/Swift.swiftmodule/arm64e-apple-macos.swiftmodule /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/macosx/prebuilt-modules/26.2/Symbols.swiftmodule/arm64e-apple-macos.swiftmodule /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/macosx/prebuilt-modules/26.2/CoreVideo.swiftmodule/arm64e-apple-macos.swiftmodule /Users/runner/work/_temp/tools/dd/ModuleCache.noindex/DiskArbitration-3AD3AFGAKQMRG4LLQNSV8D0QU.pcm /Users/runner/work/_temp/tools/dd/ModuleCache.noindex/_SwiftConcurrencyShims-8USM13GBPLZ8STHEOQPKRY94C.pcm /Users/runner/work/_temp/tools/dd/ModuleCache.noindex/MachO-DAV2VSMNBLEMQMRD2XRGWJDYR.pcm /Users/runner/work/_temp/tools/dd/ModuleCache.noindex/SwiftUICore-736G20XJZO553K3SO4AN3MRD8.pcm /Users/runner/work/_temp/tools/dd/ModuleCache.noindex/CoreTransferable-866V7PB5O8J6A7EGTFQ6F6LZX.pcm /Users/runner/work/_temp/tools/dd/ModuleCache.noindex/BackgroundAssets-7J3CINE6L9CIZN4BFTSXH9P0W.pcm /Users/runner/work/_temp/tools/dd/ModuleCache.noindex/SwiftUI-9BC62PHUFV6XS13FUZMTOFHWT.pcm /Users/runner/work/_temp/tools/dd/ModuleCache.noindex/CUPS-DKGQ657X4HHZKJH782G4CAEGS.pcm /Users/runner/work/_temp/tools/dd/ModuleCache.noindex/Accessibility-CXIHJSTZZ4C5XSKJ1PC7Z242X.pcm /Users/runner/work/_temp/tools/dd/ModuleCache.noindex/_Builtin_tgmath-BA5FZKLAEGYXVWC7GMI7IEJX0.pcm /Users/runner/work/_temp/tools/dd/ModuleCache.noindex/ExtensionFoundation-2WCPZDTA9P2I2RX3SLBEOIK19.pcm /Users/runner/work/_temp/tools/dd/ModuleCache.noindex/UniformTypeIdentifiers-8WES7S0LTXVXBAWQQL151P4QU.pcm /Users/runner/work/_temp/tools/dd/ModuleCache.noindex/CoreText-5BWAHGBOGDRKSBEE6CN0OB1ZG.pcm /Users/runner/work/_temp/tools/dd/ModuleCache.noindex/DeveloperToolsSupport-CMKY51EB9C96KDY2UWQCO7KQ6.pcm /Users/runner/work/_temp/tools/dd/ModuleCache.noindex/_Builtin_stddef-62KJMZMEMHWH9S0XIB6E4SY0F.pcm /Users/runner/work/_temp/tools/dd/ModuleCache.noindex/_Builtin_intrinsics-DIJTFVSXKJQ8E9E8EGZP2EM3K.pcm /Users/runner/work/_temp/tools/dd/ModuleCache.noindex/AppKit-3Y3KT9DCC6K00HIDON5TF17BQ.pcm /Users/runner/work/_temp/tools/dd/ModuleCache.noindex/SafariServices-47GY4UJLETTV2G68OUOOEDSPG.pcm /Users/runner/work/_temp/tools/dd/ModuleCache.noindex/IOSurface-28F24X7OFU1DHVZ9N4E87CWJ1.pcm /Users/runner/work/_temp/tools/dd/ModuleCache.noindex/OSLog-Y9KTXZJOG51HGVECP3F08X24.pcm /Users/runner/work/_temp/tools/dd/ModuleCache.noindex/WebKit-AXL4CV94LANFIW3U0ZW7BGS4Y.pcm /Users/runner/work/_temp/tools/dd/ModuleCache.noindex/ColorSync-BZJIZ15I2KC0XFN5R4LJIVJG6.pcm /Users/runner/work/_temp/tools/dd/ModuleCache.noindex/StoreKit-8G6TRFQUVXPPGIDQ78HL4BNT0.pcm /Users/runner/work/_temp/tools/dd/ModuleCache.noindex/_Builtin_stdarg-6WTHU6KNLGNO9YPNU3EQB8B8D.pcm /Users/runner/work/_temp/tools/dd/ModuleCache.noindex/launch-56DGDTEBO91Y6XTH8PYG6JO0O.pcm /Users/runner/work/_temp/tools/dd/ModuleCache.noindex/libDER-3MTRG718STQV4H0PECMVEETPL.pcm /Users/runner/work/_temp/tools/dd/ModuleCache.noindex/_Builtin_stdint-AHI1QIURXFRG5688OE6KFHNRP.pcm /Users/runner/work/_temp/tools/dd/ModuleCache.noindex/os-6RD37H1OHAECJ9DU498KXI4JJ.pcm /Users/runner/work/_temp/tools/dd/ModuleCache.noindex/Metal-BZCU63S9O4ZUKV8I2TASNELBK.pcm /Users/runner/work/_temp/tools/dd/ModuleCache.noindex/_Builtin_limits-ARUJ29O9O4D8IOLNMFYUJN3L9.pcm /Users/runner/work/_temp/tools/dd/ModuleCache.noindex/XPC-437DIBZ7XAE95ZA7LX6KJGWV6.pcm /Users/runner/work/_temp/tools/dd/ModuleCache.noindex/CoreFoundation-8N01SA2O38J978UDN39KNZJG7.pcm /Users/runner/work/_temp/tools/dd/ModuleCache.noindex/SwiftShims-9VXIC1JUXCEM0LWRIQKTJK4P6.pcm /Users/runner/work/_temp/tools/dd/ModuleCache.noindex/Cocoa-7U9YS5AGVQ3VHZXSJ3AIFZ0NM.pcm /Users/runner/work/_temp/tools/dd/ModuleCache.noindex/JavaScriptCore-4H9IOCMNYTLAIF0F74XRZNCMR.pcm /Users/runner/work/_temp/tools/dd/ModuleCache.noindex/_Builtin_float-7AH3DVTD9IEA8QYIEKB11HRCH.pcm /Users/runner/work/_temp/tools/dd/ModuleCache.noindex/ptrauth-ACITMQHKGUCBX3C8PUF6PNXWN.pcm /Users/runner/work/_temp/tools/dd/ModuleCache.noindex/Darwin-2NA1I43GZ6ABC950L4MH64MCK.pcm /Users/runner/work/_temp/tools/dd/ModuleCache.noindex/CFNetwork-5U25T3PD0N4D9W4Q9XLG84RRI.pcm /Users/runner/work/_temp/tools/dd/ModuleCache.noindex/_Builtin_stdbool-A878GLLZGZX6OWIULAM476SNW.pcm /Users/runner/work/_temp/tools/dd/ModuleCache.noindex/IOKit-EDBUEW5CE4MD06MQZ92FGQIDA.pcm /Users/runner/work/_temp/tools/dd/ModuleCache.noindex/_Builtin_stdatomic-1A27YQK3NSGZR3OI2V0RNE0N9.pcm /Users/runner/work/_temp/tools/dd/ModuleCache.noindex/QuartzCore-32O536NK3ZU3RKD2C292OW4BW.pcm /Users/runner/work/_temp/tools/dd/ModuleCache.noindex/DataDetection-E104KMCCD2ZOU7F9HD5LO439Y.pcm /Users/runner/work/_temp/tools/dd/ModuleCache.noindex/OpenGL-5NM4DU7WK8TOC8U2DCF8S42MV.pcm /Users/runner/work/_temp/tools/dd/ModuleCache.noindex/Foundation-E9ZKRJC38RP6SY6XK5NKRPZ9H.pcm /Users/runner/work/_temp/tools/dd/ModuleCache.noindex/_DarwinFoundation2-73PO3E3WN4CBDFHH5CBYG5L87.pcm /Users/runner/work/_temp/tools/dd/ModuleCache.noindex/_DarwinFoundation1-CKGHNMHZ60QOXZ1LPGF5UV8TQ.pcm /Users/runner/work/_temp/tools/dd/ModuleCache.noindex/_AvailabilityInternal-BOBZBCZSD3HLQGJCBBH5A3U21.pcm /Users/runner/work/_temp/tools/dd/ModuleCache.noindex/_DarwinFoundation3-35GKRX7Z9KYE3ENSB17S9GH6S.pcm /Users/runner/work/_temp/tools/dd/ModuleCache.noindex/Security-891LEPRT6SIW95X3IV48SUWY6.pcm /Users/runner/work/_temp/tools/dd/ModuleCache.noindex/CoreVideo-EKWY15HWH28YUA2SDEGUMIG9D.pcm /Users/runner/work/_temp/tools/dd/ModuleCache.noindex/LocalAuthentication-C50IH756YU7K744TOQXVRW4K5.pcm /Users/runner/work/_temp/tools/dd/ModuleCache.noindex/_Builtin_inttypes-BPFKP4M22Y65S2T2ZAFJZ0PVF.pcm /Users/runner/work/_temp/tools/dd/ModuleCache.noindex/dnssd-DVLF9CVEB8E8RVITH92I7Z0WL.pcm /Users/runner/work/_temp/tools/dd/ModuleCache.noindex/ptrcheck-2GAJU2945P4DR7V12CV4U4H4M.pcm /Users/runner/work/_temp/tools/dd/ModuleCache.noindex/ApplicationServices-8S4FFD8E7GPQ0LRSDDLC70C3L.pcm /Users/runner/work/_temp/tools/dd/ModuleCache.noindex/libkern-1T0ASWY0Z98411OAKAJEKEFT4.pcm /Users/runner/work/_temp/tools/dd/ModuleCache.noindex/Spatial-6XKENJK18AMHRGH1CPNXEI13H.pcm /Users/runner/work/_temp/tools/dd/ModuleCache.noindex/os_object-7789CT02SFEW60RDDU79D28N9.pcm /Users/runner/work/_temp/tools/dd/ModuleCache.noindex/ObjectiveC-DB62HUJ1IAM4EY8OJFK12QS48.pcm /Users/runner/work/_temp/tools/dd/ModuleCache.noindex/CoreData-3RBHWP1BMY0158C7JKD07AI79.pcm /Users/runner/work/_temp/tools/dd/ModuleCache.noindex/CoreImage-G8WFE7U9BN5VO2Z7L89EXEA8.pcm /Users/runner/work/_temp/tools/dd/ModuleCache.noindex/Dispatch-4TRQFH7P6G0GTKD2SBS5FET5J.pcm /Users/runner/work/_temp/tools/dd/ModuleCache.noindex/Network-15L0ENWPISWOT2J2Y9TXPVWZZ.pcm /Users/runner/work/_temp/tools/dd/ModuleCache.noindex/simd-11SBWHBYCLCL2JFCMNS11VH17.pcm /Users/runner/work/_temp/tools/dd/ModuleCache.noindex/CoreGraphics-15SPPEWG84WE4J1UMJK8SPF61.pcm /Users/runner/work/_temp/tools/dd/ModuleCache.noindex/ImageIO-D17TFNRZ26WMZLZP5N7BEP32G.pcm /Users/runner/work/_temp/tools/dd/ModuleCache.noindex/Symbols-92WD3KH73QK7VZRONWJTFK635.pcm /Users/runner/work/_temp/tools/dd/ModuleCache.noindex/os_workgroup-EWRHPV7H2VOA08KBJXTJJTFJ5.pcm /Users/runner/work/_temp/tools/dd/ModuleCache.noindex/CoreServices-BGU3MKI0PLBMU4QYI1QG09VK8.pcm /Users/runner/work/_temp/tools/dd/ModuleCache.noindex/sys_types-56YTDHNGZ8TKA2XI51EFD81QP.pcm /Users/runner/work/_temp/tools/dd/Build/Intermediates.noindex/Underbook.build/Release/Underbook\ (macOS).build/Objects-normal/arm64/Underbook-dependencies-1.json (in target 'Underbook (macOS)' from project 'Underbook')
+
+CompileSwift normal arm64 (in target 'Underbook (macOS)' from project 'Underbook')
+    cd /Users/runner/work/safari-extension-check/safari-extension-check/versions/main/ios-safari/Underbook
+    
+
+SwiftDriverJobDiscovery normal arm64 Compiling ViewController.swift, AppDelegate.swift, GeneratedAssetSymbols.swift (in target 'Underbook (macOS)' from project 'Underbook')
+
+SwiftDriver\ Compilation\ Requirements Underbook\ (macOS) normal arm64 com.apple.xcode.tools.swift.compiler (in target 'Underbook (macOS)' from project 'Underbook')
+    cd /Users/runner/work/safari-extension-check/safari-extension-check/versions/main/ios-safari/Underbook
+    builtin-Swift-Compilation-Requirements -- /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name Underbook -O -whole-module-optimization -enforce-exclusivity\=checked @/Users/runner/work/_temp/tools/dd/Build/Intermediates.noindex/Underbook.build/Release/Underbook\ \(macOS\).build/Objects-normal/arm64/Underbook.SwiftFileList -default-isolation\=MainActor -enable-bare-slash-regex -enable-upcoming-feature DisableOutwardActorInference -enable-upcoming-feature InferSendableFromCaptures -enable-upcoming-feature GlobalActorIsolatedTypesUsability -enable-upcoming-feature MemberImportVisibility -enable-upcoming-feature InferIsolatedConformances -enable-upcoming-feature NonisolatedNonsendingByDefault -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode_26.3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.2.sdk -target arm64-apple-macos12.0 -g -module-cache-path /Users/runner/work/_temp/tools/dd/ModuleCache.noindex -Xfrontend -serialize-debugging-options -swift-version 5 -I /Users/runner/work/_temp/tools/dd/Build/Products/Release -F /Users/runner/work/_temp/tools/dd/Build/Products/Release -emit-localized-strings -emit-localized-strings-path /Users/runner/work/_temp/tools/dd/Build/Intermediates.noindex/Underbook.build/Release/Underbook\ \(macOS\).build/Objects-normal/arm64 -c -num-threads 3 -Xcc -ivfsstatcache -Xcc /Users/runner/work/_temp/tools/dd/SDKStatCaches.noindex/macosx26.2-25C58-dc75598d0054f22ec865fa860f139d723a7ae8a47380b252078bfe6190e59ef2.sdkstatcache -output-file-map /Users/runner/work/_temp/tools/dd/Build/Intermediates.noindex/Underbook.build/Release/Underbook\ \(macOS\).build/Objects-normal/arm64/Underbook\ \(macOS\)-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /Users/runner/work/_temp/tools/dd/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /Users/runner/work/_temp/tools/dd/ModuleCache.noindex -sdk-module-cache-path /Users/runner/work/_temp/tools/dd/ModuleCache.noindex -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /Users/runner/work/_temp/tools/dd/Build/Intermediates.noindex/Underbook.build/Release/Underbook\ \(macOS\).build/Objects-normal/arm64/Underbook.swiftmodule -validate-clang-modules-once -clang-build-session-file /Users/runner/work/_temp/tools/dd/ModuleCache.noindex/Session.modulevalidation -Xcc -I/Users/runner/work/_temp/tools/dd/Build/Intermediates.noindex/Underbook.build/Release/Underbook\ \(macOS\).build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /Users/runner/work/_temp/tools/dd/Build/Intermediates.noindex/Underbook.build/Release/Underbook\ \(macOS\).build/Objects-normal/arm64/Underbook\ \(macOS\)_const_extract_protocols.json -Xcc -iquote -Xcc /Users/runner/work/_temp/tools/dd/Build/Intermediates.noindex/Underbook.build/Release/Underbook\ \(macOS\).build/Underbook-generated-files.hmap -Xcc -I/Users/runner/work/_temp/tools/dd/Build/Intermediates.noindex/Underbook.build/Release/Underbook\ \(macOS\).build/Underbook-own-target-headers.hmap -Xcc -I/Users/runner/work/_temp/tools/dd/Build/Intermediates.noindex/Underbook.build/Release/Underbook\ \(macOS\).build/Underbook-all-target-headers.hmap -Xcc -iquote -Xcc /Users/runner/work/_temp/tools/dd/Build/Intermediates.noindex/Underbook.build/Release/Underbook\ \(macOS\).build/Underbook-project-headers.hmap -Xcc -I/Users/runner/work/_temp/tools/dd/Build/Products/Release/include -Xcc -I/Users/runner/work/_temp/tools/dd/Build/Intermediates.noindex/Underbook.build/Release/Underbook\ \(macOS\).build/DerivedSources-normal/arm64 -Xcc -I/Users/runner/work/_temp/tools/dd/Build/Intermediates.noindex/Underbook.build/Release/Underbook\ \(macOS\).build/DerivedSources/arm64 -Xcc -I/Users/runner/work/_temp/tools/dd/Build/Intermediates.noindex/Underbook.build/Release/Underbook\ \(macOS\).build/DerivedSources -emit-objc-header -emit-objc-header-path /Users/runner/work/_temp/tools/dd/Build/Intermediates.noindex/Underbook.build/Release/Underbook\ \(macOS\).build/Objects-normal/arm64/Underbook-Swift.h -working-directory /Users/runner/work/safari-extension-check/safari-extension-check/versions/main/ios-safari/Underbook -no-emit-module-separately-wmo
+
+SwiftMergeGeneratedHeaders /Users/runner/work/_temp/tools/dd/Build/Intermediates.noindex/Underbook.build/Release/Underbook\ (macOS).build/DerivedSources/Underbook-Swift.h /Users/runner/work/_temp/tools/dd/Build/Intermediates.noindex/Underbook.build/Release/Underbook\ (macOS).build/Objects-normal/arm64/Underbook-Swift.h (in target 'Underbook (macOS)' from project 'Underbook')
+    cd /Users/runner/work/safari-extension-check/safari-extension-check/versions/main/ios-safari/Underbook
+    builtin-swiftHeaderTool -arch arm64 /Users/runner/work/_temp/tools/dd/Build/Intermediates.noindex/Underbook.build/Release/Underbook\ \(macOS\).build/Objects-normal/arm64/Underbook-Swift.h -o /Users/runner/work/_temp/tools/dd/Build/Intermediates.noindex/Underbook.build/Release/Underbook\ \(macOS\).build/DerivedSources/Underbook-Swift.h
+
+Copy /Users/runner/work/_temp/tools/dd/Build/Products/Release/Underbook.swiftmodule/arm64-apple-macos.swiftdoc /Users/runner/work/_temp/tools/dd/Build/Intermediates.noindex/Underbook.build/Release/Underbook\ (macOS).build/Objects-normal/arm64/Underbook.swiftdoc (in target 'Underbook (macOS)' from project 'Underbook')
+    cd /Users/runner/work/safari-extension-check/safari-extension-check/versions/main/ios-safari/Underbook
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/runner/work/_temp/tools/dd/Build/Intermediates.noindex/Underbook.build/Release/Underbook\ \(macOS\).build/Objects-normal/arm64/Underbook.swiftdoc /Users/runner/work/_temp/tools/dd/Build/Products/Release/Underbook.swiftmodule/arm64-apple-macos.swiftdoc
+
+Copy /Users/runner/work/_temp/tools/dd/Build/Products/Release/Underbook.swiftmodule/arm64-apple-macos.swiftmodule /Users/runner/work/_temp/tools/dd/Build/Intermediates.noindex/Underbook.build/Release/Underbook\ (macOS).build/Objects-normal/arm64/Underbook.swiftmodule (in target 'Underbook (macOS)' from project 'Underbook')
+    cd /Users/runner/work/safari-extension-check/safari-extension-check/versions/main/ios-safari/Underbook
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/runner/work/_temp/tools/dd/Build/Intermediates.noindex/Underbook.build/Release/Underbook\ \(macOS\).build/Objects-normal/arm64/Underbook.swiftmodule /Users/runner/work/_temp/tools/dd/Build/Products/Release/Underbook.swiftmodule/arm64-apple-macos.swiftmodule
+
+Copy /Users/runner/work/_temp/tools/dd/Build/Products/Release/Underbook.swiftmodule/arm64-apple-macos.abi.json /Users/runner/work/_temp/tools/dd/Build/Intermediates.noindex/Underbook.build/Release/Underbook\ (macOS).build/Objects-normal/arm64/Underbook.abi.json (in target 'Underbook (macOS)' from project 'Underbook')
+    cd /Users/runner/work/safari-extension-check/safari-extension-check/versions/main/ios-safari/Underbook
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/runner/work/_temp/tools/dd/Build/Intermediates.noindex/Underbook.build/Release/Underbook\ \(macOS\).build/Objects-normal/arm64/Underbook.abi.json /Users/runner/work/_temp/tools/dd/Build/Products/Release/Underbook.swiftmodule/arm64-apple-macos.abi.json
+
+Copy /Users/runner/work/_temp/tools/dd/Build/Products/Release/Underbook.swiftmodule/Project/arm64-apple-macos.swiftsourceinfo /Users/runner/work/_temp/tools/dd/Build/Intermediates.noindex/Underbook.build/Release/Underbook\ (macOS).build/Objects-normal/arm64/Underbook.swiftsourceinfo (in target 'Underbook (macOS)' from project 'Underbook')
+    cd /Users/runner/work/safari-extension-check/safari-extension-check/versions/main/ios-safari/Underbook
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/runner/work/_temp/tools/dd/Build/Intermediates.noindex/Underbook.build/Release/Underbook\ \(macOS\).build/Objects-normal/arm64/Underbook.swiftsourceinfo /Users/runner/work/_temp/tools/dd/Build/Products/Release/Underbook.swiftmodule/Project/arm64-apple-macos.swiftsourceinfo
+
+Ld /Users/runner/work/_temp/tools/dd/Build/Products/Release/Underbook.app/Contents/MacOS/Underbook normal (in target 'Underbook (macOS)' from project 'Underbook')
+    cd /Users/runner/work/safari-extension-check/safari-extension-check/versions/main/ios-safari/Underbook
+    /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -Xlinker -reproducible -target arm64-apple-macos12.0 -isysroot /Applications/Xcode_26.3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.2.sdk -Os -L/Users/runner/work/_temp/tools/dd/Build/Intermediates.noindex/EagerLinkingTBDs/Release -L/Users/runner/work/_temp/tools/dd/Build/Products/Release -F/Users/runner/work/_temp/tools/dd/Build/Intermediates.noindex/EagerLinkingTBDs/Release -F/Users/runner/work/_temp/tools/dd/Build/Products/Release -filelist /Users/runner/work/_temp/tools/dd/Build/Intermediates.noindex/Underbook.build/Release/Underbook\ \(macOS\).build/Objects-normal/arm64/Underbook.LinkFileList -Xlinker -rpath -Xlinker /usr/lib/swift -Xlinker -rpath -Xlinker @executable_path/../Frameworks -Xlinker -object_path_lto -Xlinker /Users/runner/work/_temp/tools/dd/Build/Intermediates.noindex/Underbook.build/Release/Underbook\ \(macOS\).build/Objects-normal/arm64/Underbook_lto.o -Xlinker -dependency_info -Xlinker /Users/runner/work/_temp/tools/dd/Build/Intermediates.noindex/Underbook.build/Release/Underbook\ \(macOS\).build/Objects-normal/arm64/Underbook_dependency_info.dat -fobjc-link-runtime -L/Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/macosx -L/usr/lib/swift -Xlinker -add_ast_path -Xlinker /Users/runner/work/_temp/tools/dd/Build/Intermediates.noindex/Underbook.build/Release/Underbook\ \(macOS\).build/Objects-normal/arm64/Underbook.swiftmodule @/Users/runner/work/_temp/tools/dd/Build/Intermediates.noindex/Underbook.build/Release/Underbook\ \(macOS\).build/Objects-normal/arm64/Underbook-linker-args.resp -framework SafariServices -framework WebKit -Xlinker -no_adhoc_codesign -o /Users/runner/work/_temp/tools/dd/Build/Products/Release/Underbook.app/Contents/MacOS/Underbook
+
+PhaseScriptExecution Write\ the\ app\'s\ screen\ in\ every\ language /Users/runner/work/_temp/tools/dd/Build/Intermediates.noindex/Underbook.build/Release/Underbook\ (macOS).build/Script-A11CE5AFA11CE5AF00000005.sh (in target 'Underbook (macOS)' from project 'Underbook')
+    cd /Users/runner/work/safari-extension-check/safari-extension-check/versions/main/ios-safari/Underbook
+    /bin/sh -c /Users/runner/work/_temp/tools/dd/Build/Intermediates.noindex/Underbook.build/Release/Underbook\\\ \\\(macOS\\\).build/Script-A11CE5AFA11CE5AF00000005.sh
+
+Copy /Users/runner/work/_temp/tools/dd/Build/Products/Release/Underbook.app/Contents/PlugIns/Underbook\ Extension.appex /Users/runner/work/_temp/tools/dd/Build/Products/Release/Underbook\ Extension.appex (in target 'Underbook (macOS)' from project 'Underbook')
+    cd /Users/runner/work/safari-extension-check/safari-extension-check/versions/main/ios-safari/Underbook
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -exclude Headers -exclude PrivateHeaders -exclude Modules -exclude \*.tbd -resolve-src-symlinks -remove-static-executable /Users/runner/work/_temp/tools/dd/Build/Products/Release/Underbook\ Extension.appex /Users/runner/work/_temp/tools/dd/Build/Products/Release/Underbook.app/Contents/PlugIns
+
+ProcessInfoPlistFile /Users/runner/work/_temp/tools/dd/Build/Products/Release/Underbook.app/Contents/Info.plist /Users/runner/work/safari-extension-check/safari-extension-check/versions/main/ios-safari/Underbook/macOS\ (App)/Info.plist (in target 'Underbook (macOS)' from project 'Underbook')
+    cd /Users/runner/work/safari-extension-check/safari-extension-check/versions/main/ios-safari/Underbook
+    builtin-infoPlistUtility /Users/runner/work/safari-extension-check/safari-extension-check/versions/main/ios-safari/Underbook/macOS\ \(App\)/Info.plist -producttype com.apple.product-type.application -genpkginfo /Users/runner/work/_temp/tools/dd/Build/Products/Release/Underbook.app/Contents/PkgInfo -expandbuildsettings -platform macosx -additionalcontentfile /Users/runner/work/_temp/tools/dd/Build/Intermediates.noindex/Underbook.build/Release/Underbook\ \(macOS\).build/assetcatalog_generated_info.plist -additionalcontentfile /Users/runner/work/_temp/tools/dd/Build/Intermediates.noindex/Underbook.build/Release/Underbook\ \(macOS\).build/Base.lproj/Main-SBPartialInfo.plist -scanforprivacyfile /Users/runner/work/_temp/tools/dd/Build/Products/Release/Underbook.app/Contents/PlugIns/Underbook\ Extension.appex -o /Users/runner/work/_temp/tools/dd/Build/Products/Release/Underbook.app/Contents/Info.plist
+
+ExtractAppIntentsMetadata (in target 'Underbook (macOS)' from project 'Underbook')
+    cd /Users/runner/work/safari-extension-check/safari-extension-check/versions/main/ios-safari/Underbook
+    /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/appintentsmetadataprocessor --toolchain-dir /var/run/com.apple.security.cryptexd/mnt/com.apple.MobileAsset.MetalToolchain-v17.3.7003.10.rLuLJe/Metal.xctoolchain --module-name Underbook --sdk-root /Applications/Xcode_26.3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.2.sdk --xcode-version 17C529 --platform-family macOS --deployment-target 12.0 --bundle-identifier co.underbook.safari --output /Users/runner/work/_temp/tools/dd/Build/Products/Release/Underbook.app/Contents/Resources --target-triple arm64-apple-macos12.0 --binary-file /Users/runner/work/_temp/tools/dd/Build/Products/Release/Underbook.app/Contents/MacOS/Underbook --dependency-file /Users/runner/work/_temp/tools/dd/Build/Intermediates.noindex/Underbook.build/Release/Underbook\ \(macOS\).build/Objects-normal/arm64/Underbook_dependency_info.dat --stringsdata-file /Users/runner/work/_temp/tools/dd/Build/Intermediates.noindex/Underbook.build/Release/Underbook\ \(macOS\).build/Objects-normal/arm64/ExtractedAppShortcutsMetadata.stringsdata --source-file-list /Users/runner/work/_temp/tools/dd/Build/Intermediates.noindex/Underbook.build/Release/Underbook\ \(macOS\).build/Objects-normal/arm64/Underbook.SwiftFileList --metadata-file-list /Users/runner/work/_temp/tools/dd/Build/Intermediates.noindex/Underbook.build/Release/Underbook\ \(macOS\).build/Underbook.DependencyMetadataFileList --static-metadata-file-list /Users/runner/work/_temp/tools/dd/Build/Intermediates.noindex/Underbook.build/Release/Underbook\ \(macOS\).build/Underbook.DependencyStaticMetadataFileList --swift-const-vals-list /Users/runner/work/_temp/tools/dd/Build/Intermediates.noindex/Underbook.build/Release/Underbook\ \(macOS\).build/Objects-normal/arm64/Underbook.SwiftConstValuesFileList --compile-time-extraction --deployment-aware-processing --validate-assistant-intents --no-app-shortcuts-localization
+2026-12-24 03:39:09.882 appintentsmetadataprocessor[2780:11892] Starting appintentsmetadataprocessor export
+2026-12-24 03:39:09.887 appintentsmetadataprocessor[2780:11892] warning: Metadata extraction skipped. No AppIntents.framework dependency found.
+
+CopySwiftLibs /Users/runner/work/_temp/tools/dd/Build/Products/Release/Underbook.app (in target 'Underbook (macOS)' from project 'Underbook')
+    cd /Users/runner/work/safari-extension-check/safari-extension-check/versions/main/ios-safari/Underbook
+    builtin-swiftStdLibTool --copy --verbose --sign - --scan-executable /Users/runner/work/_temp/tools/dd/Build/Products/Release/Underbook.app/Contents/MacOS/Underbook --scan-folder /Users/runner/work/_temp/tools/dd/Build/Products/Release/Underbook.app/Contents/Frameworks --scan-folder /Users/runner/work/_temp/tools/dd/Build/Products/Release/Underbook.app/Contents/PlugIns --scan-folder /Users/runner/work/_temp/tools/dd/Build/Products/Release/Underbook.app/Contents/Library/SystemExtensions --scan-folder /Users/runner/work/_temp/tools/dd/Build/Products/Release/Underbook.app/Contents/Extensions --platform macosx --toolchain /var/run/com.apple.security.cryptexd/mnt/com.apple.MobileAsset.MetalToolchain-v17.3.7003.10.rLuLJe/Metal.xctoolchain --toolchain /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain --destination /Users/runner/work/_temp/tools/dd/Build/Products/Release/Underbook.app/Contents/Frameworks --strip-bitcode --strip-bitcode-tool /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/bitcode_strip --emit-dependency-info /Users/runner/work/_temp/tools/dd/Build/Intermediates.noindex/Underbook.build/Release/Underbook\ \(macOS\).build/SwiftStdLibToolInputDependencies.dep --filter-for-swift-os --back-deploy-swift-span
+
+GenerateDSYMFile /Users/runner/work/_temp/tools/dd/Build/Products/Release/Underbook.app.dSYM /Users/runner/work/_temp/tools/dd/Build/Products/Release/Underbook.app/Contents/MacOS/Underbook (in target 'Underbook (macOS)' from project 'Underbook')
+    cd /Users/runner/work/safari-extension-check/safari-extension-check/versions/main/ios-safari/Underbook
+    /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/dsymutil /Users/runner/work/_temp/tools/dd/Build/Products/Release/Underbook.app/Contents/MacOS/Underbook -o /Users/runner/work/_temp/tools/dd/Build/Products/Release/Underbook.app.dSYM
+
+CodeSign /Users/runner/work/_temp/tools/dd/Build/Products/Release/Underbook.app (in target 'Underbook (macOS)' from project 'Underbook')
+    cd /Users/runner/work/safari-extension-check/safari-extension-check/versions/main/ios-safari/Underbook
+    
+    Signing Identity:     "Sign to Run Locally"
+    
+    /usr/bin/codesign --force --sign - -o runtime --entitlements /Users/runner/work/_temp/tools/dd/Build/Intermediates.noindex/Underbook.build/Release/Underbook\ \(macOS\).build/Underbook.app.xcent --timestamp\=none --generate-entitlement-der /Users/runner/work/_temp/tools/dd/Build/Products/Release/Underbook.app
+
+ValidateEmbeddedBinary /Users/runner/work/_temp/tools/dd/Build/Products/Release/Underbook.app/Contents/PlugIns/Underbook\ Extension.appex (in target 'Underbook (macOS)' from project 'Underbook')
+    cd /Users/runner/work/safari-extension-check/safari-extension-check/versions/main/ios-safari/Underbook
+    /Applications/Xcode_26.3.app/Contents/Developer/usr/bin/embeddedBinaryValidationUtility /Users/runner/work/_temp/tools/dd/Build/Products/Release/Underbook.app/Contents/PlugIns/Underbook\ Extension.appex -signing-cert - -info-plist-path /Users/runner/work/_temp/tools/dd/Build/Products/Release/Underbook.app/Contents/Info.plist
+
+RegisterExecutionPolicyException /Users/runner/work/_temp/tools/dd/Build/Products/Release/Underbook.app (in target 'Underbook (macOS)' from project 'Underbook')
+    cd /Users/runner/work/safari-extension-check/safari-extension-check/versions/main/ios-safari/Underbook
+    builtin-RegisterExecutionPolicyException /Users/runner/work/_temp/tools/dd/Build/Products/Release/Underbook.app
+
+Validate /Users/runner/work/_temp/tools/dd/Build/Products/Release/Underbook.app (in target 'Underbook (macOS)' from project 'Underbook')
+    cd /Users/runner/work/safari-extension-check/safari-extension-check/versions/main/ios-safari/Underbook
+    builtin-validationUtility /Users/runner/work/_temp/tools/dd/Build/Products/Release/Underbook.app -no-validate-extension -infoplist-subpath Contents/Info.plist
+
+Touch /Users/runner/work/_temp/tools/dd/Build/Products/Release/Underbook.app (in target 'Underbook (macOS)' from project 'Underbook')
+    cd /Users/runner/work/safari-extension-check/safari-extension-check/versions/main/ios-safari/Underbook
+    /usr/bin/touch -c /Users/runner/work/_temp/tools/dd/Build/Products/Release/Underbook.app
+
+RegisterWithLaunchServices /Users/runner/work/_temp/tools/dd/Build/Products/Release/Underbook.app (in target 'Underbook (macOS)' from project 'Underbook')
+    cd /Users/runner/work/safari-extension-check/safari-extension-check/versions/main/ios-safari/Underbook
+    /System/Library/Frameworks/CoreServices.framework/Versions/Current/Frameworks/LaunchServices.framework/Versions/Current/Support/lsregister -f -R -trusted /Users/runner/work/_temp/tools/dd/Build/Products/Release/Underbook.app
+
+note: Run script build phase 'Stage Underbook extension' will be run during every build because the option to run the script phase "Based on dependency analysis" is unchecked. (in target 'Underbook Extension (macOS)' from project 'Underbook')
+note: Run script build phase 'Write the app's screen in every language' will be run during every build because the option to run the script phase "Based on dependency analysis" is unchecked. (in target 'Underbook (macOS)' from project 'Underbook')
+** BUILD SUCCEEDED **
+

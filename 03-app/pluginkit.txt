@@ -1,0 +1,12 @@
+     co.underbook.safari.Extension(0.5.93)
+	            Path = /Applications/Underbook.app/Contents/PlugIns/Underbook Extension.appex
+	            UUID = 3D2FFC8C-A928-4263-8768-04284700BAD3
+	       Timestamp = 2026-12-24 03:39:13 +0000
+	             SDK = com.apple.Safari.web-extension
+	   Parent Bundle = /Applications/Underbook.app
+	    Display Name = Underbook Extension
+	      Short Name = Underbook Extension
+	     Parent Name = Underbook
+	        Platform = macOS
+
+ (1 plug-in)
