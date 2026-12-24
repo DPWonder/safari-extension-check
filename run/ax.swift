@@ -49,7 +49,10 @@ func all(_ e: AXUIElement, _ web: Bool, _ depth: Int = 0) -> [AXUIElement] {
     return [e] + kids(e).flatMap { all($0, web, depth + 1) }
 }
 func fail(_ t: String) -> Never { print("ax: " + t); exit(1) }
-func apps(_ n: String) -> [NSRunningApplication] { NSWorkspace.shared.runningApplications.filter { $0.localizedName == n || $0.bundleIdentifier == n } }
+func apps(_ n: String) -> [NSRunningApplication] {
+    let hits = NSWorkspace.shared.runningApplications.filter { $0.localizedName == n || $0.bundleIdentifier == n }
+    return hits.filter { $0.activationPolicy == .regular } + hits.filter { $0.activationPolicy != .regular } // on macOS 26 a helper of Safari carries its name
+}
 func app(_ n: String) -> NSRunningApplication { guard let a = apps(n).first else { fail("no running app \(n)") }; return a }
 func root(_ n: String) -> AXUIElement { AXUIElementCreateApplication(app(n).processIdentifier) }
 func wins(_ n: String) -> [AXUIElement] { (attr(root(n), "AXWindows") as? [AXUIElement]) ?? [] }
